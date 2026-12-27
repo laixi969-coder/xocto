@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户当前如何绕过该问题；可推断的替代方式是自行编写提示词和工具说明，或从零搭建代理的记忆与数据接入。</dd></div>
+      <div><dt>替代了什么</dt><dd>自己编写提示词和工具说明，或从零搭建代理的记忆与数据接入；公开证据显示 SkillMD 等目录已聚合大量代理技能包，说明手工编写与目录检索是常见替代。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理能力从模型转向可安装的技能包，领域知识以文件形式分发。切入可看面向生物医药等垂直领域的技能包市场，或为企业代理提供带版本校验的内部技能库；纯目录需靠领域内容或托管服务形成生意。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若技能包确实提供带版本校验的现成技能，用户安装后可省去从零编写提示和版本管理，因此需要快速给代理加领域能力的用户可能尝试；但公开材料未提供安装、使用或效果证据，无法确认这一选择理由成立。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 skills 仓库的 issue、discussion 或技能包使用示例，核验其是否被代理实际安装并产生可核对结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相比自己编写提示词和工具说明，skills 提供带版本校验的现成技能包，用户安装后即可让代理调用记忆或数据，省去从零编写和版本管理，因此需要快速给代理加领域能力的用户会尝试。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 skills 仓库的 issue、讨论或技能包使用示例，核验其是否被代理实际安装并产生可核对结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 AI 代理的开发者或研究人员，在需要让代理调用记忆、数据或特定领域技能时，安装对应技能包并按其说明执行任务。</p>
-      <p>公开材料未提供任何用户痛点证据；仅从产品说明可推断代理缺少领域知识和可复用流程，用户需自行编写提示与工具说明，但这是结构推理而非已观察到的用户抱怨。</p>
-      <strong>值得拆解</strong>
+      <p>使用 AI 代理的开发者或研究人员，在需要让代理调用 BUBU Brain 记忆、通过 MCP 访问 BUBU DATA 或执行 PIA-mRNA 领域任务时，安装对应技能包并按 SKILL.md 说明完成具体任务。</p>
+      <p>代理缺少领域知识和可复用流程，用户需自行编写提示词与工具说明，且难以保证技能版本一致；公开材料未提供用户抱怨或采用数据，此痛点为基于产品说明的结构推理。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>skills 是 BUBU Brain 发布的代理技能包目录：每个包包含 SKILL.md、任务参考和带版本校验的文件，供 AI 代理调用记忆、通过 MCP 访问数据或开展 PIA-mRNA 技能开发。用户拿到的是可安装的技能包，具体适用场景与效果仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若技能包确实提供带版本校验的现成技能，用户安装后可省去从零编写提示和版本管理，因此需要快速给代理加领域能力的用户可能尝试；但公开材料未提供安装、使用或效果证据，无法确认这一选择理由成立。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 skills 仓库的 issue、discussion 或技能包使用示例，核验其是否被代理实际安装并产生可核对结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代理缺少领域知识与可复用流程的需求，痛点是用户需自行编写提示与工具说明且难以管理版本；公开材料仅支持结构推理，缺少用户抱怨或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相比自己编写提示词和工具说明，skills 提供带版本校验的现成技能包，用户安装后即可让代理调用记忆或数据，省去从零编写和版本管理，因此需要快速给代理加领域能力的用户会尝试。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 skills 仓库的 issue、讨论或技能包使用示例，核验其是否被代理实际安装并产生可核对结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“skills 是 BUBU Brain 发布的代理技能包目录：每个包包含 SKILL.”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决代理缺少领域知识与可复用流程的需求，痛点是用户需自行编写提示与工具说明且难以管理版本；公开材料仅支持结构推理，缺少用户抱怨或采用数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>仅有目录简介与 SkillMD 聚合页，缺少 skills 仓库的 issue、讨论或用户反馈，无法判断技能包是否被实际安装使用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>公开材料未披露收费方式；推断可能靠企业技能库或托管服务变现，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>材料未说明技能包的实际效果与适用代理，交付质量无法核验。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -184,16 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://bubu-brain.com" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">skills</span>
-        <span class="row-desc">开源信息 · skills 是 BUBU Brain 发布的代理技能包目录：每个包包含 SKILL.md、任务参考和带版本校验的文件，供 AI 代理调用记忆、通过 MCP 访问数据或开展 PIA-mRNA 技能开发。用户拿到的是可安装的技能包，具体适用场景与效果仍待核验。</span>
-        <span class="row-tail">2026-12-12</span>
-      </div></a></li>
-      <li><a href="https://www.resumeway.com/blog/skills-to-put-on-resume/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">resumeway.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://www.indeed.com/career-advice/resumes-cover-letters/best-resume-skills" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">indeed.com</span>
         <span class="row-desc">用户痛点</span>
@@ -201,6 +191,21 @@
       </div></a></li>
       <li><a href="https://novoresume.com/career-blog/most-important-skills-to-put-on-your-resume" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">novoresume.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://skillmd.com/search" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">skillmd.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://bubu-brain.com" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">skills</span>
+        <span class="row-desc">开源信息 · skills 是 BUBU Brain 发布的代理技能包目录：每个包包含 SKILL.md、任务参考和带版本校验的文件，供 AI 代理调用记忆、通过 MCP 访问数据或开展 PIA-mRNA 技能开发。用户拿到的是可安装的技能包，具体适用场景与效果仍待核验。</span>
+        <span class="row-tail">2026-12-12</span>
+      </div></a></li>
+      <li><a href="https://www.resumeway.com/blog/skills-to-put-on-resume/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">resumeway.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -242,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

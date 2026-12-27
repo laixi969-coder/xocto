@@ -130,3 +130,49 @@
   usage_reason_en: 'Inference: if the assistant can turn plain-language instructions into actual desktop
     actions, IT staff avoid scripting one-off tasks, making it more attractive to teams handling ad-hoc
     requests.'
+- id: req-full-marvin-ai-2026-12-27
+  project_slug: marvin-ai
+  level: full
+  reviewed_at: '2026-12-27T01:56:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 桌面重复操作需人工逐步执行或临时写脚本的需求，痛点具体且不采用代价明确；但可执行动作范围与交付核验方式未披露，属工作流结构推理。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页定位描述与仓库关注数从 85 增至 410，属关注度而非采用证据；缺少用户反馈、issue 讨论或客户案例说明谁在什么场景下实际使用。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+    - ev-684082a8b5ac74e9
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或企业采购方式；钱可能来自 to B 的 IT 团队订阅或 to VC 的开源叙事，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  - gate: truth
+    status: insufficient
+    reason: 桌面代执行涉及权限授权、误操作回滚与人工接管边界，公开材料未说明如何控制这些风险，承诺能否确定性交付尚不可核对。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  next_validation: 收集 marvin-ai 仓库 README、issue 或 discussion，确认其实际支持的桌面操作范围、权限授权方式与执行结果核验机制。
+  market: ''
+  job: 开发者和 IT 团队在 Windows 桌面上遇到零散、重复的界面操作（如批量点击、跨应用搬运数据、按步骤配置）时，用自然语言描述任务，让助手代为执行并返回结果。
+  job_en: When developers and IT teams face ad-hoc, repetitive Windows desktop operations (batch clicking,
+    moving data across apps, step-by-step configuration), they describe the task in plain language and
+    have the assistant execute it and return results.
+  pain: 公开材料只给出产品定位，未披露用户抱怨；从任务结构推断，这类桌面操作需人工逐步点击或临时写批处理/PowerShell 脚本，一次性请求写脚本成本高于手工，手工又易漏步出错。
+  pain_en: Public material gives only the product positioning, not user complaints; inferred from the
+    task structure, such desktop operations require manual step-by-step clicking or writing ad-hoc batch/PowerShell
+    scripts—scripting one-off requests costs more than doing them by hand, while manual work is error-prone.
+  current_alternative: 人工逐步操作、编写批处理或 PowerShell 脚本、使用远程管理工具，或直接调用通用聊天助手但需自行复制粘贴执行。
+  current_alternative_en: Manual step-by-step operation, writing batch or PowerShell scripts, remote management
+    tools, or using a general chat assistant and copying results back to execute manually.
+  usage_reason: 推断：若助手能把自然语言指令直接转成桌面操作，IT 人员处理零散请求时就不必先写脚本或逐步点击，省去“描述→翻译成脚本→执行”的中间环节；处理一次性、非标准化桌面任务的团队更可能选择它。
+  usage_reason_en: 'Inference: if the assistant converts plain-language instructions directly into desktop
+    actions, IT staff handling ad-hoc requests avoid writing scripts or clicking step by step, removing
+    the describe→script→execute middle step; teams facing one-off, non-standard desktop tasks are more
+    likely to choose it.'

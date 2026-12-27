@@ -39,3 +39,42 @@
   usage_reason: 材料未说明相较商业平台减少了哪一步负担，也未说明 AI 的具体动作，因此无法判断用户为何选择它。
   usage_reason_en: The material does not explain which step is reduced versus commercial platforms or
     what AI specifically does, so why users would choose it cannot be judged.
+- id: req-full-lodge-2026-12-27
+  project_slug: lodge
+  level: full
+  reviewed_at: '2026-12-27T01:56:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让数据平台工程师自建数据集成与分析平台以替代商业平台，但公开材料只有一句定位，未说明旧流程、痛点强度与不采用的后果，连需求与痛点都还写不实。
+    evidence_ids:
+    - ev-90fea5ea195f56e4
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Lodge 仓库 README 或官方文档中关于部署方式、数据集成流程与交付结果的说明。
+  market: ''
+  job: 数据平台工程师在需要自建数据集成与分析平台时，部署并配置 Lodge 以替代商业数据平台。
+  job_en: Data platform engineers deploy and configure Lodge to replace a commercial data platform when
+    building their own data integration and analytics stack.
+  pain: 公开材料只给出“Palantir Foundry 的开源替代”这一句定位，未说明用户在数据集成或分析流程中具体卡在哪一步、不采用会失去什么，痛点强度无法从证据中读出。
+  pain_en: The public material only states the positioning 'open-source alternative to Palantir Foundry';
+    it does not say where users are blocked in data integration or analytics, or what they lose without
+    it, so pain intensity cannot be read from the evidence.
+  current_alternative: 材料未列出旧做法；按定位推断用户可能使用 Palantir Foundry 或其他商业数据平台，但该推断没有证据支持。
+  current_alternative_en: The material lists no prior practice; by positioning, users may use Palantir
+    Foundry or other commercial data platforms, but this inference is unsupported by evidence.
+  usage_reason: 材料未说明 Lodge 相较商业平台减少了哪一步负担或改善了哪项可核对结果，因此无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The material does not explain which step Lodge reduces versus commercial platforms
+    or which checkable result it improves, so which users would choose it and when cannot be judged.

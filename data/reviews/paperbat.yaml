@@ -132,3 +132,52 @@
     at 4.6 MB and exposes CLI and MCP so agents can call it directly, removing upload steps and manual
     per-file work, so privacy-sensitive teams and automation developers would choose it offline or in
     batch.'
+- id: req-full-paperbat-2026-12-27
+  project_slug: paperbat
+  level: full
+  reviewed_at: '2026-12-27T01:57:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决离线、隐私敏感环境下处理 PDF 的需求，痛点明确，旧替代是订阅软件或在线网站；这是基于产品说明的工作流结构推理，尚无用户采用数据。
+    evidence_ids:
+    - ev-027987cea71191f0
+    - ev-cf62fceb1b537b3e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开代码仓库 项目页与功能说明，缺少用户评价、客户案例或持续采用证据；YouTube 同名频道与 PDF 产品无关，不能作为共识证据。
+    evidence_ids:
+    - ev-027987cea71191f0
+    - ev-c532934585d03682
+  - gate: model
+    status: insufficient
+    reason: 项目标注免费开源，未披露付费路径；可能靠企业支持或托管服务变现，这是判断而非事实，公开材料没有采购或收入记录。
+    evidence_ids:
+    - ev-027987cea71191f0
+    - ev-cf62fceb1b537b3e
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称可离线直接编辑 PDF 文本与图像，但未说明 AI 参与的具体环节、MCP 沙箱的安全边界及人工确认流程，交付确定性缺少文档支撑。
+    evidence_ids:
+    - ev-cf62fceb1b537b3e
+    - ev-027987cea71191f0
+  next_validation: 收集 paperbat 官方文档或发布说明中关于 MCP 沙箱安全边界、AI 处理环节与人工确认流程的描述。
+  market: ''
+  job: 办公人员在离线或隐私敏感环境下处理合同、论文等 PDF，需要拆分、合并、批注并导出文件；开发者在自动化流程中调用 CLI 或 MCP 服务批量处理 PDF 并返回结果。
+  job_en: Office staff process contract or paper PDFs offline or in privacy-sensitive settings, needing
+    to split, merge, annotate and export; developers batch-call PDF processing via CLI or MCP in automated
+    pipelines and return results.
+  pain: 现有 PDF 工具多为订阅制或需联网上传，隐私敏感文件不便外传，批量处理还要手工重复操作；公开材料未提供用户抱怨或采用数据，痛点强度属于工作流结构推理。
+  pain_en: Existing PDF tools are often subscription-based or require online upload, making privacy-sensitive
+    files awkward to share and batch work repetitive by hand; public materials provide no user complaints
+    or adoption data, so pain intensity is a workflow-structure inference.
+  current_alternative: Adobe Acrobat 等订阅桌面软件，或在线 PDF 转换网站，以及手工逐份处理；公开材料未展示用户实际切换行为。
+  current_alternative_en: Subscription desktop software such as Adobe Acrobat, online PDF conversion sites,
+    or manual one-by-one handling; public materials do not show actual user switching behavior.
+  usage_reason: 推断：相较订阅软件或在线网站，paperbat 本地离线运行且体积仅 4.6 MB，并通过 CLI 与 MCP 服务让代理直接调用，减少上传步骤和逐份手工操作，因此隐私敏感团队和自动化开发者会在离线或批量场景选择它。
+  usage_reason_en: 'Inference: versus subscription software or online sites, paperbat runs locally offline
+    at 4.6 MB and exposes CLI and MCP so agents can call it directly, cutting upload steps and manual
+    per-file work, so privacy-sensitive teams and automation developers would choose it offline or in
+    batch.'

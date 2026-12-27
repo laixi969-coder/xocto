@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with copying into online tools and reorganizing manually, ramo
     lets agents work with the map file via MCP, reducing content transfer and format conversion; users
     valuing offline access and file control would choose it for map organization.'
+- id: req-full-ramo-2026-12-27
+  project_slug: ramo
+  level: full
+  reviewed_at: '2026-12-27T01:57:21Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选证据全部指向同名土耳其电视剧，未包含 ramo 导图产品的任何公开事实，无法还原用户任务、痛点、旧替代与不采用后果，价值结构无从判断。
+    evidence_ids:
+    - ev-83ec00cb521437a7
+    - ev-2a872e81fa2226d1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 ramo 导图产品的官方仓库 README、发布说明或 issue 中关于 MCP 智能体读写、修改确认与 .xmind 兼容性的公开说明。
+  market: ''
+  job: 需要整理会议或项目思路的用户在离线编辑 .xmind 导图时，让 AI 智能体读取或修改导图内容，再人工确认结构。
+  job_en: Users organizing meeting or project ideas while editing .xmind maps offline let an AI agent
+    read or modify the map, then confirm the structure manually.
+  pain: 公开证据中没有关于导图手工录入负担、跨工具搬运或格式转换摩擦的用户陈述、评价或案例；现有材料只描述了产品功能，无法确认用户实际遇到的痛点。
+  pain_en: No public evidence records user statements, reviews, or cases about manual map entry burden,
+    cross-tool transfer, or format-conversion friction; the materials only describe product features,
+    so the actual user pain cannot be confirmed.
+  current_alternative: 公开证据未记录用户当前的替代做法；候选摘要提到手工编辑 .xmind 或复制到在线 AI 工具再整理，但无证据支持这是真实行为。
+  current_alternative_en: Public evidence does not record users' current alternatives; the candidate summary
+    mentions manual .xmind editing or copying into online AI tools and reorganizing, but no evidence supports
+    this as observed behavior.
+  usage_reason: 推断：若用户确实需要让智能体直接读写导图文件，MCP 可减少内容搬运与格式转换；但缺少用户反馈或案例，无法确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if users genuinely need agents to read and write map files directly, MCP
+    could reduce content transfer and format conversion; but without user feedback or cases, it is unclear
+    which users would choose it for that reason.'

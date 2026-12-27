@@ -305,3 +305,46 @@
   usage_reason_en: 'Inference: if the product truly diverts agent requests to fake credentials and simulated
     writes, security teams could observe agent behavior without exposing real systems; but no public evidence
     supports this capability, so which users would choose it cannot be stated.'
+- id: req-full-chicane-2026-12-27
+  project_slug: chicane
+  level: full
+  reviewed_at: '2026-12-27T01:54:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选摘要描述了欺骗代理能力，但所引证据均为 Chicane 音乐人、词典释义或赛道弯道，与 AI 安全产品无关，无法确认用户任务、痛点强度或旧替代行为。
+    evidence_ids:
+    - ev-2bc0fffd6afdfea4
+    - ev-c19eaa1122d95710
+    - ev-2e3182df8b33dc21
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 chicane 官方仓库的 README、issue 与 discussion，确认其实际部署方式、拦截范围及是否有企业使用记录。
+  market: ''
+  job: 企业安全工程师在自主 AI 代理可能误触生产凭证或 API 时，处理代理发出的请求，将其引向假凭证与诱饵接口，产出可观察的代理行为记录并避免真实写入。
+  job_en: Enterprise security engineers, when autonomous AI agents may touch production credentials or
+    APIs, process agent requests by diverting them to fake credentials and decoy endpoints, producing
+    observable agent behavior records while avoiding real writes.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要仅描述产品能力，不能证明代理误操作造成真实写入或泄露的代价、频率或后果。
+  pain_en: Public materials provide no user pain evidence; the candidate summary only describes product
+    capabilities and cannot establish the cost, frequency, or consequence of agent mistakes causing real
+    writes or leaks.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明它实际替代了防火墙、最小权限或人工审批中的哪一种。
+  current_alternative_en: Public materials do not show how users complete this job today or which of firewalls,
+    least-privilege permissions, or manual approval it actually replaces.
+  usage_reason: 公开材料未提供用户反馈或客户案例；根据产品能力推断，它可能通过将代理请求引向假凭证与模拟写入来减少真实系统暴露，但这一选择理由尚无公开证据支持。
+  usage_reason_en: Public materials provide no user feedback or customer cases; inferred from product
+    capability, it may reduce exposure of real systems by diverting agent requests to fake credentials
+    and simulated writes, but this choice rationale lacks public evidence.

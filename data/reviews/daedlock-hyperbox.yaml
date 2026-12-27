@@ -81,3 +81,43 @@
   usage_reason_en: 'Inference: if search and sending are genuinely faster, users would choose it when
     mail volume is high and loading or search is slow; without speed comparisons or user feedback this
     causal link is unconfirmed.'
+- id: req-full-daedlock-hyperbox-2026-12-27
+  project_slug: daedlock-hyperbox
+  level: full
+  reviewed_at: '2026-12-27T01:54:52Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决邮件收发与检索需求，但资料未说明具体痛点与不采用的后果，价值强度无法判断。
+    evidence_ids:
+    - ev-0aff5bda896ca5d4
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Hyperbox 官方仓库 README 与发布说明，确认其邮件客户端功能、速度基准或用户反馈。
+  market: ''
+  job: 个人用户在桌面端处理大量邮件时，打开邮件客户端收发、检索邮件以完成日常沟通。
+  job_en: Individual users handling large volumes of desktop email open a mail client to send, receive
+    and search messages to complete daily communication.
+  pain: 候选资料只给出“超快邮件客户端”的自述，未说明具体卡在哪一步、慢到什么程度，也没有用户抱怨或反馈，痛点强度无法确认。
+  pain_en: The candidate only offers the self-description "hyper fast email client" without stating which
+    step is slow or how slow, and there is no user complaint or feedback, so pain intensity cannot be
+    confirmed.
+  current_alternative: 现有桌面邮件客户端与网页邮箱；候选未说明用户为何要替换它们。
+  current_alternative_en: Existing desktop email clients and webmail; the candidate does not explain why
+    users would switch.
+  usage_reason: 推断：若检索与收发确实更快，用户会在邮件量大、等待加载或搜索时选择它；但缺少速度对比或用户反馈，无法确认这一因果。
+  usage_reason_en: 'Inference: if search and sending are genuinely faster, users would choose it when
+    mail volume is high and loading or search is slow; without speed comparisons or user feedback this
+    causal link is unconfirmed.'

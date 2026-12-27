@@ -501,3 +501,52 @@
     directly, removing the step of writing fixed selectors or coordinate rules per interface, and at ~900
     lines with no training it can be wired to a desktop or robot arm quickly; developers who want to test
     vision-driven automation first would try it.'
+- id: req-full-nanoskydive-2026-12-27
+  project_slug: nanoskydive
+  level: full
+  reviewed_at: '2026-12-27T01:56:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面、网页与机械臂重复操作需人工或脆弱脚本的问题，输入画面、模型决策、执行动作的闭环可还原；这是工作流结构推理，公开材料未含用户抱怨或成功率数据。
+    evidence_ids:
+    - ev-f156f6a2e6c406e4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从183升至198后回落至124再回升至161，仅反映开发者关注波动，无用户反馈、案例或持续使用证据，无法判断是否进入工作流。
+    evidence_ids:
+    - ev-f156f6a2e6c406e4
+    - ev-60db5d1ce9d27495
+    - ev-2610af3e2c9bfadf
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能通过部署支持、集成服务或企业定制收费，这是判断而非已验证事实，公开材料无采购或收入记录。
+    evidence_ids:
+    - ev-f156f6a2e6c406e4
+  - gate: truth
+    status: insufficient
+    reason: 材料未给出桌面与机械臂任务的成功率、失败恢复机制或人工接管边界，约900行无训练的实现能否确定性交付结果尚未核验。
+    evidence_ids:
+    - ev-f156f6a2e6c406e4
+  next_validation: 收集 NanoSkydive 仓库的 issue、discussion 与演示视频或可复现实测记录，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。
+  market: ''
+  job: 开发者在需要让程序自动操作桌面软件、网页或机械臂时，输入屏幕截图或摄像头画面，由视觉模型决定并执行点击、输入或机械臂动作，完成一段原本要人工或脚本驱动的操作流程。
+  job_en: Developers who need a program to operate desktop software, web pages, or a robot arm feed screen
+    or camera frames into vision models that decide and execute clicks, input, or arm movements, completing
+    a workflow that would otherwise be driven manually or by scripts.
+  pain: 公开材料只说明产品形态，未给出用户抱怨；从工作流结构推断，这类操作此前依赖固定坐标脚本或人工执行，界面改版、控件位移或视觉判断会让固定规则失效，需要重写规则或人工接管。
+  pain_en: Public material states only the product shape, not user complaints; inferred from workflow
+    structure, such operations previously relied on fixed-coordinate scripts or manual execution, and
+    interface changes, shifted controls, or visual judgment break fixed rules, forcing rewrites or manual
+    takeover.
+  current_alternative: 开发者通常用固定坐标脚本、RPA 工具或人工操作完成桌面与网页自动化，机械臂侧则用专门标定与示教流程；遇到界面变化时需要重写规则或人工接管。
+  current_alternative_en: Developers typically use fixed-coordinate scripts, RPA tools, or manual operation
+    for desktop and web automation, and dedicated calibration or teach-in flows for robot arms; when interfaces
+    change they rewrite rules or take over manually.
+  usage_reason: 推断：相较固定坐标脚本，它用两个现成视觉模型直接读取画面并决定下一步动作，省去为每个界面编写和重写定位规则的一步；需要快速验证桌面或机械臂自动化可行性的开发者会先试用它。
+  usage_reason_en: 'Inference: compared with fixed-coordinate scripts, it uses two off-the-shelf vision
+    models to read frames and decide the next action directly, removing the step of writing and rewriting
+    locator rules per interface; developers who want to quickly test desktop or robot-arm automation feasibility
+    would try it first.'

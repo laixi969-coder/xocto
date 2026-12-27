@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: it combines browser sessions, CAPTCHA handling and proxy rotation behind
     one cloud entry point, so engineers avoid maintaining three separate services and would choose it
     when agents need reliable access to restricted sites.'
+- id: req-full-hyperbrowser-2026-12-27
+  project_slug: hyperbrowser
+  level: full
+  reviewed_at: '2026-12-27T01:55:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页智能体访问需登录或反爬站点时浏览器会话、验证码与代理难以稳定运行的问题，属于具体开发任务；自建需分别拼接三套服务，不解决的后果是代理任务中断。此为工作流结构推理，公开材料仅有产品说明与仓库星标。
+    evidence_ids:
+    - ev-cfe840e7c1ee9eac
+  - gate: consensus
+    status: insufficient
+    reason: 417 个仓库星标只说明开发者关注，未提供采用、留存或付费证据，无法判断是否已进入持续工作流。
+    evidence_ids:
+    - ev-cfe840e7c1ee9eac
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价与计费方式；收入可能来自按会话或任务向开发者与智能体团队收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-cfe840e7c1ee9eac
+  - gate: truth
+    status: insufficient
+    reason: 未核验验证码处理的实际成功率、代理覆盖范围与合规边界，也未见客户案例或部署文档说明交付是否确定发生。
+    evidence_ids:
+    - ev-cfe840e7c1ee9eac
+  next_validation: 收集 Hyperbrowser 仓库的 issue、discussion 与官方文档，核对验证码处理成功率、代理覆盖范围及是否提供公开定价页。
+  market: ''
+  job: 开发网页智能体的工程师在让代理访问需要登录或反爬的网站时，需要启动并维持可操作的云端无头浏览器会话，同时处理验证码与代理轮换，最终拿到可继续操作的浏览器环境。
+  job_en: Engineers building web agents need to launch and sustain operable cloud headless browser sessions
+    while handling CAPTCHAs and proxy rotation when agents visit sites with login or anti-bot checks,
+    ending with a browser environment they can keep driving.
+  pain: 公开材料显示该产品面向需要登录或反爬的站点场景；按工作流结构推理，自建无头浏览器要自行处理会话保持、验证码与代理轮换，代理与验证码服务还需分别采购和拼接，任一环节失效都会让代理任务中断。
+  pain_en: Public material positions the product around sites with login or anti-bot checks; by workflow
+    inference, self-hosting headless browsers means handling session persistence, CAPTCHAs and proxy rotation
+    yourself, and buying and stitching proxy and CAPTCHA services separately, with any failing link breaking
+    the agent task.
+  current_alternative: 自行部署 Playwright 或 Puppeteer，再分别接入代理服务与验证码服务，并自行维护会话与重试逻辑。
+  current_alternative_en: Deploy Playwright or Puppeteer yourself, then separately integrate proxy and
+    CAPTCHA services and maintain session and retry logic on your own.
+  usage_reason: 推断：相较自建三套服务，它把浏览器会话、验证码处理与代理轮换收敛到一个云端入口，工程师不必分别采购、拼接和维护这些环节，因此在代理需要稳定访问受限网站时会选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with self-hosting three services, it consolidates browser sessions,
+    CAPTCHA handling and proxy rotation behind one cloud entry point, so engineers avoid separately buying,
+    stitching and maintaining those pieces and would choose it when agents need reliable access to restricted
+    sites; no public user feedback yet confirms this motive.'

@@ -1987,3 +1987,49 @@
     and compaction/pruning events directly in a panel and command output, removing the step of reconstructing
     and guessing; developers debugging long sessions or needing stable constraints would reach for it
     when answers go wrong.'
+- id: req-full-dsh-context-2026-12-27
+  project_slug: dsh-context
+  level: full
+  reviewed_at: '2026-12-27T01:55:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长对话中上下文被压缩剪枝后关键信息悄悄丢失、用户无法定位的问题；不解决的后果是输出异常却查不到原因。公开材料仅给出插件功能说明，价值判断基于工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-5dd035b816aa5ed8
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从 66 增至 118，说明开发者持续关注；但星标只反映关注度，缺少 issue、讨论或使用反馈证明目标用户已把它留在工作流中。
+    evidence_ids:
+    - ev-d590860303242420
+    - ev-5dd035b816aa5ed8
+  - gate: model
+    status: insufficient
+    reason: 这是判断而非已验证事实：插件以开源 npm 包形式发布，未见定价、赞助或企业采购路径，付费方可能是个人开发者或团队，但公开材料未核验。
+    evidence_ids:
+    - ev-5dd035b816aa5ed8
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有功能描述，缺少部署文档、可复现实测或 issue 记录来确认面板数据与真实压缩事件一致，也未说明安全与人工边界。
+    evidence_ids:
+    - ev-5dd035b816aa5ed8
+  next_validation: 追踪该插件 npm 页面与代码仓库的 issue、discussion 及 README 部署说明，确认是否有用户报告实际定位到上下文丢失事件，以及是否出现定价或赞助入口。
+  market: ''
+  job: 使用 DeepSeek Harness 跑长对话或长任务的开发者，在上下文被自动压缩、剪枝或接近上限时，需要查看这一轮上下文里装了什么、哪些内容被丢弃、压缩前后如何变化，以便判断关键信息是否还在、要不要补回或重开对话。
+  job_en: Developers running long DeepSeek Harness sessions need to inspect what the context currently
+    holds, what was dropped during compaction or pruning, and how it evolved, so they can judge whether
+    key facts survived and whether to re-inject or restart.
+  pain: 长对话中上下文会被自动压缩和剪枝，模型随后悄悄忘掉关键约束或早期结论，用户只能从输出异常反推原因，排查成本高且难以定位是哪一步丢的。
+  pain_en: In long sessions, automatic compaction and pruning silently drop key constraints or earlier
+    conclusions; users only notice via degraded output and cannot tell which step lost the information.
+  current_alternative: 公开材料未显示用户当前的替代做法；从工作流结构推断，常见做法是翻看原始对话记录、手动重述关键信息或直接重开会话，均无法看到压缩与剪枝事件本身。
+  current_alternative_en: Public materials do not show the current workaround; by workflow inference,
+    users scroll raw transcripts, manually restate key facts, or restart the session, none of which exposes
+    the compaction and pruning events themselves.
+  usage_reason: 推断：相较翻原始记录或重开会话，该插件通过 Context 面板与命令直接列出上下文组成、压缩与剪枝事件及演进细节，把“从输出异常反推丢失原因”变成“直接看到哪一步丢了什么”，因此长会话调试者在怀疑信息丢失时会选择它。
+  usage_reason_en: 'Inference: instead of scrolling transcripts or restarting, the plugin''s Context panel
+    and command list context composition, compaction/pruning events and evolution, turning reverse-engineering
+    from bad output into directly seeing what was dropped at which step, so long-session debuggers reach
+    for it when they suspect information loss.'

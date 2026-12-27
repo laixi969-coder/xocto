@@ -271,3 +271,52 @@
     analyze audio directly and locate sound events by timestamp, reducing repeated scrubbing steps, so
     QA or editing staff checking recording details would choose it when handling assets with prompt tones
     and multiple sound events.'
+- id: req-full-dsh-realvoice-2026-12-27
+  project_slug: dsh-realvoice
+  level: full
+  reviewed_at: '2026-12-27T01:55:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决录音核对中判断提示音次数与先后顺序的需求，人工回听耗时易漏、纯文本 AI 无法理解音频时间关系，痛点具体且交付可确定；此为基于公开功能说明的工作流结构推理。
+    evidence_ids:
+    - ev-018ab8ef2bf909d5
+    - ev-3d943428712d9ece
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 66 增至 163 只反映开发者关注度，未见质检或剪辑人员的采用、评价或客户案例，场景共识尚未建立。
+    evidence_ids:
+    - ev-018ab8ef2bf909d5
+    - ev-9332dbad5248b902
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；作为 DeepSeek Harness 插件，收入可能来自宿主平台或开发者付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-018ab8ef2bf909d5
+  - gate: truth
+    status: insufficient
+    reason: 公开说明只列出按时间戳回听、语音转文字、文字转语音与多角色配音，未披露音频理解准确度与时间戳对齐精度，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-018ab8ef2bf909d5
+    - ev-90e6042a71057d6b
+  next_validation: 追踪该仓库 README 与 issue/discussion 中关于音频理解准确度、时间戳对齐精度及实际使用反馈的公开说明。
+  market: ''
+  job: 音频编辑或客服质检人员在核对一段录音或带画面的素材时，需要确认两句话之间响了几声、提示音与画面变化谁先发生，并按时间戳回听确认，以完成剪辑判断或质检结论。
+  job_en: Audio editors or customer-service QA staff reviewing a recording or footage need to confirm
+    how many beeps occurred between two sentences and whether a prompt tone or a visual change came first,
+    then replay by timestamp to finish an editing decision or QA finding.
+  pain: 公开说明显示模型需分析复杂音频、按声音定位视频片段并结合画面判断；由此推断，人工逐段回听耗时且易漏掉提示音次数与先后顺序，纯文本 AI 又无法直接理解音频中的时间关系。
+  pain_en: The public description says the model must analyze complex audio, locate video segments by
+    sound and judge against the picture; inferred from this, manual segment-by-segment replay is slow
+    and easily misses beep counts and ordering, while text-only AI cannot grasp temporal relations in
+    audio.
+  current_alternative: 人工反复回听录音、在音频或视频编辑软件中逐段拖动定位，或先转写成文字再对照核对。
+  current_alternative_en: Repeated manual replay, scrubbing segment by segment in audio or video editing
+    software, or transcribing to text first and then cross-checking.
+  usage_reason: 推断：相较人工逐段回听，该插件让 DSH 中的模型直接分析音频并按时间戳定位片段，用户可先得到次数与先后顺序的判断再定点回听核对，省去反复拖动进度条查找的步骤，因此需要核对录音细节的质检或剪辑人员会在处理长录音时选用它。
+  usage_reason_en: 'Inference: compared with manual replay, the plugin lets the model inside DSH analyze
+    audio directly and locate segments by timestamp, so users get a count and ordering judgment first
+    and then replay at the exact point, removing repeated scrubbing; QA or editing staff checking recording
+    details would choose it for long recordings.'

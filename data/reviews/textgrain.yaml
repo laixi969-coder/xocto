@@ -249,3 +249,55 @@
     cost table using the same tokenizer, context window and keyed pseudorandom construction, so downstream
     detection can verify provenance and reduce reviewers'' per-document judgment burden; content platforms
     and model deployers would choose it when auditable provenance marks are required.'
+- id: req-full-textgrain-2026-12-27
+  project_slug: textgrain
+  level: full
+  reviewed_at: '2026-12-27T01:58:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型生成文本来源难核验的需求，痛点是平台审核与机构合规缺少可复现的技术标记，人工判断或事后声明无法稳定识别；参考实现已给出嵌入与检测的基本路径，属工作流结构推理。
+    evidence_ids:
+    - ev-751a60b3608b12a1
+    - ev-8d30f0c8ea64e0ad
+    - ev-312d29cd6b79d345
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 56 星，说明有开发者关注，但公开材料没有平台采用、客户案例或持续使用证据，关注度不能证明共识已形成。
+    evidence_ids:
+    - ev-312d29cd6b79d345
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明谁付费、按什么计价或由哪类机构采购；可能的买方是内容平台、模型部署方和合规机构，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-312d29cd6b79d345
+    - ev-8d30f0c8ea64e0ad
+  - gate: truth
+    status: insufficient
+    reason: 技术报告描述了检测端重建分区与代价表的流程，但参考实现能否在真实生成流程中稳定嵌入、误判率如何、是否跨模型兼容，公开材料均未给出。
+    evidence_ids:
+    - ev-8d30f0c8ea64e0ad
+    - ev-312d29cd6b79d345
+  next_validation: 收集 textGrain 仓库的 README、issue 或讨论，确认检测流程、误判率、跨模型兼容性及是否有平台或机构部署案例。
+  market: ''
+  job: 模型部署团队在生成文本时嵌入可检测的来源水印，内容平台审核或来源核验人员在发布、审核环节处理模型生成文本时，判断文本是否带有该水印以确认来源。
+  job_en: Model deployment teams embed a detectable provenance watermark during text generation, and content-platform
+    reviewers or provenance verifiers examine model-generated text at publishing or review time to determine
+    whether it carries that watermark and confirm its origin.
+  pain: 模型生成文本与人工文本难以区分，平台和机构缺少可复现的技术手段核验来源；仅靠人工判断或事后声明，无法在审核环节稳定识别，且现有水印方案常在检测力与生成多样性之间取舍。
+  pain_en: Model-generated and human-written text are hard to distinguish, and platforms and institutions
+    lack a reproducible technical way to verify provenance; manual judgment or after-the-fact declarations
+    cannot reliably identify it during review, and existing watermarking schemes trade off detection power
+    against generation diversity.
+  current_alternative: 当前替代包括平台人工审核、发布方自我声明、第三方 AI 文本检测器，以及各模型厂商各自的水印方案；这些方式在可复现性和跨模型核验上存在缺口。
+  current_alternative_en: Current alternatives include manual platform review, publisher self-declarations,
+    third-party AI-text detectors and vendor-specific watermarking schemes; these leave gaps in reproducibility
+    and cross-model verification.
+  usage_reason: 推断：相较人工审核或事后声明，textGrain 在生成阶段按熵校准嵌入水印，检测端用同一分词器、上下文窗口规则和密钥伪随机构造重建分区与代价表，从而把逐篇人工判断转为可复现的检测程序，减少审核人员判断负担；需要可审计来源标记的模型部署方与内容平台会在该情况下选择它。
+  usage_reason_en: 'Inference: compared with manual review or after-the-fact declarations, textGrain embeds
+    an entropy-calibrated watermark during generation, and the detector reconstructs the partition, cost
+    table and selected column using the same tokenizer, context-window rule and keyed pseudorandom construction,
+    turning per-document human judgment into a reproducible detection procedure; model deployers and content
+    platforms needing auditable provenance marks would choose it in that situatio'

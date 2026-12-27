@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if this memory automatically carries prior context into the next tool,
     users skip manual copying and restating, so people continuing one project across tools would try it;
     actual write and retrieval quality has no public evidence yet.'
+- id: req-full-second-brain-for-ai-42-2026-12-27
+  project_slug: second-brain-for-ai-42
+  level: full
+  reviewed_at: '2026-12-27T01:57:36Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决跨 Claude、ChatGPT、Cursor 切换时上下文丢失、需重新解释的问题，但所引证据全是“second”的词典释义与时间单位定义，无一条涉及该任务、痛点或旧替代行为，连需求与痛点都只能靠摘要转述，无法成立。
+    evidence_ids:
+    - ev-6a962c94161fa2a3
+    - ev-1ac96d08df62a41e
+    - ev-df9b6a1787b20f61
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 该开源仓库的 README、issue 与 discussion，确认记忆写入、检索及跨 Claude、ChatGPT、Cursor 同步的实际机制与用户反馈。
+  market: ''
+  job: 同时使用 Claude、ChatGPT 和 Cursor 的个人用户，在切换工具继续同一项目时，需要把此前对话中的背景和决定带过去，避免重新解释上下文。
+  job_en: Individual users who work across Claude, ChatGPT and Cursor need to carry prior context and
+    decisions into the next tool when continuing the same project, avoiding re-explaining background.
+  pain: 公开材料未提供任何用户痛点证据：所引证据均为“second”一词的词典释义、时间单位定义与小数写法，与跨工具上下文丢失无关；候选摘要本身也承认写入、检索、同步机制未说明。
+  pain_en: 'No public pain evidence is provided: every cited source is a dictionary entry for ''second'',
+    a definition of the time unit, or decimal notation for fractions of a second, none of which concerns
+    lost context across tools; the candidate summary itself concedes the write, retrieval and sync mechanics
+    are unexplained.'
+  current_alternative: 公开材料未记录任何现有替代行为；仅能从任务描述推断用户可能手动复制粘贴历史对话或维护笔记文档，但无证据支持这一行为确实发生。
+  current_alternative_en: No existing alternative behavior is documented in the public material; one can
+    only infer from the task description that users might manually copy past conversations or keep a notes
+    file, but nothing supports that this happens.
+  usage_reason: 无法给出有依据的使用理由：材料未说明产品通过什么具体动作减少哪一步负担，也未说明用户最终拿到什么，因此无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: 'No grounded usage reason can be given: the material does not state which concrete
+    step the product removes or what the user ends up with, so it is impossible to say which users would
+    choose it and when.'

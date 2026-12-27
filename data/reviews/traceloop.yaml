@@ -126,3 +126,48 @@
   usage_reason_en: 'Inference: compared with stitching logs together, it presents prompts, tokens, and
     latency along the call chain, removing the step of reconstructing the scene log by log; LLM app teams
     needing fast production troubleshooting would consider it.'
+- id: req-full-traceloop-2026-12-27
+  project_slug: traceloop
+  level: full
+  reviewed_at: '2026-12-27T01:58:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决生产环境 agent 调用链难以还原输入、消耗与耗时的问题，排障痛点具体，旧做法是拼接日志；此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-ebf41679a274d736
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 82 增至 407 仅反映关注度，缺少用户评价、客户案例或 issue 讨论，无法判断开发者是否已把它纳入排障流程。
+    evidence_ids:
+    - ev-ebf41679a274d736
+    - ev-f33b4fa5842981f5
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、部署形态或买方，付费可能来自使用该平台的 LLM 应用团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ebf41679a274d736
+  - gate: truth
+    status: insufficient
+    reason: 追踪数据是否准确、能否稳定交付排障结果，公开材料未给出采集方式、部署文档或可复现的排障案例。
+    evidence_ids:
+    - ev-ebf41679a274d736
+  next_validation: 收集该仓库的 README、部署文档与 issue/discussion 讨论，核验追踪数据的采集方式、部署形态和实际排障案例。
+  market: ''
+  job: LLM 应用开发者在生产环境 agent 出现失败或延迟异常时，处理跨多次模型调用的提示词、token 用量与延迟记录，还原调用链并定位根因。
+  job_en: LLM app developers investigating a production agent failure or latency spike work through prompt,
+    token-usage, and latency records across multiple model calls to reconstruct the call chain and locate
+    the root cause.
+  pain: 公开材料显示 agent 调用链跨多次模型请求，出错时输入、消耗与耗时分散在不同环节，难以还原现场；这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material shows agent call chains span multiple model requests, so inputs, consumption,
+    and timing are scattered across steps and hard to reconstruct; this pain is inferred from the product
+    description and workflow structure, not from user complaints or cases.
+  current_alternative: 开发者通常自行拼接应用日志、模型厂商控制台与自建埋点来排查，公开材料未给出这些旧做法的具体使用数据。
+  current_alternative_en: Developers typically stitch together application logs, model-provider consoles,
+    and self-built instrumentation; public material gives no usage data on these workarounds.
+  usage_reason: 推断：相较逐条翻日志拼接现场，它把提示词、token 与延迟按调用链集中呈现，减少人工还原调用顺序这一步，因此生产环境出现 agent 故障、需要快速定位根因的 LLM 应用团队会考虑它。
+  usage_reason_en: 'Inference: compared with reconstructing the scene log by log, it presents prompts,
+    tokens, and latency along the call chain, removing the manual step of rebuilding call order; LLM app
+    teams facing a production agent failure and needing fast root-cause location would consider it.'

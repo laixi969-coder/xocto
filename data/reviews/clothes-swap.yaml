@@ -40,3 +40,54 @@
   usage_reason_en: 'Inference: if browser-side generation is realistic enough and images are not uploaded,
     users can see a swap before ordering and avoid a store visit or return. However, the public material
     does not show whether quality, latency, and privacy claims are verifiable.'
+- id: req-full-clothes-swap-2026-12-27
+  project_slug: clothes-swap
+  level: full
+  reviewed_at: '2026-12-27T01:54:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决线上买衣服看不到上身效果、搭配前无法预览的需求，痛点是买错后退换货成本高；H&M、ASOS、Amazon 等电商页面显示用户当前只能看模特图或先买后退。产品以浏览器端换装预览把试穿前移，交付路径可确定，属工作流结构推理，公开材料尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-d6daf7bf036441e2
+    - ev-45efaa0a9585efeb
+    - ev-96d997794282e402
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句功能描述和少量社区关注，未提供用户评价、客户案例或持续使用证据，无法判断用户是否因试穿需求选择它；电商页面仅说明旧替代路径存在。
+    evidence_ids:
+    - ev-d6daf7bf036441e2
+    - ev-45efaa0a9585efeb
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、商家合作或付费路径；面向消费者订阅、服装品牌嵌入或广告收费均属推断，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7bb0f5e39636e9c1
+    - ev-d0602c9e42723a6a
+  - gate: truth
+    status: insufficient
+    reason: 未说明换装结果的真实度、失败处理、耗时与本地处理的隐私边界，无法判断交付是否确定发生；公开材料仅有功能描述，缺少输出样例或技术文档。
+    evidence_ids:
+    - ev-913eca37d5fa38f3
+  next_validation: 收集 Clothes Swap 官网或仓库中的换装输出样例、浏览器端处理说明与定价/合作页，确认生成质量、隐私边界与收费对象。
+  market: ''
+  job: 消费者在网购服装或整理衣橱时，上传本人照片与目标服装图片，在浏览器中生成换装预览，以便在下单或搭配前判断上身效果。
+  job_en: Consumers shopping for clothes online or organizing a wardrobe upload a photo of themselves
+    and a target garment to generate a browser-based swap preview, so they can judge fit and styling before
+    ordering or pairing.
+  pain: 线上购物只能看模特图，无法判断衣服穿在自己身上的效果，容易买错并产生退换货成本；公开材料未提供用户抱怨或退货数据，此痛点为基于购物流程的结构推理。
+  pain_en: Online shoppers only see model photos and cannot judge how a garment will look on their own
+    body, leading to wrong purchases and return costs; the public material provides no user complaints
+    or return data, so this pain is a structural inference from the shopping workflow.
+  current_alternative: 查看模特图与商品详情、到实体店试穿、先买后试再退货，或使用其他虚拟试衣应用；H&M、ASOS、Amazon 等电商页面是当前浏览与购买的主要替代路径。
+  current_alternative_en: Viewing model photos and product details, trying on in physical stores, buying
+    then returning after trying on, or using other virtual try-on apps; e-commerce pages such as H&M,
+    ASOS, and Amazon are the main current browsing and purchasing paths.
+  usage_reason: 推断：相较看模特图或先买后退，产品让用户用自己的照片与目标服装图在浏览器内直接生成换装预览，把“想象上身效果”或“下单后试穿”提前到购买决策之前，减少一次到店或退货；本地处理若属实还可降低上传个人照片的顾虑。公开材料未提供生成质量、耗时或隐私承诺的可核验证据。
+  usage_reason_en: 'Inference: compared with viewing model photos or buying then returning, the product
+    lets users generate a swap preview directly in the browser from their own photo and a target garment
+    image, moving the ''imagine the fit'' or ''try after ordering'' step ahead of the purchase decision
+    and avoiding a store visit or return; if on-device processing holds, it also reduces concerns about
+    uploading personal photos. The public material does not provide verifiable evidence on output quali'

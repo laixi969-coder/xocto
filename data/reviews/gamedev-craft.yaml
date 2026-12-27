@@ -390,3 +390,54 @@
     experience into skills and guidelines the agent can load, cutting the steps developers spend restating
     constraints and correcting agent output; developers prototyping games with Claude Code or Codex would
     choose it when they need to constrain agent implementation.'
+- id: req-full-gamedev-craft-2026-12-27
+  project_slug: gamedev-craft
+  level: full
+  reviewed_at: '2026-12-27T01:55:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让 AI 编码代理在游戏开发中遵循领域约束并产出可运行代码；痛点是通用代理缺少游戏开发知识导致开发者反复纠正输出，替代方式是手写提示或查文档后手工修正。公开材料仅给出“来自真实游戏构建与发布经验”的定位，未陈述用户抱怨，故此为工作流结构推理而非用户口述证据。
+    evidence_ids:
+    - ev-0b23b02f837dce42
+    - ev-2bfb3f58f5513411
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 296 增至 434 只反映关注度增长，不能证明持续采用；公开材料没有用户反馈、issue 讨论、客户案例或重复使用证据，无法判断开发者是否真正把它留在工作流中。
+    evidence_ids:
+    - ev-0b23b02f837dce42
+    - ev-2bfb3f58f5513411
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未披露定价、赞助、企业支持或任何付费路径，买方可能是个人开发者、游戏团队或企业，但均无证据；这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0b23b02f837dce42
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明指南覆盖的引擎与版本、与 Claude Code 和 Codex 的具体接入方式、以及生成代码是否可运行，承诺能否确定性交付无法核验。
+    evidence_ids:
+    - ev-0b23b02f837dce42
+    - ev-2bfb3f58f5513411
+  next_validation: 收集 gamedev-craft 仓库的 README、技能文件与 issue/discussion，核验其覆盖的引擎与版本、接入 Claude Code/Codex
+    的具体方式，以及用户反馈中生成代码是否可运行。
+  market: ''
+  job: 使用 Claude Code、Codex 等 AI 编码代理制作游戏的开发者，在让代理编写或修改游戏代码时，把游戏开发技能与指南作为上下文交给代理，以约束实现过程并产出可运行的游戏代码。
+  job_en: Game developers using AI coding agents such as Claude Code or Codex hand the agent game-development
+    skills and guidelines as context while it writes or edits game code, so the implementation stays constrained
+    and yields runnable game code.
+  pain: 公开材料只说明该仓库提供“来自真实游戏构建与发布经验”的技能与指南，未直接陈述通用编码代理在游戏开发中的具体失败或用户抱怨；按工作流结构推断，通用代理缺少游戏领域约束时，开发者需反复纠正其输出，这是该产品试图消除的负担。
+  pain_en: The public material only states that the repo offers skills and guidelines drawn from building
+    and shipping real games; it does not directly report specific failures or complaints about general
+    coding agents. By workflow inference, without game-domain constraints developers must repeatedly correct
+    agent output, which is the burden the product targets.
+  current_alternative: 公开材料未说明现有替代方式；按结构推断，开发者当前的做法是直接向编码代理写提示词、在会话中口头补充游戏开发约定，或自行查阅引擎文档后手工修正代理生成的代码。
+  current_alternative_en: The public material does not describe current alternatives; by structural inference,
+    developers currently prompt coding agents directly, restate game-development conventions in-session,
+    or consult engine documentation and hand-fix the generated code.
+  usage_reason: 推断：相较每次在提示词里重复交代游戏开发约定，该仓库把技能与指南作为可复用上下文交给代理，减少开发者逐轮纠正代理输出的步骤；因此正在用编码代理做游戏、且反复遇到代理不遵循游戏实现约定的开发者会在项目初始化或代理行为跑偏时选用它。
+  usage_reason_en: 'Inference: instead of restating game-development conventions in every prompt, the
+    repo supplies reusable skills and guidelines as agent context, cutting the rounds developers spend
+    correcting agent output; developers building games with coding agents who keep seeing the agent ignore
+    game implementation conventions would adopt it at project setup or when agent behavior drifts.'

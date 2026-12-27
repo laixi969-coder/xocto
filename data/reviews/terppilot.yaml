@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: compared with built-in voice typing that only enters text, it turns spoken
     commands directly into calls on installed applications, removing manual window switching and menu
     clicking, so users with limited mobility or occupied hands would choose it for hands-free operation.'
+- id: req-full-terppilot-2026-12-27
+  project_slug: terppilot
+  level: full
+  reviewed_at: '2026-12-27T01:58:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决免手操作时跨应用执行指令的需求，痛点是键鼠依赖导致操作中断；旧替代多为只能打字的系统语音输入或请人代操作，结构推理成立，但缺用户痛点证据。
+    evidence_ids:
+    - ev-d3fd00d288b76bdf
+    - ev-61e41d048b8d6cfc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库说明只描述产品能力，未提供用户评价、issue 讨论或持续使用证据；关注度不能证明用户已把它留在工作流里。
+    evidence_ids:
+    - ev-c073fb264986d263
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费路径或买方，可能来自个人用户或企业采购，这是判断而非已验证事实；Solflare 页面为同名代币行情，与产品收费无关。
+    evidence_ids:
+    - ev-503d5935c03ada3c
+    - ev-24140b6ffd228eb4
+  - gate: truth
+    status: insufficient
+    reason: 未披露语音识别准确率、支持的应用范围、误点击防护与人工确认环节，交付能否确定发生无法核对；后台运行不占用鼠标是公开事实，但可靠性未验证。
+    evidence_ids:
+    - ev-d3fd00d288b76bdf
+  next_validation: 收集 TerpPilot 公开代码仓库 仓库的 issue 与 discussion，查看用户报告的语音识别准确率、支持的应用范围与误操作情况。
+  market: ''
+  job: Windows 桌面用户在手被占用或行动不便、难以使用键鼠时，用语音指令让助手在已打开的应用和标签页中点击真实按钮、在屏幕上标注，并把任务转交给其他 AI 代理，从而完成日常桌面操作。
+  job_en: Windows desktop users whose hands are occupied or whose mobility is limited use spoken commands
+    so the assistant clicks real buttons in already-open apps and tabs, annotates the screen, and hands
+    work to other AI agents to complete everyday desktop tasks.
+  pain: 公开说明显示产品面向“不方便用键鼠”的桌面场景：切换窗口、点菜单、输入文字都依赖键鼠，手被占用或行动受限时操作被打断且费力；仓库未提供用户抱怨或案例，痛点强度属工作流结构推理。
+  pain_en: 'The public description targets desktop situations where keyboard and mouse are inconvenient:
+    switching windows, clicking menus and typing all depend on them, so work is interrupted and effortful
+    when hands are occupied or mobility is limited; the repo offers no user complaints or cases, so pain
+    intensity is a workflow-structure inference.'
+  current_alternative: 系统自带语音输入或语音控制（多数只能输入文字，难以跨应用执行动作）、Windows 语音访问类工具，或请他人代为操作；公开材料未说明这些替代的实际使用情况。
+  current_alternative_en: Built-in voice typing or voice control (mostly text entry, weak at acting across
+    apps), Windows Voice Access-style tools, or asking someone else to operate the machine; public material
+    does not describe actual use of these alternatives.
+  usage_reason: 推断：相较系统语音输入只能把语音转成文字，它把语音指令直接转成对已打开应用真实按钮的点击与屏幕标注，省去用户手动切换窗口、逐级点菜单的步骤，因此手被占用或行动不便的用户会在免手操作场景选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: unlike built-in voice typing that only converts speech to text, it turns
+    spoken commands into clicks on real buttons in open apps plus on-screen annotation, removing manual
+    window switching and menu navigation, so users with occupied hands or limited mobility would choose
+    it for hands-free operation; no user feedback yet confirms this motive.'

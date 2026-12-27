@@ -193,3 +193,55 @@
     take over a running session directly, removing the connection-setup step; developers would choose
     it when away from the desk but still needing to watch a long task or approve the next step. No user
     feedback yet confirms this motive.'
+- id: req-full-t3code-2026-12-27
+  project_slug: t3code
+  level: full
+  reviewed_at: '2026-12-27T01:57:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理长任务期间开发者离开工位就无法查看进度、批准下一步的痛点，公开材料说明代理跑在本机、可从手机接管并批准下一步，交付路径清晰；此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-34981a15293f4a2b
+    - ev-8f7996edf9948438
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网与仓库的功能说明，缺少用户反馈、issue 讨论或重复使用证据，无法判断开发者是否已把它留在工作流里；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-8f7996edf9948438
+    - ev-a1ac4a35228f69c9
+  - gate: model
+    status: insufficient
+    reason: 项目为开源控制面，公开材料未披露定价页、付费档位或企业授权方式，买方与收费路径不明；这是判断而非已验证事实，不因此取消真需求判定。
+    evidence_ids:
+    - ev-3c9edd0afc92f9bf
+    - ev-71c71216104fdd41
+  - gate: truth
+    status: insufficient
+    reason: 官网提到权限模式与 FAQ，但公开材料未说明扫码配对的认证方式、会话接管的安全边界与人工确认机制，承诺能否确定性交付尚缺证据。
+    evidence_ids:
+    - ev-df1f96b0471c861d
+    - ev-34981a15293f4a2b
+  next_validation: 追踪 t3code 仓库的 issue 与 discussion，确认扫码配对的认证方式、会话接管的安全边界与权限模式，并收集开发者实际使用反馈。
+  market: ''
+  job: 开发者在工位启动 Claude Code / Codex 等编码代理的长任务后离开电脑，用手机或另一台电脑扫码配对，接管仍在运行的会话，查看进度并继续下达或批准下一步指令。
+  job_en: A developer who started a long-running Claude Code / Codex agent task at the desk leaves the
+    computer, scans to pair from a phone or another computer, takes over the still-running session, checks
+    progress and issues or approves the next step.
+  pain: 编码代理执行长任务时，开发者一旦离开工位就无法查看进度或批准下一步，只能等回到电脑前，任务可能空转或卡在等待确认；公开材料以“在工位开线程、在手机上批准下一步”描述这一断点，属产品说明而非用户抱怨。
+  pain_en: While a coding agent runs a long task, a developer who leaves the desk cannot check progress
+    or approve the next step and must wait until back at the computer, during which the task may idle
+    or stall; the public material describes this break as 'start a thread at your desk, then approve the
+    next step from your phone', which is product description rather than user complaint.
+  current_alternative: 公开材料未列出旧做法；按工作流推断，开发者目前多留在电脑前等待，或通过远程桌面、SSH 连回本机终端，或干脆中断任务等回到工位再继续。
+  current_alternative_en: The public material names no incumbent; by workflow inference, developers currently
+    stay at the computer waiting, connect back to the local terminal via remote desktop or SSH, or simply
+    interrupt the task and resume when back at the desk.
+  usage_reason: 推断：相较远程桌面或 SSH 需要保持本机在线并手动配置连接，t3code 把代理跑在本机、用扫码配对直接接管正在运行的会话，省去连接配置这一步，因此会在离开工位但仍需盯住长任务或批准下一步时选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with remote desktop or SSH, which require the local machine to
+    stay online and manual connection setup, t3code runs the agents on your machine and uses scan-to-pair
+    to take over a running session directly, removing the connection-setup step, so developers would choose
+    it when away from the desk but still watching a long task or approving the next step; no user feedback
+    yet confirms this motive.'

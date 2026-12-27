@@ -1609,3 +1609,45 @@
   usage_reason: 公开材料未提供用户选择它的动机或使用反馈；产品功能说明不能解释用户为何选择它，因此无法判断哪类用户会在什么情况下使用。
   usage_reason_en: Public materials provide no user motivation or feedback for choosing it; product feature
     descriptions cannot explain why users choose it, so it is unclear which users would use it and when.
+- id: req-full-ai-搜索-百度-2026-12-27
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-27T01:54:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪百度AI搜索官方页面与帮助文档，查找是否公开引用来源标注、答案纠错机制或用户反馈入口，以核验交付确定性与安全边界。
+  market: ''
+  job: 普通用户在百度搜索框里遇到需要多轮追问的复杂问题（如学习、办公、查资料）时，希望在同一页面内完成提问、深挖、写作与做图，而不是在多个标签页和工具间来回切换。
+  job_en: When everyday users hit a complex question in Baidu's search box (study, office, research),
+    they want to ask, dig deeper, write and generate images on one page instead of hopping between tabs
+    and tools.
+  pain: 公开材料未给出用户抱怨或案例；从产品形态推断，痛点是传统关键词搜索只返回链接列表，用户需自行筛选、拼接信息并切换到写作或绘图工具，多轮追问时上下文丢失、步骤割裂。
+  pain_en: No public user complaints or cases are provided; inferred from the product shape, the pain
+    is that keyword search returns link lists, forcing users to filter and stitch information and switch
+    to separate writing or image tools, losing context across follow-up questions.
+  current_alternative: 公开材料未说明用户当前做法；结构上对应的是传统百度关键词搜索加多个标签页、独立写作工具与绘图工具的组合，或直接使用其他对话式 AI 助手。
+  current_alternative_en: Public materials do not describe current user behavior; structurally the alternative
+    is traditional keyword search plus multiple tabs, separate writing and image tools, or another conversational
+    AI assistant.
+  usage_reason: 推断：相较关键词搜索后自行筛选链接，产品把追问、深挖、写作与做图收进同一对话页，减少切换标签页和重新粘贴上下文的步骤，因此需要连续多轮处理同一主题的用户会在该场景下选择它；公开材料未提供用户反馈佐证。
+  usage_reason_en: 'Inference: versus filtering links after keyword search, the product keeps follow-ups,
+    deeper exploration, writing and image generation in one chat page, cutting tab switching and context
+    re-pasting, so users handling one topic across multiple rounds would pick it; no public user feedback
+    supports this yet.'

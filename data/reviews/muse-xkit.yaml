@@ -592,3 +592,53 @@
     the tool fetches posts and trends in five languages using only the standard library, removing the
     credential-application and login-state maintenance step, so developers needing quick X data for agents
     would choose it in prototyping or light monitoring; no public user feedback yet confirms this motive.'
+- id: req-full-muse-xkit-2026-12-27
+  project_slug: muse-xkit
+  level: full
+  reviewed_at: '2026-12-27T01:56:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 agent 开发者读取 X 帖文、评论与趋势时被凭证申请、Cookie 维护和接口适配卡住的需求；免密钥、仅标准库即可交付数据模块，痛点刚性来自凭证与适配的持续负担，交付路径清晰。此为工作流结构推理，公开材料未量化不采用的代价。
+    evidence_ids:
+    - ev-622d942e3ed5e009
+    - ev-ab391688b5d3c3a1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料中未见该工具包自身的下载、收藏、issue 或用户评价，仅有平台与市场覆盖检索记录，无法判断目标开发者是否已形成持续使用或社区共识。
+    evidence_ids:
+    - ev-4ba58b59286b0918
+  - gate: model
+    status: insufficient
+    reason: 这是判断而非已验证事实：工具包标注免费且免登录，最可能的付费方是开发者所在团队或企业，但公开材料未见定价、付费主体或单位经济，存在仅靠免费分发而无收入路径的风险。
+    evidence_ids:
+    - ev-a6585b05c8cd8b8f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的抓取结果、限流与封禁处理说明或安全边界文档，无法确认免密钥抓取在 X 反爬变化下能否确定性交付，也未说明合规与人工介入边界。
+    evidence_ids:
+    - ev-2df3b19caa73ced3
+  next_validation: 追踪 Muse XKit 的公开代码仓库 issue、discussion 与 README 更新，确认实际部署场景、抓取成功率及限流/封禁处理说明。
+  market: ''
+  job: AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，把 Muse XKit 作为数据读取模块接入管线，处理多语言帖文与趋势列表，完成社交内容抓取与监控任务。
+  job_en: AI agent developers building agents that need X posts, comments or trending topics plug Muse
+    XKit in as a data-reading module, handling multilingual posts and trend lists to complete social content
+    retrieval and monitoring tasks.
+  pain: 公开材料显示，接入 X 数据通常要先申请 API 密钥、维护 Cookie 并适配接口版本，这些凭证与适配负担会拖慢 agent 开发；但公开证据未给出不解决的具体代价、发生频率或后果，痛点强度属工作流结构推理。
+  pain_en: Public materials indicate that pulling X data normally requires applying for API keys, maintaining
+    cookies and adapting to API versions, which slows agent development; however, public evidence does
+    not quantify the cost, frequency or consequence of leaving it unsolved, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 公开材料未直接记录用户现有做法；按任务结构推断，替代方式为申请 X 官方 API 凭证并自行封装客户端，或使用带 Cookie 的第三方抓取库，并自行处理多语言与趋势接口适配。
+  current_alternative_en: Public materials do not directly record current user practice; by task structure,
+    the alternative is applying for official X API credentials and wrapping a client, or using third-party
+    scraping libraries with cookies, while handling multilingual and trend endpoint adaptation oneself.
+  usage_reason: 推断：相较申请密钥、维护 Cookie 与逐接口适配的旧做法，该工具包以仅依赖 Python 标准库、免登录免密钥的方式直接返回帖文、评论与五种语言趋势列表，省去凭证申请与接口版本适配步骤，因此需要快速把
+    X 数据接入 agent 管线的开发者会在原型或轻量监控场景选择它。
+  usage_reason_en: 'Inference: compared with applying for keys, maintaining cookies and adapting each
+    endpoint, the toolkit returns posts, comments and five-language trend lists using only the Python
+    standard library with no login or key, removing credential application and API-version adaptation
+    steps, so developers who need to wire X data into an agent pipeline quickly would choose it for prototyping
+    or lightweight monitoring.'

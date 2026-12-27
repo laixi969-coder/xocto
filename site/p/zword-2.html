@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述用户现状，但产品定位明确指向 Ghidra、IDA 等反编译器：用户打开二进制、逐函数查看伪代码，再手动跳转到反汇编视图核对字节。</dd></div>
+      <div><dt>替代了什么</dt><dd>Ghidra、IDA 等反编译器配合人工逐函数阅读；或把反编译文本粘贴给通用大模型，但缺少字节级溯源，结论难以核对。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 代理正在从写代码扩展到读二进制，安全分析工具链被 LLM 驱动的工作流重编，反编译引擎成为可被自然语言直接查询的中间件。切入：面向安全团队和个体逆向工程师的</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐函数手读 Ghidra/IDA 输出，zword 一次性反编译整个二进制，并让代理在回答控制流、数据结构问题时直接引用原始字节；用户点击伪代码行即可看到背后的指令与字节，省去在反编译视图与反汇编视图之间反复跳转核对的一步，因此需要快速判定样本行为且要求结论可溯源的安全研究员会在分析陌生二进制时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 公开代码仓库 仓库的 issue、discussion 与 release notes，查找用户报告的反编译准确率、字节溯源核对结果及实际部署场景。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐函数手读，zword 一次性反编译整个二进制并让代理沿引用追踪，每条回答附原始字节出处，用户可跳过“先手工定位函数再逐段读伪代码”的步骤，并在需要核对结论时直接回查字节；因此处理大体积或陌生二进制、且要求结论可审计的逆向工程师会优先选它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 公开代码仓库 仓库 sai2fast/zword 的 issue 与 discussion，以及发布者承诺的公开反编译器基准，确认实际部署场景、与 Ghidra/IDA 的准确率对比及字节溯源的可复现性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>逆向工程师或安全研究员在分析无源码的编译后二进制文件（如恶意样本、闭源组件）时，需要还原函数控制流与数据结构，并确认每条结论对应原始字节，以完成漏洞定位或行为判定。</p>
-      <p>公开材料未记录用户抱怨，但产品说明指向的旧流程痛点是：逐函数阅读 Ghidra/IDA 反编译输出耗时，且 AI 生成的伪代码结论难以回溯到原始指令，需要人工二次核对。这是基于产品能力与旧工具工作流的结构推理，不是用户口述。</p>
+      <p>逆向工程师或安全研究员拿到来源不明的可执行文件、固件或应用包时，需要先弄清函数边界、调用引用与数据结构，再回答“这段代码在做什么、数据怎么流动”的问题，以便判断漏洞或恶意行为。</p>
+      <p>公开材料显示旧流程是逐函数手读 Ghidra/IDA 的反编译输出，大二进制还会让扫描崩溃、浮点返回反编译出错（0.2.0 修复项）；这类人工逐函数核对耗时且易漏，且 AI 助手给出的结论无法回溯到原始字节时不可采信。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决逆向工程师分析无源码二进制时逐函数手读反编译输出、且 AI 结论难回溯字节的痛点；公开材料显示产品可整体反编译并以原始字节为据回答，点击伪代码行可查看背后指令与字节，交付闭环可确定。这是工作流结构推理，尚无用户抱怨或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐函数手读 Ghidra/IDA 输出，zword 一次性反编译整个二进制，并让代理在回答控制流、数据结构问题时直接引用原始字节；用户点击伪代码行即可看到背后的指令与字节，省去在反编译视图与反汇编视图之间反复跳转核对的一步，因此需要快速判定样本行为且要求结论可溯源的安全研究员会在分析陌生二进制时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库的 issue、discussion 与 release notes，查找用户报告的反编译准确率、字节溯源核对结果及实际部署场景。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决逆向工程师面对陌生二进制时逐函数手读反编译输出的任务痛点：公开材料记录了旧流程（Ghidra/IDA 逐函数阅读）以及大二进制扫描崩溃、浮点返回反编译错误等具体缺陷，产品以整包反编译加字节级溯源交付可核对结论；此为工作流结构推理，尚无用户口述痛点。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐函数手读，zword 一次性反编译整个二进制并让代理沿引用追踪，每条回答附原始字节出处，用户可跳过“先手工定位函数再逐段读伪代码”的步骤，并在需要核对结论时直接回查字节；因此处理大体积或陌生二进制、且要求结论可审计的逆向工程师会优先选它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库 sai2fast/zword 的 issue 与 discussion，以及发布者承诺的公开反编译器基准，确认实际部署场景、与 Ghidra/IDA 的准确率对比及字节溯源的可复现性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决逆向工程师分析无源码二进制时逐函数手读反编译输出、且 AI 结论难回溯字节的痛点；公开材料显示产品可整体反编译并以原始字节为据回答，点击伪代码行可查看背后指令与字节，交付闭环可确定。这是工作流结构推理，尚无用户抱怨或采用数据。</p>
+          <p>它解决逆向工程师面对陌生二进制时逐函数手读反编译输出的任务痛点：公开材料记录了旧流程（Ghidra/IDA 逐函数阅读）以及大二进制扫描崩溃、浮点返回反编译错误等具体缺陷，产品以整包反编译加字节级溯源交付可核对结论；此为工作流结构推理，尚无用户口述痛点。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有官网与 公开代码仓库 仓库的功能描述和发布记录，未见目标用户评价、案例或持续使用证据；仓库关注度不能证明逆向工程师已把它留在工作流里。</p>
+          <p>公开材料只有发布者自述“两天 1,500+ stars”和仓库描述，属于关注度而非目标用户持续采用；未见 issue、讨论或用户评价说明谁在何种场景反复使用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或采购路径；按产品形态推断可能面向安全团队或企业 to B 付费，但这是判断而非已验证事实，也未见收入或单位经济数据。</p>
+          <p>项目为 Apache-2.0 开源、CLI 加 MCP server，公开材料未见定价、付费主体或商业授权路径；这是模式缺口，不否定需求成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品说明称数秒内完成整体反编译且答案以原始字节为据，但公开材料没有可复现的准确率测试、失败案例或人工复核边界说明，交付确定性尚缺公开验证。</p>
+          <p>产品宣称数秒完成整体反编译且每条回答有字节溯源，但公开材料只有发布者自述的修复项与“即将发布更多反编译器基准”，缺少可复现的准确率对比与人工复核边界说明。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -184,14 +184,14 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://zword.to/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">zword</span>
-        <span class="row-desc">开源信息 · 逆向工程师将待分析的编译后二进制文件交给 zword 的 AI 代理，数秒内完成整体反编译；代理以原始字节为据回答控制流、数据结构等提问，用户拿到带字节级溯源的结构化分析结果，替代逐函数手读 Ghidra 或 IDA 输出的旧步骤。</span>
-        <span class="row-tail">2026-12-07</span>
-      </div></a></li>
       <li><a href="https://github.com/sai2fast/zword" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
-        <span class="row-desc">现有替代方式</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://zword.to/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">zword.to</span>
+        <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://github.com/sai2fast/zword/releases" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -247,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -417,3 +417,46 @@
   usage_reason_en: 'Inference: if the lightweight agent completes a defined task with fewer dependencies
     and produces reviewable output, developers may choose it under resource constraints or to cut setup;
     current material does not show a task loop, so this remains structural speculation.'
+- id: req-full-a0lite-2026-12-27
+  project_slug: a0lite
+  level: full
+  reviewed_at: '2026-12-27T01:53:32Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料仅有“最高效 AI 代理”定位与仓库星标数，未说明输入材料、执行动作、交付结果，也无可还原的旧流程与痛点，无法判断需求与刚性。
+    evidence_ids:
+    - ev-2d25b984ff443724
+    - ev-572dafc6090bb8a8
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集仓库 README 与 issue/discussion 中的具体任务示例、运行依赖和可复现输出，以确认输入—动作—交付闭环。
+  market: ''
+  job: 开发者希望在本地或资源受限环境中运行一个轻量 AI 代理，让它处理代码或开发任务并拿到可核对的结果；但公开材料没有说明它接收什么材料、执行哪些动作、交付什么产物。
+  job_en: Developers want to run a lightweight AI agent locally or in constrained environments to handle
+    code or development tasks and obtain checkable results, but the public material does not state what
+    inputs it takes, what actions it performs, or what it delivers.
+  pain: 公开材料只有“最高效 AI 代理”的定位和仓库星标数，没有用户抱怨、失败场景或旧流程描述，因此无法确认具体痛点是什么、强度如何。
+  pain_en: The public material offers only the positioning 'the most efficient AI agent' and repository
+    star counts, with no user complaints, failure scenarios or description of the old workflow, so the
+    specific pain point and its intensity cannot be established.
+  current_alternative: 公开材料未提及任何替代方式；按开发者常见做法推断，可能是通用代理框架、脚本或手工执行开发任务，但这不是材料支持的事实。
+  current_alternative_en: The public material mentions no alternative; by common developer practice one
+    might infer general agent frameworks, scripts or manual execution, but this is not a fact supported
+    by the material.
+  usage_reason: 无法给出因果解释：材料未说明产品通过什么具体动作减少哪一步负担或改善哪项可核对结果，星标增长只反映关注度，不能说明用户为何选择它。
+  usage_reason_en: 'No causal explanation can be given: the material does not show which concrete step
+    the product removes or which checkable result it improves, and star growth reflects attention only,
+    not why users would choose it.'

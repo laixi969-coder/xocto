@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with hand-picking images, the product uses image editing to automatically
     remove people and turn any still into a question, removing the manual retouching step, so party hosts
     and fan-community organizers would choose it when they need questions quickly.'
+- id: req-full-billy-2026-12-27
+  project_slug: billy
+  level: full
+  reviewed_at: '2026-12-27T01:54:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决聚会猜电影时题目易被剧透、出题需手工修图的痛点，但公开证据只有同名 YouTube 视频和词典释义，与产品无关，无法确认用户已采取行为或痛点刚性，属自嗨拼凑风险。
+    evidence_ids:
+    - ev-d5e9ea4186eb9511
+    - ev-db1cc449f79bb25b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 billy 产品的官方玩法说明、公开使用数据或用户评价，确认其是否真实存在并有人使用。
+  market: ''
+  job: 聚会或影迷社群活动中，主持人或玩家面对一张去掉人物的电影剧照，需要猜出片名以完成一轮猜谜游戏。
+  job_en: At gatherings or film-fan events, a host or player faces a movie still with the people removed
+    and must guess the title to complete a quiz round.
+  pain: 普通电影猜谜依赖海报或台词，答案容易被记住或直接搜到；去掉人物后只剩场景，题目更难被剧透，也更有挑战性。但公开材料未显示用户已为此采取行为或表达抱怨。
+  pain_en: Ordinary movie quizzes rely on posters or quotes, which are easy to remember or search; removing
+    the people leaves only the scene, making the puzzle harder to spoil and more challenging. However,
+    public materials show no user behavior or complaints about this pain.
+  current_alternative: 现有替代是口头电影猜谜、看图猜电影类小游戏或影视问答节目，题目多用手工挑选的海报和截图。
+  current_alternative_en: Current alternatives are verbal movie quizzes, picture-guessing mini-games or
+    TV quiz shows, mostly using hand-picked posters and screenshots.
+  usage_reason: 推断：相比手工挑图，产品用图像编辑去掉人物，把任意剧照变成一道题，省去人工修图这一步，因此聚会主持人和影迷社群组织者会在需要快速出题时选择它。但公开证据未显示该动作被实际采用。
+  usage_reason_en: 'Inference: compared with hand-picking images, the product uses image editing to remove
+    people and turn any still into a question, removing the manual retouching step, so party hosts and
+    fan-community organizers would choose it when they need questions quickly. But public evidence does
+    not show this action being adopted.'

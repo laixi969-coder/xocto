@@ -39,3 +39,47 @@
   usage_reason_en: 'Inference: compared with manuals or waiting for replies, the agent can answer specific
     questions instantly, cutting search and waiting; reliability and repeat use by growers lack public
     evidence.'
+- id: req-full-兰州大学联合南京农业大学发布首个紫花苜蓿智能体问苜-2-2026-12-27
+  project_slug: 兰州大学联合南京农业大学发布首个紫花苜蓿智能体问苜-2
+  level: full
+  reviewed_at: '2026-12-27T01:58:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决苜蓿种植户在田间遇到病虫害、栽培或品种问题时缺少即时针对性答案的痛点，旧做法是查手册、问农技站或凭经验，不采用可能错过处置窗口；此为工作流结构推理，公开材料仅确认智能体发布。
+    evidence_ids:
+    - ev-79c2dce971b0518b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有高校联合发布的报道，未见种植户或农技人员的公开使用反馈、采用规模或场景接受度，强场景是否被认可尚不清楚。
+    evidence_ids:
+    - ev-79c2dce971b0518b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或服务方式，高校项目可能走公益推广或政府农技采购，钱从哪一方来属判断而非已验证事实。
+    evidence_ids:
+    - ev-79c2dce971b0518b
+  - gate: truth
+    status: insufficient
+    reason: 未说明回答所依据的知识来源、数据更新与准确性边界，农业建议出错代价高，交付确定性缺少公开材料支撑。
+    evidence_ids:
+    - ev-79c2dce971b0518b
+  next_validation: 追踪“问苜”官方介绍页或兰州大学、南京农业大学新闻稿，确认其知识来源、使用入口与是否公开提供服务。
+  market: ''
+  job: 苜蓿种植户或农技人员在田间发现病虫害、栽培异常或品种选择疑问时，把问题或现场材料提交给“问苜”，要拿到可执行的种植处置建议。
+  job_en: Alfalfa growers or agronomists in the field, facing pest, cultivation or variety questions,
+    submit the problem or field material to Wenmu and need actionable planting advice.
+  pain: 苜蓿病虫害与栽培知识分散在教材、农技站和零散经验里，田间问题往往需要即时判断，等农技员到场或翻手册会错过处置窗口；公开材料只确认了智能体发布，未给出种植户痛点的一手陈述。
+  pain_en: Alfalfa pest and cultivation knowledge is scattered across textbooks, extension stations and
+    informal experience, while field problems need immediate judgment; waiting for an agronomist or searching
+    manuals can miss the treatment window. Public material confirms only the launch, not first-hand grower
+    complaints.
+  current_alternative: 查阅农技手册与教材、咨询当地农技站、向有经验的种植户请教，或使用通用大模型问答。
+  current_alternative_en: Consulting agronomy manuals and textbooks, local extension stations, experienced
+    growers, or general-purpose LLM chat.
+  usage_reason: 推断：相比翻手册或等农技员回复，智能体可把苜蓿专属知识直接对接到具体田间问题上，减少检索与等待环节；但回答依据、准确性与是否被重复使用均无公开证据。
+  usage_reason_en: 'Inference: compared with manuals or waiting for an extension officer, the agent maps
+    alfalfa-specific knowledge directly onto a concrete field question, cutting search and waiting steps;
+    its knowledge basis, accuracy and repeat use lack public evidence.'

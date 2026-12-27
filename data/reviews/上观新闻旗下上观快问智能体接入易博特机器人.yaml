@@ -38,3 +38,45 @@
   usage_reason: 材料只显示接入机器人这一动作，未说明相较旧做法减少了哪一步负担，无法判断用户为何选择。
   usage_reason_en: The material only shows the robot integration and does not explain which step burden
     is reduced versus the old practice, so user choice cannot be judged.
+- id: req-full-上观新闻旗下上观快问智能体接入易博特机器人-2026-12-27
+  project_slug: 上观新闻旗下上观快问智能体接入易博特机器人
+  level: full
+  reviewed_at: '2026-12-27T01:58:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决新闻线索问答与内容整理需求，但公开材料仅显示接入易博特机器人这一动作，未说明编辑或读者在原有查阅流程中的具体痛点、不采用后果与交付闭环，价值结构无法还原。
+    evidence_ids:
+    - ev-dd380755497e5d72
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 上观快问 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 上观新闻的编辑或读者在查阅新闻线索、核对稿件背景时，向上观快问智能体提问，由智能体基于新闻内容给出回答，以完成线索核实与内容整理。
+  job_en: Editors or readers at Shangguan News, when checking news leads or verifying background for a
+    story, ask the Shangguan Kuaiwen agent questions and receive answers grounded in news content, to
+    complete lead verification and content organization.
+  pain: 公开材料只说明上观快问接入易博特机器人这一动作，未说明编辑或读者在原有查阅、问答流程中具体卡在哪一步、耗时多少，也未说明不采用会失去什么，痛点强度无法从公开事实还原。
+  pain_en: The public material only states that Shangguan Kuaiwen was connected to the Yibot robot; it
+    does not describe which step of the existing lookup or Q&A workflow is painful, how much time it costs,
+    or what is lost without adoption, so pain intensity cannot be reconstructed from public facts.
+  current_alternative: 材料未提及现有替代方式；按新闻采编的常见做法，可能是站内搜索、人工翻阅稿件或直接使用通用大模型问答，这属于推断而非公开事实。
+  current_alternative_en: No current alternative is mentioned; based on common newsroom practice it may
+    be in-site search, manual review of articles, or a general-purpose LLM chat, which is an inference
+    rather than a public fact.
+  usage_reason: 材料只显示接入机器人这一动作，未说明相较站内搜索或人工查阅减少了哪一步负担、改善了哪项可核对结果，因此无法判断哪类用户会在什么情况下选择它；此为推断缺口。
+  usage_reason_en: The material only shows the robot integration and does not explain which step burden
+    is reduced or which checkable result improves versus in-site search or manual lookup, so it cannot
+    be judged which users would choose it and when; this is an inference gap.

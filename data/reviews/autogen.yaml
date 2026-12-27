@@ -44,3 +44,55 @@
     and workflow graphs as configuration objects and directly executes generated code, reducing the burden
     of syncing flow changes across multiple scripts; Windows developers who frequently adjust multi-agent
     flows would choose it for this reason.'
+- id: req-full-autogen-2026-12-27
+  project_slug: autogen
+  level: full
+  reviewed_at: '2026-12-27T01:54:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多智能体流程靠手写胶水代码拼接、状态传递与执行环境需自建、改流程要同步多处的痛点；官方定位为构建智能体并促成多智能体协作的框架，属工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-59f9518fa2931f40
+    - ev-5b0083f9d9da37f7
+  - gate: consensus
+    status: challenged
+    reason: 官方文档明确称其为研究与实验用途、不建议生产使用，并引导新用户转向 Microsoft Agent Framework；仓库已归档不再维护，公开材料无用户评价或持续采用证据。
+    evidence_ids:
+    - ev-1e27edac36abf77a
+    - ev-052ed76851766561
+  - gate: model
+    status: insufficient
+    reason: 开源框架未披露定价、赞助或商业交付路径；官方已归档并建议迁移，付费方与可持续交付方式在公开材料中均无说明，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-052ed76851766561
+    - ev-1e27edac36abf77a
+  - gate: truth
+    status: challenged
+    reason: 官方自述为研究实验用途并劝阻生产使用，仓库归档停止维护；自动执行生成代码的沙箱与人工确认边界未在材料中说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-1e27edac36abf77a
+    - ev-052ed76851766561
+  next_validation: 追踪 Microsoft Agent Framework 官方文档与 AutoGen 迁移指南，以及 microsoft/autogen 仓库归档后的 issue/discussion，确认迁移路径、执行沙箱与人工确认机制及是否有真实用户报告。
+  market: ''
+  job: 开发者在 Windows 上把多个模型调用串成可复用的多智能体流程时，用 autogen 编排智能体对话与工作流图，并让生成的代码自动执行，交付一个可运行的多智能体流程。
+  job_en: Developers on Windows who need to chain multiple model calls into a reusable flow use autogen
+    to orchestrate agent conversations and workflow graphs and let generated code execute automatically,
+    delivering a runnable multi-agent flow.
+  pain: 公开材料显示 AutoGen 定位为构建 AI 智能体并促成多智能体协作以解决任务的框架；据此推断，旧做法需手写胶水代码拼接对话、状态传递与执行环境，流程一改就要同步多处。
+  pain_en: Public material positions AutoGen as a framework for building AI agents and facilitating cooperation
+    among multiple agents to solve tasks; inferred from this, the old approach requires hand-written glue
+    code for conversations, state passing and execution environments, and any flow change must be synced
+    across many places.
+  current_alternative: 开发者自己写 Python 脚本调用模型 API，或用 LangChain 等框架手工拼装流程，再在本地手动运行；AutoGen 官方文档也建议新用户改用 Microsoft
+    Agent Framework。
+  current_alternative_en: Developers write Python scripts calling model APIs themselves, or hand-assemble
+    flows with frameworks such as LangChain and run them locally by hand; AutoGen's own docs now direct
+    new users to Microsoft Agent Framework.
+  usage_reason: 推断：相较手写脚本，autogen 把对话框架与工作流图作为配置对象并直接执行生成的代码，减少把流程改动同步到多处脚本的负担；需要频繁调整多智能体流程的开发者会因此选择它，但官方已不建议生产使用，这一选择理由正在被迁移建议削弱。
+  usage_reason_en: 'Inference: compared with hand-written scripts, autogen treats conversation frameworks
+    and workflow graphs as configuration objects and directly executes generated code, reducing the burden
+    of syncing flow changes across multiple scripts; developers who frequently adjust multi-agent flows
+    would choose it, though the official advice against production use is weakening that rationale.'

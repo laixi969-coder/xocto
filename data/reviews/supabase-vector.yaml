@@ -130,3 +130,55 @@
   usage_reason_en: 'Inference: if the toolkit packages indexing, metadata filtering and hybrid queries
     into reusable interfaces, developers skip writing and debugging SQL, making it more likely to be chosen
     by teams already on Postgres; packaging quality versus the official extension is unverified.'
+- id: req-full-supabase-vector-2026-12-27
+  project_slug: supabase-vector
+  level: full
+  reviewed_at: '2026-12-27T01:57:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 RAG 开发者把嵌入入库并按相似度加元数据检索的需求，痛点在于手写索引、过滤与混合查询易错且难复用；公开材料仅有功能描述，此为工作流结构推理。
+    evidence_ids:
+    - ev-72d556446e55249a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 79 增至 412 只反映关注度上升，缺少 issue、讨论、用户评价或客户案例，无法判断开发者是否认可其封装价值。
+    evidence_ids:
+    - ev-72d556446e55249a
+    - ev-90c5580ca6c5ee1d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能靠托管服务、支持或企业版收费，但这是判断而非已验证事实，买方与收入来源均无公开证据。
+    evidence_ids:
+    - ev-72d556446e55249a
+  - gate: truth
+    status: insufficient
+    reason: 未核验它与 Supabase 官方 pgvector 的关系、是否只是薄封装，以及混合查询与过滤召回结果是否可靠；缺少部署文档与可复现示例。
+    evidence_ids:
+    - ev-72d556446e55249a
+    - ev-a0fc3c069f3a0043
+  next_validation: 抓取该仓库 README 与源码，确认相对 Supabase 官方 pgvector 新增的封装范围，并检查是否有可复现的混合查询与元数据过滤示例。
+  market: ''
+  job: AI 应用开发者在构建检索增强生成（RAG）应用时，需要把文档切块后的嵌入向量写入数据库，并按相似度加元数据条件（如租户、来源、时间）检索出相关片段交给模型。
+  job_en: AI application developers building retrieval-augmented generation apps need to store chunk embeddings
+    in a database and retrieve relevant chunks by similarity combined with metadata filters (tenant, source,
+    date) for the model.
+  pain: 公开材料只给出功能描述，未提供用户抱怨；从工作流结构推断，自建向量检索要同时处理索引选择、元数据过滤与关键词+向量的混合排序，手写 SQL 易错、难复用，且过滤与召回组合不当会直接拉低 RAG
+    答案质量。
+  pain_en: Public materials give only a feature description, no user complaints; by workflow inference,
+    self-built vector retrieval must handle index choice, metadata filtering and hybrid keyword+vector
+    ranking together, where hand-written SQL is error-prone, hard to reuse, and mis-combined filters degrade
+    RAG answer quality.
+  current_alternative: 开发者通常直接使用 Supabase 官方 pgvector 扩展手写 SQL，或改用 Pinecone、Weaviate、Qdrant 等独立向量数据库，也有团队用
+    LangChain 等框架自拼检索层。
+  current_alternative_en: Developers typically hand-write SQL against Supabase's official pgvector extension,
+    or switch to standalone vector databases such as Pinecone, Weaviate or Qdrant; some assemble a retrieval
+    layer via frameworks like LangChain.
+  usage_reason: 推断：若该工具包把索引创建、元数据过滤与混合查询封装成可复用接口，开发者可省去手写和调试 SQL 的步骤，并避免过滤与召回组合出错；已在 Postgres/Supabase
+    上、不想再引入独立向量库的团队更可能选择它。封装质量与相对官方扩展的增量尚未核验。
+  usage_reason_en: 'Inference: if the toolkit packages index creation, metadata filtering and hybrid queries
+    into reusable interfaces, developers skip writing and debugging SQL and avoid filter/recall combination
+    errors; teams already on Postgres/Supabase that do not want a separate vector database are more likely
+    to pick it. Packaging quality and increment over the official extension remain unverified.'

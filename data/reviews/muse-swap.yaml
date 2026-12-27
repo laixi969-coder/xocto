@@ -87,3 +87,49 @@
     brief as a skill that can be handed off across agents, cutting the steps of re-describing tasks and
     moving footage between agents, so short-video or advertising teams that recast often and already use
     multiple agents would try it.'
+- id: req-full-muse-swap-2026-12-27
+  project_slug: muse-swap
+  level: full
+  reviewed_at: '2026-12-27T01:56:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决已剪辑片段换角需重拍或逐帧修图的痛点，并把跨代理交接做成可复用技能；这是工作流结构推理，交付质量尚未公开。
+    evidence_ids:
+    - ev-1c9536846227e615
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从133增至197，缺少用户评价、客户案例或讨论，无法判断是否形成稳定使用场景。
+    evidence_ids:
+    - ev-1c9536846227e615
+    - ev-5b2072b6c90a2514
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是制作团队或代理平台，属推断而非已验证事实。
+    evidence_ids:
+    - ev-1c9536846227e615
+  - gate: truth
+    status: insufficient
+    reason: 未说明换角结果如何核验、人工确认环节及肖像与版权边界，交付确定性未知。
+    evidence_ids:
+    - ev-1c9536846227e615
+  next_validation: 收集该仓库的 README、issue 与讨论，确认换角输入输出格式、人工确认环节及实际使用反馈。
+  market: ''
+  job: 视频制作团队在已剪辑片段需要把出镜人物换成另一角色时，把素材和换角要求交给 Muse、Codex、Claude Code 等代理，由代理执行换角并交接任务，最终拿到可继续剪辑的视频。
+  job_en: Video production teams that need to replace an on-camera person with another character in already-edited
+    footage hand the footage and recasting brief to agents such as Muse, Codex, or Claude Code, which
+    execute the recast and hand off the task, returning a video ready for further editing.
+  pain: 公开材料只给出产品定位，未披露用户抱怨；从任务结构推断，换角通常要重拍或逐帧修图，成本高、周期长，跨代理交接还要反复搬运素材和说明，容易丢失上下文。
+  pain_en: Public material gives only the product positioning, not user complaints; inferred from the
+    task structure, recasting usually requires reshoots or frame-by-frame retouching, which is costly
+    and slow, and handing off across agents means repeatedly moving footage and briefs, easily losing
+    context.
+  current_alternative: 重拍、人工视频编辑与修图，或把素材和说明手动传给单个代理处理。
+  current_alternative_en: Reshooting, manual video editing and retouching, or manually passing footage
+    and briefs to a single agent.
+  usage_reason: 推断：它把换角要求封装成可跨代理交接的中英双语 Skill，减少在多个代理之间重复描述任务和搬运素材的步骤，因此需要频繁换角且已在用多个代理的短视频或广告团队会尝试。
+  usage_reason_en: 'Inference: it packages recasting briefs as a bilingual skill that can be handed off
+    across agents, cutting the steps of re-describing tasks and moving footage between agents, so short-video
+    or advertising teams that recast often and already use multiple agents would try it.'

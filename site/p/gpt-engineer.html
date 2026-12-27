@@ -87,55 +87,64 @@
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；结构上可推断的旧替代是开发者手工搭建项目骨架、编写样板代码并自行运行构建，或直接使用通用代码助手逐文件生成后手动拼装。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是自然语言需求直接进入代码生成与构建循环。切入可放在特定行业的小型内部工具或原型交付，先解决可运行性验证和需求变更后的回归，而不是再做一个通用代码生成器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>用户要完成的任务是：开发者在需要从自然语言需求快速得到可运行代码时，用 gpt-engineer 输入软件描述并运行构建循环，以获得代码和构建结果。；现有材料尚未说明，用户相较原有做法为什么会选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工搭骨架再逐文件生成，gpt-engineer 把“输入需求—生成代码—运行构建循环”串成一次动作，省去开发者自己组织文件结构与反复手动触发构建的步骤，因此需要快速得到可运行原型的开发者在验证想法时会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 gpt-engineer 公开仓库的 issue 与 discussion，确认实际使用者在何种场景运行构建循环、替代了哪一步手工流程及失败处理方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在需要从自然语言需求快速得到可运行代码时，用 gpt-engineer 输入软件描述并运行构建循环，以获得代码和构建结果。</p>
-      <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
-      <strong>值得拆解</strong>
+      <p>开发者在需要把一段自然语言描述的软件需求变成可运行代码时，用 gpt-engineer 输入需求描述并运行构建循环，得到代码与构建结果，用于快速搭出原型或验证想法。</p>
+      <p>公开材料只说明产品把自然语言需求转成代码并运行构建循环，未给出用户抱怨；从工作流结构推断，痛点在于从需求到可运行代码之间要手工搭脚手架、写样板代码并反复跑构建，这一步重复且耗时。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>gpt-engineer 面向用自然语言描述软件的开发者：输入需求后，由系统生成代码并运行构建循环，最终得到代码和构建结果。候选材料未说明支持的语言、测试方式、失败处理或人工确认步骤，具体流程仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：开发者在需要从自然语言需求快速得到可运行代码时，用 gpt-engineer 输入软件描述并运行构建循环，以获得代码和构建结果。；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决把自然语言需求变成可运行代码的需求，痛点是从需求到可运行代码之间手工搭骨架、写样板并反复跑构建的重复负担；公开说明已给出输入—生成—构建循环的交付闭环，属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工搭骨架再逐文件生成，gpt-engineer 把“输入需求—生成代码—运行构建循环”串成一次动作，省去开发者自己组织文件结构与反复手动触发构建的步骤，因此需要快速得到可运行原型的开发者在验证想法时会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 gpt-engineer 公开仓库的 issue 与 discussion，确认实际使用者在何种场景运行构建循环、替代了哪一步手工流程及失败处理方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“gpt-engineer 面向用自然语言描述软件的开发者：输入需求后，由系统生成代码并运行构建循环，最终得到代码和构建结果”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决把自然语言需求变成可运行代码的需求，痛点是从需求到可运行代码之间手工搭骨架、写样板并反复跑构建的重复负担；公开说明已给出输入—生成—构建循环的交付闭环，属工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://akchopra65.github.io/gpt-engineer/" target="_blank" rel="noopener">gpt-engineer · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 409 个收藏；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>公开仓库记录显示 277 与 409 个收藏，说明社区注意到该项目，但收藏属关注度而非持续采用；材料未给出 issue、讨论或用户反馈，无法判断强场景与留存。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://akchopra65.github.io/gpt-engineer/" target="_blank" rel="noopener">gpt-engineer · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>这是开源项目，公开材料未说明付费主体、定价或单位经济；可能路径是开发者自用或企业内采用，但属判断而非已验证事实，商业证据缺口不反推需求不存在。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>公开说明未交代支持语言、测试方式、构建失败处理与人工确认步骤，交付能否稳定发生及安全边界缺少可复现证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://akchopra65.github.io/gpt-engineer/" target="_blank" rel="noopener">gpt-engineer · 2026-12-23 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

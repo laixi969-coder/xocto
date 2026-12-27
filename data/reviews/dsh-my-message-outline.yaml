@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with manual scrolling and re-sending, the plugin lists one''s
     own messages as a thumbnail index with click-to-jump, removing the search-and-retype step, so heavy
     long-conversation users would choose it when revisiting instructions.'
+- id: req-full-dsh-my-message-outline-2026-12-27
+  project_slug: dsh-my-message-outline
+  level: full
+  reviewed_at: '2026-12-27T01:55:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长对话中回查本人指令与图片的需求，痛点具体，旧做法是手动滚动或重发，结构上成立。
+    evidence_ids:
+    - ev-da95201520a9e004
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 83 个星标，属关注度信号，缺少用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-da95201520a9e004
+  - gate: model
+    status: insufficient
+    reason: 开源插件无定价与付费路径，买方可能是个人用户或团队，属判断而非已验证事实。
+    evidence_ids:
+    - ev-da95201520a9e004
+  - gate: truth
+    status: insufficient
+    reason: 交付为本地侧栏目录，确定性较高，但缺少安装量、留存或复购数据支撑。
+    evidence_ids:
+    - ev-da95201520a9e004
+  next_validation: 收集该仓库的 issue、讨论或发布说明，确认安装使用反馈与功能迭代情况。
+  market: ''
+  job: 使用 DeepSeek Harness 进行长对话的用户，在需要回看自己此前发出的指令或图片时，打开右侧栏，从本人消息目录中定位并跳回原文。
+  job_en: Users in long DeepSeek Harness conversations open the right sidebar to locate their own earlier
+    instructions or images from an index of their own messages and jump back to the original text.
+  pain: 长对话中本人消息被大量模型回复淹没，向上翻找费时，图片内容难以辨认，重复发送指令还会造成上下文冗余。
+  pain_en: In long conversations one's own messages are buried under model replies, scrolling back is
+    slow, image content is hard to identify, and re-sending instructions adds context redundancy.
+  current_alternative: 手动向上滚动对话、用浏览器搜索关键词，或重新发送一遍指令。
+  current_alternative_en: Manually scrolling up the conversation, using browser find for keywords, or
+    re-sending the instruction.
+  usage_reason: 推断：相较手动滚动和重新发送，插件把本人消息单独列成带缩略图的目录并支持点击跳回，省去翻找与重复输入这一步，因此高频长对话用户在回查指令时会选择它。
+  usage_reason_en: 'Inference: compared with manual scrolling and re-sending, the plugin lists one''s
+    own messages as a thumbnail index with click-to-jump, removing the search-and-retype step, so heavy
+    long-conversation users would choose it when revisiting instructions.'

@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明当前替代方式；无法确认用户是手工在建模软件中操作，还是自写脚本调用渲染引擎。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明当前替代方式；按任务结构推断，可能是人工在 Blender 等建模软件中操作，或由开发者自行编写脚本调用渲染引擎。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势是 AI 代理开始直接操作三维场景而非只生成图片，渲染与建模成为代理可调用的动作。切入可从游戏关卡、电商产品三维展示等需要批量出场景的环节进入，按场景或渲染结果收费；但代理调用 3D 工具的稳定性与美术验收标准仍是缺口。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若单文件无依赖能让代理直接调用建模、布光与路径追踪动作，可省去环境配置与脚本编写；但公开材料未给出使用场景、用户反馈或留存证据，无法确认用户为何选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 bob 项目仓库的 README、issue 与 discussion，确认其输入格式、代理调用方式及是否有用户反馈或复现记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 bob 能以无依赖单文件让代理直接调用建模、布光与路径追踪动作，可省去环境配置与脚本编写；但公开材料未给出任何使用场景、用户反馈或交付结果，无法确认用户为何选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 bob 项目自身的官方仓库 README、issue 与 discussion，确认其输入格式、代理调用方式与渲染交付结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。</p>
-      <p>公开材料未提供任何关于用户痛点的证据：没有说明代理无法操作三维场景造成什么具体损失，也没有说明人工调灯光与渲染参数在哪些环节耗时。</p>
+      <p>公开材料未说明代理无法直接操作三维场景的具体痛点，也未说明人工调灯光与渲染参数耗时到何种程度、不解决会有什么后果；现有证据全部指向无关的家具零售与 HR 登录页面。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>bob 是面向 AI 代理的 3D 建模、布光与路径追踪工具，以单个 1.08 MB、无依赖的文件交付。三维美术或游戏开发者可在需要让代理批量生成或修改场景时调用它，处理模型、灯光与渲染参数，拿到可检查的 3D 场景或渲染图；具体输入格式与交付流程仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若单文件无依赖能让代理直接调用建模、布光与路径追踪动作，可省去环境配置与脚本编写；但公开材料未给出使用场景、用户反馈或留存证据，无法确认用户为何选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 bob 项目仓库的 README、issue 与 discussion，确认其输入格式、代理调用方式及是否有用户反馈或复现记录。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 bob 能以无依赖单文件让代理直接调用建模、布光与路径追踪动作，可省去环境配置与脚本编写；但公开材料未给出任何使用场景、用户反馈或交付结果，无法确认用户为何选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 bob 项目自身的官方仓库 README、issue 与 discussion，确认其输入格式、代理调用方式与渲染交付结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -183,6 +183,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://www.mybobs.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">mybobs.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://app.hibob.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">app.hibob.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.mybobs.com/stores" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">mybobs.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/bndrwe/bob/releases/latest" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">bob</span>
         <span class="row-desc">开源信息 · bob 是面向 AI 代理的 3D 建模、布光与路径追踪工具，以单个 1.08 MB、无依赖的文件交付。三维美术或游戏开发者可在需要让代理批量生成或修改场景时调用它，处理模型、灯光与渲染参数，拿到可检查的 3D 场景或渲染图；具体输入格式与交付流程仍待核验。</span>
@@ -193,18 +208,8 @@
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.mybobs.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">mybobs.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://www.elle.com/beauty/hair/a74283653/bob-haircuts-guide/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">elle.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://app.hibob.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">app.hibob.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -215,11 +220,6 @@
       </div></a></li>
       <li><a href="https://en.m.wikipedia.org/wiki/Bob" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">en.m.wikipedia.org</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.mybobs.com/stores" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">mybobs.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -271,7 +271,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 555 个 →
+        AI + 创作 共 562 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -363,7 +363,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

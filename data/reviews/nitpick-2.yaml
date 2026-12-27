@@ -296,3 +296,45 @@
     bugs and security leaks, it could reduce line-by-line review and filtering of irrelevant comments;
     however, no product docs, false-positive data, or user feedback are public, so this causal chain is
     unconfirmed.'
+- id: req-full-nitpick-2-2026-12-27
+  project_slug: nitpick-2
+  level: full
+  reviewed_at: '2026-12-27T01:56:38Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决合并前审查漏检缺陷与安全泄露的问题，但全部公开证据仅为词典对“nitpick”一词的释义与同义词，没有产品说明、用户抱怨或旧流程记录，无法确认痛点强度与交付确定性。
+    evidence_ids:
+    - ev-e0e1353f0506d746
+    - ev-52d8ac8a9d8c1810
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Nitpick 官方仓库的 README、issue 与 discussion，核实其实际审查流程、误报反馈与团队集成记录。
+  market: ''
+  job: 开发团队在合并拉取请求前，需要有人或工具审查代码变更，找出缺陷与安全泄露，再由开发者确认并修改。
+  job_en: Development teams need someone or a tool to review code changes before merging a pull request,
+    flag bugs and security leaks, and have developers confirm and fix them.
+  pain: 公开证据中没有关于拉取请求审查痛点的任何材料：现有证据全部是词典对“nitpick”一词的释义与同义词，未出现人工审查耗时、漏检缺陷或安全泄露、无关挑刺噪音等用户抱怨或案例。
+  pain_en: 'No public evidence describes any pull-request review pain: all evidence is dictionary definitions
+    and synonyms of the word ''nitpick'', with no user complaints or cases about slow manual review, missed
+    bugs or security leaks, or noisy nitpicks.'
+  current_alternative: 公开材料未记录任何现有替代方式；按行业常识可推测为人工代码审查、静态分析工具或通用 AI 助手，但这属于推断而非证据。
+  current_alternative_en: Public materials record no current alternative; manual code review, static analysis
+    tools, or general AI assistants can only be inferred from industry norms, not from evidence.
+  usage_reason: 推断：若产品能在合并前自动扫描变更并只标出缺陷与安全泄露，可减少开发者筛选无关意见的步骤；但公开证据未包含任何产品说明、用户反馈或采用记录，无法说明哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the product automatically scans changes before merge and flags only
+    bugs and security leaks, it could reduce the step of filtering irrelevant comments; however, the public
+    evidence contains no product description, user feedback, or adoption record, so it cannot show which
+    users would choose it.'

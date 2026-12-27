@@ -570,3 +570,53 @@
     and positioning advice, and runs inside Codex/Claude/Gemini workflows, removing the need to gather
     past reviews and poll colleagues; authors needing a fast venue decision and contribution rewrite before
     the deadline would pick it.'
+- id: req-full-p-accept-2026-12-27
+  project_slug: p-accept
+  level: full
+  reviewed_at: '2026-12-27T01:57:02Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投稿前判断投哪个会、录用概率与贡献段定位的需求；顶会录用率低、投错会浪费一个投稿周期，旧做法是导师同门口头评审与往届评审经验，缺少校准参照。产品以摘要与贡献描述对照盲评锚定排名输出概率与定位建议，交付闭环可确定；此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-9c5ee400650cdf70
+  - gate: consensus
+    status: supported
+    reason: 公开仓库显示 1,561 至 1,785 个 star 且持续增长，说明英文开发者社区已注意到该工具并主动收藏；但 star 只反映关注度，缺少 issue、discussion
+      或用户反馈证明目标研究者把它留在投稿工作流中，故共识仅初步成立。
+    evidence_ids:
+    - ev-9c5ee400650cdf70
+    - ev-4a9d1ea54bd58814
+  - gate: model
+    status: insufficient
+    reason: 仓库为开源项目，公开材料未见定价页、付费主体或采购记录；可能的付费方是研究者个人或实验室，但这是判断而非已验证事实，缺少收入与单位经济证据。
+    evidence_ids:
+    - ev-9c5ee400650cdf70
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺“校准录用概率”，但公开材料未给出校准方法、基准数据或与真实录用结果的可复现对照，交付是否稳定发生、概率是否可信尚缺公开证据；人工与安全边界亦未说明。
+    evidence_ids:
+    - ev-9c5ee400650cdf70
+  next_validation: 追踪 P-Accept 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际投稿结果与工具预测的对照，以及是否出现定价或付费部署说明。
+  market: ''
+  job: AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，拿到论文摘要与贡献描述，需要判断该投哪个会、录用概率大概多少、贡献段如何改写以匹配会议口味。
+  job_en: An AI researcher or PhD student, before submitting to ICLR/NeurIPS/ICML, holds a paper abstract
+    and contribution statement and must decide which venue to target, how likely acceptance is, and how
+    to rewrite the contribution framing to fit the venue.
+  pain: 顶会录用率低且评审口味差异大，投稿前缺少可对照的校准参照，只能凭导师、同门或往届评审经验猜测；投错会或贡献段定位失焦会浪费一个投稿周期，代价是数月时间与一次不可逆的投稿机会。
+  pain_en: Top-venue acceptance rates are low and reviewer taste differs by venue; before submission there
+    is no calibrated reference point, so researchers guess from advisor, lab-mate, or past-review intuition.
+    A mis-targeted venue or mis-framed contribution wastes a submission cycle — months of work and an
+    irreversible submission slot.
+  current_alternative: 靠导师与同门口头评审、往届 OpenReview 评审记录、社区经验帖，以及直接问通用大模型“这篇能中吗”；这些做法缺少锚定到具体会议评审分布的校准排名。
+  current_alternative_en: Advisor and lab-mate verbal review, past OpenReview review records, community
+    experience threads, and simply asking a general LLM 'will this get in' — none of which anchors a calibrated
+    ranking to a specific venue's review distribution.
+  usage_reason: 推断：相较口头评审与通用大模型泛泛打分，它把摘要与贡献描述对照盲评锚定排名，直接给出可比较的录用概率与定位建议，省去研究者自己搜集往届评审、拼凑判断的那一步，因此临近截稿、需要在多个会议间取舍或改写贡献段的投稿者会选它。
+  usage_reason_en: 'Inference: versus verbal review and generic LLM scoring, it ranks the abstract and
+    contribution statement against blind peer anchors to output a comparable acceptance probability and
+    positioning advice, removing the step of manually gathering past reviews and stitching a judgment
+    — so submitters near deadline, choosing among venues or rewriting the contribution section, would
+    pick it.'

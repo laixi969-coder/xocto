@@ -1355,3 +1355,42 @@
     memory and tasks across model switches, developers could skip manually copying context and reopening
     sessions; but neither the capability nor user motivation has public evidence, so which users would
     choose it is unconfirmed.'
+- id: req-full-cindy-2026-12-27
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-27T01:54:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选摘要描述了统一工作区与切换模型能力，但证据列表为空，无法确认用户任务、痛点强度、发生频率或当前替代方式。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 cindy 官方仓库的 README、issue 与 discussion，确认其实际工作流、模型切换后的上下文保持方式及是否有用户使用记录。
+  market: ''
+  job: 开发者把不同厂商的写代码助手收进同一工作区，在任务中途切换模型，同时保持记忆和任务上下文不丢失。
+  job_en: Developers put coding assistants from different vendors in one workspace so they can switch
+    models mid-task without losing memory or task context.
+  pain: 公开材料未提供用户痛点证据；候选摘要仅描述产品能力，不能证明切换模型导致上下文丢失的代价、频率或后果。
+  pain_en: Public materials provide no user pain evidence; the candidate summary only describes product
+    capability and cannot establish the cost, frequency, or consequence of losing context when switching
+    models.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明它实际替代了单一厂商助手、手动复制上下文还是其他工具。
+  current_alternative_en: Public materials do not show how users complete this job today or whether it
+    replaces a single-vendor assistant, manual context copying, or another tool.
+  usage_reason: 公开材料未提供用户反馈或客户案例；根据产品能力推断，它可能通过统一工作区减少切换模型时手动搬运上下文的步骤，但这一选择理由尚无公开证据支持。
+  usage_reason_en: Public materials provide no user feedback or customer cases; inferred from product
+    capability, it may reduce manual context transfer when switching models via a unified workspace, but
+    this choice rationale lacks public evidence.

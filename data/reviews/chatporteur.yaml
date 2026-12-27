@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if users must process text offline or without data leaving the device,
     local model execution avoids uploads and network calls. However, the public material only reports
     speed and does not show which step it reduces compared with existing local tools.'
+- id: req-full-chatporteur-2026-12-27
+  project_slug: chatporteur
+  level: full
+  reviewed_at: '2026-12-27T01:54:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在无云端 API 的 Mac 上完成文本推理并控制数据外流的需求；不采用则文本须上传云端或自行配置本地推理工具。公开材料仅有 48 GB Mac 上的生成速度，痛点与交付闭环属工作流结构推理。
+    evidence_ids:
+    - ev-beedf42c2997a4d8
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库中的速度数据，没有评论、issue 或用户反馈说明谁因何种场景选择它，无法判断共识是否形成。
+    evidence_ids:
+    - ev-beedf42c2997a4d8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或部署服务；开源项目可能靠支持服务或托管变现，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-beedf42c2997a4d8
+  - gate: truth
+    status: insufficient
+    reason: 未说明模型输出质量、隐私边界与人工确认方式，仅凭速度数据无法判断交付是否确定发生。
+    evidence_ids:
+    - ev-beedf42c2997a4d8
+  next_validation: 收集 chatporteur 仓库 README 与 issue/discussion，确认具体输入输出流程、支持的本地模型及用户反馈。
+  market: ''
+  job: 开发者在没有云端 API 或不便联网的 Mac 上，把对话或文本任务交给本地运行的 Mistral 模型，完成推理并让文本留在本机。
+  job_en: A developer on a Mac without cloud API access or reliable connectivity hands dialogue or text
+    tasks to a locally running Mistral model, completing inference while keeping the text on-device.
+  pain: 云端 API 需要联网、按量计费，且文本会离开本机；公开材料只给出 48 GB Mac 上的生成速度，未记录用户的具体抱怨或采用行为，痛点强度属结构推理。
+  pain_en: Cloud APIs require connectivity, charge per use, and send text off the device; the public material
+    only reports generation speed on a 48 GB Mac and records no specific user complaints or adoption,
+    so pain intensity is a structural inference.
+  current_alternative: 调用云端模型 API，或在本地使用 Ollama、LM Studio 等推理工具自行加载模型。
+  current_alternative_en: Calling cloud model APIs, or loading models locally with inference tools such
+    as Ollama and LM Studio.
+  usage_reason: 推断：相较云端 API，本地运行省去上传文本与联网调用这一步；相较自行用 Ollama/LM Studio 加载模型，它把模型选择与对话入口打包成单一应用，减少配置环节。公开材料只给出速度，未说明相较现有本地工具具体减少了哪一步负担。
+  usage_reason_en: 'Inference: versus cloud APIs, local execution removes the upload and network-call
+    step; versus manually loading models in Ollama/LM Studio, it packages model selection and a chat entry
+    point into one app, cutting setup steps. The public material only reports speed and does not show
+    which step it reduces compared with existing local tools.'

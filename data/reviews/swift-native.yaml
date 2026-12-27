@@ -82,3 +82,44 @@
   usage_reason_en: 'The task is: Mobile app developers write interfaces in Swift and iterate with hot
     reload while maintaining both iOS and Android versions Public materials do not yet explain why users
     choose this product over their existing approach.'
+- id: req-full-swift-native-2026-12-27
+  project_slug: swift-native
+  level: full
+  reviewed_at: '2026-12-27T01:57:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向金融报文网络 SWIFT 与明尼苏达州财务系统，与移动开发无关；产品仅有一句摘要，无法还原输入、动作、交付与不解决的后果。
+    evidence_ids:
+    - ev-0501cb3c46391020
+    - ev-dde56c79649c6dbe
+    - ev-db19c3e981c46d6a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的官方仓库或官网页面，确认其实际产品说明、输入输出与交付方式，以替换当前指向金融 SWIFT 的错配证据。
+  market: ''
+  job: 移动应用开发者在同时维护 iOS 与 Android 版本时，用 Swift 编写界面并借助热重载反复调整。
+  job_en: Mobile app developers write interfaces in Swift and iterate with hot reload while maintaining
+    both iOS and Android versions.
+  pain: 公开材料未说明不解决的具体代价、发生频率或后果；现有证据全部指向金融报文网络 SWIFT 与明尼苏达州财务系统，与移动开发无关。
+  pain_en: Public materials do not show the cost, frequency, or consequence of leaving this unsolved;
+    all evidence points to the financial messaging network SWIFT and a Minnesota state financial system,
+    unrelated to mobile development.
+  current_alternative: 公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么；常见做法如 Kotlin Multiplatform 或 Flutter 均无本项目证据支持。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what it
+    replaces; common approaches such as Kotlin Multiplatform or Flutter have no project-specific evidence.
+  usage_reason: 现有材料尚未说明用户相较原有做法为什么会选择它；热重载与 Swift 跨平台的具体动作、输入和交付均未披露。
+  usage_reason_en: Public materials do not explain why users would choose it over their existing approach;
+    the specific actions, inputs, and deliverables of hot reload and Swift cross-platform are undisclosed.

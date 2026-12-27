@@ -1179,3 +1179,49 @@
   usage_reason_en: 'Inference: versus manually sequencing agent calls or letting the agent plan freely,
     a deterministic Python graph fixes step order and boundaries, reducing drift on each rerun; but no
     public user feedback or case supports this motivation.'
+- id: req-full-super-simple-software-factory-2026-12-27
+  project_slug: super-simple-software-factory
+  level: full
+  reviewed_at: '2026-12-27T01:57:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是在已有仓库中把编码代理调用顺序固化为可重复流程的需求；痛点在于手工编排难复现、偏离难定位。公开材料只有产品形态，无用户抱怨或案例，故这是工作流结构推理而非采用证据。
+    evidence_ids:
+    - ev-5e82dd615271d9e0
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Arcode 桌面工作区开源发布与仓库收藏数，且该指标不能归因到本产品；没有目标开发者的使用反馈、issue 或讨论，无法判断场景共识是否形成。
+    evidence_ids:
+    - ev-5e82dd615271d9e0
+    - ev-992fa938b1396599
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、许可或买方；开源发布形态下钱可能来自企业支持、托管服务或 to VC，这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-5e82dd615271d9e0
+  - gate: truth
+    status: insufficient
+    reason: 确定性 Python 掌管调用图、代理作为受约束节点是产品说明，但缺少可复现的部署文档或实测，无法核对交付是否稳定发生以及人工确认与安全边界如何设置。
+    evidence_ids:
+    - ev-5e82dd615271d9e0
+  next_validation: 追踪该项目公开仓库的 README、部署文档与 issue/discussion，确认是否有开发者报告在真实仓库中复跑该工作流及其替代的旧做法。
+  market: ''
+  job: 开发者在已有代码仓库中，需要把编码代理的调用顺序、输入输出和人工确认点固定下来，使同一套代理加代码流程可以重复运行，而不是每次重新手工编排。
+  job_en: Developers working in an existing repository need to fix the order of coding-agent calls, their
+    inputs and outputs, and human checkpoints so that the same agent-plus-code workflow can be rerun instead
+    of re-orchestrated by hand each time.
+  pain: 公开材料只给出产品形态，没有用户抱怨或案例；从工作流结构推断，编码代理每次调用顺序、上下文和边界都靠人临时安排，流程难以复现，出错后也难定位是哪一步偏离，这是该任务的主要摩擦。
+  pain_en: Public materials give only the product shape, not user complaints or cases; inferred from workflow
+    structure, coding-agent calls are sequenced and bounded ad hoc each time, making runs hard to reproduce
+    and failures hard to attribute to a specific step.
+  current_alternative: 公开材料未说明用户当前做法；结构上常见替代是手工在对话中逐步驱动编码代理、用脚本或 CI 串起若干调用，或依赖代理自身的自主规划。
+  current_alternative_en: Public materials do not state the current practice; structurally, alternatives
+    are driving coding agents step by step in chat, scripting or CI-chaining several calls, or relying
+    on the agent's own autonomous planning.
+  usage_reason: 推断：相较手工逐步驱动或让代理自主规划，它用确定性 Python 掌管调用图、把编码代理限制为受约束节点，从而省去每次重排步骤和事后排查偏离的负担；需要稳定复跑同一流程的开发者会在重复性任务中选择它。
+  usage_reason_en: 'Inference: versus hand-driving agents or letting them plan autonomously, deterministic
+    Python owns the call graph and bounds coding agents as nodes, removing the burden of re-sequencing
+    steps and tracing drift; developers needing stable reruns would choose it for repetitive tasks.'

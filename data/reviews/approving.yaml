@@ -1582,3 +1582,46 @@
     to a Docker sandbox and forces a pause at critical nodes until a human approves structured artifacts,
     moving error detection from post-hoc rollback to pre-release gating and reducing review and rework
     burden; user feedback supporting this motivation is absent.'
+- id: req-full-approving-2026-12-27
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-27T01:54:14Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Approving 公开仓库的 issue/discussion 与 README 部署文档，确认是否有团队报告实际接入沙箱执行与人工审批节点、以及是否出现商业版或定价信息。
+  market: ''
+  job: 开发团队在让编码 Agent 自主改代码时，需要把 Agent 放进隔离的 Docker 沙箱执行，并在关键节点（如合并、部署、改动高风险文件）暂停，由人审阅结构化产物后批准才继续，以完成可审计、可回滚的交付。
+  job_en: When letting coding agents modify code autonomously, a dev team needs the agent to run in an
+    isolated Docker sandbox and pause at critical nodes (merge, deploy, risky file edits) for a human
+    to review structured artifacts and approve before continuing, so delivery stays auditable and recoverable.
+  pain: 编码 Agent 直接跑在本地或 CI 里会带来不可控的改动、难以追溯的中间产物和无法回滚的失败；团队要么全程盯着 Agent 手动把关，要么干脆不敢让它碰关键分支，公开材料未给出量化代价，但这是工作流结构推理。
+  pain_en: Coding agents running directly on a laptop or in CI produce uncontrolled edits, untraceable
+    intermediate artifacts and unrecoverable failures; teams either babysit the agent manually or refuse
+    to let it touch critical branches. No quantified cost is public; this is workflow-structure inference.
+  current_alternative: 目前常见做法是人工在终端里逐步确认 Agent 的每条命令、用 git 分支加人工 code review 兜底，或依赖 Agent 自带的确认提示；这些方式缺少隔离执行环境、结构化产物和可恢复的节点状态。
+  current_alternative_en: Common practice today is manually confirming each agent command in a terminal,
+    relying on git branches plus human code review, or the agent's own confirmation prompts; these lack
+    an isolated execution environment, structured artifacts and recoverable node state.
+  usage_reason: 推断：相较逐条人工确认或事后 code review，Approving 把 Agent 放进真实 Docker 沙箱执行，并在关键节点以结构化产物暂停等待 Approve，从而省去人工盯守每一步的负担，并让失败可恢复到节点；在需要让
+    Agent 触碰关键分支或部署路径时，团队会选它。
+  usage_reason_en: 'Inference: versus per-command confirmation or post-hoc code review, Approving runs
+    the agent in a real Docker sandbox and pauses at critical nodes with structured artifacts for Approve,
+    removing the burden of watching every step and making failures recoverable to a node; teams choose
+    it when the agent must touch critical branches or deploy paths.'

@@ -512,3 +512,52 @@
   usage_reason_en: 'Inference: users may choose it to avoid buying new hardware and to switch voice backends
     freely; however, no public user feedback or case explains this motivation or which step it reduces
     compared with the old approach.'
+- id: req-full-dotdot-2026-12-27
+  project_slug: dotdot
+  level: full
+  reviewed_at: '2026-12-27T01:55:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决持有已停更 2nd-gen Echo Dot 的用户把闲置硬件变成可自由换后端的 Wi-Fi 语音输入点的需求；公开仓库说明设备停更、原厂栈封闭且刷机与 Wi-Fi 配置需手动完成，结构上存在继续用原厂服务或另购硬件的替代与摩擦，交付为单文件
+      Rust 程序，属工作流推理。
+    evidence_ids:
+    - ev-a3c84ec9c71628b0
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 110 个 star，说明社区有关注，但未提供 issue、discussion 或用户反馈来证明目标用户已持续采用或形成强场景共识；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-a3c84ec9c71628b0
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；这是判断而非已验证事实，可能由爱好者自用或开源赞助支撑，但缺少可核验的付费证据。
+    evidence_ids:
+    - ev-a3c84ec9c71628b0
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库仅说明单文件 Rust 程序与目标设备，未提供部署文档、可复现实测或 issue 记录来确认刷机后语音采集与转发能否稳定交付，也未说明安全与人工边界。
+    evidence_ids:
+    - ev-a3c84ec9c71628b0
+  next_validation: 追踪 公开代码仓库 仓库 buddyh/dotdot 的 issue、discussion 与 README 部署文档，确认是否有用户报告实际刷机部署、接入的后端与可复现的语音交付结果。
+  market: ''
+  job: 持有已停更的 2nd-gen Echo Dot 的 AI 硬件爱好者，在希望把闲置设备变成可自由切换后端的家庭语音输入点时，刷入 postmarketOS/Nura 与 dotdot 单文件
+    Rust 程序，将设备接入 ChatGPT Dot 或开源语音 AI 栈，完成语音采集与转发。
+  job_en: AI hardware hobbyists who own a discontinued 2nd-gen Echo Dot flash postmarketOS/Nura and the
+    dotdot single Rust binary to turn the idle device into a Wi-Fi voice satellite for ChatGPT Dot or
+    any open voice AI stack, handling voice capture and forwarding.
+  pain: 公开仓库说明该设备已停更且原厂语音栈封闭，用户若想继续使用硬件只能依赖原厂服务或另购新设备；刷机与 Wi-Fi 配置仍需手动完成，说明改造流程存在操作摩擦。这是基于产品说明与任务结构的工作流推理，尚无用户抱怨或采用数据。
+  pain_en: The public repository states the device is discontinued and its stock voice stack is closed;
+    users who want to keep using the hardware must rely on the original service or buy new hardware, and
+    flashing plus Wi-Fi setup remain manual. This is a workflow inference from the product description
+    and task structure, not user-reported pain.
+  current_alternative: 公开材料未直接描述旧做法；从任务结构推断，替代方式包括继续使用原厂 Alexa 服务、购买新款智能音箱，或自行拼装树莓派等开源语音终端。
+  current_alternative_en: Public materials do not directly describe the old workflow; inferred alternatives
+    include continuing with the stock Alexa service, buying a new smart speaker, or assembling a Raspberry
+    Pi-based open voice terminal.
+  usage_reason: 推断：相较继续依赖原厂服务或另购硬件，dotdot 以单个 Rust 二进制把已刷 postmarketOS/Nura 的 Echo Dot 变成可换后端的 Wi-Fi 语音卫星，减少自行编写语音采集与转发胶水代码的步骤；持有闲置设备且希望接入自有或开源语音栈的爱好者会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with staying on the stock service or buying new hardware, dotdot
+    uses a single Rust binary to turn a postmarketOS/Nura Echo Dot into a Wi-Fi voice satellite with a
+    swappable backend, reducing the need to write custom voice-capture and forwarding glue; hobbyists
+    with an idle device who want their own or open voice stack would choose it in that situation.'

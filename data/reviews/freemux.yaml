@@ -537,3 +537,52 @@
     UI, offloading simple and medium tasks to free agents while keeping complex work on the paid side,
     removing switching and config steps and directly cutting premium credit burn; developers with tight
     credits who already run several CLI agents would choose it in that situation.'
+- id: req-full-freemux-2026-12-27
+  project_slug: freemux
+  level: full
+  reviewed_at: '2026-12-27T01:55:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决付费 AI 编程额度被简单与中等任务消耗的需求，痛点是额度成本与手动切换摩擦；公开说明给出输入（付费 IDE 会话）、动作（MCP 路由分发）、交付（终端一条命令完成分发）的闭环，属工作流结构推理，尚无用户痛点或账单证据。
+    evidence_ids:
+    - ev-b91e1ff093e71db7
+    - ev-c5012177d537d19b
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示约 197–199 个 star，说明开发者社区注意到该项目，但 star 属关注度而非持续采用；缺少 issue、discussion 或用户反馈证明目标用户已把它留在工作流中。
+    evidence_ids:
+    - ev-2b065383435175ad
+    - ev-f5d1da2aedb794b7
+  - gate: model
+    status: insufficient
+    reason: 项目为开源 Rust 二进制，公开材料未给出定价、付费主体或收入路径；可能靠 to C 开发者自愿付费或 to VC 融资，这是判断而非已验证事实，存在仅靠关注度续命的风险。
+    evidence_ids:
+    - ev-c5012177d537d19b
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称单个约 12 MB 二进制可编排 10 个编码 CLI 代理且无需 MCP 或配置文件，但缺少可复现的部署文档、issue 或实测证据证明路由分发能稳定交付及人工边界如何界定。
+    evidence_ids:
+    - ev-c5012177d537d19b
+  next_validation: 追踪 公开代码仓库.com/adam0307a/freemux 的 issue 与 discussion，确认是否有用户报告实际部署、替代的旧流程及路由分发的稳定性。
+  market: ''
+  job: 使用 Claude Code、Codex、Antigravity 等付费 AI 编程工具的开发者，在终端里处理日常补全、样板代码和中等规模重构时，需要把简单任务交给免费 CLI 代理、把复杂任务留在付费端，同时不中断当前编码流程。
+  job_en: Developers using paid AI coding tools such as Claude Code, Codex, or Antigravity need to route
+    routine completions, boilerplate, and medium refactors to free CLI agents while keeping complex work
+    on the paid model, without leaving their terminal workflow.
+  pain: 公开材料显示产品定位是“节省高级 AI IDE 额度”，即简单与中等任务持续消耗付费额度；这是产品说明陈述的痛点，尚无用户抱怨或账单数据佐证其强度与频率。
+  pain_en: Public materials state the product's purpose as saving premium AI IDE credits, implying routine
+    and medium tasks drain paid quota; this is a product-stated pain point without user complaints or
+    billing data confirming intensity or frequency.
+  current_alternative: 开发者目前手动在多个 CLI 或 IDE 之间切换、复制粘贴上下文，或直接全部用付费模型完成；公开材料未描述具体旧流程细节。
+  current_alternative_en: Developers currently switch manually among multiple CLIs or IDEs, copy-paste
+    context, or simply run everything on the paid model; public materials do not detail the exact old
+    workflow.
+  usage_reason: 推断：相较手动切换多个 CLI，freemux 通过一个 Rust MCP 服务器/CLI/TUI 把付费 IDE 变成路由器，自动把简单与中等任务分发给 OpenCode、Kilo、Gemini
+    CLI 等免费代理，减少手动切换与上下文搬运这一步，因此额度紧张的重度用户会在日常编码中选择它。
+  usage_reason_en: 'Inference: compared with manually switching among CLIs, freemux turns the paid IDE
+    into a router via one Rust MCP server/CLI/TUI, automatically dispatching simple and medium tasks to
+    free agents like OpenCode, Kilo, and Gemini CLI, removing the manual switching and context-copying
+    step, so quota-constrained heavy users would choose it during daily coding.'

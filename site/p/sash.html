@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录开发者当前如何绕过该问题；从功能描述只能推测旧做法是让代理直接调用系统 shell 与搜索工具，或由开发者手动运行命令并把结果贴回对话。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录用户当前做法；结构上可推断为让代理直接调用系统 shell 与搜索工具，或开发者手动运行命令并把结果贴回对话。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势是编码代理的瓶颈从模型转向本地执行环境，Windows 的命令行与编码差异成为代理落地的摩擦点。切入可看面向 Windows 开发团队的代理执行层，或把这类工具打包进企业内网代理部署；纯开发者零件需靠改变收费或交付方式才有生意空间。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若代理直接调用系统 shell 会因参数与编码问题失败，Sash 统一处理参数、复用命令输出并做编码感知搜索，可减少人工排查失败命令的步骤；但缺少用户反馈或实测，无法确认这一因果是否成立。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Sash 官方仓库的 README、issue 与 discussion，核验 Windows 上代理执行命令失败的具体案例及 Sash 的实际接入方式。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若代理直接调用系统 shell 会因编码或参数错误失败，Sash 统一处理参数、复用命令输出并做编码感知搜索，可减少人工排查步骤，因此 Windows 上的代理使用者可能选用；但无用户反馈支持该动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>重新抓取 Sash 项目自身的 公开代码仓库 仓库 README、issue 与 release 记录，确认其 Windows 代理工具的实际功能、使用示例与用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>在 Windows 上使用 AI 编码代理的开发者，在代理需要执行命令、搜索代码并验证编辑结果时，处理命令行参数、输出编码与重复调用，让代理拿到可靠的执行与搜索结果。</p>
-      <p>公开材料只有项目简介，未提供任何用户反馈、issue 或案例说明 Windows 下代理执行命令因参数处理、输出编码或重复调用而失败的具体情形与频率；痛点目前只是从功能描述反推的假设。</p>
+      <p>公开材料中没有用户抱怨、issue 或案例；仅从产品说明推断，Windows 下代理调用 shell 可能因参数传递、输出编码和重复调用而失败或低效，开发者需人工排查。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>Sash 是面向 Windows 上 AI 编码代理的开源工具集：代理调用它执行命令、搜索代码并验证编辑结果，它处理参数传递、复用命令输出和编码感知搜索，最终让代理拿到可靠的执行与搜索结果。具体集成方式与效果仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若代理直接调用系统 shell 会因参数与编码问题失败，Sash 统一处理参数、复用命令输出并做编码感知搜索，可减少人工排查失败命令的步骤；但缺少用户反馈或实测，无法确认这一因果是否成立。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Sash 官方仓库的 README、issue 与 discussion，核验 Windows 上代理执行命令失败的具体案例及 Sash 的实际接入方式。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若代理直接调用系统 shell 会因编码或参数错误失败，Sash 统一处理参数、复用命令输出并做编码感知搜索，可减少人工排查步骤，因此 Windows 上的代理使用者可能选用；但无用户反馈支持该动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>重新抓取 Sash 项目自身的 公开代码仓库 仓库 README、issue 与 release 记录，确认其 Windows 代理工具的实际功能、使用示例与用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -183,20 +183,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Fanglei-Liu/Sash" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Sash</span>
-        <span class="row-desc">开源信息 · Sash 是面向 Windows 上 AI 编码代理的开源工具集：代理调用它执行命令、搜索代码并验证编辑结果，它处理参数传递、复用命令输出和编码感知搜索，最终让代理拿到可靠的执行与搜索结果。具体集成方式与效果仍待核验。</span>
-        <span class="row-tail">2026-12-13</span>
+      <li><a href="https://www.merriam-webster.com/dictionary/sash" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">merriam-webster.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://sashvt.org/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">sashvt.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://en.m.wikipedia.org/wiki/Sash" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">en.m.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.merriam-webster.com/dictionary/sash" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">merriam-webster.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
+      <li><a href="https://github.com/Fanglei-Liu/Sash" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Sash</span>
+        <span class="row-desc">开源信息 · Sash 是面向 Windows 上 AI 编码代理的开源工具集：代理调用它执行命令、搜索代码并验证编辑结果，它处理参数传递、复用命令输出和编码感知搜索，最终让代理拿到可靠的执行与搜索结果。具体集成方式与效果仍待核验。</span>
+        <span class="row-tail">2026-12-13</span>
       </div></a></li>
       <li><a href="https://en.m.wikipedia.org/wiki/Sash!" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">en.m.wikipedia.org</span>
@@ -241,7 +246,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +338,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

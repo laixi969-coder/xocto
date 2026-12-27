@@ -87,55 +87,64 @@
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户现状；按结构推断，常见替代是 nginx 或 Caddy 承担反向代理与负载均衡，再叠加独立的 AI 网关或自写路由/限流脚本，本地测试则用临时配置或容器编排。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理层开始把模型调用纳入同一套流量治理；切入可从已有 nginx/Caddy 用户的迁移工具、配置模板或托管服务入手，但需先证明比旧方案少改配置。</p></dd></div>
-      <div><dt>使用理由</dt><dd>用户要完成的任务是：运维工程师在部署 Web 服务或调用多个模型接口时，配置反向代理、负载均衡和 AI 网关规则，并交付可运行的流量入口、开发者在本地或测试环境搭建代理层，将请求路由到不同后端服务或模型端点，并核对转发与限流结果；现有材料尚未说明，用户相较原有做法为什么会选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较 nginx 配置与独立 AI 网关拼接的旧做法，nginr 把反向代理、负载均衡与 AI 网关规则放在同一 Rust 二进制中，用户可在一处完成路由与限流配置并直接得到流量入口，减少跨工具维护配置的步骤；需要同时代理 Web 流量与多模型端点的运维或开发者会在部署或本地联调时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 nginr 仓库的 README、部署文档与 issue/discussion，确认是否有真实用户报告在何种场景部署、替代了 nginx/Caddy 加独立 AI 网关的哪一步，以及是否附有可复现的转发与限流结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>运维工程师在部署 Web 服务或调用多个模型接口时，配置反向代理、负载均衡和 AI 网关规则，并交付可运行的流量入口、开发者在本地或测试环境搭建代理层，将请求路由到不同后端服务或模型端点，并核对转发与限流结果</p>
-      <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
-      <strong>值得拆解</strong>
+      <p>运维工程师或开发者在部署 Web 服务、把请求分发到多个后端或模型端点时，需要配置反向代理、负载均衡与 AI 网关规则，并交付一个可运行的流量入口；在本地或测试环境中，他们还要把请求路由到不同后端并核对转发与限流结果。</p>
+      <p>公开材料只给出产品定位（Rust 实现的 Web 服务器、反向代理、负载均衡与 AI 网关），未提供用户抱怨或案例；从工作流结构推断，痛点在于 nginx 配置语法繁琐、Caddy 缺少 AI 网关能力，运维需同时维护代理层与模型路由/限流逻辑，配置出错会直接导致流量入口不可用。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>运维或开发人员在部署服务、接入多个模型接口时打开 nginr，用它配置反向代理、负载均衡和 AI 网关规则，把请求转发到不同后端并拿到可运行的流量入口；具体配置流程和交付结果仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：运维工程师在部署 Web 服务或调用多个模型接口时，配置反向代理、负载均衡和 AI 网关规则，并交付可运行的流量入口、开发者在本地或测试环境搭建代理层，将请求路由到不同后端服务或模型端点，并核对转发与限流结果；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是运维/开发者部署服务并接入多个模型端点时，需要统一配置反向代理、负载均衡与 AI 网关并交付可用流量入口的需求；公开定位显示 nginx 配置繁琐、Caddy 缺 AI 网关能力，不解决的后果是流量入口不可用或需跨工具拼接。此为工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较 nginx 配置与独立 AI 网关拼接的旧做法，nginr 把反向代理、负载均衡与 AI 网关规则放在同一 Rust 二进制中，用户可在一处完成路由与限流配置并直接得到流量入口，减少跨工具维护配置的步骤；需要同时代理 Web 流量与多模型端点的运维或开发者会在部署或本地联调时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 nginr 仓库的 README、部署文档与 issue/discussion，确认是否有真实用户报告在何种场景部署、替代了 nginx/Caddy 加独立 AI 网关的哪一步，以及是否附有可复现的转发与限流结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“运维或开发人员在部署服务、接入多个模型接口时打开 nginr，用它配置反向代理、负载均衡和 AI 网关规则，把请求转发到不同后端并拿到可运行的流量入口；具体配置流程和交付结果仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决的是运维/开发者部署服务并接入多个模型端点时，需要统一配置反向代理、负载均衡与 AI 网关并交付可用流量入口的需求；公开定位显示 nginx 配置繁琐、Caddy 缺 AI 网关能力，不解决的后果是流量入口不可用或需跨工具拼接。此为工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://svviitzerland.github.io/nginr/" target="_blank" rel="noopener">nginr · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 52 个收藏；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>公开仓库仅显示 48 至 52 个 star，属关注度而非持续采用；中文生态检索未发现相关讨论，缺少 issue、discussion 或部署案例说明目标用户是否在真实场景中选用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://svviitzerland.github.io/nginr/" target="_blank" rel="noopener">nginr · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未给出定价、付费主体或商业模式；作为开源 Rust 项目，钱可能来自企业支持、托管服务或纯社区维护，这是判断而非已验证事实，缺少付费路径证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>产品宣称“Fast as nginx”与 AI 网关能力，但公开材料未提供可复现的基准测试、部署文档或安全边界说明，交付能否稳定发生尚缺公开证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://svviitzerland.github.io/nginr/" target="_blank" rel="noopener">nginr · 2026-12-20 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 516 个 →
+        基础层 共 523 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -128,3 +128,46 @@
     when processes change, it would save manual rewriting and per-document notification; but input format,
     update triggers, and human confirmation are undisclosed, so the reason to choose it cannot yet be
     tied to a checkable action.'
+- id: req-full-guidance-ai-2026-12-27
+  project_slug: guidance-ai
+  level: full
+  reviewed_at: '2026-12-27T01:55:44Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决运营团队把流程草稿转成分步指南并随流程更新，但公开证据仅为词典释义与搜索覆盖查询，无产品页面、用户痛点或旧流程记录，需求与痛点无法从公开事实还原。
+    evidence_ids:
+    - ev-dfd6b261dce29e62
+    - ev-1c26ae3a79fd2777
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Guidance AI 官方产品页或 Windows 应用商店页面，确认草稿输入格式、指南更新触发方式、人工确认环节与定价信息。
+  market: ''
+  job: 运营团队在编写或修订内部流程时，把散落的流程草稿整理成分步操作指南，并在流程变化后更新指南，供一线人员按步骤执行。
+  job_en: Operations teams drafting or revising internal procedures turn scattered drafts into step-by-step
+    guides and update them when processes change, so frontline staff can follow the steps.
+  pain: 公开材料只有产品摘要，没有用户抱怨、客户案例或旧流程记录；流程草稿散落、转写耗时、指南过期导致误操作等痛点均为编辑推断，缺少可引用的公开事实支撑。
+  pain_en: Public material contains only a product summary, with no user complaints, customer cases, or
+    records of the old workflow; the pains of scattered drafts, time-consuming conversion, and stale guides
+    causing errors are editorial inference without citable public facts.
+  current_alternative: 摘要未说明现有替代方式；按常见做法推断为在 Word、Wiki 或共享文档中手工编写和修订指南，但无公开证据确认运营团队实际如此操作。
+  current_alternative_en: The summary does not describe current alternatives; the common practice of manually
+    writing and revising guides in Word, wikis, or shared documents is inferred, with no public evidence
+    confirming operations teams actually do so.
+  usage_reason: 推断：若产品能把草稿直接转成分步指南并在流程变化时更新，可减少手工重写和版本同步步骤；但输入格式、更新触发与人工确认环节均未公开，无法说明用户为何会选择它。
+  usage_reason_en: 'Inference: if the product turns drafts directly into step-by-step guides and updates
+    them when processes change, it could reduce manual rewriting and version-sync steps; however, input
+    format, update triggers, and human confirmation are undisclosed, so why users would choose it cannot
+    be established.'

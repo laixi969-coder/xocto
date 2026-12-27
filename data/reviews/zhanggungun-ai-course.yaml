@@ -376,3 +376,51 @@
     lessons into 8 stages with scripts, subtitles, exercises, and source code, removing the steps of filtering
     materials and planning order; Chinese learners seeking a systematic introduction are more likely to
     choose it. Repository stars rising from 72 to 196 indicate attention, not sustained use.'
+- id: req-full-zhanggungun-ai-course-2026-12-27
+  project_slug: zhanggungun-ai-course
+  level: full
+  reviewed_at: '2026-12-27T01:58:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决零基础中文学习者面对零散 AI 教程不知从何学起、缺少练习与源码验证的问题；107 集按 8 阶段组织并附讲稿、练习、源码，学习路径与交付物明确，属工作流结构推理。
+    evidence_ids:
+    - ev-ac927d067e5cae2a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 157 增至 234，说明关注度在上升，但星标只反映关注而非采用；公开材料没有学习者反馈、完课率或持续使用证据，强场景是否被真实使用尚未核验。
+    evidence_ids:
+    - ev-38334e3e83b123b3
+    - ev-ac927d067e5cae2a
+  - gate: model
+    status: insufficient
+    reason: 课程免费开源，公开材料未说明任何收费路径；企业内训、认证或配套服务只是可能方向，属判断而非已验证事实，付费方与收入来源均无公开证据。
+    evidence_ids:
+    - ev-ac927d067e5cae2a
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明练习如何批改、源码是否可直接运行、课程是否持续更新，学习者能否确定性地完成从入门到动手搭建的结果尚不清楚。
+    evidence_ids:
+    - ev-ac927d067e5cae2a
+  next_validation: 收集该开源课程仓库的 issue 或 discussion，查看学习者对练习批改、源码运行和课程更新的实际反馈。
+  market: ''
+  job: 零基础中文学习者在自学 AI 时，面对提示词、知识库、自动化、智能体与编程等主题，需要按一条可跟随的路径观看动画课、对照讲稿做练习并运行源码，以完成从入门到能动手搭建的转变。
+  job_en: Chinese-speaking beginners self-studying AI need a followable path through prompting, knowledge
+    bases, automation, agents, and programming, watching animated lessons, working through exercises with
+    scripts, and running source code to move from zero to hands-on building.
+  pain: 公开材料显示课程把 107 集内容拆成 8 个阶段并附讲稿、字幕、练习和源码，可推断其针对的痛点是：网上 AI 教程零散、顺序不明，初学者难以判断先学什么，也缺少配套练习与可运行代码来检验是否真的学会。
+  pain_en: 'The public listing shows 107 lessons split into 8 stages with scripts, subtitles, exercises,
+    and source code, implying the pain it targets: scattered AI tutorials with no clear order leave beginners
+    unsure what to learn first and without matching exercises or runnable code to check whether they actually
+    learned.'
+  current_alternative: 学习者通常自行在视频平台和博客间搜索拼凑教程、购买付费入门课，或在社群中跟随零散分享，缺少统一阶段划分与配套练习。
+  current_alternative_en: Learners typically piece together tutorials from video platforms and blogs,
+    buy paid intro courses, or follow scattered community shares, without a unified stage structure or
+    matching exercises.
+  usage_reason: 推断：相较自行拼凑资料，该课程用 8 个阶段固定学习顺序，并把讲稿、字幕、练习和源码与每集绑定，省去初学者筛选资料、判断先后和另找练习的步骤；希望系统入门且能动手实践的中文零基础学习者更可能选择它。
+  usage_reason_en: 'Inference: compared with assembling materials themselves, the course fixes the learning
+    order in 8 stages and binds scripts, subtitles, exercises, and source code to each lesson, removing
+    the steps of filtering materials, deciding sequence, and hunting for practice; Chinese beginners wanting
+    a systematic, hands-on introduction are more likely to choose it.'

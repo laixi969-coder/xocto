@@ -87,17 +87,17 @@
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not yet show how users complete this job today or what they replace.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public material does not describe the prior workflow directly; inferred from the README positioning, users currently hand-configure directories, processes and permissions per agent on a general-purpose machine, or rely on containers and VMs, and t3os aims to replace that manual assembly.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is agents moving from one-off chats to long-running processes that share files and permissions, making the runtime itself an infrastructure layer. A possible entry is enterprise ops or security teams that need isolation and audit trails for agent actions, offering rollbackable sandboxes and permission logs rather than another generic agent framework.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>The task is: Developers running multiple AI agents locally or on servers need to manage their files, processes and permissions in one runtime environment Public materials do not yet explain why users choose this product over their existing approach.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: instead of hand-configuring directories and permissions per agent and babysitting processes, t3os folds files, processes and permissions into one runtime dedicated to agents, removing the per-item setup and manual watching step, so developers who dedicate a machine to agents and never open it would pick it when running several agents in parallel; the README&#39;s own early-alpha and no-reliability caveats limit current adoption.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers running multiple AI agents locally or on servers need to manage their files, processes and permissions in one runtime environment</p>
-      <p>The product targets friction in this job, but public user evidence does not yet show the cost, frequency, or consequence of leaving it unsolved.</p>
+      <p>Developers running multiple AI agents on a local or server machine need a dedicated environment where the agents&#39; files, processes and permissions are managed together, so agents can keep executing tasks unattended.</p>
+      <p>The repository README explicitly scopes the product to users who dedicate a machine to agents, never open it, and want externally maintained reliability, implying pain around isolation, permissions and unattended operation of multiple agents; the public material gives no concrete cost or frequency, so this is structural inference.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>For developers running multiple AI agents locally or on servers, t3os aims to provide a unified operating environment for managing agent files, processes and permissions; it is an early alpha the author calls unstable, and which system operations it takes over and what it delivers remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>The task is: Developers running multiple AI agents locally or on servers need to manage their files, processes and permissions in one runtime environment Public materials do not yet explain why users choose this product over their existing approach.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of hand-configuring directories and permissions per agent and babysitting processes, t3os folds files, processes and permissions into one runtime dedicated to agents, removing the per-item setup and manual watching step, so developers who dedicate a machine to agents and never open it would pick it when running several agents in parallel; the README&#39;s own early-alpha and no-reliability caveats limit current adoption.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,9 +122,6 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
-          <div class="gate-links" aria-label="Evidence confidence">
-            <a href="https://t3os.dev" target="_blank" rel="noopener">t3os · 2026-12-21 ↗</a>
-          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -161,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-26</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -187,24 +184,29 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://t3os.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">t3os</span>
-        <span class="row-desc">Open-source signal · An OS for your agents. Pretty sloppy. Early alpha. Be careful. | repository stars: 1,344</span>
-        <span class="row-tail">2026-12-21</span>
-      </div></a></li>
       <li><a href="https://github.com/pingdotgg/t3os" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early ...</span>
         <span class="row-desc">User pain · It&#39;s not for me either. t3os was built for your agents. If you only have one computer, you should not use t3os. If you plan to actually open and look at the computer that you install this operating system on, you should not use t3os. If you want something well maintained externally and reliable, you should not use t3os. If you want an actual OS, t3os is not for you. It&#39;s literally just a bunch ...</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://t3os.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">t3os is not for you</span>
-        <span class="row-desc">User pain · To put it simply, t3os is a headless operating system for you. Every image is created based on your needs and expectations, and once flashed on a machine, that box is effectively now subordinated into your fleet.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://t3os.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">T3 - The OS for Construction</span>
         <span class="row-desc">User pain · The T3os mobile app puts your entire operation at your fingertips. Field crews, drivers, and managers stay connected whether they&#39;re in the yard, on a job site, or on the road.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.solflare.com/prices/t3os/2Zg49z8reitaCkwFgd5ZF7S7o9LytWVKD1dsFBgWpump/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">t3os (T3OS) price today, chart and how to buy | Solflare</span>
+        <span class="row-desc">User pain · Live t3os price, market cap and chart, plus how to buy T3OS in the Solflare wallet on Solana.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://t3os.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">t3os</span>
+        <span class="row-desc">Open-source signal · An OS for your agents. Pretty sloppy. Early alpha. Be careful. | repository stars: 1,344</span>
+        <span class="row-tail">2026-12-21</span>
+      </div></a></li>
+      <li><a href="https://t3os.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">t3os is not for you</span>
+        <span class="row-desc">User pain · To put it simply, t3os is a headless operating system for you. Every image is created based on your needs and expectations, and once flashed on a machine, that box is effectively now subordinated into your fleet.</span>
         <span class="row-tail"></span>
       </div></a></li>
     </ul>
@@ -245,7 +247,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        516 in Infrastructure →
+        523 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -337,7 +339,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4633 cases · 178 business reads</span>
+    <span>4686 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-27</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

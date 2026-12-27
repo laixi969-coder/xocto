@@ -584,3 +584,47 @@
   usage_reason_en: Public evidence supports only a generic privacy-first assistant positioning and does
     not show which concrete step it removes versus the old approach, so it is unclear which users would
     choose it and when (inference).
+- id: req-full-lumo-2026-12-27
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-27T01:56:12Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据只描述 Proton 的隐私优先聊天助手与零访问加密，未出现本地模型、插件、多 Agent 协作或私有部署的任何说明；所声称的开发者任务与痛点缺少公开事实支撑，价值结构无法成立。
+    evidence_ids:
+    - ev-effebdd46f902811
+    - ev-124490816ef59b89
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Proton 官方 Lumo 产品页与文档，确认是否存在本地模型、插件、多 Agent 协作或私有部署的公开说明；若不存在，应修正候选描述。
+  market: ''
+  job: 数据敏感团队的软件工程师或 DevOps 工程师，在处理含内部代码、日志或配置的推理任务时，希望在本机或内网用本地模型与插件完成多 Agent 协作，并交付一套数据不出网络边界的 Agent
+    工作流。
+  job_en: Software or DevOps engineers on data-sensitive teams want to run multi-agent workflows on local
+    or intranet models with plugins, handling internal code, logs, or configs while keeping data inside
+    the network boundary.
+  pain: 公开材料只说明 Lumo 是 Proton 的隐私优先 AI 助手，采用零访问加密与无日志政策；没有公开证据说明开发者在内网搭建多 Agent 流时遇到的具体摩擦、发生频率或不采用它的代价。
+  pain_en: Public materials only describe Lumo as Proton's privacy-first AI assistant with zero-access
+    encryption and a no-logs policy; they do not document the specific friction, frequency, or cost of
+    not solving the multi-agent intranet workflow problem.
+  current_alternative: 公开材料未说明开发者目前如何完成内网多 Agent 协作，也未说明 Lumo 实际替代了哪种旧流程；现有证据只指向面向个人用户的加密聊天助手。
+  current_alternative_en: Public materials do not show how developers currently run intranet multi-agent
+    workflows or what Lumo replaces; the evidence points only to a consumer-facing encrypted chat assistant.
+  usage_reason: 推断：若用户选择它，理由应是零访问加密与无日志政策降低把敏感对话交给云端助手的顾虑；但公开材料没有说明它如何减少搭建内网 Agent 流的某一步负担，也没有用户反馈支持这一选择。
+  usage_reason_en: 'Inference: users might choose it because zero-access encryption and a no-logs policy
+    reduce the concern of sending sensitive chats to a cloud assistant; however, public materials do not
+    show how it reduces any step of building an intranet agent workflow, and no user feedback supports
+    this choice.'

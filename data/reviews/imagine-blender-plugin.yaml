@@ -42,3 +42,48 @@
     it via MCP, the plugin removes the export, download, import and re-align step, so 3D artists needing
     fast scene assets would choose it during iteration; actual output quality and sustained use have no
     public evidence yet.'
+- id: req-full-imagine-blender-plugin-2026-12-27
+  project_slug: imagine-blender-plugin
+  level: full
+  reviewed_at: '2026-12-27T01:55:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 3D 美术师在 Blender 中制作材质、天空和道具时需在外部工具与软件间往返导入调整的痛点，旧流程明确；此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-ea6065ef1ebeccf1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库约 50 星，属于关注度信号，缺少用户评价、客户案例或 issue 讨论证明场景已被采用。
+    evidence_ids:
+    - ev-ea6065ef1ebeccf1
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、生成额度或付费路径；推断可能由 ImagineArt 按生成量或订阅收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ea6065ef1ebeccf1
+  - gate: truth
+    status: insufficient
+    reason: 未披露生成结果能否直接用于生产、授权条款及人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-ea6065ef1ebeccf1
+  next_validation: 收集该仓库的 issue、release 说明或官方文档，核验生成结果质量、授权条款与是否支持直接用于生产场景。
+  market: ''
+  job: 3D 美术师在 Blender 里搭建游戏、影视或建筑可视化场景时，需要为场景产出材质、天空、道具模型和音效，并把它们放到正确位置；外部 AI 代理也需要调用 Blender 内的生成能力完成素材制作。
+  job_en: 3D artists building game, film or archviz scenes in Blender need to produce materials, skies,
+    prop models and sound and place them correctly; external AI agents also need to call generation inside
+    Blender to produce assets.
+  pain: 公开材料只给出产品能力，未含用户抱怨；按工作流结构推理，旧做法要在外部生成工具与 Blender 之间反复切换、下载、导入并手动调整，素材与场景上下文脱节，往返步骤多。
+  pain_en: Public material gives only product capability, no user complaints; by workflow inference, the
+    old path requires repeated switching between external generators and Blender, downloading, importing
+    and manual adjustment, with assets disconnected from scene context and many round trips.
+  current_alternative: 使用独立图像或 3D 生成网站、素材库，再手动导入 Blender 调整；或由美术师手工建模和绘制材质。
+  current_alternative_en: Using standalone image or 3D generation sites and asset libraries, then importing
+    into Blender manually; or artists modeling and painting materials by hand.
+  usage_reason: 推断：插件把生成动作放进 Blender 内，并允许外部 AI 应用通过 MCP 调用，减少导出、下载、导入和重新对齐场景这一步负担，因此需要快速产出场景素材的 3D 美术师会在迭代阶段选择它；实际生成质量与是否被持续使用尚无公开证据。
+  usage_reason_en: 'Inference: by placing generation inside Blender and letting external AI apps call
+    it via MCP, the plugin removes the export, download, import and re-align step, so 3D artists needing
+    fast scene assets would choose it during iteration; actual output quality and sustained use have no
+    public evidence yet.'

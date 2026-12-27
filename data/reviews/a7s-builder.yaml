@@ -472,3 +472,52 @@
     bundles Cloudflare Workers, D1, R2 and payment modules into the generation flow, reducing the steps
     of stitching infrastructure and payment integration, so independent developers wanting to launch small
     products quickly would choose it when they need deployable full-stack code in one pass.'
+- id: req-full-a7s-builder-2026-12-27
+  project_slug: a7s-builder
+  level: full
+  reviewed_at: '2026-12-27T01:53:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把带支付与存储的 Web 产品从需求变成可部署全栈代码的需求，痛点是跨技术栈搭建与支付接线耗时且门槛高；旧做法是通用助手逐文件生成或手动脚手架。此为工作流结构推理，公开材料仅有产品定位，无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-e9147c06b1483e59
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 781 增至 889 的关注度数据，属规模与关注度证据，不能证明生成结果被实际部署或持续使用；缺少用户评价、客户案例或 issue 中的使用反馈。
+    evidence_ids:
+    - ev-e9147c06b1483e59
+    - ev-731cdffd1ef13f71
+  - gate: model
+    status: insufficient
+    reason: 公开材料显示为 MIT 开源仓库，未披露托管服务、定价或付费路径；钱可能来自 to B 的托管订阅或 to VC 融资，但这是判断而非已验证事实，缺少定价页或采购记录。
+    evidence_ids:
+    - ev-e9147c06b1483e59
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺生成可部署到 Cloudflare 的全栈代码并含支付模块，但公开材料未说明生成质量、部署成功率与支付可用性，交付确定性缺少可核对结果；需仓库 issue 或部署文档佐证。
+    evidence_ids:
+    - ev-e9147c06b1483e59
+  next_validation: 追踪该仓库的 issue 与 discussion，核验生成项目的实际部署成功率及支付模块可用性。
+  market: ''
+  job: 独立开发者或小团队在要把一个带支付与存储的 Web 产品尽快上线时，用自然语言描述需求，让构建器生成面向 Cloudflare Workers、D1、R2 与支付模块的全栈代码，并自行部署。
+  job_en: Independent developers or small teams who need to launch a web product with payments and storage
+    quickly describe requirements in natural language, have the builder generate full-stack code targeting
+    Cloudflare Workers, D1, R2 and payment modules, then deploy it themselves.
+  pain: 公开材料只说明产品定位，未给出用户抱怨；从工作流结构推断，从零搭建前端、后端、数据库、对象存储与支付接入要跨多个技术栈，独立开发者耗时，非专业开发者门槛高，且支付与存储的接线容易出错。
+  pain_en: Public material only states the product positioning and contains no user complaints; inferred
+    from workflow structure, building frontend, backend, database, object storage and payment integration
+    from scratch spans multiple stacks, is time-consuming for independent developers and high-barrier
+    for non-specialists, with payment and storage wiring error-prone.
+  current_alternative: 用通用 AI 编程助手逐文件生成代码，或手动脚手架模板项目并自行配置 Cloudflare 与支付；公开材料未提供用户实际替代行为的直接证据。
+  current_alternative_en: Using general AI coding assistants to generate code file by file, or manually
+    scaffolding a template project and configuring Cloudflare and payments oneself; public material gives
+    no direct evidence of users' actual alternative behavior.
+  usage_reason: 推断：相较通用助手逐文件生成后仍需自行拼接存储与支付，该构建器把 Workers、D1、R2 与支付模块纳入同一生成流程，减少手动接线与配置步骤，因此想快速上线小产品的独立开发者会在原型到上线阶段选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with general assistants that generate file by file and still require
+    manual storage and payment wiring, this builder folds Workers, D1, R2 and payment modules into one
+    generation flow, cutting manual wiring and configuration steps, so independent developers launching
+    small products would choose it between prototype and launch; no user feedback confirms this motive
+    yet.'

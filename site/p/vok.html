@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>Python 推理框架（如 PyTorch/ONNX Runtime 生态）、Docker 容器化部署，或直接调用云端推理 API。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开证据未记录该项目的实际替代方式；按摘要所述任务，可能的旧做法是 Python 推理框架、容器化部署或云端推理 API，但均无项目证据支持。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是本地推理从 Python 生态向小体积、可分发二进制迁移，降低边缘设备部署门槛。切入可面向需要离线处理音视频或图像数据的行业软件，按部署支持或企业授权收费；但需先确认模型覆盖范围与性能。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：vok 以不依赖 Python 和容器的静态二进制交付推理能力，减少目标设备上的解释器安装、依赖解析和容器运行时配置步骤，因此离线部署、边缘设备或客户现场交付的团队会在需要小体积可分发产物时选择它；尚无用户反馈证实这一选择。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 vok 官方文档或仓库中的支持模型列表、部署步骤与性能基准，以及仓库 issue/discussion 中的实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 vok 真能以不依赖 Python 的静态二进制交付多模态推理，用户可省去目标设备上的运行时安装与依赖配置；但现有证据全部指向同名水疗、货运自行车与维基消歧页，无法确认该产品存在或可交付。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 vok 官方仓库 README、发布页与 issue/discussion，确认该推理引擎真实存在、支持模型列表、静态二进制交付方式及实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在本地设备或自托管服务器上部署图像、音频、视频或 3D 模型推理时，需要把模型服务打包成不依赖 Python 和容器、可直接分发的小体积二进制，并同时管理本地数据。</p>
-      <p>公开材料显示旧做法依赖 Python 运行时或容器，部署到边缘设备或客户现场时需安装解释器、依赖和容器环境，体积大、配置步骤多、维护成本高；这是从产品说明与部署形态作出的结构推理，尚无用户抱怨或案例直接佐证。</p>
-      <strong>值得试用</strong>
+      <p>开发者或团队希望在本地设备、边缘设备或自托管环境中运行图像、音频、视频与 3D 模型推理，并把推理能力打包成可分发的小体积二进制，同时管理本地数据。</p>
+      <p>公开材料中没有可归因到该项目的用户痛点证据；只能从摘要推断旧做法依赖 Python 运行时、体积大、在目标设备上配置依赖繁琐，但这一痛点尚未被任何项目证据证实。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决本地多模态推理部署依赖 Python 与容器、二进制体积大的痛点；公开说明给出零 Python、静态二进制与本地数据库的交付形态，旧替代为 Python 框架、容器或云 API。这是工作流结构推理，尚无用户抱怨或案例直接佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：vok 以不依赖 Python 和容器的静态二进制交付推理能力，减少目标设备上的解释器安装、依赖解析和容器运行时配置步骤，因此离线部署、边缘设备或客户现场交付的团队会在需要小体积可分发产物时选择它；尚无用户反馈证实这一选择。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 vok 官方文档或仓库中的支持模型列表、部署步骤与性能基准，以及仓库 issue/discussion 中的实际使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>开发者在本地设备上部署多模态模型推理时，可使用 vok 这一不依赖 Python 的推理引擎，运行图像、音频、视频和 3D 模型，并配合自托管编译器和本地数据库。项目以 Apache-2.0 开源，具体部署流程与交付形态仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 vok 真能以不依赖 Python 的静态二进制交付多模态推理，用户可省去目标设备上的运行时安装与依赖配置；但现有证据全部指向同名水疗、货运自行车与维基消歧页，无法确认该产品存在或可交付。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 vok 官方仓库 README、发布页与 issue/discussion，确认该推理引擎真实存在、支持模型列表、静态二进制交付方式及实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决本地多模态推理部署依赖 Python 与容器、二进制体积大的痛点；公开说明给出零 Python、静态二进制与本地数据库的交付形态，旧替代为 Python 框架、容器或云 API。这是工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
+          <p>产品主张帮助用户完成：“开发者在本地设备上部署多模态模型推理时，可使用 vok 这一不依赖 Python 的推理引擎，运行图像、音频、视频和 3D 模型，并配合自托管编译器和本地数据库”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有开源仓库 41 星与官网自述，缺少采用规模、用户反馈、客户案例或社区讨论，无法判断开发者是否已形成使用共识；关注度不能替代持续采用证据。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目以 Apache-2.0 开源，公开材料未披露定价、企业支持或托管服务收费；钱可能来自企业支持、托管或 to VC，但这是判断而非已验证事实，存在仅靠融资续命的风险。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>官网宣称支持视频、图像、音频、3D 推理与 984 KiB 静态二进制，但缺少支持模型列表、性能基准、部署文档与可复现实测，承诺能否确定性交付尚未核验。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -184,15 +184,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://vok.sh" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">vok</span>
-        <span class="row-desc">开源信息 · 开发者在本地设备上部署多模态模型推理时，可使用 vok 这一不依赖 Python 的推理引擎，运行图像、音频、视频和 3D 模型，并配合自托管编译器和本地数据库。项目以 Apache-2.0 开源，具体部署流程与交付形态仍待核验。</span>
-        <span class="row-tail">2026-12-09</span>
-      </div></a></li>
       <li><a href="https://vokbikes.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">vokbikes.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Vok" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.vokbaths.is/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">vokbaths.is</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://vok.sh" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">vok</span>
+        <span class="row-desc">开源信息 · 开发者在本地设备上部署多模态模型推理时，可使用 vok 这一不依赖 Python 的推理引擎，运行图像、音频、视频和 3D 模型，并配合自托管编译器和本地数据库。项目以 Apache-2.0 开源，具体部署流程与交付形态仍待核验。</span>
+        <span class="row-tail">2026-12-09</span>
       </div></a></li>
       <li><a href="https://en.m.wikipedia.org/wiki/Vok" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">en.m.wikipedia.org</span>
@@ -242,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 516 个 →
+        基础层 共 523 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

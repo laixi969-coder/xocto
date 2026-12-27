@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: The agent calls Stitch within the coding workflow to generate designs,
     removing switching and handoffs between design and coding tools, so teams needing quick UI drafts
     may choose it; actual results lack public evidence.'
+- id: req-full-google-stitch-skills-2026-12-27
+  project_slug: google-stitch-skills
+  level: full
+  reviewed_at: '2026-12-27T01:55:37Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决编码流程中获取界面设计稿的需求，但所引证据均为 Google 搜索页与维基百科公司条目，未包含任何 Stitch Skills 产品说明、用户痛点或旧替代行为，无法还原具体任务与不采用后果。
+    evidence_ids:
+    - ev-6783a1f970b1d683
+    - ev-067760aa70fb1852
+    - ev-27c0cf20e87e8241
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Google Stitch Skills 的官方文档或代码仓库页面，确认调用方式、交付格式与开源许可，并核对是否存在用户使用反馈。
+  market: ''
+  job: 产品经理或前端开发在编码代理中描述界面需求，由代理调用 Google Stitch 生成界面设计稿，再交给开发实现。
+  job_en: Product managers or front-end developers describe UI needs to a coding agent, which calls Google
+    Stitch to generate UI designs for later implementation.
+  pain: 公开材料未提供任何用户痛点证据：没有用户抱怨、工作流描述或客户案例说明需求到设计再到实现的交接为何难受。
+  pain_en: 'The public materials contain no user pain evidence: no complaints, workflow descriptions,
+    or customer cases explaining why the requirements-to-design-to-implementation handoff is painful.'
+  current_alternative: 公开材料未记录用户当前如何绕过该问题；候选摘要仅笼统提及独立设计工具或手写界面，无引用支撑。
+  current_alternative_en: The public materials do not record how users currently work around this; the
+    candidate summary only vaguely mentions standalone design tools or hand-coding, without citation support.
+  usage_reason: 推断：若代理能在编码流程内直接产出设计稿，可省去设计与编码工具间切换；但调用方式、交付格式与是否开源均无公开证据，无法确认这一因果链成立。
+  usage_reason_en: 'Inference: if the agent could produce designs inside the coding workflow, it would
+    remove switching between design and coding tools; however, invocation method, delivery format, and
+    open-source status lack public evidence, so this causal chain cannot be confirmed.'

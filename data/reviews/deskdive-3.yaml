@@ -145,3 +145,56 @@
     MCP stdio server in one native binary, so developers can let a model observe and act continuously
     without switching between screenshot tools, model clients, and automation scripts; developers who
     value keeping data local and need cross-platform debugging are more likely to choose it.'
+- id: req-full-deskdive-3-2026-12-27
+  project_slug: deskdive-3
+  level: full
+  reviewed_at: '2026-12-27T01:54:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者调试本地界面时反复截图、复制上下文和手工点击的负担，旧工作流与不采用的代价清晰；公开材料给出屏幕帧流、接管与 MCP 交付闭环，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d91d45c70ed221bd
+    - ev-e03c1bb59b2b01e5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网与仓库的功能描述，缺少用户评价、issue 讨论或客户案例，无法确认开发者是否实际采用并持续留在调试工作流中。
+    evidence_ids:
+    - ev-e03c1bb59b2b01e5
+    - ev-3507f9d86d3ce863
+  - gate: model
+    status: insufficient
+    reason: 项目为免费开源，公开材料未披露定价、付费路径或商业交付方式；钱可能来自 to B 支持服务或 to VC，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-1de0ed640a210219
+    - ev-f634dfb14b1dc323
+  - gate: truth
+    status: insufficient
+    reason: 材料提到光标接管安全与点击穿透浮层，但未说明人工确认、权限边界和失败处理，接管操作能否确定性交付仍缺公开文档支撑。
+    evidence_ids:
+    - ev-3507f9d86d3ce863
+    - ev-291b78417dc02b6a
+  next_validation: 追踪 DeskDive 仓库 issue/discussion 与官方文档中关于屏幕接管权限、人工确认和失败处理的公开说明。
+  market: ''
+  job: 开发者在 Linux、macOS 或 Windows 上调试本地应用时，需要让自选 AI 模型或现有编码代理读取当前屏幕画面并执行点击、键盘输入，以完成界面检查、问题复现或自动化操作。
+  job_en: Developers debugging a local application on Linux, macOS, or Windows need a chosen AI model
+    or existing coding agent to read the current screen and perform clicks and keyboard input to complete
+    UI checks, reproduce issues, or automate operations.
+  pain: 公开材料显示旧做法需要人工截图、复制报错、逐步点击，并把上下文拼给模型；跨平台环境还要分别配置捕获与自动化工具，步骤重复且难以让模型连续执行。这是从产品说明与旧工作流推导出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials indicate the old workflow requires manual screenshots, copying errors, step-by-step
+    clicking, and stitching context for the model; cross-platform setups also need separate capture and
+    automation tooling, making steps repetitive and hard to run continuously. This pain is inferred from
+    product descriptions and the old workflow, not directly attested by user complaints or cases.
+  current_alternative: 开发者通常使用系统截图、浏览器或桌面自动化脚本，以及分别接入模型的本地工具，再人工拼接上下文与操作步骤；OpenAI Skydive 是公开材料点名的同类替代。
+  current_alternative_en: Developers typically use system screenshots, browser or desktop automation scripts,
+    and separate local tools connected to models, then manually stitch context and actions; OpenAI Skydive
+    is the named comparable alternative in public materials.
+  usage_reason: 推断：相较截图加脚本的旧做法，DeskDive 以单一小于 15 MB 的原生二进制提供低延迟屏幕帧流、指针键盘接管和 MCP stdio 服务，让现有编码代理直接观察并操作界面，省去人工截图粘贴与切换自动化脚本的步骤；重视本地数据不外传、无
+    CUDA 依赖的跨平台调试开发者更可能选择它。
+  usage_reason_en: 'Inference: compared with screenshots plus scripts, DeskDive ships a single sub-15
+    MB native binary offering low-latency screen frames, pointer/keyboard takeover, and an MCP stdio server
+    so an existing coding agent can observe and act on the UI directly, removing manual screenshot pasting
+    and script switching; cross-platform developers who value no telemetry and no CUDA requirement are
+    more likely to choose it.'

@@ -79,3 +79,55 @@
   usage_reason_en: 'The task is: Households with Technic bricks submit their existing sets when parts
     are limited or they want a new build, receiving a new design they can assemble Public materials do
     not yet explain why users choose this product over their existing approach.'
+- id: req-full-rejigged-2026-12-27
+  project_slug: rejigged
+  level: full
+  reviewed_at: '2026-12-27T01:57:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 Technic 套装拼完后零件闲置、官方说明书只有一种造型的需求，痛点是换造型要么再买套装要么自行设计，普通家庭缺少零件清单与结构可行性判断能力。公开事实仅有产品定位“用已有套装生成新设计”，输入形式、零件清单与拼装说明的交付闭环未公开，故价值成立属工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-942bdddb2990c792
+    - ev-6c65798d9fa825ef
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网一句定位与英文生态的早期信号，中文生态未检索到相关供给；没有用户评价、社区讨论或案例说明谁在什么场景下使用，也没有持续使用或复购证据，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-942bdddb2990c792
+    - ev-32a38debe4f676d8
+  - gate: model
+    status: insufficient
+    reason: 未公开定价页、付费主体与单位经济。按产品形态推断可能来自 to C 的家庭订阅或按次付费，也可能面向 to B 的玩具零售或教育渠道，但这是判断而非已验证事实；缺少付费路径证据，不反推需求不存在。
+    evidence_ids:
+    - ev-942bdddb2990c792
+  - gate: truth
+    status: insufficient
+    reason: 官网未说明输入是套装编号还是零件清单，也未展示生成设计的零件清单与拼装说明样例，无法核对生成结果是否只用用户已有零件、能否确定性拼成；人工与安全边界（如小零件、结构强度）亦无公开说明。
+    evidence_ids:
+    - ev-942bdddb2990c792
+    - ev-6c65798d9fa825ef
+  next_validation: 追踪 rejigged.app 官网是否公开示例生成结果（输入套装→输出零件清单与拼装说明）及定价页，并检索 Rebrickable、Reddit r/legotechnic
+    等社区对 Rejigged 的公开使用评价。
+  market: ''
+  job: 拥有 Technic 积木套装的家庭（多为家长与孩子）在套装已拼完、零件散落或想换造型时，把现有套装的零件信息交给工具，获得一份能照着拼的新设计，从而在不买新套装的前提下继续玩。
+  job_en: Households that own Technic sets (typically parents and children) submit the parts they already
+    have when a set is finished or they want a new model, and receive a new build they can actually assemble
+    without buying another set.
+  pain: Technic 套装拼完一次后零件闲置，官方说明书只给一种造型；想换造型要么再买新套装，要么自己从零设计，而自创设计需要掌握零件清单与结构可行性，普通家庭难以完成。公开材料只给出产品定位，痛点强度属工作流结构推理。
+  pain_en: Once a Technic set is built, the parts sit idle and the official manual offers only one model;
+    getting a new build means buying another set or designing from scratch, which requires part-inventory
+    and structural knowledge most households lack. The pain intensity is a workflow inference from the
+    product positioning, not user testimony.
+  current_alternative: 官方说明书只提供单一造型；玩家社区（如 Rebrickable 等 MOC 平台）提供替代图纸，但需要用户自行检索、核对零件是否齐全，且多数图纸面向特定套装或需额外购件；其余用户只能自由拼搭或再买新套装。
+  current_alternative_en: Official manuals give a single model; fan communities such as Rebrickable host
+    alternative instructions, but users must search, check part availability themselves, and many designs
+    assume specific sets or extra purchases; otherwise users free-build or buy another set.
+  usage_reason: 推断：相较自行检索 MOC 图纸并逐项核对零件，产品以“你已有的套装”为输入直接产出新设计，省去检索与零件核对这一步，并降低因缺件而拼不成的风险；因此拥有多套 Technic、想低成本换造型的家庭会在套装拼完后选择它。该因果为结构推理，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with searching MOC instructions and manually checking part availability,
+    the product takes the sets you already own as input and returns a new design, removing the search-and-verify
+    step and reducing the risk of a build that cannot be completed; households with several Technic sets
+    wanting a cheap new model would therefore pick it after finishing a set. This causal link is structural
+    reasoning, not user feedback.'

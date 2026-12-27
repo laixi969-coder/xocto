@@ -81,3 +81,50 @@
   usage_reason_en: 'The task is: Developers organize and reuse prompts and operating steps when configuring
     reusable task instructions for coding agents Public materials do not yet explain why users choose
     this product over their existing approach.'
+- id: req-full-skills-6-2026-12-27
+  project_slug: skills-6
+  level: full
+  reviewed_at: '2026-12-27T01:57:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者给编码代理配置可复用任务指令时整理提示词与操作步骤的需求，痛点是重复配置与跨代理复用成本；同类目录已收录百万级技能并强调安全审查，说明筛选与可信度是真实摩擦。此为工作流结构推理，仓库未说明具体输入与交付。
+    evidence_ids:
+    - ev-9ac1c6e374256dc7
+    - ev-9f1b2a0debdd8a97
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只显示第三方目录 SkillMD 提供 1,819,355 条技能供搜索、保存与安装，说明生态供给活跃；但该仓库自身的收藏、复刻与持续使用数据未在本次证据中出现，无法确认目标用户已长期采用。
+    evidence_ids:
+    - ev-9ac1c6e374256dc7
+  - gate: model
+    status: insufficient
+    reason: SkillMD 标注搜索、保存、安装免费，但该仓库自身未见定价、付费主体或采购记录；钱可能来自开发者个人、团队或平台方，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-49a98f2de8f6fd20
+  - gate: truth
+    status: insufficient
+    reason: 仓库未说明具体输入、执行动作与最终交付，也未见可复现的部署文档或 issue 记录，因此承诺能否确定性交付及人工与安全边界尚缺公开证据。
+    evidence_ids:
+    - ev-9ac1c6e374256dc7
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认 skills 的具体输入、执行动作、交付结果及安全审查说明，并核对是否有团队级部署或付费记录。
+  market: ''
+  job: 开发者在为 Claude Code、Cursor、Codex 等编码代理配置可复用任务指令时，需要把提示词与操作步骤整理成可安装、可跨代理复用的 skills 材料，让代理按预设步骤处理开发任务。
+  job_en: Developers configuring coding agents such as Claude Code, Cursor and Codex need to organize
+    prompts and operating steps into installable, cross-agent reusable skill materials so the agent follows
+    preset steps on development tasks.
+  pain: 公开材料显示同类 Agent Skills 目录已收录 1,819,355 条并强调“安全审查”，说明用户面对的是海量技能难以筛选、来源可信度不明、跨 60+ 代理复用成本高的问题；但该仓库自身未说明不采用的具体代价与发生频率。
+  pain_en: Public material shows a comparable Agent Skills directory already lists 1,819,355 entries and
+    stresses safety review, indicating users face difficulty filtering a huge skill pool, uncertain provenance,
+    and high cost of reusing across 60+ agents; the repository itself does not state the concrete cost
+    or frequency of not adopting it.
+  current_alternative: 用户目前主要靠手工在仓库或提示词文件中复制粘贴步骤、在各代理间重复配置，或到 SkillMD 这类第三方目录搜索、保存并安装现成技能。
+  current_alternative_en: Users currently copy steps by hand into repos or prompt files, reconfigure per
+    agent, or search, save and install ready-made skills from third-party directories such as SkillMD.
+  usage_reason: 推断：相较手工复制提示词并在每个代理里重复配置，该仓库把面向编码代理的 skills 材料集中成可直接取用的条目，省去逐条重写与跨代理适配的一步；需要为多个编码代理统一任务指令的开发者会在配置阶段选择它。
+  usage_reason_en: 'Inference: compared with hand-copying prompts and reconfiguring each agent, the repository
+    centralizes coding-agent skill materials into directly usable entries, removing the step of rewriting
+    and adapting per agent; developers standardizing task instructions across several coding agents would
+    choose it at configuration time.'

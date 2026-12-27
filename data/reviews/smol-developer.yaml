@@ -84,3 +84,47 @@
   usage_reason_en: 'Inference: compared with hand-building scaffolds, it plans and generates locally in
     one pass, reducing file-by-file creation and cloud round trips; Windows developers under code-egress
     restrictions are more likely to choose it.'
+- id: req-full-smol-developer-2026-12-27
+  project_slug: smol-developer
+  level: full
+  reviewed_at: '2026-12-27T01:57:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决新项目初始化时重复搭骨架、又不想把代码交给云端的痛点，旧做法是手工创建或云端生成后复制；此为工作流结构推理，公开材料未给出用户抱怨或采用数据。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数从 223 增至 407 与产品说明，属关注度而非持续采用；缺少用户评价、客户案例或重复使用证据，无法判断共识。
+    evidence_ids:
+    - ev-4ad4c49860516835
+    - ev-c675835ec5536fcb
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径、部署方式或商业主体；谁付钱是判断而非已验证事实，但需求本身不因此取消。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成结果如何校验、失败如何处理以及人工确认边界，交付确定性尚不清楚；仅知用户需自行检查可读输出。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  next_validation: 收集该仓库的 issue、discussion 或发布说明，核验本地生成骨架的实际输入输出、失败处理与人工确认流程。
+  market: ''
+  job: Windows 上的开发者在启动新项目时，把一段需求描述交给本地编码代理，由它先规划再执行，生成项目骨架与可读代码，随后自行检查生成结果。
+  job_en: A developer on Windows starting a new project hands a brief to a local coding agent that plans
+    then executes, producing a project scaffold and readable code, which the developer then reviews.
+  pain: 新项目初始化要反复手写目录、配置和样板代码；改用云端编码助手又受代码外传限制，且生成结果仍需人工逐文件核对。
+  pain_en: Project initialization means repeatedly hand-writing directories, configs and boilerplate;
+    cloud coding assistants are constrained by code-egress rules, and generated output still needs file-by-file
+    review.
+  current_alternative: 手工创建目录与样板代码，或使用云端编码助手生成后复制回本地，再自行检查。
+  current_alternative_en: Hand-creating directories and boilerplate, or generating with a cloud coding
+    assistant and copying results back locally, then reviewing manually.
+  usage_reason: 推断：相较手工逐文件搭建，它把规划与生成放在本地一次完成，省去逐文件创建和云端往返；受代码外传限制的 Windows 开发者在新项目起步时更可能选它。
+  usage_reason_en: 'Inference: versus file-by-file hand-building, it plans and generates locally in one
+    pass, removing per-file creation and cloud round trips; Windows developers under code-egress restrictions
+    are more likely to pick it when starting a project.'

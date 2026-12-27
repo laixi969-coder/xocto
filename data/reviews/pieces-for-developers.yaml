@@ -86,3 +86,46 @@
     IDEs and browsers, developers could skip manual copying and searching; however, the evidence does
     not describe capture scope, retrieval quality, or AI actions, so the reason to choose it is not yet
     established.'
+- id: req-full-pieces-for-developers-2026-12-27
+  project_slug: pieces-for-developers
+  level: full
+  reviewed_at: '2026-12-27T01:57:09Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决代码片段与上下文分散、需要反复查找的问题，但公开材料只有一句产品定位，未说明捕获范围、检索效果与最终交付，痛点强度与交付确定性均无法判断。
+    evidence_ids:
+    - ev-310a308f913a220c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Pieces For Developers 官网产品页与官方文档，确认跨 IDE 与浏览器捕获的具体范围、长期记忆检索方式及本地数据边界。
+  market: ''
+  job: 开发者在 Windows 桌面同时使用 IDE 与浏览器时，需要把散落在代码、文档和聊天中的片段与上下文留存下来，并在之后通过对话或长期记忆找回，以继续当前开发任务。
+  job_en: Developers working across an IDE and browser on Windows desktop need to retain code snippets
+    and context scattered across code, docs, and chat, then retrieve them later through chat or long-term
+    memory to continue the current development task.
+  pain: 公开材料只有一句产品定位，未提供任何开发者关于片段丢失、重复查找或上下文断裂的抱怨、案例或行为记录；因此无法确认痛点是否真实存在、强度如何。
+  pain_en: The public material contains only a one-line product positioning statement and no developer
+    complaints, cases, or behavioral records about lost snippets, repeated searching, or broken context;
+    whether the pain is real and how strong it is cannot be confirmed.
+  current_alternative: 公开材料未描述开发者当前如何绕过该问题；按常见做法可能是剪贴板管理器、笔记软件、书签或手动复制到文档，但这属于推断而非证据。
+  current_alternative_en: The public material does not describe how developers currently work around this;
+    clipboard managers, note-taking apps, bookmarks, or manual copying into documents are plausible but
+    inferred, not evidenced.
+  usage_reason: 推断：若本地捕获与长期记忆能自动保存跨 IDE 与浏览器的片段并支持对话检索，开发者可省去手动复制与反复搜索；但候选未说明捕获范围、检索效果或 AI 动作，选择理由尚不成立。
+  usage_reason_en: 'Inference: if local capture and long-term memory automatically save snippets across
+    IDEs and browsers and support chat retrieval, developers could skip manual copying and repeated searching;
+    however, capture scope, retrieval quality, and AI actions are unspecified, so the reason to choose
+    it is not yet established.'

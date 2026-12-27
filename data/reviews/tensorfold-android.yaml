@@ -608,3 +608,54 @@
   usage_reason_en: 'Inference: compared with cloud chat, TensorFold runs inference locally on the phone
     GPU, so users can converse without a network and content stays on-device; users would choose it offline
     or when handling private material, but public materials lack user feedback confirming this.'
+- id: req-full-tensorfold-android-2026-12-27
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-27T01:58:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是断网或隐私敏感场景下 Android 用户无法使用云端对话助手、又不愿上传语音文本的需求；公开仓库显示 Qwen4-35B 在手机 GPU 上全本地推理，交付路径明确。此为工作流结构推理，尚无用户抱怨或采用数据佐证。
+    evidence_ids:
+    - ev-22c51934ad038693
+    - ev-071d9642717882cf
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录 173 个收藏，说明开发者社区注意到该项目，但收藏不等于目标用户持续使用；未见 issue、讨论或评价说明谁在何种场景实际使用、替代了什么旧流程。
+    evidence_ids:
+    - ev-22c51934ad038693
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0 的开源项目，公开材料未见定价、付费主体或收入路径；钱可能来自个人捐赠、企业定制或 to VC，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-22c51934ad038693
+    - ev-3d1a0a7a6860ed22
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只给出模型与引擎说明，未见可复现的实测（手机型号、显存、生成速度）或安全与人工边界说明，无法确认 35B 模型在普通 Android 设备上能否稳定交付。
+    evidence_ids:
+    - ev-22c51934ad038693
+    - ev-3d1a0a7a6860ed22
+  next_validation: 追踪 tensorfold-android 仓库的 issue、discussion 与 release 说明，确认实际部署的手机型号、生成速度与用户报告的使用场景。
+  market: ''
+  job: Android 用户在无网络或不便联网的场景（如飞行、地铁、野外、涉密办公）下，打开 TensorFold App，用语音或文字就手头的问题与本地 Qwen4-35B 模型对话，完成问答、草稿或信息整理，且数据不出设备。
+  job_en: An Android user in a no-network or privacy-sensitive situation (flight, subway, field work,
+    confidential office) opens the TensorFold app and uses voice or text to converse with a locally running
+    Qwen4-35B model for Q&A, drafting or note processing, with data never leaving the device.
+  pain: 公开材料只说明产品能力，未记录用户抱怨；结构推理显示痛点在于：云端对话助手在断网时完全不可用，且把语音、文本上传到第三方服务器，隐私敏感用户不愿承担数据外泄与按量计费的不确定性。
+  pain_en: Public materials state product capability only, not user complaints; by structural inference
+    the pain is that cloud chat assistants are unusable offline and upload voice/text to third-party servers,
+    which privacy-sensitive users cannot accept given leak risk and metered billing uncertainty.
+  current_alternative: 公开材料未记录用户现有做法；可观察的旧替代是云端对话 App（需联网、数据上传）以及本地运行引擎（TensorFold 官方定位为 Mac、GPU 与集群上的开源推理引擎，非手机端），手机端离线大模型对话此前缺少现成路径。
+  current_alternative_en: Public materials do not record current user practice; the observable alternatives
+    are cloud chat apps (network required, data uploaded) and local engines such as TensorFold itself,
+    which is positioned for Macs, GPUs and clusters rather than phones, leaving no ready path for on-device
+    LLM chat on Android.
+  usage_reason: 推断：相较云端对话 App，它把推理直接放到手机 GPU（Vulkan）上，用户无需联网、无需上传语音或文本即可获得回答，省去联网与数据外传这一步；因此断网场景或不愿把内容交给云端的
+    Android 用户会在需要即时问答时选择它。
+  usage_reason_en: 'Inference: versus cloud chat apps, it runs inference on the phone GPU via Vulkan,
+    so users get answers without connectivity or uploading voice/text, removing the network and data-egress
+    step; Android users offline or unwilling to send content to the cloud would therefore pick it for
+    on-the-spot Q&A.'

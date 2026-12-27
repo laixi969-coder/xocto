@@ -126,3 +126,48 @@
   usage_reason_en: 'Inference: if validation and JSON export reduce format errors when writing prompts
     by hand, roleplay creators would try it when preparing character cards; however, the material gives
     no validation rules or user feedback, so the reason to choose it is not yet established.'
+- id: req-full-ai-character-2026-12-27
+  project_slug: ai-character
+  level: full
+  reviewed_at: '2026-12-27T01:53:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决角色扮演创作者把角色设定整理成可导入提示词的需求；公开材料显示产品以固定字段填写、校验并导出 JSON，结构推理可还原手写提示词易漏字段、格式不统一的痛点，交付闭环明确；但校验规则未公开，属结构推理而非用户反馈。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 175 增至 274 仅反映关注度，不能说明创作者已持续采用或形成共识；缺少 issue、讨论或用户评价等采用证据。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+    - ev-6d12fb31be659ac3
+  - gate: model
+    status: insufficient
+    reason: 开源工具未披露定价、付费路径或商业交付方式；判断上可能由个人创作者免费使用或靠赞助/托管变现，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明校验规则、导出 JSON 的字段结构与目标平台兼容性，也未说明人工确认边界，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  next_validation: 查看 ai-character 仓库 README 与在线校验器页面，确认校验规则、导出 JSON 字段结构及目标角色扮演平台的兼容说明。
+  market: ''
+  job: 角色扮演创作者（如 AI 聊天/角色卡作者）在准备一个新角色时，把名字、性格、声音和场景等设定整理成结构化角色卡，并导出可直接用于角色扮演的 JSON 提示词。
+  job_en: A roleplay creator (e.g. an AI chat or character-card author) preparing a new character assembles
+    name, traits, voice and scenario into a structured card and exports JSON prompts usable for roleplay.
+  pain: 公开材料只说明填写与导出功能，未直接陈述痛点；结构推理：手写角色提示词时字段易遗漏、格式不统一，换平台或换模型需重写，校验缺失导致提示词在导入时失败。
+  pain_en: 'Public material only describes filling and exporting; structural inference: hand-written character
+    prompts easily omit fields, use inconsistent formats, need rewriting across platforms or models, and
+    lack validation so prompts fail on import.'
+  current_alternative: 创作者通常在聊天工具或文档里手写角色提示词，或直接复制社区角色卡模板再手工改字段。
+  current_alternative_en: Creators typically hand-write character prompts in chat tools or documents,
+    or copy community character-card templates and manually edit fields.
+  usage_reason: 推断：相较手写，产品把名字、性格、声音、场景拆成固定字段，经校验器检查后一次性导出 JSON，减少逐字段手写和格式返工；需要把角色卡稳定导入多个角色扮演平台的创作者会在准备新角色时选择它。
+  usage_reason_en: 'Inference: versus handwriting, the product splits name, traits, voice and scenario
+    into fixed fields, validates them, and exports JSON in one pass, cutting field-by-field writing and
+    format rework; creators who need cards to import reliably across roleplay platforms would choose it
+    when preparing a new character.'

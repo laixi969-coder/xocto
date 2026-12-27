@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: if AI can read drawings and bills directly and flag discrepancies, it reduces
     manual item-by-item comparison and review, so teams needing fast pre-construction budget checks would
     try it; actual capability is unverified.'
+- id: req-full-h2-corporation-funding-23-billion-series-a-for-construction-2026-12-27
+  project_slug: h2-corporation-funding-23-billion-series-a-for-construction
+  level: full
+  reviewed_at: '2026-12-27T01:55:45Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅有一条融资标题，未披露产品输入、动作与交付物，也未出现用户痛点或现有替代做法的记录；摘要中的施工前核对场景属假设，无法据此确认需求刚性。
+    evidence_ids:
+    - ev-dbe56d829cb346b9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 H2 Corporation 官网产品页或官方公告，核验其建筑 AI 的具体输入、交付物与人工确认流程。
+  market: ''
+  job: 建筑项目团队在施工前打开它，处理图纸、工程量清单和项目预算，由 AI 核对成本与进度并给出审核结果；但公开材料未说明具体输入、动作与交付物。
+  job_en: Construction project teams would open it before construction to process drawings, bills of quantities
+    and budgets, with AI checking cost and schedule and returning a review result; the concrete inputs,
+    actions and deliverables are not described in public material.
+  pain: 公开证据只有一条融资标题，未出现任何用户抱怨、漏项返工、超支或人工比对耗时的记录；痛点目前只是摘要中的假设，不是可引用的事实。
+  pain_en: The only public evidence is a funding headline; there is no record of user complaints, omission
+    rework, overruns or manual comparison burden. The pain is an assumption in the summary, not a citable
+    fact.
+  current_alternative: 公开材料未提及造价工程师人工比对、表格核对或外包造价咨询等现有做法，替代方式无法从证据中还原。
+  current_alternative_en: Public material does not mention manual cost-engineer comparison, spreadsheet
+    checks or outsourced cost consulting, so the current alternative cannot be reconstructed from evidence.
+  usage_reason: 推断：若产品能直接读取图纸与清单并标出成本与进度差异，可减少人工逐项比对；但产品能力、交付物与人工确认边界均未披露，无法说明用户为何会选择它。
+  usage_reason_en: 'Inference: if the product could read drawings and bills directly and flag cost and
+    schedule discrepancies, it would reduce manual item-by-item comparison; but capability, deliverables
+    and human-confirmation boundaries are undisclosed, so the reason to choose it cannot be stated.'

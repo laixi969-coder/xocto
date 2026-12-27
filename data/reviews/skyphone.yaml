@@ -182,3 +182,53 @@
     skyphone streams the phone screen to a computer-use engine and turns voice or text commands into taps
     and typing, reducing manual step-by-step operation, so users needing remote assistance or repetitive
     Android phone operations would choose it.'
+- id: req-full-skyphone-2026-12-27
+  project_slug: skyphone
+  level: full
+  reviewed_at: '2026-12-27T01:57:47Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多、批量操作负担重；公开材料仅说明产品能力，未记录用户痛点，价值判断基于工作流结构推理。
+    evidence_ids:
+    - ev-4dd4dacc08780bf5
+    - ev-d9e419d8f9c35aaa
+  - gate: consensus
+    status: supported
+    reason: 仓库星数从 988 增至 1,229，显示开发者社区有明确关注；但星数只反映关注度，不能证明持续采用或留存，公开材料缺少 issue、讨论或用户反馈。
+    evidence_ids:
+    - ev-d9e419d8f9c35aaa
+    - ev-21dadfa492f5a3c1
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或商业模式，买方可能是个人开发者或移动设备运维团队；这是判断，不是已验证事实，公开材料没有付费路径或采购记录。
+    evidence_ids:
+    - ev-4dd4dacc08780bf5
+    - ev-d9e419d8f9c35aaa
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明支持的操作范围、安全边界、人工确认机制和交付确定性；产品依赖 ChatGPT 的 Skydive 实时计算机使用引擎，其可用性和权限边界也未在公开材料中核验。
+    evidence_ids:
+    - ev-4dd4dacc08780bf5
+    - ev-d9e419d8f9c35aaa
+  next_validation: 收集 skyphone 仓库的 README、issue 或发布说明，核验支持的操作范围、安全边界、人工确认机制和部署方式。
+  market: ''
+  job: Android 用户或移动设备测试/运维人员在需要远程操作或批量操作手机时，通过命令行工具连接手机，用语音或文本命令让 AI 查看屏幕并执行点击、输入等操作，以完成设置、查找或重复任务。
+  job_en: Android users or mobile device test/ops staff who need to remotely or batch-operate phones connect
+    via a CLI and use voice or text commands to let AI view the screen and perform taps, typing, and other
+    actions to complete setup, lookup, or repetitive tasks.
+  pain: 公开材料仅说明产品能力，未直接记录用户痛点；从工作流结构推断，手机上的重复操作和远程协助需要用户手动逐步点击、输入，步骤多且难以自动化，批量操作时负担更重。
+  pain_en: Public materials describe product capability rather than user-reported pain; inferred from
+    workflow structure, repetitive phone operations and remote assistance require manual step-by-step
+    tapping and typing, which is laborious and hard to automate, especially in batch scenarios.
+  current_alternative: 用户目前手动操作手机，或使用 ADB 等命令行工具逐条执行指令；公开材料未提供这些替代方式的使用数据。
+  current_alternative_en: Users currently operate phones manually or use command-line tools such as ADB
+    to execute instructions one by one; public materials provide no usage data for these alternatives.
+  usage_reason: 推断：skyphone 通过 WebRTC 将手机屏幕实时流式传输给 ChatGPT 的 Skydive 计算机使用引擎，并把语音或文本命令转成点击、输入等动作，减少用户手动逐步操作和逐条编写
+    ADB 指令的负担，因此需要远程协助或重复操作 Android 手机的用户会在这些情况下选择它。
+  usage_reason_en: 'Inference: skyphone streams the phone screen to ChatGPT''s Skydive computer-use engine
+    over WebRTC and turns voice or text commands into taps and typing, reducing manual step-by-step operation
+    and the burden of writing ADB commands one by one, so users needing remote assistance or repetitive
+    Android phone operations would choose it in those situations.'

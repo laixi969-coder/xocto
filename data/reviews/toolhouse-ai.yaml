@@ -132,3 +132,50 @@
     calls and multi-step tasks directly on the Windows desktop, removing the local environment adaptation
     step, so developers and ops teams running repetitive local flows would try it; public material offers
     no user feedback confirming this motive.'
+- id: req-full-toolhouse-ai-2026-12-27
+  project_slug: toolhouse-ai
+  level: full
+  reviewed_at: '2026-12-27T01:58:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨工具重复操作需人工切换与搬运数据、流程难复用的问题，旧做法是脚本或 RPA，结构上成立；但公开材料仅有产品定位与仓库星标，痛点强度属工作流推理，无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 88 增至 413 仅反映关注度，不能证明持续采用；公开材料未见用户评价、客户案例或部署记录，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-d66a495044a2180f
+    - ev-cfdf9c0de7bcf953
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，开源项目可能靠托管或企业版收费，属判断而非事实；公开材料也未说明买方是开发者个人还是企业运营团队。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的工具范围、部署方式与执行结果核对机制，代理多步执行能否确定性交付、出错如何追溯均无公开依据，交付确定性待核验。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  next_validation: 查看该仓库的 README 与 issue 讨论，确认其支持的工具范围、部署方式与执行结果核对机制。
+  market: ''
+  job: 开发者和运营团队在 Windows 桌面环境中，需要把多个工具串成自动化流程时，用 Toolhouse AI 配置工具调用与多步任务，让代理按预设步骤执行跨系统的重复性操作，最终得到可重复执行的流程或任务结果。
+  job_en: Developers and operations teams on Windows desktops need to chain multiple tools into an automated
+    flow; they use Toolhouse AI to configure tool calls and multi-step tasks so an agent executes repetitive
+    cross-system operations in preset steps, producing a repeatable flow or task result.
+  pain: 跨工具的重复操作需要人工逐步切换和搬运数据，流程难以复用，出错后也难追溯；公开材料仅以产品定位描述这一任务，未提供用户抱怨或客户案例，痛点强度属工作流结构推理。
+  pain_en: Repetitive cross-tool operations require manual switching and data moving, flows are hard to
+    reuse, and errors are hard to trace; public material only describes this task via product positioning,
+    with no user complaints or customer cases, so pain intensity is a workflow-structure inference.
+  current_alternative: 目前多用脚本、RPA 工具或云端代理平台自行搭建，配置和维护成本较高；公开材料未列出具体替代产品名称或对比数据。
+  current_alternative_en: Users currently build these with scripts, RPA tools or cloud agent platforms,
+    which carry high setup and maintenance cost; public material lists no specific alternative product
+    names or comparison data.
+  usage_reason: 推断：相较自行写脚本或搭云端代理，它在 Windows 桌面直接配置工具调用与多步任务，省去本地环境适配的一步，因此需要在本机跑重复流程的开发者和运营团队会尝试它；公开材料未提供用户反馈证实这一选择动机。
+  usage_reason_en: 'Inference: compared with writing scripts or building cloud agents, it configures tool
+    calls and multi-step tasks directly on the Windows desktop, removing the local environment adaptation
+    step, so developers and ops teams running repetitive local flows would try it; public material provides
+    no user feedback confirming this motivation.'

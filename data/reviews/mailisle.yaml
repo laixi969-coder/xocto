@@ -41,3 +41,48 @@
   usage_reason_en: 'Inference: users who need self-hosting and multiple mailboxes may choose it for deployment
     autonomy; however, the public material does not describe AI actions, deliverables, or the specific
     step reduced compared with existing clients, so the reason for choosing it cannot be confirmed.'
+- id: req-full-mailisle-2026-12-27
+  project_slug: mailisle
+  level: full
+  reviewed_at: '2026-12-27T01:56:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多邮箱用户集中查看整理邮件并自行部署的需求；公开说明显示其以开源、可自托管的多账户邮件客户端完成交付。多账户分散与数据控制顾虑属工作流结构推理，公开材料未说明具体痛点强度或旧流程细节。
+    evidence_ids:
+    - ev-21bdb1c7aa28ee0e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有仓库定位说明，没有用户反馈、客户案例或持续采用证据，无法判断共识卡在感知、场景还是利益；中文生态检索也未发现相关讨论。
+    evidence_ids:
+    - ev-21bdb1c7aa28ee0e
+    - ev-6d06d8ab27b696ee
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过自托管服务或企业部署收费，但公开材料未给出定价、买方或付费路径；这是判断，不是已验证事实，也未发现融资叙事。
+    evidence_ids:
+    - ev-21bdb1c7aa28ee0e
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明邮件客户端定位，未说明部署要求、账户安全措施或交付稳定性，无法核验其是否贴近邮件工作的第一性目标；摘要中提及的 AI 动作也无公开证据支持。
+    evidence_ids:
+    - ev-21bdb1c7aa28ee0e
+  next_validation: 收集 MailIsle 仓库 README 或发布说明，核验其多账户支持范围、自托管部署要求与交付结果。
+  market: ''
+  job: 需要同时处理多个邮箱账户、又希望自行部署邮件客户端的个人或小团队，在集中查看和整理邮件时使用该客户端。
+  job_en: Individuals or small teams managing multiple email accounts who want a self-hosted email client
+    to view and organize mail in one place.
+  pain: 公开材料只说明产品定位；从工作流结构推断，多账户邮件分散在不同入口，托管客户端又可能带来账户与数据控制方面的顾虑，用户需要集中查看并自行掌控部署。
+  pain_en: Public materials only state the product positioning; by workflow inference, mail across multiple
+    accounts is scattered across entry points, and hosted clients may raise account and data-control concerns,
+    so users need centralized viewing with self-controlled deployment.
+  current_alternative: 使用 Gmail、Outlook 等托管邮件客户端，或自行部署现有开源邮件客户端；公开材料未说明用户实际采用哪种替代方式。
+  current_alternative_en: Using hosted email clients such as Gmail or Outlook, or self-hosting existing
+    open-source email clients; public materials do not describe which alternative users actually use.
+  usage_reason: 推断：相较使用托管客户端或自行拼装开源邮件客户端，MailIsle 以开源、可自托管的多账户客户端形态，让用户在一个部署中集中查看和整理多个邮箱，减少在多个入口间切换并保留部署自主性，因此重视数据控制的多邮箱用户可能选择它。
+  usage_reason_en: 'Inference: compared with hosted clients or assembling open-source clients, MailIsle
+    offers an open-source, self-hostable multi-account client that lets users view and organize multiple
+    mailboxes in one deployment, reducing switching between entry points while retaining deployment autonomy;
+    multi-mailbox users who value data control may choose it.'

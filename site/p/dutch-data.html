@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>分析师逐个访问各政府网站手工搜索和下载，或直接让通用 LLM 凭记忆作答，再自行核对来源并复制进文档。</dd></div>
+      <div><dt>替代了什么</dt><dd>逐个访问各政府网站手工搜索和下载，再用表格或脚本转换格式，最后把链接与数据复制进报告；部分人也会用通用搜索引擎或直接让 LLM 凭记忆作答，但难以保证出处准确。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是公共数据正被封装成代理可直接调用的接口；切入可从荷兰法律、政策或统计研究人群入手，卖可追溯的官方数据检索与引用，而非通用搜索。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐站手工检索，它把多个官方数据源封装为代理可直接调用的 MCP 工具与 CLI，使检索动作发生在生成答案的同一流程内，省去跨站查找、格式转换和事后补引来源的步骤；因此需要频繁引用荷兰官方数据、且已在用 Claude 等代理工具的分析师会在写作时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 dutch-data 仓库的 README、issue 与 discussion，收集真实检索案例、各数据源覆盖范围与更新频率说明，以及用户对引用准确性的反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐站手工检索，它把多个官方数据源封装为代理可直接调用的 MCP 工具与 CLI 命令，使分析师在写报告时能在同一对话或脚本中完成检索与取数，省去跨站查找、格式转换和手工粘贴出处这几步，因此需要频繁引用荷兰官方数据的分析师会在起草阶段选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 dutch-data 仓库的 issue、discussion 与 README 更新，收集真实检索案例、数据源覆盖范围与更新频率说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>研究荷兰公共政策、司法或统计数据的分析师在撰写报告需要引用官方来源时，通过 MCP 服务器、CLI 或 Claude 技能检索 CBS、Rechtspraak、Tweede Kamer、Rijkswaterstaat 等荷兰官方数据，并整理成可引用的结果。</p>
-      <p>荷兰官方数据分散在 CBS、Politie、Tweede Kamer、Rechtspraak、wetten、Rijkswaterstaat、data.overheid.nl 等多个站点，入口与格式不一，手工逐站检索、下载、核对来源耗时且容易漏引；这是基于仓库所列数据源结构的工作流推理，尚无用户抱怨或案例直接佐证。</p>
+      <p>研究荷兰公共政策、司法或统计数据的分析师在撰写报告、需要引用官方来源时，通过 MCP 服务器、CLI 或 Claude 技能检索 CBS、Rechtspraak、Tweede Kamer、wetten 等荷兰官方数据，并整理成可引用的结果。</p>
+      <p>荷兰官方数据分散在 CBS、Politie、Tweede Kamer、Rechtspraak、Rijkswaterstaat、data.overheid.nl 等多个站点，入口与格式不一；分析师需逐站检索、下载、转换并核对出处，重复劳动多且容易漏引或引错来源。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决荷兰官方数据分散、需逐站检索并保证可引用来源的需求，痛点是跨站查找与来源核对耗时；仓库列出 CBS、Rechtspraak、Tweede Kamer 等七类官方源并以 MCP/CLI 交付，属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐站手工检索，它把多个官方数据源封装为代理可直接调用的 MCP 工具与 CLI，使检索动作发生在生成答案的同一流程内，省去跨站查找、格式转换和事后补引来源的步骤；因此需要频繁引用荷兰官方数据、且已在用 Claude 等代理工具的分析师会在写作时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 dutch-data 仓库的 README、issue 与 discussion，收集真实检索案例、各数据源覆盖范围与更新频率说明，以及用户对引用准确性的反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决荷兰官方数据分散、需逐站检索整理并保证可引用出处的需求；痛点是引用准确性刚性要求，交付为可引用的数据结果。此为基于产品说明与工作流的结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐站手工检索，它把多个官方数据源封装为代理可直接调用的 MCP 工具与 CLI 命令，使分析师在写报告时能在同一对话或脚本中完成检索与取数，省去跨站查找、格式转换和手工粘贴出处这几步，因此需要频繁引用荷兰官方数据的分析师会在起草阶段选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 dutch-data 仓库的 issue、discussion 与 README 更新，收集真实检索案例、数据源覆盖范围与更新频率说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决荷兰官方数据分散、需逐站检索并保证可引用来源的需求，痛点是跨站查找与来源核对耗时；仓库列出 CBS、Rechtspraak、Tweede Kamer 等七类官方源并以 MCP/CLI 交付，属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决荷兰官方数据分散、需逐站检索整理并保证可引用出处的需求；痛点是引用准确性刚性要求，交付为可引用的数据结果。此为基于产品说明与工作流的结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 134 个星标，说明开发者关注度存在，但星标只反映关注而非持续采用；缺少 issue、讨论或用户评价说明谁在什么场景下反复调用，强场景尚未被公开行为证实。</p>
+          <p>仓库星标从 134 增至 140，显示开发者关注度上升，但缺少 issue、讨论或用户评价等采用与持续使用证据，无法判断是否进入日常工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/j3lte/dutch-data" target="_blank" rel="noopener">dutch-data · 2026-12-18 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目以开源仓库形式发布，未见定价页、赞助或商业授权信息；钱可能来自 to B 研究机构或 to VC 赞助，这是判断而非已验证事实，付费路径尚未公开。</p>
+          <p>项目为开源免费，公开材料未披露定价、赞助或商业授权路径；可能的付费方为使用该工具的机构分析师或其雇主，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库描述未披露各数据源的更新频率、覆盖范围、引用格式与错误处理，无法核对交付是否确定发生；中文生态检索也未发现相关材料，交付确定性缺少公开依据。</p>
+          <p>公开说明列出数据源范围，但未披露数据更新频率、检索覆盖完整度与引用准确性验证方式，交付确定性尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -405,3 +405,51 @@
     into one cross-platform registry and exposes a REST API and MCP server, so developers avoid comparing
     platforms and versions across repositories and agents can call the listing directly; developers seeking
     quick tool replacement or agents acquiring Rust apps in bulk would choose it in that situation.'
+- id: req-full-rustyard-2026-12-27
+  project_slug: rustyard
+  level: full
+  reviewed_at: '2026-12-27T01:57:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 应用查找、安装和更新缺少统一入口的需求，痛点在于来源分散、代理难以直接检索；这是工作流结构推理，安装与审核机制仍待核验。
+    evidence_ids:
+    - ev-eef18c151760fe90
+    - ev-d577e700eede9230
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料显示注册表已有 712 个免费 Rust 应用，但缺少开发者反馈、采用案例或重复使用证据，无法判断场景共识。
+    evidence_ids:
+    - ev-d577e700eede9230
+    - ev-25ba9114dade446f
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，未披露付费路径或买方；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-eef18c151760fe90
+    - ev-56e0e1b7d2fb832b
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明应用审核、安全验证和安装交付边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-25ba9114dade446f
+    - ev-25bab54b3eda939d
+  next_validation: 收集 rustyard 官方文档或仓库说明，核验其应用审核、安全验证与安装流程。
+  market: ''
+  job: Rust 开发者或 AI 代理在需要替换现有桌面程序时，处理分散的 Rust 应用来源，通过统一注册表检索、安装并更新 Rust 应用。
+  job_en: Rust developers or AI agents replacing existing desktop programs need to search, install, and
+    update Rust apps from scattered sources through a unified registry.
+  pain: 公开材料显示 Rust 应用分散在代码仓库、个人网站和包管理器中，缺少统一入口；这是基于任务结构的推断，尚无用户抱怨或采用反馈直接佐证。
+  pain_en: Public materials show Rust apps are scattered across repositories, personal sites, and package
+    managers without a unified entry; this is inferred from task structure, not direct user complaints
+    or adoption feedback.
+  current_alternative: 开发者从代码仓库、个人网站或包管理器分别查找和安装；AI 代理缺少可直接调用的统一检索接口。
+  current_alternative_en: Developers search and install separately from code repositories, personal sites,
+    or package managers; AI agents lack a directly callable unified search interface.
+  usage_reason: 推断：rustyard 通过开放注册表、REST API 和 MCP 服务器把分散来源收敛为一次检索与获取动作，减少逐个来源查找和手工安装的步骤，适合需要批量获取或由代理调用
+    Rust 应用的开发者。
+  usage_reason_en: 'Inference: rustyard consolidates scattered sources into one search-and-acquire action
+    via an open registry, REST API, and MCP server, reducing source-by-source searching and manual installation
+    for developers acquiring Rust apps at scale or via agents.'

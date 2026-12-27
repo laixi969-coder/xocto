@@ -294,3 +294,51 @@
     the agent directly perform clicks, typing, and scrolling, reducing window switching and repetitive
     operations; macOS users who already hold a Claude/ChatGPT plan or local model may choose it for this
     reason, but public materials provide no task success rate or user feedback.'
+- id: req-full-osmodive-2026-12-27
+  project_slug: osmodive
+  level: full
+  reviewed_at: '2026-12-27T01:56:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面多步操作需手动点击输入、语音无法直接驱动界面的需求；公开材料说明代理可点击、输入、滚动并兼容现有模型计划，交付闭环可还原，但具体任务范围与成功率未披露，属结构推理。
+    evidence_ids:
+    - ev-af6589ba1476d2b9
+    - ev-c4c0f96f98afada8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库星标从 96 增至 114 的关注度数据，缺少用户反馈、客户案例或持续使用证据，无法判断是否形成稳定采用。
+    evidence_ids:
+    - ev-af6589ba1476d2b9
+    - ev-0a107761a3cc5b44
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，可复用用户已有的 Claude/ChatGPT 计划、本地模型或 API 密钥，未披露定价、付费路径或商业交付方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-af6589ba1476d2b9
+    - ev-c4c0f96f98afada8
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明操作权限、人工确认、失败回滚及 Windows 早期版本的一致性，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-af6589ba1476d2b9
+    - ev-c4c0f96f98afada8
+  next_validation: 追踪 osmodive 官方仓库或 dive.osmosync.com 中的具体任务示例、权限与人工确认机制、失败处理说明及可复现实测记录。
+  market: ''
+  job: macOS 用户（早期 Windows 用户）在桌面处理跨多个应用的多步操作时，用语音下达指令，让代理代替自己点击、输入和滚动界面，完成一项具体任务。
+  job_en: macOS (and early Windows) users handling multi-step tasks across desktop applications issue
+    voice commands so an agent clicks, types, and scrolls through interfaces to complete a specific task.
+  pain: 公开材料只说明代理能操作界面，未给出用户抱怨或案例；从工作流结构推断，痛点是跨应用多步操作需要反复手动点击、输入和切换窗口，且语音输入本身无法直接驱动界面。
+  pain_en: Public materials only state that the agent can operate interfaces and give no user complaints
+    or cases; by workflow inference, the pain is that multi-step cross-application tasks require repeated
+    manual clicking, typing, and window switching, and voice input alone cannot drive the interface.
+  current_alternative: 手动操作应用、键盘快捷键、脚本或 RPA 工具；公开材料未说明 osmodive 具体替代其中哪一步。
+  current_alternative_en: Manual application use, keyboard shortcuts, scripts, or RPA tools; public materials
+    do not say which step osmodive replaces.
+  usage_reason: 推断：相较手动逐步点击或编写脚本，用户用语音描述任务后，代理直接执行点击、输入和滚动，省去逐步操作与脚本编写；已接入 Claude/ChatGPT 计划或本地模型的用户可在不新增订阅的情况下尝试。
+  usage_reason_en: 'Inference: compared with manual step-by-step clicking or writing scripts, users describe
+    the task by voice and the agent performs clicks, typing, and scrolling directly, removing step-by-step
+    operation and scripting; users already on Claude/ChatGPT plans or local models can try it without
+    a new subscription.'

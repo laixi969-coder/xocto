@@ -41,3 +41,43 @@
   usage_reason_en: 'Inference: if the machine keeps data local and has agents produce analysis results
     directly, it could remove upload and manual stitching steps; without feature and deliverable details,
     user choice cannot be confirmed.'
+- id: req-full-amd-锐龙-ai-max-395-助力-protaigen-智能体主机打造生命科学专用-ai-智能体一体机-2026-12-27
+  project_slug: amd-锐龙-ai-max-395-助力-protaigen-智能体主机打造生命科学专用-ai-智能体一体机
+  level: full
+  reviewed_at: '2026-12-27T01:54:07Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决生命科学本地数据分析任务，但公开材料只有硬件合作报道，未说明具体痛点、输入材料与交付结果，价值结构无法还原。
+    evidence_ids:
+    - ev-74cb644176d70d50
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 ProtAIgen 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 生命科学研究人员在本地处理蛋白或实验数据时，打开 ProtAIgen 一体机，由智能体接收材料并执行分析任务，最终拿到分析结果。
+  job_en: Life-science researchers working locally with protein or experimental data open the ProtAIgen
+    all-in-one machine, hand the material to agents, and receive analysis results.
+  pain: 公开材料只有硬件合作报道，未说明研究人员在本地分析蛋白或实验数据时具体卡在哪一步；数据不便上云、分析流程分散只是推断，没有用户抱怨或案例支撑。
+  pain_en: Public material is limited to a hardware partnership report and does not state where researchers
+    actually get stuck when analyzing protein or experimental data locally; data-residency friction or
+    fragmented workflows are only inferences without user complaints or cases.
+  current_alternative: 同类任务通常由研究人员用云端算力、通用工作站或外包分析完成，但材料未说明 ProtAIgen 替代其中哪一步，也未说明旧做法的具体负担。
+  current_alternative_en: Such tasks are typically done with cloud compute, general workstations or outsourced
+    analysis, but the material does not say which step ProtAIgen replaces or what the old approach costs.
+  usage_reason: 推断：若一体机让数据留在本地并由智能体直接产出分析结果，可省去上传与人工拼接步骤；但缺少输入类型、执行动作与交付结果细节，无法确认用户为何选择它。
+  usage_reason_en: 'Inference: if the machine keeps data local and agents produce analysis results directly,
+    it could remove upload and manual stitching steps; without input types, actions and deliverable details,
+    user choice cannot be confirmed.'

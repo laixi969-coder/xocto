@@ -82,3 +82,47 @@
   usage_reason_en: 'Inference: instead of editing config in each client and checking tools one by one,
     it connects servers and shows each server''s tool list in one desktop window, cutting repeated configuration
     and cross-client checking for local developers using several AI clients.'
+- id: req-full-mcp-hub-2026-12-27
+  project_slug: mcp-hub
+  level: full
+  reviewed_at: '2026-12-27T01:56:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 AI 客户端下 MCP 服务器配置分散、工具清单需逐个核对的痛点，任务具体；此为基于产品说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数从 222 增至 419，属关注度而非采用共识；无 issue、用户反馈或使用记录，无法判断是否形成持续使用。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+    - ev-9b4199dd43ac3f5a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未见定价、付费路径或商业模式的说明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与各 AI 客户端自带配置界面的差异，也未确认工具管理的确定性交付，缺少可复现实测或部署文档。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  next_validation: 收集该仓库的 issue 与 discussion，确认用户实际反馈的多客户端配置与工具管理场景。
+  market: ''
+  job: 本地同时使用多个 AI 客户端的开发者在配置 MCP 服务器时，处理各客户端的连接配置与工具清单，完成统一连接与工具管理。
+  job_en: Developers using several AI clients locally handle each client's MCP connection config and tool
+    listings to connect servers and manage tools in one place.
+  pain: 公开材料只说明产品是本地桌面应用，可在一个窗口连接 AI 客户端与 MCP 服务器并管理工具；据此推断，每个 AI 客户端各自配置 MCP 服务器，工具清单分散，切换客户端时需重复配置和核对。
+  pain_en: Public material only states the product is a local desktop app that connects AI clients to
+    MCP servers and manages tools in one window; by inference, each AI client configures MCP servers separately,
+    tool lists are scattered, and switching clients requires repeated configuration and checking.
+  current_alternative: 在每个 AI 客户端里分别手工编辑配置文件，逐个核对已连接的工具。
+  current_alternative_en: Manually editing config files in each AI client separately and checking connected
+    tools one by one.
+  usage_reason: 推断：相较逐个客户端改配置，它在一个窗口里集中连接服务器并展示工具清单，减少重复配置与切换核对，适合同时用多个 AI 客户端的本地开发者。
+  usage_reason_en: 'Inference: compared with editing config in each client, it connects servers and shows
+    tool lists in one window, reducing repeated configuration and cross-client checking for local developers
+    using several AI clients.'

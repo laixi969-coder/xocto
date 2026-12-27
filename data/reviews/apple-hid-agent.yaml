@@ -134,3 +134,53 @@
     Unicode typing and voice to the real device over AirPlay and ESP32-S3 Bluetooth HID, removing the
     step of writing and maintaining on-device scripts, so QA teams covering voice and complex-touch regressions
     would choose it for real-device verification.'
+- id: req-full-apple-hid-agent-2026-12-27
+  project_slug: apple-hid-agent
+  level: full
+  reviewed_at: '2026-12-27T01:54:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决真机回归中人工点按与脚本维护成本高、语音和复杂触控难覆盖的痛点；公开材料显示其以 AirPlay 加 ESP32-S3 蓝牙 HID 从外部驱动真机，无需 iOS 应用、越狱或开发者模式，交付路径可还原，属工作流结构推理。
+    evidence_ids:
+    - ev-06b2055d4fc71e66
+    - ev-5f6568bdf85af87f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库关注度（星标从 75 增至 85），缺少测试团队采用、issue 反馈或客户案例，无法判断场景共识与持续使用。
+    evidence_ids:
+    - ev-06b2055d4fc71e66
+    - ev-5f6568bdf85af87f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能由测试团队自建、按设备或时长收费，或依赖硬件销售，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-06b2055d4fc71e66
+  - gate: truth
+    status: insufficient
+    reason: 依赖 AirPlay 与 ESP32-S3 硬件，延迟、稳定性、多设备并发与安全边界缺少公开实测或部署文档，承诺能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-06b2055d4fc71e66
+    - ev-e77c9502ca935a46
+  next_validation: 收集该仓库的 issue、discussion 与 Skydive 集成文档，确认是否有测试团队报告在真机上完成回归或语音交互的可复现结果。
+  market: ''
+  job: 移动应用测试工程师或 iOS 开发者在回归测试与问题复现时，面对真实 iPhone/iPad 上的触控、Unicode 输入和语音交互场景，需要让 AI 代理直接操作真机完成点击、打字与语音对话，以验证问题是否复现。
+  job_en: Mobile QA engineers or iOS developers during regression testing and bug reproduction need an
+    AI agent to directly operate real iPhones/iPads—tapping, typing Unicode and holding voice conversations—to
+    verify whether an issue reproduces.
+  pain: 公开材料显示产品面向真机多触控、Unicode 输入与双向语音，且不要求 iOS 应用、越狱或开发者模式；据此推断，旧流程中人工点按难以覆盖语音与复杂触控，Appium/XCUITest
+    脚本维护成本高且受设备端限制，不解决则回归周期长、问题复现不稳定。
+  pain_en: Public materials show the product targets native multi-touch, Unicode typing and two-way voice
+    without an iOS app, jailbreak or Developer Mode; by inference, manual tapping cannot cover voice and
+    complex touch, while Appium/XCUITest scripts are costly to maintain and constrained on-device, leaving
+    long regression cycles and unstable reproduction.
+  current_alternative: 人工在真机上操作、Appium/XCUITest 等脚本化自动化，或需要越狱、开发者模式与设备端测试应用的自动化工具。
+  current_alternative_en: Manual operation on real devices, scripted automation such as Appium/XCUITest,
+    or automation tools requiring jailbreak, Developer Mode or an on-device test app.
+  usage_reason: 推断：相较维护 Appium 脚本或人工点按，它通过 AirPlay 与 ESP32-S3 蓝牙 HID 从外部向真机发送触控、Unicode 输入和语音，省去在设备端安装测试应用或编写维护脚本这一步，因此需要覆盖语音与复杂触控回归的测试团队会在真机验证环节选择它。
+  usage_reason_en: 'Inference: compared with maintaining Appium scripts or manual tapping, it sends touch,
+    Unicode typing and voice to the real device externally over AirPlay and ESP32-S3 Bluetooth HID, removing
+    the step of installing an on-device test app or writing and maintaining scripts, so QA teams covering
+    voice and complex-touch regressions would choose it for real-device verification.'

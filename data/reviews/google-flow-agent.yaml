@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: Flow Agent completes visuals, voice and music in one chat, removing the
     step of stitching multiple tools, so marketers producing short videos in volume may choose it; output
     quality and editability lack public evidence.'
+- id: req-full-google-flow-agent-2026-12-27
+  project_slug: google-flow-agent
+  level: full
+  reviewed_at: '2026-12-27T01:55:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决小商家或营销人员快速拿到带配音和音乐的 60 秒短视频的需求，痛点在于脚本、画面、配音、音乐需分头处理，外包或剪辑耗时且成本高；此为工作流结构推理，公开材料仅有产品定位，无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-84024e4fb14f9c46
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位描述，没有用户评价、采用规模或重复使用证据，无法判断营销人员是否已把它留在工作流里；现有证据均为 Google 通用页面，未指向该代理本身。
+    evidence_ids:
+    - ev-dd66836473482709
+    - ev-9de07600b0701764
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费方或收入路径；按产品定位推断可能由小商家或营销团队按订阅付费，但这是判断而非已验证事实，现有 pricing 类证据只是 Google 通用搜索页。
+    evidence_ids:
+    - ev-02fbd1709f132d57
+    - ev-456028fae75fdfdd
+  - gate: truth
+    status: insufficient
+    reason: 成片质量、可编辑程度、交付格式与版权归属均未在公开材料中说明，无法确认承诺能否确定性交付；现有 retention 类证据为 Google 通用页面，不构成交付结果证据。
+    evidence_ids:
+    - ev-fffe94dc3f544726
+    - ev-22f3ea0da89215a9
+  next_validation: 收集 Google Flow 官方产品页或定价页，确认收费方式、成片可编辑性、交付格式与版权条款。
+  market: ''
+  job: 营销人员或小商家在需要一条 60 秒短视频投放或发布时，用一段对话描述内容，由代理生成画面、配音和音乐，拿到可直接发布的成片。
+  job_en: Marketers or small businesses who need a 60-second short video for posting describe the content
+    in one chat and receive a publishable clip with visuals, voice and music.
+  pain: 公开材料只给出产品定位，未提供用户抱怨；从任务结构推断，短视频需分别处理脚本、画面、配音与音乐，小商家或单人营销者缺少剪辑资源，外包或逐工具拼接耗时且成本高。
+  pain_en: Public material gives only the product positioning, not user complaints; inferred from the
+    task structure, short video requires separate handling of script, visuals, voice and music, and small
+    businesses or solo marketers lack editing resources, so outsourcing or stitching tools is slow and
+    costly.
+  current_alternative: 视频剪辑软件手工制作、外包给制作方，或分别用多个生成工具产出画面、配音、音乐后再拼接。
+  current_alternative_en: Manual editing in video software, outsourcing production, or generating visuals,
+    voice and music in separate tools and stitching them together.
+  usage_reason: 推断：相较逐工具拼接，代理在一次对话中同时产出画面、配音和音乐，省去跨工具导出与对齐的步骤，因此需要频繁产出短视频、又无剪辑人手的营销人员或小商家会在赶发布节点时选择它；成片质量与可编辑性尚无公开证据。
+  usage_reason_en: 'Inference: compared with stitching tools one by one, the agent produces visuals, voice
+    and music in a single chat, removing cross-tool export and alignment steps, so marketers or small
+    businesses without editing staff would choose it when a posting deadline is near; output quality and
+    editability lack public evidence.'

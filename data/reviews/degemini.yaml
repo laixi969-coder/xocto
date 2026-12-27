@@ -182,3 +182,50 @@
     modules at the page level, saving the identification and scrolling step each time and restoring search
     results and document interfaces; users sensitive to information accuracy or preferring a clean interface
     would choose it during daily search and office work.'
+- id: req-full-degemini-2026-12-27
+  project_slug: degemini
+  level: full
+  reviewed_at: '2026-12-27T01:54:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户在 Google 搜索与办公套件中被平台插入的 Gemini 与 AI Overviews 干扰、无法关闭的需求；痛点具体，旧替代是手动滚动或换搜索引擎，扩展可在页面层移除模块。此为工作流结构推理，尚无用户评价佐证。
+    evidence_ids:
+    - ev-120c85d160a3d481
+    - ev-0dd84c093b4a1001
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库有约 50 星，说明存在一定关注，但公开材料没有用户评价、issue 讨论或持续使用证据，无法判断屏蔽需求是否形成共识。
+    evidence_ids:
+    - ev-120c85d160a3d481
+  - gate: model
+    status: insufficient
+    reason: 产品免费开源且无追踪，未披露付费路径；可能的买方是个人用户或企业 IT，这是判断而非已验证事实，公开材料未显示收入或采购记录。
+    evidence_ids:
+    - ev-120c85d160a3d481
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明屏蔽在 Google 改版后是否稳定、扩展所需权限范围及安全边界，也未提供可复现的兼容性测试结果。
+    evidence_ids:
+    - ev-120c85d160a3d481
+  next_validation: 查看该开源仓库的 issue、release 记录与 Chrome/Firefox 商店评价，确认屏蔽功能在 Google 改版后的稳定性、权限范围及用户反馈。
+  market: ''
+  job: 在 Google 搜索、Gmail、Docs、Sheets、Slides 和 Drive 中工作的用户，在页面被插入 Gemini 与 AI Overviews 模块时，希望屏蔽这些模块，恢复只含原始链接与文档内容的界面，以完成检索和办公任务。
+  job_en: Users working in Google Search, Gmail, Docs, Sheets, Slides and Drive want to block inserted
+    Gemini and AI Overviews modules so the interface returns to original links and document content, letting
+    them complete search and office tasks.
+  pain: 公开材料显示 Google 已在搜索与办公套件中嵌入 Gemini 与 AI Overviews；对需要直接查看原始链接、核对来源或保持简洁界面的用户，这些模块占据顶部位置并打断原有流程，且平台未提供关闭开关。这是基于产品说明与工作流的结构推理，尚无用户抱怨或评价直接佐证。
+  pain_en: Public materials show Google embeds Gemini and AI Overviews in Search and office apps; for
+    users who need to see original links, verify sources, or keep a clean interface, these modules occupy
+    top positions and interrupt the existing flow, with no platform toggle to turn them off. This is structural
+    inference from product descriptions and workflow, not yet backed by user complaints or reviews.
+  current_alternative: 手动滚动跳过 AI 摘要、改用其他搜索引擎或直接忍受界面变化；公开材料未显示 Google 提供官方关闭选项。
+  current_alternative_en: Manually scrolling past AI summaries, switching to another search engine, or
+    tolerating the interface changes; public materials show no official Google toggle to disable them.
+  usage_reason: 推断：相较每次手动滚动和辨认，扩展在页面层直接移除 Gemini 与 AI Overviews 模块，省去重复的跳过步骤，使搜索结果与文档界面恢复原样；对来源核对敏感或偏好简洁界面的用户会在日常搜索与办公时选择它。
+  usage_reason_en: 'Inference: compared with manually scrolling and identifying modules each time, the
+    extension removes Gemini and AI Overviews at the page level, saving repeated skip steps and restoring
+    search and document interfaces; users sensitive to source verification or preferring a clean interface
+    would choose it during daily search and office work.'

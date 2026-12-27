@@ -124,3 +124,48 @@
   usage_reason_en: With no public evidence of product capability, user feedback, or usage scenarios, there
     is no basis to explain why users would choose it over current practice; the product summary's feature
     description alone is not a usage reason.
+- id: req-full-instructor-ai-2026-12-27
+  project_slug: instructor-ai
+  level: full
+  reviewed_at: '2026-12-27T01:55:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了课程大纲与题库的生成任务，但全部公开证据均为词典对“instructor”一词的释义与同义词，未出现任何培训师痛点陈述、旧流程记录或采用行为，无法从公开事实还原需求强度与不采用后果。
+    evidence_ids:
+    - ev-0ce392f16e4e298b
+    - ev-bcda69a72ba7d504
+    - ev-02b50318b058c762
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Instructor AI 官网或仓库中的课程生成示例、用户评价与定价页，核验大纲和题库的实际输出质量、人工校对流程及付费方。
+  market: ''
+  job: 培训师或课程设计者在准备新课程时，把课程主题与教学目标整理成结构化大纲和配套题库，并在一个仪表盘中统一管理这些材料。
+  job_en: Trainers or instructional designers preparing a new course turn a topic and learning objectives
+    into a structured outline and quiz bank, then manage the materials in one dashboard.
+  pain: 公开证据中没有出现任何培训师或课程设计者关于大纲与题库编写负担的陈述、抱怨或工作流记录；现有证据仅为词典对“instructor”一词的释义与同义词，无法支持“手工逐条编写重复劳动多、材料分散难维护”这一痛点。
+  pain_en: No public evidence shows trainers or instructional designers describing the burden of writing
+    outlines and quiz banks; the only evidence is dictionary definitions and synonyms of the word 'instructor',
+    which cannot support the claimed pain of repetitive manual authoring and scattered materials.
+  current_alternative: 公开材料未记录任何实际替代行为；只能从任务结构推断旧做法可能是用 Word、PPT 或在线文档手工编写大纲并另行整理题库，或使用通用聊天助手零散生成后自行拼接，但这是推理而非已观察到的行为。
+  current_alternative_en: No actual alternative behavior is documented; one can only infer from the task
+    structure that the old approach might be writing outlines by hand in Word, PowerPoint or online docs
+    with quizzes compiled separately, or generating fragments with a general chatbot and stitching them
+    together — an inference, not observed behavior.
+  usage_reason: 推断：若产品确实能把大纲与题库生成放在同一仪表盘中，可减少在多个文档间复制拼接的步骤，适合需要快速产出成套课程材料的培训师；但公开证据未包含任何用户反馈、案例或输出示例，无法确认这一因果是否成立。
+  usage_reason_en: 'Inference: if the product truly puts outline and quiz generation in one dashboard,
+    it could reduce copy-and-stitch steps across documents for trainers needing a complete course package
+    quickly; however, no user feedback, case or output sample exists in the public evidence to confirm
+    this causal link.'

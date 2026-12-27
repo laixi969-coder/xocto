@@ -81,3 +81,57 @@
   usage_reason_en: 'The task is: Teams needing a self-hosted knowledge base want AI agents to read and
     operate on project documents and databases while retaining live co-editing Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-qotion-2026-12-27
+  project_slug: qotion
+  level: full
+  reviewed_at: '2026-12-27T01:57:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队在自托管知识库中整理项目文档和数据库、同时让 AI 代理读取或操作内容并保留实时协作的需求；公开仓库说明产品提供自托管、数据库、实时协作与内置 MCP 服务器，结构上可还原旧流程需在文档工具与外部代理间搬运内容的摩擦，但痛点强度与不采用代价属工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+    - ev-3ee840a4d08cd2b4
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 147 至 186 个收藏，说明开发者社区注意到该项目，但收藏只反映关注度，不能证明目标团队已持续采用或形成共识；缺少 issue、讨论或部署案例说明谁在何种场景使用。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+    - ev-3ee840a4d08cd2b4
+  - gate: model
+    status: insufficient
+    reason: 这是开源自托管项目，公开材料未说明付费主体、定价或商业路径；钱可能来自企业自托管支持、托管服务或纯社区维护，这是判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 MCP 服务器允许代理执行的具体动作、权限边界与人工确认环节，也未提供部署文档或可复现实测，交付能否稳定发生及安全边界尚缺公开证据。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+    - ev-3ee840a4d08cd2b4
+  next_validation: 追踪 qotion 仓库的 README、部署文档与 issue/discussion，确认 MCP 服务器可执行的具体动作、权限与人工确认机制，以及是否有团队公开描述其部署场景与替代的旧流程。
+  market: ''
+  job: 需要自托管知识库的团队在整理项目文档和数据库时，打开 qotion 进行实时协作编辑，并让 AI 代理通过内置 MCP 服务器读取或操作这些内容，以完成文档与数据库的维护。
+  job_en: Teams that need a self-hosted knowledge base open qotion to co-edit project documents and databases
+    in real time, while letting AI agents read or operate on that content through the built-in MCP server
+    to maintain the documents and databases.
+  pain: 公开材料只说明产品提供自托管、实时协作和 MCP 服务器，未提供用户抱怨、不采用代价或发生频率的证据；从工作流结构推断，团队若既要数据留在自有环境，又要让 AI 代理直接读写知识库，通常需要在自托管文档工具与外部代理之间手工搬运内容，这一摩擦是产品试图消除的痛点。
+  pain_en: Public materials only state that the product offers self-hosting, live co-editing and an MCP
+    server, with no user complaints, cost of non-adoption or frequency evidence; by workflow inference,
+    teams that need data to stay in their own environment while letting AI agents read and write the knowledge
+    base usually have to manually move content between a self-hosted document tool and an external agent,
+    which is the friction the product targets.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从产品定位推断，可能的旧做法是使用 Notion 等托管知识库，或自托管文档工具再配合外部脚本、API 把内容喂给 AI
+    代理。
+  current_alternative_en: Public materials do not state the specific current alternative; by inference
+    from the product positioning, the old approach is likely a hosted knowledge base such as Notion, or
+    a self-hosted document tool combined with external scripts or APIs to feed content to AI agents.
+  usage_reason: 推断：相较托管知识库或自托管工具加外部脚本的旧做法，qotion 把实时协作文档、数据库和 MCP 服务器放在同一自托管实例中，AI 代理可直接读取或操作知识库内容，减少手工导出、复制或维护独立
+    API 桥接的步骤，因此重视数据自持且希望代理直接操作知识库的团队会在整理项目文档和数据库时选择它。
+  usage_reason_en: 'Inference: compared with a hosted knowledge base or a self-hosted tool plus external
+    scripts, qotion places live co-editing documents, databases and an MCP server in one self-hosted instance,
+    so AI agents can read or operate on the knowledge base directly, reducing manual export, copying or
+    maintaining a separate API bridge; teams that value data ownership and want agents to operate on the
+    knowledge base directly would therefore choose it when organizing project documents and'

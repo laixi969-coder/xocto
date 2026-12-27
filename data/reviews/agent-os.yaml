@@ -130,3 +130,52 @@
     uses a local index to locate files and a plugin task runner to execute scripts directly, reducing
     manual path finding and repeated command entry. Developers needing cross-project search and batch
     scripts would choose it.'
+- id: req-full-agent-os-2026-12-27
+  project_slug: agent-os
+  level: full
+  reviewed_at: '2026-12-27T01:53:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地项目文件分散、跨项目查找与脚本任务缺少统一入口的需求，痛点是手工路径与终端切换成本；公开材料仅给出产品能力，价值判断属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-62721a8f9bd91c61
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 83 增至 273 再到 416，属关注度与规模信号，不能证明持续采用；缺少 issue、讨论、用户反馈或客户案例说明谁在什么场景下反复使用。
+    evidence_ids:
+    - ev-62721a8f9bd91c61
+    - ev-ce923f8e58738cd8
+    - ev-40f8d7d43227acee
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，买方与收入来源不明；这是判断而非已验证事实，不因此否定需求成立。
+    evidence_ids:
+    - ev-62721a8f9bd91c61
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明索引准确性、插件任务执行失败处理与人工确认边界，承诺能否确定性交付仍缺公开证据。
+    evidence_ids:
+    - ev-62721a8f9bd91c61
+  next_validation: 收集 agent-os 仓库的 issue、discussion 或演示记录，核验本地索引准确性、插件任务执行结果与失败处理机制。
+  market: ''
+  job: Windows 开发者在多个本地项目间查找文件、定位代码并运行脚本化任务时，打开 agent-os 工作区，用本地文件索引检索目标文件，再由插件式任务运行器执行自动化脚本，把检索与执行放在同一入口完成。
+  job_en: Windows developers working across several local projects open the agent-os workspace to locate
+    files via a local file index and then run scripted automation through a plugin-based task runner,
+    keeping search and execution in one entry point.
+  pain: 公开材料只说明产品把本地文件索引与插件任务运行器合在一个工作区，未给出用户抱怨或案例；据此推断，痛点是本地文件分散、跨项目查找依赖手工路径与终端命令、脚本任务缺少统一入口，切换成本高。
+  pain_en: Public material only states the product combines a local file index with a plugin task runner
+    in one workspace, with no user complaints or cases; inferred pain is scattered local files, cross-project
+    search relying on manual paths and terminal commands, and scripted tasks lacking a unified entry point,
+    raising switching costs.
+  current_alternative: 开发者目前用 IDE 搜索、终端脚本、文件管理器或自建批处理脚本分别完成查找与执行。
+  current_alternative_en: Developers currently use IDE search, terminal scripts, file managers, or self-built
+    batch scripts to handle search and execution separately.
+  usage_reason: 推断：相较在 IDE、终端和文件管理器之间来回切换，agent-os 用本地索引直接定位文件并由插件任务运行器就地执行脚本，省去手工拼路径和重复输入命令；需要跨项目检索并批量跑脚本的
+    Windows 开发者会在这种场景选择它。
+  usage_reason_en: 'Inference: compared with switching among an IDE, terminal, and file manager, agent-os
+    locates files through a local index and runs scripts in place via a plugin task runner, removing manual
+    path assembly and repeated command entry; Windows developers needing cross-project search plus batch
+    scripts would choose it in that situation.'

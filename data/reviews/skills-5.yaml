@@ -85,3 +85,50 @@
     could skip from-scratch prompt authoring and version management after installation, so users needing
     to add domain capability quickly might try it; however, public materials provide no installation,
     usage or outcome evidence, so this choice rationale cannot be confirmed.'
+- id: req-full-skills-5-2026-12-27
+  project_slug: skills-5
+  level: full
+  reviewed_at: '2026-12-27T01:57:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理缺少领域知识与可复用流程的需求，痛点是用户需自行编写提示与工具说明且难以管理版本；公开材料仅支持结构推理，缺少用户抱怨或采用数据。
+    evidence_ids:
+    - ev-f48acf2943dff337
+  - gate: consensus
+    status: insufficient
+    reason: 仅有目录简介与 SkillMD 聚合页，缺少 skills 仓库的 issue、讨论或用户反馈，无法判断技能包是否被实际安装使用。
+    evidence_ids:
+    - ev-f48acf2943dff337
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露收费方式；推断可能靠企业技能库或托管服务变现，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f48acf2943dff337
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明技能包的实际效果与适用代理，交付质量无法核验。
+    evidence_ids:
+    - ev-f48acf2943dff337
+  next_validation: 收集 skills 仓库的 issue、讨论或技能包使用示例，核验其是否被代理实际安装并产生可核对结果。
+  market: ''
+  job: 使用 AI 代理的开发者或研究人员，在需要让代理调用 BUBU Brain 记忆、通过 MCP 访问 BUBU DATA 或执行 PIA-mRNA 领域任务时，安装对应技能包并按 SKILL.md
+    说明完成具体任务。
+  job_en: Developers or researchers using AI agents who, when needing an agent to call BUBU Brain memory,
+    access BUBU DATA over MCP, or perform PIA-mRNA domain tasks, install the corresponding skill package
+    and execute the task per its SKILL.md instructions.
+  pain: 代理缺少领域知识和可复用流程，用户需自行编写提示词与工具说明，且难以保证技能版本一致；公开材料未提供用户抱怨或采用数据，此痛点为基于产品说明的结构推理。
+  pain_en: Agents lack domain knowledge and reusable procedures; users must write prompts and tool instructions
+    themselves and struggle to keep skill versions consistent. Public materials provide no user complaints
+    or adoption data; this pain is a structural inference from product descriptions.
+  current_alternative: 自己编写提示词和工具说明，或从零搭建代理的记忆与数据接入；公开证据显示 SkillMD 等目录已聚合大量代理技能包，说明手工编写与目录检索是常见替代。
+  current_alternative_en: Writing prompts and tool instructions by hand, or building agent memory and
+    data access from scratch; public evidence shows directories like SkillMD aggregate large numbers of
+    agent skills, indicating manual authoring and directory search are common alternatives.
+  usage_reason: 推断：相比自己编写提示词和工具说明，skills 提供带版本校验的现成技能包，用户安装后即可让代理调用记忆或数据，省去从零编写和版本管理，因此需要快速给代理加领域能力的用户会尝试。
+  usage_reason_en: 'Inference: compared with writing prompts and tool instructions by hand, skills offers
+    ready-made versioned packages so users can let agents call memory or data after installation, skipping
+    from-scratch authoring and version management, so users needing to add domain capability quickly would
+    try it.'

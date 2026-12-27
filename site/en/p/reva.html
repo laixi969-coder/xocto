@@ -86,34 +86,34 @@
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not yet show how users complete this job today or what they replace.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not state how users currently complete this job, nor whether it replaces manual IDA/Ghidra analysis, cloud sandboxes, or other AI-assisted tools.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>The trend is to place an AI analyst inside isolated sandboxes and toolchains for reverse engineering rather than using chat-only Q&amp;A. An entry point is self-hosted sample analysis, evidence retention, and human review for security teams; without guaranteed sandbox isolation and traceable results, it will struggle to replace existing reverse-engineering tools.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>The task is: Security researchers analyzing unfamiliar binaries submit samples to a self-hosted workbench, where an AI analyst assists inspection inside a per-file sandbox and organizes findings Public materials do not yet explain why users choose this product over their existing approach.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: if self-hosting and per-file sandboxing avoid handing sensitive samples to third-party cloud services while the AI analyst reduces manual disassembly and tool switching, researchers analyzing non-shareable samples might choose it; however, no public adoption or feedback evidence supports this motive.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Security researchers analyzing unfamiliar binaries submit samples to a self-hosted workbench, where an AI analyst assists inspection inside a per-file sandbox and organizes findings</p>
-      <p>The product targets friction in this job, but public user evidence does not yet show the cost, frequency, or consequence of leaving it unsolved.</p>
-      <strong>Worth trying</strong>
+      <p>Security researchers who receive an unfamiliar binary submit it to a self-hosted workbench, where an AI analyst assists inspection inside a per-file sandbox and calls analysis tools through an MCP toolchain, then organizes the findings.</p>
+      <p>Public materials contain only the product summary; no user feedback, issue, or case describes the concrete pain of analyzing unfamiliar binaries (manual disassembly time, inability to upload samples to the cloud, fragmented toolchains), so pain intensity and consequences remain unestablished.</p>
+      <strong>Worth dissecting</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>reva targets security researchers analyzing unfamiliar binaries: users submit samples to a self-hosted workbench, where an AI analyst assists inspection in a per-file sandbox and invokes analysis tools through an MCP toolchain. The exact report format, human-review boundary, and actual analysis quality still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>The task is: Security researchers analyzing unfamiliar binaries submit samples to a self-hosted workbench, where an AI analyst assists inspection inside a per-file sandbox and organizes findings Public materials do not yet explain why users choose this product over their existing approach.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: if self-hosting and per-file sandboxing avoid handing sensitive samples to third-party cloud services while the AI analyst reduces manual disassembly and tool switching, researchers analyzing non-shareable samples might choose it; however, no public adoption or feedback evidence supports this motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Supported</strong>
+            <strong>Challenged</strong>
           </div>
-          <p>The assessment is recorded; an English explanation is pending.</p>
+          <p>The product claims to help users complete: “reva targets security researchers analyzing unfamiliar binaries: users submit samples to a self-host”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,9 +121,6 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
-          <div class="gate-links" aria-label="Evidence confidence">
-            <a href="https://github.com/EynaExp/reva#readme" target="_blank" rel="noopener">reva · 2026-12-25 ↗</a>
-          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -160,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-26</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -186,20 +183,25 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/EynaExp/reva#readme" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">reva</span>
-        <span class="row-desc">Open-source signal · REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain. | repository stars: 110</span>
-        <span class="row-tail">2026-12-25</span>
-      </div></a></li>
       <li><a href="https://app.joinreva.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Reva</span>
         <span class="row-desc">User pain · Automates your guest review strategy, uncover action business insights, save hours of work each week, and drive more direct bookings.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.revarewards.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Points-Based Loyalty - REVA (Revance Rewards)</span>
+        <span class="row-desc">User pain · REVA is the official loyalty program of DAXXIFY®, Teoxane RHA® Collection, and SkinPen®. Earn and save on your favorite treatments with participating providers.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.reva.edu.in/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">REVA - Top Private University in Bangalore, Karnataka</span>
         <span class="row-desc">User pain · Established in 2012 as REVA Group of Institutions, in less than a decade, the Government of Karnataka granted University status to REVA in 2013. REVA University is one of the leading universities in Bangalore offering a range of undergraduate, postgraduate, diploma and PhD programmes.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/EynaExp/reva#readme" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">reva</span>
+        <span class="row-desc">Open-source signal · REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain. | repository stars: 110</span>
+        <span class="row-tail">2026-12-25</span>
       </div></a></li>
       <li><a href="https://play.google.com/store/apps/details?id=in.mohalla.reva&amp;hl=en" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Reva - Personal AI Astrologer - Apps on Google Play</span>
@@ -244,7 +246,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1384 in AI + Dev →
+        1398 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -336,7 +338,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4633 cases · 178 business reads</span>
+    <span>4686 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-27</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

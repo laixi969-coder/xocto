@@ -175,3 +175,47 @@
     straight to the chosen model and lets the agent act, removing the ''transcribe then operate by hand''
     step; however the action scope, confirmation and undo mechanisms are undisclosed, so the actual step
     reduction cannot be checked.'
+- id: req-full-wingsuit-2026-12-27
+  project_slug: wingsuit
+  level: full
+  reviewed_at: '2026-12-27T01:58:23Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要只说明语音交给模型并由代理执行，未给出用户痛点、旧流程步骤、不采用后果或任何用户反馈；现有证据均为翼装飞行装备与通用 AI 定义，与产品无关，无法还原需求结构。
+    evidence_ids:
+    - ev-55056220f1f52263
+    - ev-d6969e29b678ee9b
+    - ev-366cb6a7a15705e9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 wingsuit 官方仓库 README、issue 与 discussion，确认其支持的具体语音动作、人工确认机制及用户实际使用反馈。
+  market: ''
+  job: Mac 用户在双手被占用或不便敲键盘时，对着电脑说出指令，让 AI 代理在本机完成打开应用、整理文件或执行命令等具体任务。
+  job_en: Mac users whose hands are busy or who cannot easily type speak commands to have an AI agent
+    open apps, organize files or run commands on their machine.
+  pain: 公开材料未提供用户痛点证据；候选摘要仅描述产品功能，未说明旧流程中哪一步难受、不采用会失去什么，也未出现用户抱怨或工作流记录。
+  pain_en: No public evidence of user pain is provided; the candidate summary only describes product features
+    and does not show which step of the old workflow hurts, what is lost by not adopting it, or any user
+    complaint or workflow record.
+  current_alternative: 公开材料未记录用户当前如何绕过该任务；候选摘要提到 OpenAI Skydive 作为替代，但没有说明其流程、用户行为或选择理由。
+  current_alternative_en: Public materials do not record how users currently work around this task; the
+    candidate summary mentions OpenAI Skydive as an alternative but gives no workflow, user behavior or
+    reason for choosing it.
+  usage_reason: 推断：若产品能把语音直接交给模型并由代理执行动作，可省去听写后再手动操作的步骤；但可执行动作范围、人工确认机制和交付结果均未披露，无法核对它相较旧做法具体减少了哪一步负担。
+  usage_reason_en: 'Inference: if the product passes speech directly to a model and lets the agent act,
+    it could remove the step of dictating and then operating manually; however, the range of actions,
+    confirmation mechanism and delivered result are undisclosed, so the specific burden reduced versus
+    the old way cannot be checked.'

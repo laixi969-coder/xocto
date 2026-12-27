@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if AI can read audience data and assets directly and generate campaign
     plans, it reduces manual setup and repeated adjustment, so marketing teams needing fast launch and
     budget control would try it; actual capability is unverified.'
+- id: req-full-outmarket-grows-revenue-10x-in-2026-raises-more-than-50-mill-2026-12-27
+  project_slug: outmarket-grows-revenue-10x-in-2026-raises-more-than-50-mill
+  level: full
+  reviewed_at: '2026-12-27T01:56:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决营销团队投放前配置素材与方案、上线后核对效果并调预算的需求；公开材料仅证实收入增长与融资，痛点与旧流程属工作流结构推理，未解决则预算易浪费。
+    evidence_ids:
+    - ev-f9ead916f9ad7a38
+  - gate: consensus
+    status: insufficient
+    reason: 仅有收入增长与融资报道，属规模与关注度证据；没有客户案例、用户反馈或重复使用数据，无法判断持续采用与强场景。
+    evidence_ids:
+    - ev-f9ead916f9ad7a38
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式；品牌方或营销团队可能付费，但这是判断而非已验证事实，收入增长报道也未说明付费路径。
+    evidence_ids:
+    - ev-f9ead916f9ad7a38
+  - gate: truth
+    status: insufficient
+    reason: 未披露 AI 具体接收什么数据、执行什么动作及人工确认边界，交付确定性无法核验；收入增长报道不能替代交付结果证据。
+    evidence_ids:
+    - ev-f9ead916f9ad7a38
+  next_validation: 收集 Outmarket 官方产品页或客户案例，核验其 AI 投放流程的输入、交付物与人工确认环节。
+  market: ''
+  job: 营销团队在活动投放前整理受众数据与活动素材，生成并优化投放方案；活动上线后由品牌方核对投放效果并调整预算。
+  job_en: Marketing teams consolidate audience data and campaign assets before launch to generate and
+    optimize campaign plans; after launch, brand teams check performance and reallocate budget.
+  pain: 公开材料只给出收入增长与融资报道，未描述具体痛点；按工作流结构推理，投放配置与素材制作依赖人工反复调整，效果核对滞后，预算容易浪费。
+  pain_en: Public material only reports revenue growth and funding, with no stated pain; by workflow inference,
+    campaign setup and asset production rely on repeated manual adjustment, performance checks lag, and
+    budget is easily wasted.
+  current_alternative: 营销团队通常在广告平台后台、表格与人工经验中配置投放，或外包给代理公司；这是结构推理，公开材料未直接描述旧做法。
+  current_alternative_en: Marketing teams typically configure campaigns in ad platform dashboards, spreadsheets
+    and manual experience, or outsource to agencies; this is structural inference, not stated in public
+    material.
+  usage_reason: 推断：若 AI 能直接读取受众数据与素材并生成投放方案，可减少人工配置与反复调整的步骤，因此需要快速上线并控制预算的营销团队会尝试；产品实际输入与交付尚未核验。
+  usage_reason_en: 'Inference: if AI can read audience data and assets directly and generate campaign
+    plans, it removes manual setup and repeated adjustment steps, so marketing teams needing fast launch
+    and budget control would try it; actual inputs and deliverables are unverified.'

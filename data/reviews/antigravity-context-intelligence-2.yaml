@@ -490,3 +490,50 @@
   usage_reason_en: 'Inference: if it accurately identifies what fills the context and why cache misses
     occur, developers gain a basis before compacting or switching sessions and reduce wasted tokens; however,
     data sources and accuracy are undisclosed, so the reason to choose it is not yet established.'
+- id: req-full-antigravity-context-intelligence-2-2026-12-27
+  project_slug: antigravity-context-intelligence-2
+  level: full
+  reviewed_at: '2026-12-27T01:54:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理上下文膨胀与缓存未命中导致成本和质量下降的痛点，旧替代是手动清空、重启会话与事后查账单；这是工作流结构推理，公开材料未提供用户抱怨或采用数据。
+    evidence_ids:
+    - ev-138688e4d4b5bd37
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据只有相邻开源扩展 owlr-ai 的仓库星数，不能归因到本产品；缺少本产品的开发者采用、评价或持续使用证据，强场景仅能由任务结构推断。
+    evidence_ids:
+    - ev-138688e4d4b5bd37
+    - ev-00a21a6b204f82c2
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价或付费路径；推断买方可能是使用 Antigravity 的团队或开发者，但这是判断而非已验证事实，缺少可核对的收费或采购记录。
+    evidence_ids:
+    - ev-138688e4d4b5bd37
+  - gate: truth
+    status: insufficient
+    reason: 上下文占用与缓存未命中数据的来源、准确性，以及是否依赖 Antigravity 未公开接口均未说明；公开材料无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-138688e4d4b5bd37
+  next_validation: 收集该扩展的仓库 issue、讨论或发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。
+  market: ''
+  job: 使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时，查看上下文窗口被哪些内容占满、提示缓存为何未命中，并据此决定何时压缩上下文或切换会话。
+  job_en: Developers using Google Antigravity inspect what fills the context window and why prompt cache
+    misses occur when a session slows down or costs rise, then decide when to compact the context or switch
+    sessions.
+  pain: 上下文被无关内容占满会降低回答质量，缓存未命中会推高 token 成本，而代理界面本身不解释这些原因；公开材料未提供用户抱怨或采用数据，痛点判断来自工作流结构推理。
+  pain_en: Irrelevant content filling the context degrades answers and cache misses raise token costs,
+    while the agent interface does not explain these causes; public materials contain no user complaints
+    or adoption data, so the pain judgment is a workflow-structure inference.
+  current_alternative: 依赖代理自带的状态栏、手动清空或重启会话，以及事后查看账单；公开材料未记录开发者实际采用的替代行为。
+  current_alternative_en: Relying on the agent's built-in status bar, manually clearing or restarting
+    sessions, and checking bills after the fact; public materials do not record developers' actual alternative
+    behavior.
+  usage_reason: 推断：相较盲目清空会话或事后看账单，它通过侧边栏、状态栏和 TUI 直接指出上下文占用来源与缓存未命中原因，让开发者在压缩或换会话前有依据，减少无效 token 消耗；该因果来自产品能力与任务结构，尚无用户反馈证实。
+  usage_reason_en: 'Inference: compared with blindly clearing sessions or checking bills afterward, it
+    uses a side pane, statusline and TUI to point to what fills the context and why cache misses occur,
+    giving developers a basis before compacting or switching sessions and reducing wasted tokens; this
+    causal link comes from product capability and task structure, not confirmed user feedback.'

@@ -41,3 +41,44 @@
   usage_reason_en: 'Inference: if the agent can produce a coherent video up to 60 seconds in one pass,
     users skip generating clip by clip and stitching manually, so marketers needing bulk ad assets would
     choose it under deadline; the report does not describe actual output quality.'
+- id: req-full-google-flow发布新智能体可制作长达60秒的视频-2026-12-27
+  project_slug: google-flow发布新智能体可制作长达60秒的视频
+  level: full
+  reviewed_at: '2026-12-27T01:55:35Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决把创意变成最长60秒视频的任务，但公开材料只有发布报道，未说明用户痛点、现有替代方式或不采用的后果，无法确认需求刚性。
+    evidence_ids:
+    - ev-2b67d4e92d8783c9
+    - ev-74bc5231d9e23721
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: Google Flow 官方产品页或发布说明中关于该智能体的输入、操作步骤、交付形式与定价的公开描述。
+  market: ''
+  job: 营销人员或视频创作者在需要投放素材或长片段视频时，把脚本或创意交给 Google Flow 的新智能体，生成最长60秒的视频，再人工筛选和修改。
+  job_en: Marketers or video creators needing ad assets or longer clips hand a script or concept to Google
+    Flow's new agent to generate videos up to 60 seconds, then manually review and revise.
+  pain: 公开材料未提供任何用户痛点证据：没有用户反馈、抱怨或工作流描述说明短片段拼接、补镜头或连贯性问题确实存在且足够刚性。
+  pain_en: 'The public material provides no user pain evidence: no user feedback, complaints, or workflow
+    descriptions show that clip stitching, extra shots, or coherence problems are real and rigid enough.'
+  current_alternative: 公开材料未说明用户当前如何完成同类任务，也未提供短片段生成工具、剪辑软件或外包剪辑等替代方式的证据。
+  current_alternative_en: The public material does not describe how users currently complete this task,
+    nor does it provide evidence of alternatives such as clip-generation tools, editing software, or outsourced
+    editing.
+  usage_reason: 推断：若智能体能一次产出最长60秒的连贯视频，用户可省去逐段生成和手动拼接；但报道未说明输入、步骤、交付质量或用户反馈，无法确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the agent can produce a coherent video up to 60 seconds in one pass,
+    users could skip clip-by-clip generation and manual stitching; however, the report does not describe
+    inputs, steps, output quality, or user feedback, so it is unclear which users would choose it.'

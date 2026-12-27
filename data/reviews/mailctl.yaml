@@ -78,3 +78,51 @@
   usage_reason_en: 'The task is: macOS users batch-search and organize Apple Mail messages and save drafts
     from Terminal or AI apps without sending Public materials do not yet explain why users choose this
     product over their existing approach.'
+- id: req-full-mailctl-2026-12-27
+  project_slug: mailctl
+  level: full
+  reviewed_at: '2026-12-27T01:56:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 macOS 用户在终端或 AI 应用中批量检索、整理 Apple Mail 并保存草稿的需求；公开说明显示其通过读取、搜索、整理和保存草稿完成交付，并以不发送保留人工确认边界。痛点强度与旧流程细节属工作流结构推理，尚无用户反馈量化验证。
+    evidence_ids:
+    - ev-a10c9f88c29d1ab9
+    - ev-755b124e49962c7c
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录显示约 41–42 个收藏，说明开发者社区已注意到该项目，但收藏只反映关注度，不能证明目标用户持续使用或形成共识；缺少 issue、讨论或用户反馈说明实际采用场景。
+    evidence_ids:
+    - ev-a10c9f88c29d1ab9
+    - ev-755b124e49962c7c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或收入路径；作为开源工具，钱可能来自个人开发者赞助、企业支持或托管服务，但这只是判断而非已验证事实，也未发现融资叙事。
+    evidence_ids:
+    - ev-a10c9f88c29d1ab9
+  - gate: truth
+    status: supported
+    reason: 公开说明明确产品只读取、搜索、整理并保存草稿，从不发送，最终发送需人工确认，贴近邮件处理的第一性目标并划清安全边界；但整理规则、交付格式和可复现的稳定性仍缺公开文档验证。
+    evidence_ids:
+    - ev-a10c9f88c29d1ab9
+    - ev-755b124e49962c7c
+  next_validation: 追踪 mailctl 仓库的 README、issue 与 discussion，核验实际整理规则、草稿交付格式及用户报告的使用场景。
+  market: ''
+  job: macOS 用户在终端或 AI 应用中处理 Apple Mail 邮件时，需要批量检索、整理邮件并把处理结果保存为草稿，同时保留人工最终发送确认。
+  job_en: macOS users working in Terminal or AI apps need to batch-search and organize Apple Mail messages
+    and save the results as drafts, while keeping final sending under human confirmation.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，Apple Mail 的图形界面难以被终端脚本或 AI 应用直接调用，用户若要在 AI 流程中批量处理邮件，需手动复制、导出或逐封操作，且自动化发送存在误发风险。
+  pain_en: Public materials describe product capability rather than user complaints; by workflow inference,
+    Apple Mail's GUI is hard for terminal scripts or AI apps to invoke directly, so users must manually
+    copy, export, or handle messages one by one, while automated sending carries mis-send risk.
+  current_alternative: 用户目前可能通过 Apple Mail 图形界面手动检索整理、使用 AppleScript 或导出邮件后交给脚本处理；公开材料未说明这些替代方式的具体使用情况。
+  current_alternative_en: Users may currently search and organize manually in Apple Mail's GUI, use AppleScript,
+    or export mail for scripts; public materials do not describe actual use of these alternatives.
+  usage_reason: 推断：相较手动在 Apple Mail 界面逐封操作或自行编写 AppleScript，mailctl 让终端或 AI 应用直接读取、搜索、整理邮件并保存草稿，把批量处理动作留在原工作流内，同时以“从不发送”把最终发送留给人工确认，因此需要
+    AI 辅助处理邮件又担心误发的 macOS 用户可能选择它。
+  usage_reason_en: 'Inference: compared with handling messages one by one in Apple Mail''s GUI or writing
+    AppleScript, mailctl lets terminal or AI apps directly read, search, organize, and save drafts within
+    the existing workflow, while ''never sends'' keeps final sending under human confirmation; macOS users
+    who want AI-assisted mail handling without mis-send risk may choose it.'

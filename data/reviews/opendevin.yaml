@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: the agent executes multi-step tasks continuously in a sandbox, reducing
     the burden of entering commands step by step and switching tools; developers who need terminal automation
     and care about execution isolation would choose it.'
+- id: req-full-opendevin-2026-12-27
+  project_slug: opendevin
+  level: full
+  reviewed_at: '2026-12-27T01:56:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在终端中串联多步编码任务的负担，沙箱执行回应安全顾虑；公开材料仅给出产品形态，任务类型与交付形式未披露，故为工作流结构推理而非用户采用证据。
+    evidence_ids:
+    - ev-199f279809e94f00
+  - gate: consensus
+    status: insufficient
+    reason: 408 星只是关注度信号，不能证明持续采用；缺少用户反馈、issue 讨论或客户案例说明谁在什么场景下反复使用。
+    evidence_ids:
+    - ev-199f279809e94f00
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、商业主体或付费路径；钱可能来自企业支持、托管服务或纯社区维护，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-199f279809e94f00
+  - gate: truth
+    status: insufficient
+    reason: 沙箱执行与多步任务求解是明确承诺，但未说明人工确认边界、失败回滚与结果校验方式，交付确定性无法从公开材料核对。
+    evidence_ids:
+    - ev-199f279809e94f00
+  next_validation: 收集 opendevin 仓库的 issue、discussion 与发布说明，核对实际使用反馈、任务类型、人工确认边界与失败处理方式。
+  market: ''
+  job: 开发者在终端里处理需要多步操作的编码任务（改文件、跑命令、看报错再修）时，把整段任务交给代理，由代理在沙箱中执行代码并返回结果。
+  job_en: When handling a multi-step coding task in the terminal (edit files, run commands, read errors,
+    fix), developers hand the whole task to an agent that executes code in a sandbox and returns the result.
+  pain: 公开材料只说明产品形态，未给出用户抱怨；从工作流结构推断，多步编码需要反复切换文件、执行命令、检查输出并手工串联步骤，且让模型直接操作本机存在安全顾虑。
+  pain_en: Public material states only the product form, not user complaints; inferred from workflow structure,
+    multi-step coding requires repeated switching among files, running commands, checking output and manually
+    chaining steps, and letting a model act on the local machine raises safety concerns.
+  current_alternative: 开发者手工在终端逐条执行命令，或使用 IDE 内的代码补全与单步助手，由人负责串联步骤与判断结果。
+  current_alternative_en: Developers manually run commands one by one in the terminal, or use in-IDE code
+    completion and single-step assistants, with the human chaining steps and judging results.
+  usage_reason: 推断：相较手工逐条执行，代理把多步任务在沙箱内连续执行并回传结果，省去开发者逐步输入命令与切换工具的环节，同时以隔离执行回应安全顾虑；需要终端内自动化且在意执行隔离的开发者会因此选择它。
+  usage_reason_en: 'Inference: versus running commands by hand, the agent executes the multi-step task
+    continuously inside a sandbox and returns the result, removing the step-by-step command entry and
+    tool switching while addressing safety via isolation; developers wanting terminal automation with
+    execution isolation would choose it.'

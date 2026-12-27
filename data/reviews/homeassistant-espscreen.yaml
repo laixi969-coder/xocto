@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: it packages screen-interface configuration into a reusable project, so
     users avoid writing LVGL layouts from scratch and get an always-on touch control panel on the wall;
     tinkerers would choose it during renovation or retrofits.'
+- id: req-full-homeassistant-espscreen-2026-12-27
+  project_slug: homeassistant-espscreen
+  level: full
+  reviewed_at: '2026-12-27T01:55:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决智能家居用户把 Home Assistant 控制放到本地触摸屏的需求，痛点是不想每次掏手机、墙面开关无法显示状态、自写 ESPHome/LVGL 界面门槛高；这是基于项目定位的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-e7e0d8cd2e767d72
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅有一句项目定位，未见 issue、讨论、采用或长期使用证据；中文生态检索也未发现相关公开资料，关注度无法归因到具体使用。
+    evidence_ids:
+    - ev-e7e0d8cd2e767d72
+    - ev-6bd964b21bd090e3
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，可能的收入来自成品面板、套件或安装服务，这是推断而非已验证事实。
+    evidence_ids:
+    - ev-e7e0d8cd2e767d72
+  - gate: truth
+    status: insufficient
+    reason: 未核验实际支持的屏幕型号、配置复杂度与交付稳定性，也未见用户反馈或可复现实测，承诺能否确定性交付仍缺证据。
+    evidence_ids:
+    - ev-e7e0d8cd2e767d72
+  next_validation: 收集该项目仓库的 issue、discussion 与 README 更新，核对实际支持的屏幕型号、配置步骤和用户反馈。
+  market: ''
+  job: 智能家居用户在装修或改造时，用一块 ESP32 触摸屏处理 Home Assistant 里的灯光、温控等设备控制，把开关与状态显示做成常驻墙面的本地面板。
+  job_en: During renovation or retrofit, smart-home users use an ESP32 touch screen to control Home Assistant
+    lights, climate and other devices, turning switches and state display into an always-on local wall
+    panel.
+  pain: 公开材料只给出项目定位（ESPHome/LVGL 触摸屏），痛点属结构推理：手机 App 需解锁、开应用、找设备，普通墙面开关无法显示状态，而从零写 ESPHome 与 LVGL 界面门槛高。
+  pain_en: 'Public material only states the project''s positioning (ESPHome/LVGL touch screens); the pain
+    is structural inference: phone apps require unlocking, opening an app and locating a device, ordinary
+    wall switches cannot show state, and writing ESPHome and LVGL interfaces from scratch is hard.'
+  current_alternative: 继续用手机 App 与普通墙面开关，或自行拼装 ESPHome 配置与现成屏幕固件。
+  current_alternative_en: Continue with phone apps and ordinary wall switches, or assemble ESPHome configurations
+    and existing screen firmware yourself.
+  usage_reason: 推断：相较从零写 LVGL 布局，它把屏幕界面配置封装为可复用项目，用户少走配置与布局这一步，就能在墙面得到常亮、可触摸的设备控制面板，因此愿意折腾智能家居的用户会在改造时选择它。
+  usage_reason_en: 'Inference: compared with writing LVGL layouts from scratch, it packages screen-interface
+    configuration into a reusable project, so users skip the configuration and layout step and get an
+    always-on touch control panel on the wall; tinkerers would choose it during retrofits.'

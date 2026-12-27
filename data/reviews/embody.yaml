@@ -292,3 +292,58 @@
     call real Macs, Linux machines, Android emulators and real phones through one MCP server, removing
     per-device setup and manual operation, so mobile QA teams with frequent real-device regression would
     choose it at release verification or when reproducing model-specific defects.'
+- id: req-full-embody-2026-12-27
+  project_slug: embody
+  level: full
+  reviewed_at: '2026-12-27T01:55:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决移动 QA 在真机与模拟器上执行回归、复现机型缺陷的需求，痛点是设备分散、代理无法触达、人工逐台操作；官方说明给出输入（代理经 MCP 接入）到交付（在真实设备执行并返回结果）的闭环，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-22b217490956266f
+    - ev-4e6fd96c6366aa12
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星数从 122 增至 129，仅说明开发者关注度，缺少团队采用、重复使用或客户案例的公开证据；中文生态覆盖范围内未发现相关公开讨论。
+    evidence_ids:
+    - ev-22b217490956266f
+    - ev-4e6fd96c6366aa12
+    - ev-9c98eb5cfcdc67ef
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价与买方，可能按设备时长或测试任务向 QA 团队、移动开发团队收费，这是判断而非已验证事实；仓库星数不构成付费路径证据。
+    evidence_ids:
+    - ev-22b217490956266f
+  - gate: truth
+    status: insufficient
+    reason: 官方说明只列出可接入的设备类型，未说明代理在真机上的权限边界、失败重试、结果回传格式与人工确认机制，交付确定性尚缺公开材料。
+    evidence_ids:
+    - ev-22b217490956266f
+    - ev-4e6fd96c6366aa12
+  next_validation: 收集 TestMu Embody 官方定价页或部署文档，确认按设备时长还是按测试任务计费，以及代理在真机上的权限边界与人工确认机制。
+  market: ''
+  job: 移动应用测试工程师在提交版本前，把回归用例交给 AI 代理，让代理在真实 iPhone、Android 手机、Android 模拟器和 iOS 模拟器上执行操作并返回运行结果，再由工程师确认缺陷与通过情况；QA
+    团队在排查只在特定机型或系统版本复现的缺陷时，也需要把代理接入对应真机环境复现问题。
+  job_en: Before a release, mobile QA engineers hand regression cases to an AI agent that operates real
+    iPhones, Android phones, Android emulators and iOS simulators and returns run results, which the engineer
+    then uses to confirm defects and pass status; QA teams also need agents attached to specific device
+    environments to reproduce defects that only appear on certain models or OS versions.
+  pain: 公开材料只给出产品能力，痛点属工作流推理：真机与模拟器分散在不同系统上，代理无法直接触达设备，回归与机型兼容排查依赖人工逐台操作或维护脚本，不解决的后果是版本验证周期被拉长、特定机型缺陷漏检。
+  pain_en: 'Public material only states product capability, so the pain is a workflow inference: real
+    devices and emulators are scattered across OSes, agents cannot reach them directly, and regression
+    plus device-compatibility triage depends on manual per-device operation or maintained scripts; the
+    consequence is longer release verification and missed device-specific defects.'
+  current_alternative: 团队自建设备农场或采购云真机平台，再由人工逐条执行测试步骤，或编写 Appium 等脚本驱动设备；代理类工具此前只能停留在本地模拟环境。
+  current_alternative_en: Teams build in-house device farms or buy cloud device platforms, then run test
+    steps manually or drive devices with scripts such as Appium; agent tooling previously stayed confined
+    to local simulated environments.
+  usage_reason: 推断：相较自建设备农场再人工驱动，它通过一个 MCP 服务器把真实 Mac、Linux 机器、模拟器和真机统一暴露给代理，省去逐台配置设备与手工点击这一步，并让代理直接在目标机型上执行动作，因此需要频繁真机回归或复现机型缺陷的移动
+    QA 团队会在版本验证时选择它。
+  usage_reason_en: 'Inference: compared with building a device farm and driving it manually, it exposes
+    real Macs, Linux machines, emulators and physical phones to agents through one MCP server, removing
+    per-device setup and manual tapping and letting the agent act directly on the target model, so mobile
+    QA teams doing frequent real-device regression or reproducing device-specific defects would choose
+    it at release verification.'

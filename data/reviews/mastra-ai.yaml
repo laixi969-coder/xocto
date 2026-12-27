@@ -127,3 +127,54 @@
   usage_reason_en: 'Inference: if the framework builds in evaluation and tracing, TypeScript teams avoid
     assembling their own observability and test pipeline, making it more attractive to teams that need
     to validate agent behavior quickly.'
+- id: req-full-mastra-ai-2026-12-27
+  project_slug: mastra-ai
+  level: full
+  reviewed_at: '2026-12-27T01:56:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 TypeScript 团队把 Agent 与 RAG 从原型推到生产时缺少评估与追踪、失败难定位的需求；公开材料说明其覆盖工作流、评估与追踪并可嵌入现有前后端框架，痛点与交付闭环属结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-06e0a28d31b1f495
+    - ev-d5c75c5a0285a539
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库描述与 412 星关注度，属于关注度而非采用证据；缺少 issue、讨论或用户评价说明开发者是否真的在项目中持续使用评估与追踪。
+    evidence_ids:
+    - ev-06e0a28d31b1f495
+    - ev-27c525543605fefc
+  - gate: model
+    status: insufficient
+    reason: 开源框架未披露定价、商业支持或托管服务，钱可能来自企业支持、云托管或 to VC，这是判断而非已验证事实；缺少付费路径的公开记录。
+    evidence_ids:
+    - ev-5e8cd033ff26ef10
+    - ev-044bf5df3767c735
+  - gate: truth
+    status: insufficient
+    reason: 评估与追踪能否稳定复现、如何接入现有项目、部署形态均无文档或实测支持；公开材料只给出框架定位，未说明确定性交付与人工边界。
+    evidence_ids:
+    - ev-242ccff8aa6fe45f
+    - ev-ad20ebce7e9583a4
+  next_validation: 追踪 mastra-ai 仓库的官方文档与 issue/discussion，确认评估与追踪的接入方式、部署形态及开发者实际使用反馈。
+  market: ''
+  job: TypeScript 开发者在已有 React/Next.js/Node 项目中接入大模型能力时，需要把 Agent、工作流与 RAG 管道组织成可部署的服务，并在上线前评估、追踪每次运行结果以定位失败。
+  job_en: TypeScript developers integrating LLM capabilities into existing React/Next.js/Node projects
+    need to organize agents, workflows and RAG pipelines into deployable services, and evaluate and trace
+    each run before release to locate failures.
+  pain: 公开材料称其目标是让 AI 应用从原型走向生产并保持可靠；结构推理上，Agent 与 RAG 输出不稳定，缺少评估与追踪时失败原因难定位，团队只能靠手写日志和测试脚本兜底，上线风险高。
+  pain_en: Public material states the goal is going from prototype to production-ready and reliable AI
+    apps; by structural inference, agent and RAG outputs are unstable, and without evaluation and tracing
+    failures are hard to locate, leaving teams to hand-roll logging and test scripts with high release
+    risk.
+  current_alternative: 自行拼接多个库并手写日志与测试脚本，或改用 Python 生态的框架，再单独接入观测工具。
+  current_alternative_en: Assembling multiple libraries by hand with custom logging and test scripts,
+    or switching to Python-ecosystem frameworks and bolting on separate observability tools.
+  usage_reason: 推断：相较自行拼接，框架把 Agent、工作流、RAG 与评估追踪放在同一 TypeScript 栈内，开发者不必为观测与测试另建链路，且可直接嵌入现有 React/Next.js/Node
+    项目或独立部署，因此需要快速验证 Agent 效果并上线的 TypeScript 团队会在原型转生产阶段选择它。
+  usage_reason_en: 'Inference: compared with hand-assembly, the framework keeps agents, workflows, RAG
+    and evaluation/tracing in one TypeScript stack, so developers avoid building a separate observability
+    and test pipeline and can embed it in existing React/Next.js/Node projects or deploy standalone; TypeScript
+    teams needing to validate agent behavior and ship will choose it at the prototype-to-production stage.'

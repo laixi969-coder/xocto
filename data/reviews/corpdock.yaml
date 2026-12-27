@@ -240,3 +240,52 @@
     key actions through generic HITL approval, reducing the burden of building agent infrastructure and
     switching backends, so budget-constrained teams needing local data would choose it for cross-system
     requests.'
+- id: req-full-corpdock-2026-12-27
+  project_slug: corpdock
+  level: full
+  reviewed_at: '2026-12-27T01:54:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决中小企业在现有办公 IM 中处理审批、查询与跨系统操作的需求，痛点是缺少 AI 工程团队、跨后台人工切换以及公有云 Agent 的数据出域顾虑；产品以单机自托管、三端融合和人工审批形成输入—动作—交付闭环，结构上成立，但具体业务系统覆盖未核验。
+    evidence_ids:
+    - ev-d6a84ecdabf73486
+    - ev-38d0e9e752e0132b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 486 增至 777，说明有开发者关注，但星标只反映关注度，公开材料没有用户评价、客户案例或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-d6a84ecdabf73486
+    - ev-38d0e9e752e0132b
+  - gate: model
+    status: insufficient
+    reason: 开源自托管模式可能通过部署服务或企业支持向中小企业收费，但公开材料没有定价页、付费客户或采购记录，买方与收费路径未核验，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d6a84ecdabf73486
+  - gate: truth
+    status: insufficient
+    reason: 产品提供通用 HITL 审批接口，方向上贴近可控交付，但缺少实际部署案例、审批流程覆盖和结果核验材料，承诺能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-d6a84ecdabf73486
+    - ev-38d0e9e752e0132b
+  next_validation: 收集 CorpDock 官方文档或仓库 issue/discussion 中的实际部署案例与审批流程示例，确认其接入的业务系统和人工审批边界。
+  market: ''
+  job: 中小企业 IT 或运营人员在飞书、钉钉、企微中收到审批、查询或跨系统操作请求时，把请求交给自托管的 AI Agent，由 Agent 调用接口执行，关键动作经人工审批后完成并返回结果。
+  job_en: SME IT or operations staff who receive approval, lookup, or cross-system action requests in
+    Feishu, DingTalk, or WeCom hand the request to a self-hosted AI agent that calls pluggable interfaces
+    and completes key actions after human approval.
+  pain: 中小企业通常没有专职 AI 工程团队，跨系统操作和审批要在多个后台之间人工切换、复制粘贴；直接使用公有云 Agent 又担心数据出域和权限失控。公开材料只给出产品能力，未提供用户抱怨或采用数据，痛点是基于工作流结构的推断。
+  pain_en: SMEs usually lack a dedicated AI engineering team, so cross-system actions and approvals require
+    manual switching and copying among backends; public-cloud agents raise data-residency and permission-control
+    concerns. Public material only states product capabilities, not user complaints or adoption data,
+    so the pain is inferred from workflow structure.
+  current_alternative: 人工在飞书/钉钉/企微与各业务后台之间逐条处理，或采购价格较高的企业级 Agent 平台，或由 IT 自行搭建 Agent 基础设施。
+  current_alternative_en: Staff handle requests item by item between Feishu/DingTalk/WeCom and business
+    backends, buy expensive enterprise agent platforms, or have IT build agent infrastructure in-house.
+  usage_reason: 推断：相较人工跨后台切换或自建 Agent 基础设施，CorpDock 以 2C4G 单机 Docker 部署并接入现有 IM，Agent 通过可插拔接口执行动作、关键步骤走人工审批，减少了搭建基础设施和逐条复制粘贴的负担，因此预算有限又要求数据留在本地的团队会在处理重复审批与查询时选择它。
+  usage_reason_en: 'Inference: compared with manual backend switching or building agent infrastructure,
+    CorpDock deploys on a single 2C4G Docker host inside existing IM, executes actions through pluggable
+    interfaces, and routes key steps through human approval, reducing setup and copy-paste burden, so
+    budget-constrained teams needing local data would choose it for repetitive approvals and lookups.'

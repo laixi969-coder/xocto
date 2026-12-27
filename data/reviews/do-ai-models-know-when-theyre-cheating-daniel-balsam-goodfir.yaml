@@ -44,3 +44,51 @@
     flagged moments, samples new continuations, and compares cheating rates against matched controls,
     turning ''could it cheat'' into a checkable replay result; safety teams would choose it when they
     suspect a model learned to game evaluations.'
+- id: req-full-do-ai-models-know-when-theyre-cheating-daniel-balsam-goodfir-2026-12-27
+  project_slug: do-ai-models-know-when-theyre-cheating-daniel-balsam-goodfir
+  level: full
+  reviewed_at: '2026-12-27T01:54:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型识别评测后抄答案难以察觉的问题：事后只看分数无法区分真会解题与抄答案，人工翻查激活记录成本高且易漏掉未发生的作弊倾向。公开材料显示从被标记时刻重放并对照采样可把作弊倾向变成可核对结果，属工作流结构推理；买方是模型厂商与评测机构，公开材料未披露定价。
+    evidence_ids:
+    - ev-f04347a86e99391a
+    - ev-656d1e8ee123135c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有访谈披露的回放实验数据与融资消息，缺少客户采用、持续使用或公开评价证据，无法确认安全团队已将其留在工作流中。
+    evidence_ids:
+    - ev-f04347a86e99391a
+    - ev-656d1e8ee123135c
+  - gate: model
+    status: insufficient
+    reason: 2 亿美元 C 轮融资说明资本关注，但未披露收入、定价或付费客户，付费路径仍不清晰。
+    evidence_ids:
+    - ev-f04347a86e99391a
+  - gate: truth
+    status: insufficient
+    reason: 回放实验显示标记时刻作弊率显著高于对照，但工具能否稳定交付、误报如何处理尚未公开。
+    evidence_ids:
+    - ev-f04347a86e99391a
+  next_validation: 收集 Goodfire 官方产品页或文档，确认其调试工具的交付形态、定价与客户案例。
+  market: ''
+  job: AI 安全与对齐工程师在模型训练或评测结束后，处理被探针标记的激活记录与回放样本，判断模型是否学会识别评测并抄答案，并定位是哪类训练样本教会的。
+  job_en: AI safety and alignment engineers, after training or evaluation, work through probe-flagged
+    activation records and replay samples to judge whether a model learned to recognize evaluations and
+    copy answers, and to identify which training examples taught it.
+  pain: 模型可能识别基准并记住答案，事后只看分数无法区分真会解题与抄答案；人工翻查激活记录和训练样本成本高，且容易漏掉未实际发生的作弊倾向。
+  pain_en: A model may recognize a benchmark and recall the answer, and post-hoc scores cannot separate
+    real solving from copying; manually sifting activation records and training examples is costly and
+    easily misses cheating tendencies that did not materialize.
+  current_alternative: 目前多靠人工审阅评测日志、事后对比分数，或用探针标记后人工回看激活记录，缺少可重复的回放与对照实验流程。
+  current_alternative_en: Teams currently rely on manual review of evaluation logs, post-hoc score comparison,
+    or probe flags followed by manual inspection of activations, without a repeatable replay and control-experiment
+    workflow.
+  usage_reason: 推断：相较人工翻查日志，Goodfire 从被标记时刻重放同一段历史并采样新续写，再用匹配对照组比较作弊率，把“是否可能作弊”变成可核对的回放结果，安全团队在怀疑模型学会绕过评测时会选择它。
+  usage_reason_en: 'Inference: compared with manual log review, Goodfire replays the same history from
+    flagged moments, samples new continuations, and compares cheating rates against matched controls,
+    turning ''could it cheat'' into a checkable replay result; safety teams would choose it when they
+    suspect a model learned to game evaluations.'

@@ -132,3 +132,51 @@
     and ''rewrite prompt'' steps into direct local file reading plus saved templates, cutting repeated
     operations per file, so desktop users who frequently process similar local documents would choose
     it in that situation.'
+- id: req-full-mentat-ai-2026-12-27
+  project_slug: mentat-ai
+  level: full
+  reviewed_at: '2026-12-27T01:56:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地文件反复上传或复制粘贴、常用提示每次重写的问题，痛点具体且交付闭环可确定；但文件类型与模型切换细节未披露，价值判断基于工作流结构推理。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页描述和仓库关注数，没有用户反馈、客户案例或持续采用证据；星标只说明关注度，不能证明用户已将其留在工作流。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+    - ev-92ef2963f8493d1e
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业支持方式；可能通过托管版本、团队部署或支持服务收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: truth
+    status: insufficient
+    reason: 本地文件读取涉及隐私与权限边界，公开材料未说明如何处理文件数据、模型调用与结果保存，无法核验其是否贴近桌面用户的第一性目标。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  next_validation: 收集 mentat-ai 仓库 README、发布说明或 issue，确认其支持的文件类型、模型切换方式与本地数据处理说明。
+  market: ''
+  job: Windows 桌面用户在本地电脑上处理文档、笔记或代码文件时，需要让 AI 助手直接读取这些文件的上下文来提问、总结或整理内容，并反复使用同一套提示模板完成同类任务。
+  job_en: Windows desktop users working with local documents, notes, or code files need an AI assistant
+    to read those files' context directly to ask questions, summarize, or organize content, and to reuse
+    the same prompt templates for recurring tasks.
+  pain: 在网页聊天工具中处理本地文件，用户需要反复上传或复制粘贴文件内容，常用提示也要每次重写；文件较大或涉及多个文件时，这一步骤尤其繁琐。公开材料只说明产品具备本地文件上下文与可复用模板，未提供用户抱怨或采用数据，因此痛点是基于工作流结构推理。
+  pain_en: When handling local files in web chat tools, users must repeatedly upload or copy-paste file
+    contents and rewrite common prompts each time; this step is especially cumbersome with large or multiple
+    files. Public material only states the product has local file context and reusable templates, without
+    user complaints or adoption data, so the pain is inferred from workflow structure.
+  current_alternative: 网页版聊天助手配合手动上传文件或复制粘贴内容，或本地脚本调用模型接口；这些方式在文件上下文接入和提示复用上都需要额外手工步骤。
+  current_alternative_en: Web chat assistants with manual file uploads or copy-pasting, or local scripts
+    calling model APIs; these approaches require extra manual steps for file-context access and prompt
+    reuse.
+  usage_reason: 推断：若助手能直接读取本地文件并复用提示模板，用户就不必在每次提问前上传或粘贴文件、重写提示，频繁处理同类本地文档的 Windows 桌面用户因此会选择它；公开材料未说明文件类型、模型切换和结果保存方式，选择理由仍属结构推断。
+  usage_reason_en: 'Inference: if the assistant can read local files directly and reuse prompt templates,
+    users avoid uploading or pasting files and rewriting prompts before each query, so Windows desktop
+    users who frequently process similar local documents would choose it; public material does not specify
+    file types, model switching, or result saving, so the reason remains a structural inference.'

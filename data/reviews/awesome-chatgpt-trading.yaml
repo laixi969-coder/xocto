@@ -595,3 +595,49 @@
     vote into Alpaca order placement, saving the step of stitching several agents together; but no user
     feedback or case shows who would choose it for that, and the ''GPT-6.3 Astra as the brain'' auto-trading
     narrative is not itself a reason for adoption.'
+- id: req-full-awesome-chatgpt-trading-2026-12-27
+  project_slug: awesome-chatgpt-trading
+  level: full
+  reviewed_at: '2026-12-27T01:54:22Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决个人交易者把回测脚本、多空论证与 Alpaca 下单串成一条流程的需求，但公开材料只有功能说明与星标数，没有用户痛点、频率或不采用代价；LLM 代理投票对交易决策的增益无法核对，最终仓位仍需人工确认，属可选的拼装型工具，刚性不足。
+    evidence_ids:
+    - ev-15db1a4071cbbfa6
+    - ev-c9b8c232ebc43699
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找用户报告的实际使用场景、回测或成交记录，以及是否披露风控与人工确认边界。
+  market: ''
+  job: 个人量化交易者或金融专业学生在笔记本上处理行情与回测脚本，希望得到一份带多空论证的交易决策日志，并在 Alpaca 模拟或实盘账户上完成下单。
+  job_en: An individual quant trader or finance student working on a laptop with market data and backtest
+    scripts wants a trade-decision log with bull/bear reasoning and an order placed on an Alpaca paper
+    or live account.
+  pain: 公开材料只说明仓库把 GPT-6.3 Astra 接入 Vibe-Trading、TradingAgents 等代理并做多空委员会投票，未给出用户自述的痛点、发生频率或不采用的具体代价；从结构看，手动拼回测脚本与下单确有摩擦，但该摩擦是否刚性、是否值得交给
+    LLM 代理，公开证据无法支撑。
+  pain_en: Public materials only describe wiring GPT-6.3 Astra into Vibe-Trading and TradingAgents with
+    a bull/bear committee; no user-stated pain, frequency, or cost of not adopting is shown. Structurally,
+    hand-assembling backtest scripts and orders is friction, but whether it is rigid or worth delegating
+    to LLM agents is unsupported.
+  current_alternative: 公开材料未说明用户当前如何完成该任务；可观察的旧做法是自行编写回测脚本、用 TradingAgents 等开源框架或直接手动在 Alpaca 下单，仓库本身即是对这些现成组件的拼装。
+  current_alternative_en: Public materials do not state how users do this today; the observable alternatives
+    are writing one's own backtest scripts, using open-source frameworks such as TradingAgents, or placing
+    Alpaca orders manually — the repo itself is an assembly of these existing components.
+  usage_reason: 推断：相较手写脚本，仓库把多空委员会投票与 Alpaca 下单串成一条流程，省去自行拼接代理与券商接口的步骤；但公开材料没有用户反馈或案例说明谁因此选择它，且最终仓位仍需人工确认，选择动机未被事实支持。
+  usage_reason_en: 'Inference: versus hand-written scripts, the repo chains bull/bear committee voting
+    to Alpaca order placement, saving the step of wiring agents to a broker API; but no user feedback
+    or case shows who chooses it for that reason, and final position sizing still needs human confirmation,
+    so the motive is not factually supported.'

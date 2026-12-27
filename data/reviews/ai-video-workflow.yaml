@@ -85,3 +85,51 @@
   usage_reason_en: 'Inference: it assembles project context, scripts, and production requirements into
     one portable package, reducing the need to restate the brief to an assistant each time, so creators
     who frequently start new projects may try it; no user feedback yet confirms this choice.'
+- id: req-full-ai-video-workflow-2026-12-27
+  project_slug: ai-video-workflow
+  level: full
+  reviewed_at: '2026-12-27T01:54:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决视频项目启动时向 AI 助手反复交代背景、脚本和制作要求的需求；公开材料仅说明生成个性化项目包，痛点与旧替代由工作流结构推理得出，尚无用户反馈直接证实。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从84增至160，说明关注度上升，但星标只反映关注，缺少 issue、用户反馈或采用案例证明创作者已持续使用。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+    - ev-7e84e2a6022c14db
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费路径或商业交付方式，买方和收费模式尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明生成项目包，未展示实际视频制作流程、输出质量、人工确认边界或项目包能否稳定转化为可执行步骤。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  next_validation: 收集仓库 README 中的完整工作流示例、输出样例和 issue 讨论，核验项目包能否稳定转化为可执行的视频制作步骤。
+  market: ''
+  job: 独立视频创作者或小型内容团队在启动新视频项目时，把脚本、分镜、风格约束和制作要求整理成可交给 ChatGPT、Claude 等 AI 助手的项目包，以推进前期策划。
+  job_en: Independent video creators or small content teams, when starting a new video project, package
+    scripts, storyboards, style constraints, and production requirements into a project package for AI
+    assistants such as ChatGPT and Claude to advance pre-production planning.
+  pain: 公开材料只说明产品生成个性化项目包；从工作流结构推断，视频前期策划需要在多个对话和文档间反复交代项目背景、风格与约束，容易遗漏或重复输入，但尚无用户反馈直接证实这一痛点。
+  pain_en: Public materials only state that the product generates personalized project packages; by workflow-structure
+    inference, video pre-production requires restating project context, style, and constraints across
+    chats and documents, which is easy to omit or repeat, though no user feedback directly confirms this
+    pain.
+  current_alternative: 公开材料未描述现有替代方式；从任务结构推断，创作者通常手动编写提示词、复制粘贴项目说明，或把资料分散放在笔记和聊天记录中。
+  current_alternative_en: Public materials do not describe current alternatives; by task-structure inference,
+    creators typically write prompts by hand, copy and paste project briefs, or keep materials scattered
+    across notes and chat history.
+  usage_reason: 推断：相较手动编写提示词和复制粘贴项目说明，它把项目背景、脚本和制作要求一次整理成可移植的项目包，减少每次向助手重复交代需求的步骤，因此需要频繁启动新项目的创作者会尝试。
+  usage_reason_en: 'Inference: compared with writing prompts by hand and copy-pasting project briefs,
+    it assembles project context, scripts, and production requirements into one portable package, reducing
+    the need to restate the brief to an assistant each time, so creators who frequently start new projects
+    may try it.'

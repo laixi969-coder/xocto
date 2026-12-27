@@ -82,3 +82,54 @@
     teams checking whether AI agents can discover, choose, and complete key product actions, then locating
     and fixing where agents get stuck Public materials do not yet explain why users choose this product
     over their existing approach.'
+- id: req-full-agentrail-2-2026-12-27
+  project_slug: agentrail-2
+  level: full
+  reviewed_at: '2026-12-27T01:53:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是：AI 代理成为发现与购买入口后，产品团队要确认代理能否走通关键操作并定位卡点。公开事实仅有产品定位与开源仓库，痛点强度属工作流结构推理：代理失败直接损失该渠道转化，且团队无法自行定位失败步骤，交付物（卡点位置）可确定。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+    - ev-e1d52b57b9c1036f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 386 升至 440，说明开发者社区注意到该项目，但收藏与关注只反映关注度，不能证明产品与增长团队已把它放进日常工作流，也缺少部署或使用反馈。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+    - ev-e1d52b57b9c1036f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；开源形态下钱可能来自企业版或托管服务，这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明检测方式、报告形态与人工确认环节，无法核对代理卡点定位是否稳定可复现，也未见安全与人工边界说明。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+    - ev-e1d52b57b9c1036f
+  next_validation: 追踪 agentrail 公开仓库的 README、issue 与 discussion，确认是否有团队报告实际部署、替代了何种手动代理试跑流程，以及是否出现企业版或定价说明。
+  market: ''
+  job: 产品与增长团队在 AI 代理成为新的发现与购买入口时，用真实代理去尝试发现、选择并完成自家产品的关键操作（如注册、下单、配置），找出代理在哪一步卡住，再据此修改产品页面或操作路径。
+  job_en: Product and growth teams, when AI agents become a new discovery and purchase entry point, run
+    real agents against their own product to attempt discovery, selection and key actions (signup, checkout,
+    configuration), locate where the agent gets stuck, and then fix the page or flow.
+  pain: 公开材料只给出产品定位，未提供用户抱怨或案例；从工作流结构推断，代理在页面结构、表单或鉴权环节失败时，团队既看不到失败发生在哪一步，也无法判断是页面问题还是代理能力问题，只能靠人工猜测，且这类失败会直接表现为代理渠道的转化流失。
+  pain_en: Public materials give only the product positioning, with no user complaints or cases; by workflow
+    inference, when an agent fails on page structure, forms or auth, the team cannot see which step failed
+    nor whether the cause is the page or the agent, so they guess manually, and such failures show up
+    directly as lost conversion in the agent channel.
+  current_alternative: 公开材料未说明现有替代；结构上团队目前只能自己手动用 ChatGPT 等代理逐页试跑、看日志或凭经验改页面，缺少可重复的代理侧测试与卡点定位。
+  current_alternative_en: Public materials do not describe existing alternatives; structurally, teams
+    today can only manually drive agents like ChatGPT through their pages, read logs, or fix pages by
+    intuition, lacking repeatable agent-side testing and stuck-point localization.
+  usage_reason: 推断：相较手动用代理逐页试跑，产品把“让代理走一遍关键路径并记录卡点”变成可重复执行的检查，团队不必每次自己搭代理、逐屏观察，就能拿到具体失败步骤去改页面，因此正在把代理渠道当作增长来源的产品团队会在改版或上线前选择它。
+  usage_reason_en: 'Inference: compared with manually driving an agent through pages, the product turns
+    ''let an agent walk the key path and record where it sticks'' into a repeatable check, so teams no
+    longer build the agent run and watch screen by screen themselves and get a concrete failing step to
+    fix; product teams treating the agent channel as a growth source would choose it before a redesign
+    or launch.'

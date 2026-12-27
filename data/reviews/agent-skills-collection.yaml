@@ -1582,3 +1582,42 @@
   usage_reason_en: Its public repository has 209 stars and 4 forks, showing developer attention; however,
     the material does not explain which step burden is reduced versus the old approach, and repeat use
     and payment are not yet verified.
+- id: req-full-agent-skills-collection-2026-12-27
+  project_slug: agent-skills-collection
+  level: full
+  reviewed_at: '2026-12-27T01:53:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料只有“模块化技能合集”一句产品描述，未说明用户要完成的具体任务、缺少技能时的痛点与不采用代价，也无可观察的旧替代行为，连需求与痛点都写不出来。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 agent-skills-collection 仓库的 README、issue 与 discussion，确认技能的实际输入输出、安装方式与用户报告的使用场景。
+  market: ''
+  job: 开发者想给基于 LLM 的 AI 助手加装模块化技能，以便助手能完成更多任务；但公开材料只给出“技能合集”这一描述，未说明谁在什么情况下、处理什么材料、要完成哪项具体任务。
+  job_en: Developers want to add modular skills to LLM-based assistants so the assistant can do more;
+    but public material only offers a 'collection of skills' description and does not say who, in what
+    situation, with what input, completes which concrete task.
+  pain: 公开材料未给出任何用户痛点：没有说明缺少这些技能时用户卡在哪一步、发生频率或不采用的代价。安装需关闭杀毒并以管理员权限运行安装包，这更像交付方式带来的风险信号，而非用户痛点证据。
+  pain_en: 'Public material gives no user pain: it does not show which step users are blocked at without
+    these skills, how often, or the cost of not adopting. The install requiring antivirus off and admin
+    privileges is a delivery-risk signal, not evidence of user pain.'
+  current_alternative: 公开材料未说明用户目前如何给助手加技能，也未说明它替代了什么旧做法（如手写提示词、自行编写工具函数或使用官方插件机制）。
+  current_alternative_en: Public material does not show how users add skills today or what old practice
+    this replaces (e.g. hand-written prompts, self-written tool functions, or official plugin mechanisms).
+  usage_reason: 公开仓库有 209 个收藏、4 次复刻，只说明开发者注意到它；材料未给出任何用户反馈或案例说明为何选择它，因此无法解释使用理由。
+  usage_reason_en: The public repository's 209 stars and 4 forks only show developer attention; no user
+    feedback or case explains why anyone would choose it, so no usage reason can be stated.

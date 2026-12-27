@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常用终端配合独立编码代理或编辑器内助手完成同一任务，但候选资料未描述这一旧流程的具体环节。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常用普通终端配合 tmux、screen 或远程开发环境维持会话，并在编辑器内助手或独立编码代理中处理项目上下文。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理从独立聊天窗口进入开发者已有的终端与工作区；切入可从需要跨项目上下文的小团队入手，但需先确认它比现有终端加代理组合多解决了哪一步。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：把工作区上下文直接接入终端可能减少在窗口间复制路径和上下文的动作，但缺少具体输入、执行动作与交付结果证据，无法确认用户为何选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 tern 官方页面或仓库文档，确认工作区上下文的具体输入、执行动作与交付结果，以及是否有开发者讨论或使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：tern 把 shell、omp 与浏览器面板放进守护进程，使会话在窗口关闭后仍存活，并可在 Mac、iOS 与 WebGPU 浏览器标签页间实时共享，从而省去重新打开终端、重建会话和搬运项目上下文这一步；经常在设备间切换同一项目的开发者会在这种场景下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 stencil.so/tern 官方页面与开源仓库的 README、issue/discussion，核对工作区上下文的具体输入、执行动作、交付结果及是否有定价或客户案例。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在终端里切换项目时，需要把当前工作区的上下文接入命令行，让 AI 在已有项目环境中执行编码任务。</p>
-      <p>公开材料只有一句产品定位，未说明现有终端加编码代理的组合在哪一步造成负担，也没有用户抱怨、workaround 或客户案例可支撑痛点强度。</p>
-      <strong>值得拆解</strong>
+      <p>开发者在 Mac、iOS 或浏览器标签页之间切换项目时，需要让终端会话、shell、浏览器面板与 git、SQLite、Jupyter 等工作区上下文持续存活并共享，以便在已有项目环境中继续执行编码任务。</p>
+      <p>公开材料显示，普通终端会话随窗口关闭而终止，跨设备或跨窗口切换项目时 shell、浏览器面板与项目上下文需要重新建立；候选未给出用户抱怨或量化损失，痛点强度属工作流结构推理。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>开发者在终端里切换项目时，tern 把工作区上下文接入命令行，让 AI 在已有项目环境中执行编码任务；它具体接收哪些文件、执行什么动作以及交付什么结果，候选资料未说明，流程仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：把工作区上下文直接接入终端可能减少在窗口间复制路径和上下文的动作，但缺少具体输入、执行动作与交付结果证据，无法确认用户为何选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 tern 官方页面或仓库文档，确认工作区上下文的具体输入、执行动作与交付结果，以及是否有开发者讨论或使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在切换项目或设备时终端会话随窗口终止、工作区上下文需重建的需求；公开材料说明会话由守护进程存活并跨 Mac、iOS、浏览器共享，痛点刚性来自会话中断即任务中断，交付可确定；但无用户抱怨或量化损失，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：tern 把 shell、omp 与浏览器面板放进守护进程，使会话在窗口关闭后仍存活，并可在 Mac、iOS 与 WebGPU 浏览器标签页间实时共享，从而省去重新打开终端、重建会话和搬运项目上下文这一步；经常在设备间切换同一项目的开发者会在这种场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 stencil.so/tern 官方页面与开源仓库的 README、issue/discussion，核对工作区上下文的具体输入、执行动作、交付结果及是否有定价或客户案例。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“开发者在终端里切换项目时，tern 把工作区上下文接入命令行，让 AI 在已有项目环境中执行编码任务；它具体接收哪些文件、执行什么动作以及交付什么结果，候选资料未说明，流程仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决开发者在切换项目或设备时终端会话随窗口终止、工作区上下文需重建的需求；公开材料说明会话由守护进程存活并跨 Mac、iOS、浏览器共享，痛点刚性来自会话中断即任务中断，交付可确定；但无用户抱怨或量化损失，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>公开材料只描述产品能力，未给出开发者讨论、采用规模、留存或重复使用证据；英文生态标注为 emerging 但需求状态 unknown，无法判断共识是否形成。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>产品为开源终端，公开材料未说明定价、付费方或商业路径；可能来自 to B 团队授权或 to VC 融资，这是判断而非已验证事实，缺少付费证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>公开材料未说明 tern 具体接收哪些文件、执行什么动作、交付什么结果，也未给出安全边界与人工介入机制，承诺能否确定性交付尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -184,13 +184,13 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://stencil.so/tern" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">tern</span>
-        <span class="row-desc">开源信息 · 开发者在终端里切换项目时，tern 把工作区上下文接入命令行，让 AI 在已有项目环境中执行编码任务；它具体接收哪些文件、执行什么动作以及交付什么结果，候选资料未说明，流程仍待核验。</span>
-        <span class="row-tail">2026-12-09</span>
-      </div></a></li>
       <li><a href="https://tern.travel/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">tern.travel</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://stencil.so/tern" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">stencil.so</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -252,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -344,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

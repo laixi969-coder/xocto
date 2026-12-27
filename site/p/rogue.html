@@ -86,58 +86,55 @@
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明开发者目前如何完成定向行为修改，也未记录任何既有替代做法（如拒绝向量、微调、激活引导等）的实际使用情况。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是开放权重模型的行为定制正从提示词和拒绝向量转向权重级编辑；切入可从需要合规审查、品牌语气或安全对齐的模型部署方入手，卖可审计的编辑与回归评估，而非通用微调平台。</p></dd></div>
-      <div><dt>使用理由</dt><dd>用户要完成的任务是：模型开发者需要调整开放权重模型的行为时，处理模型权重与行为数据，完成定向行为修改并评估副作用、模型开发者需要调整开放权重模型的行为时，处理模型权重与行为数据，完成定向行为修改并评估副作用；现有材料尚未说明，用户相较原有做法为什么会选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>公开补证：追踪增长数据、公开评价与客户案例，确认增长是否转化为持续使用或付费。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若权重级编辑能避免拒绝向量被绕过或易失效的问题，开发者会在需要稳定移除或改变特定行为时选择它；但公开材料未给出任何用户反馈或案例支持这一动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Rogue 模型编辑项目的官方仓库 README、issue/discussion 与发布说明，确认其权重编辑流程、效果评估方法与真实开发者使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>模型开发者需要调整开放权重模型的行为时，处理模型权重与行为数据，完成定向行为修改并评估副作用、模型开发者需要调整开放权重模型的行为时，处理模型权重与行为数据，完成定向行为修改并评估副作用</p>
-      <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
-      <strong>值得试用</strong>
+      <p>模型开发者在对开放权重模型做行为调整时，输入模型与编辑目标，直接修改权重而非依赖拒绝向量，得到修改后的模型并评估副作用。</p>
+      <p>公开材料未提供任何用户痛点证据：没有开发者抱怨拒绝向量失效、权重编辑副作用难评估或现有工具不足的记录，痛点只能从产品摘要推断，无法确认其强度与频率。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它试图帮助用户完成：“模型开发者在对开放权重模型做行为调整时打开 Rogue，输入模型与编辑目标，由工具直接修改权重而非依赖拒绝向量，最终得到修改后的模型；具体编辑流程、效果评估与交付形式仍待核验”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：模型开发者需要调整开放权重模型的行为时，处理模型权重与行为数据，完成定向行为修改并评估副作用、模型开发者需要调整开放权重模型的行为时，处理模型权重与行为数据，完成定向行为修改并评估副作用；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪增长数据、公开评价与客户案例，确认增长是否转化为持续使用或付费。</p></div>
+        <div><span class="field-k">公开事实</span><p>模型开发者在对开放权重模型做行为调整时打开 Rogue，输入模型与编辑目标，由工具直接修改权重而非依赖拒绝向量，最终得到修改后的模型；具体编辑流程、效果评估与交付形式仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若权重级编辑能避免拒绝向量被绕过或易失效的问题，开发者会在需要稳定移除或改变特定行为时选择它；但公开材料未给出任何用户反馈或案例支持这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Rogue 模型编辑项目的官方仓库 README、issue/discussion 与发布说明，确认其权重编辑流程、效果评估方法与真实开发者使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它试图帮助用户完成：“模型开发者在对开放权重模型做行为调整时打开 Rogue，输入模型与编辑目标，由工具直接修改权重而非依赖拒绝向量，最终得到修改后的模型；具体编辑流程、效果评估与交付形式仍待核验”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。</p>
+          <p>产品主张帮助用户完成：“模型开发者在对开放权重模型做行为调整时打开 Rogue，输入模型与编辑目标，由工具直接修改权重而非依赖拒绝向量，最终得到修改后的模型；具体编辑流程、效果评估与交付形式仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有公开采用或增长信号，但尚缺持续使用、部署范围或复购的直接证据。</p>
-          <div class="gate-links" aria-label="需求证据档">
-            <a href="https://github.com/italianconcerto/roguelm" target="_blank" rel="noopener">Rogue · 2026-12-26 ↗</a>
-          </div>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付钱的人尚未核验：未见付费主体、定价或单位经济；这是模式缺口，不是需求不存在。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否确定发生、以及人工/安全边界，尚缺可复现的公开证据。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -160,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -186,11 +183,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/italianconcerto/roguelm" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Rogue</span>
-        <span class="row-desc">采用信号</span>
-        <span class="row-tail">2026-12-26</span>
-      </div></a></li>
       <li><a href="https://www.roguefitness.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">roguefitness.com</span>
         <span class="row-desc">用户痛点</span>
@@ -205,6 +197,11 @@
         <span class="row-name">merriam-webster.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/italianconcerto/roguelm" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Rogue</span>
+        <span class="row-desc">采用信号</span>
+        <span class="row-tail">2026-12-26</span>
       </div></a></li>
     </ul>
   </section>
@@ -244,7 +241,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 516 个 →
+        基础层 共 523 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -336,7 +333,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

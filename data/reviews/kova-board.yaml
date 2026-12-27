@@ -39,3 +39,43 @@
   usage_reason: 材料未说明相较旧做法减少了哪一步负担，也未说明 AI 的具体动作，因此无法判断用户为何选择它。
   usage_reason_en: The material does not explain which step is reduced versus prior practice or what AI
     specifically does, so why users would choose it cannot be judged.
+- id: req-full-kova-board-2026-12-27
+  project_slug: kova-board
+  level: full
+  reviewed_at: '2026-12-27T01:56:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出本地看板、甘特图与概念板的工具形态，未说明用户旧流程、受阻环节与不采用的后果，需求与痛点均无法还原。
+    evidence_ids:
+    - ev-e0ec9bafe7a26020
+    - ev-fe250f7d3d49721c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Kova Board 官方产品页或文档，确认其输入材料、AI 具体动作与交付结果，并核对是否存在定价或客户案例。
+  market: ''
+  job: 项目负责人在本地把任务卡片、甘特排期和概念草图整理到同一块板上，形成一份可共享的项目计划。
+  job_en: A project lead assembles task cards, Gantt schedules, and concept sketches on one local board
+    to produce a shareable project plan.
+  pain: 公开材料只给出“本地优先的看板、甘特图与概念板”这一工具形态，未说明用户在旧流程中卡在哪一步、不采用会失去什么，也没有用户抱怨或案例支撑。
+  pain_en: Public material only describes the tool shape—local-first Kanban, Gantt, and concept boards—without
+    stating where users are blocked in the old workflow or what they lose without it; no user complaints
+    or cases support a pain point.
+  current_alternative: 材料未列出旧做法；按产品形态推断，用户可能用云端看板或表格工具分散管理卡片与排期，但这是推断，无材料支持。
+  current_alternative_en: No prior practice is listed; by product shape one might infer cloud boards or
+    spreadsheets used separately for cards and schedules, but this is inference without support.
+  usage_reason: 材料未说明相较旧做法减少了哪一步负担，也未说明 AI 具体接收什么、执行什么动作，因此无法判断哪类用户会因何选择它。
+  usage_reason_en: The material does not explain which step is reduced versus prior practice or what the
+    AI receives and does, so which users would choose it and why cannot be judged.

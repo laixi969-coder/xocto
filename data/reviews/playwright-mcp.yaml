@@ -134,3 +134,51 @@
     so developers do not need to write and debug browser scripts separately for each agent, which is why
     they would choose it when an agent must reliably operate web pages; public materials do not yet show
     sustained use or payment.'
+- id: req-full-playwright-mcp-2026-12-27
+  project_slug: playwright-mcp
+  level: full
+  reviewed_at: '2026-12-27T01:57:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作网页时缺少标准化浏览器动作接口、开发者需自行拼接并调试 Playwright 脚本的痛点；旧做法是手写 Playwright 或 Selenium 脚本再手动接入代理。该判断为工作流结构推理，公开材料仅说明其通过
+      MCP 暴露导航、表单填写与截图能力。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 79 增至 405，说明关注度上升，但星标只属关注度证据；公开材料缺少用户反馈、客户案例或持续采用证据，无法判断开发者是否已把它留在代理工作流中。
+    evidence_ids:
+    - ev-f3b515d7507192df
+    - ev-627702062d39f6bb
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业主体，买方与收入模式尚不明确；这是判断而非已验证事实，不因此取消真需求判定。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明浏览器控制能力，未说明代理执行失败时的重试、权限边界与人工确认机制，交付确定性缺少可核对依据。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  next_validation: 收集该仓库的 issue、讨论或发布说明，确认是否有开发者报告实际接入代理工作流并复现网页导航、表单填写与截图结果。
+  market: ''
+  job: 开发者在构建需要操作网页的代理工作流时，把网页导航、表单填写和截图交给代理执行，并检查代理操作后的页面状态与截图结果。
+  job_en: Developers building agent workflows that operate web pages hand navigation, form filling and
+    screenshot capture to the agent, then inspect the resulting page state and screenshots.
+  pain: 公开材料只说明该服务通过 MCP 暴露 Playwright 的浏览器控制能力；据此推断，代理要操作真实网页时，开发者需自行拼接浏览器自动化脚本、处理登录态与页面变化，调试成本高，且代理缺少标准化的浏览器动作接口。
+  pain_en: Public materials only state that the server exposes Playwright browser controls via MCP; by
+    inference, when an agent must operate real web pages, developers have to stitch together browser automation
+    scripts and handle login state and page changes, which is costly to debug, and the agent lacks a standardized
+    browser-action interface.
+  current_alternative: 开发者自行编写 Playwright 或 Selenium 脚本，或使用其他浏览器自动化工具，再手动把脚本接入代理工作流。
+  current_alternative_en: Developers write Playwright or Selenium scripts themselves, or use other browser
+    automation tools, and then manually wire those scripts into the agent workflow.
+  usage_reason: 推断：该服务把 Playwright 的导航、表单填写和截图封装成代理可通过 MCP 直接调用的标准接口，开发者不必为每个代理单独编写和调试浏览器脚本，因此在需要让代理稳定操作网页并回看截图结果时会选择它；公开材料尚未显示持续使用或付费。
+  usage_reason_en: 'Inference: the server packages Playwright navigation, form filling and screenshot
+    capture as a standard interface the agent can call directly via MCP, so developers do not need to
+    write and debug browser scripts separately for each agent, which is why they would choose it when
+    an agent must reliably operate web pages and review screenshot results; public materials do not yet
+    show sustained use or payment.'

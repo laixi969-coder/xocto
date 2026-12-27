@@ -554,3 +554,48 @@
   usage_reason_en: 'Inference: users may try it to skip assembling bots and MCP servers one by one, but
     the repo shows no verifiable signal-to-order delivery outcome, so the reason to choose it remains
     a feature list.'
+- id: req-full-ai-trading-desk-2026-12-27
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-27T01:53:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图把模型、交易机器人、MCP 服务器、提示词与风控清单整合进一个仓库，解决自建 AI 交易流程的拼装摩擦；但公开材料只有仓库自述与收藏数，未说明用户痛点强度、不采用代价或从信号到下单的交付闭环，结构上更像组件拼盘，刚性不足。
+    evidence_ids:
+    - ev-7ddac4624c820af5
+    - ev-e3d0e318299e7b44
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署、替代的旧流程及从信号到下单的可复现结果。
+  market: ''
+  job: 个人交易者或小型量化团队在自建 AI 交易流程时，需要把模型调用、交易机器人、MCP 服务器、提示词与风控清单拼成一条从信号到下单的链路，并自行选择模型完成部署。
+  job_en: A retail trader or small quant team assembling an AI trading workflow needs to wire model calls,
+    trading bots, MCP servers, prompts and risk checklists into one signal-to-order pipeline, choosing
+    the model themselves.
+  pain: 公开材料只说明仓库把 Grok Bots、开源机器人、MCP 服务器、提示词与风控清单放在一起，未给出用户抱怨、失败案例或不采用的具体代价；从结构看，拼装多组件确有配置摩擦，但该摩擦是否刚性、是否值得专门采用一个仓库，公开证据无法支撑。
+  pain_en: Public materials only state that the repo bundles Grok Bots, open-source bots, MCP servers,
+    prompts and risk checklists; no user complaints, failure cases or cost of not adopting are shown.
+    Structurally, wiring many components does create setup friction, but public evidence does not show
+    that this friction is rigid or worth adopting a dedicated repo.
+  current_alternative: 公开材料未说明用户当前如何完成该任务；可观察的旧做法是直接使用现成开源交易机器人、券商 API 与自写脚本，或使用商业量化平台，但项目未提供与这些替代方式的对比或迁移证据。
+  current_alternative_en: Public materials do not describe how users currently do this job; observable
+    alternatives are existing open-source trading bots, broker APIs with self-written scripts, or commercial
+    quant platforms, but the project offers no comparison or migration evidence against them.
+  usage_reason: 推断：用户可能因仓库把机器人、MCP 服务器、提示词与风控清单集中在一处而减少逐个寻找和拼接组件的工作；但公开材料未说明它相较直接使用开源机器人或商业平台减少了哪一步、改善了哪项可核对结果，因此选择动机仍属推测。
+  usage_reason_en: 'Inference: users might choose it because the repo centralizes bots, MCP servers, prompts
+    and risk checklists, reducing the work of finding and stitching components; however, public materials
+    do not show which step it removes or which checkable result it improves versus using open-source bots
+    or commercial platforms, so the adoption motive remains speculative.'

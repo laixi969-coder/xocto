@@ -506,3 +506,52 @@
     to local coding agents and lets them reply by voice, removing the typing and screen-checking steps
     when away from the keyboard; developers needing hands-free or local operation would choose it when
     their hands are occupied.'
+- id: req-full-icode-dive-2026-12-27
+  project_slug: icode-dive
+  level: full
+  reviewed_at: '2026-12-27T01:55:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者免手操作编码代理并接收语音反馈的需求，减少键盘输入与盯屏负担；公开材料仅给出产品定位，具体动作范围与人工确认边界属工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-2dea0579d6e9f07c
+    - ev-8555266bea3c750d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注数从 601 增至 613，只能说明开发者关注度，缺少用户评价、客户案例或持续使用证据，无法判断是否形成稳定采用。
+    evidence_ids:
+    - ev-2dea0579d6e9f07c
+    - ev-8555266bea3c750d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，收入可能来自托管、支持或纯社区维护，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2dea0579d6e9f07c
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明语音识别错误处理、本地权限边界与人工确认机制，语音指令误触发本地操作的风险无法核验，交付确定性尚不明确。
+    evidence_ids:
+    - ev-2dea0579d6e9f07c
+    - ev-2971d31600582d4f
+  next_validation: 收集该开源仓库的 README、部署文档与 issue/discussion 讨论，核验语音操作的实际动作范围、权限边界与用户反馈。
+  market: ''
+  job: 开发者在双手被占用、离开键盘或需要多任务并行时，用语音向 Claude Code、Cursor 等本地编码代理下达指令，并听代理语音回报，以继续推进编码任务。
+  job_en: Developers who are hands-busy, away from the keyboard, or multitasking issue voice instructions
+    to local coding agents such as Claude Code and Cursor and hear spoken feedback to keep a coding task
+    moving.
+  pain: 编码代理的交互默认依赖键盘输入与屏幕查看，开发者一旦离开键盘或双手被占用，就无法持续下达指令、也无法及时获知代理进展，只能中断任务或事后回到屏幕补看。
+  pain_en: Coding-agent interaction defaults to keyboard input and screen viewing, so once a developer
+    leaves the keyboard or has hands occupied they cannot keep issuing instructions or learn agent progress,
+    forcing them to pause the task or return to the screen later.
+  current_alternative: 继续用键盘和终端逐条输入，或改用手机等远程界面手动操作代理，或干脆暂停任务等回到电脑前再处理。
+  current_alternative_en: Continuing to type instructions one by one in the keyboard and terminal, switching
+    to a phone or other remote interface to operate the agent manually, or simply pausing the task until
+    back at the computer.
+  usage_reason: 推断：相较键盘逐条输入并盯屏，它把语音指令直接送入本地编码代理、再由代理语音回应，省去离开键盘时的输入与查看两步；需要免手操作或本地执行的开发者会在双手被占用、多任务并行时选择它。
+  usage_reason_en: 'Inference: compared with typing each instruction and watching the screen, it feeds
+    voice commands straight into the local coding agent and returns spoken replies, removing the input
+    and screen-checking steps when away from the keyboard; developers needing hands-free or local execution
+    would pick it when hands are occupied or tasks run in parallel.'

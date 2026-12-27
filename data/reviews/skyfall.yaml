@@ -130,3 +130,46 @@
     with confirmation before execution could remove the cloud-upload step; however, the public material
     does not specify concrete application scenarios, action execution, or outcome verification, so why
     users would choose it cannot be confirmed.'
+- id: req-full-skyfall-2026-12-27
+  project_slug: skyfall
+  level: full
+  reviewed_at: '2026-12-27T01:57:44Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要只说明本地代理读取屏幕并提出动作，未给出具体任务、用户痛点、现有替代或不采用后果；所引证据均为同名电影资料，无法支撑需求结构。
+    evidence_ids:
+    - ev-e742d9118a6fb638
+    - ev-4174e48ca94fd148
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Skyfall 官方仓库或产品页中的 README、issue 与 discussion，核对具体任务场景、动作执行方式、结果核对及用户反馈。
+  market: ''
+  job: macOS 用户在屏幕上处理重复操作时，希望本地代理读取当前界面并提出下一步动作，由用户确认后执行，同时避免屏幕内容上传云端。
+  job_en: When handling repetitive on-screen tasks, macOS users want a local agent to read the current
+    interface and propose next actions for confirmation before execution, without uploading screen content
+    to the cloud.
+  pain: 公开材料未提供用户痛点证据；候选摘要仅描述产品能力，未说明用户当前遇到的具体困难、频率或不采用后果。
+  pain_en: Public materials provide no user pain evidence; the candidate summary only describes product
+    capabilities and does not state specific user difficulties, frequency, or consequences of non-adoption.
+  current_alternative: 公开材料未说明用户当前如何完成这些重复操作，也未提供人工操作、脚本自动化或云端代理等替代方式的用户行为证据。
+  current_alternative_en: Public materials do not describe how users currently complete these repetitive
+    tasks, nor provide user-behavior evidence for alternatives such as manual operation, scripted automation,
+    or cloud agents.
+  usage_reason: 推断：若用户确实需要处理隐私敏感的屏幕重复操作，本地读取并确认后执行可减少上传云端这一步；但公开材料未说明具体任务、动作执行方式或结果核对，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if users actually need to handle privacy-sensitive repetitive on-screen
+    tasks, local reading with confirmation before execution could remove the cloud-upload step; however,
+    public materials do not specify concrete tasks, action execution, or outcome verification, so user
+    choice cannot be confirmed.'

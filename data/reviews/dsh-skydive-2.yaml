@@ -131,3 +131,51 @@
   usage_reason_en: 'Inference: compared with manual window switching or pre-written scripts, voice commands
     with streaming micro-actions reduce step-by-step clicking, and 20ms barge-in lets users stop errors
     before they occur, suiting frequent repetitive desktop operators.'
+- id: req-full-dsh-skydive-2-2026-12-27
+  project_slug: dsh-skydive-2
+  level: full
+  reviewed_at: '2026-12-27T01:55:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复桌面操作耗时、纯文本代理无法直接操作界面的需求，语音打断降低误操作代价；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 44 增至 79，说明开发者关注度上升，但缺少用户反馈、采用案例或讨论，无法判断共识强度；星数只属关注度证据。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+    - ev-40a9fad08d0c226a
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或付费路径；可能由个人开发者自用或企业按部署付费，这是判断而非已验证事实，缺少公开采购或赞助记录。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: truth
+    status: insufficient
+    reason: 材料提到低于 1ms 安全制动与 20ms 打断，但未说明误操作边界、人工确认和失败恢复机制，交付确定性仍缺公开文档或演示佐证。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  next_validation: 收集该仓库的 README、issue、discussion 或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。
+  market: ''
+  job: Windows 用户在处理跨应用重复桌面任务（如在多个窗口间复制、点击、填写表单）时，用语音向 DeepSeek Harness 发出指令，由插件执行点击、输入等微动作，并在代理偏离预期时立即打断。
+  job_en: Windows users handling repetitive cross-application desktop tasks (copying, clicking, filling
+    forms across windows) issue voice commands to DeepSeek Harness, which executes click/type micro-actions
+    and can be interrupted immediately when the agent deviates.
+  pain: 公开材料只给出产品能力描述，未提供用户抱怨或案例；从工作流结构推断，痛点是手动在多个窗口间切换和重复点击耗时，纯文本代理无法直接操作界面，而语音代理若不能即时打断，错误动作会带来不可逆风险。
+  pain_en: Public material only describes product capabilities, with no user complaints or cases; inferred
+    from workflow structure, the pain is time spent switching windows and repeating clicks, text-only
+    agents cannot operate the UI, and voice agents without instant interruption risk irreversible erroneous
+    actions.
+  current_alternative: 用户目前手动操作，或使用脚本、宏、通用桌面自动化工具（如 AutoHotkey、RPA 工具），这些方案对自然语言指令和即时打断支持有限。
+  current_alternative_en: Users currently act manually or rely on scripts, macros and general desktop
+    automation tools (e.g. AutoHotkey, RPA), which offer limited natural-language control and instant
+    interruption.
+  usage_reason: 推断：相较手动逐步点击或预先编写脚本，语音指令加流式微动作把多步点击压缩为一次口述，20ms VAD 打断让用户在错误动作发生前叫停，因此高频重复桌面操作者会在需要快速、可中断的跨应用操作时选择它。
+  usage_reason_en: 'Inference: compared with step-by-step manual clicking or pre-written scripts, voice
+    commands with streaming micro-actions compress multi-step clicking into one utterance, and 20ms VAD
+    barge-in lets users stop before an erroneous action lands, so frequent repetitive desktop operators
+    would choose it when they need fast, interruptible cross-app operation.'

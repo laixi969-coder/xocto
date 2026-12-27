@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not directly describe user behavior, but the product positioning clearly points to decompilers such as Ghidra and IDA: users open a binary, inspect pseudocode function by function, then manually jump to the disassembly view to verify bytes.</dd></div>
+      <div><dt>What it replaces</dt><dd>Ghidra/IDA decompilers plus manual function-by-function reading; or pasting decompiled text into a general LLM, which lacks byte-level provenance so answers are hard to verify.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: AI agents are expanding from code generation into binary analysis, turning decompilation engines into natural-language-queryable middleware. Entry: sell per-analysis-task pricing to security teams or solo reverse engineers; embed into existing SOC/DFIR pipelines so analysts only confirm anomalous branches.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with reading Ghidra/IDA output function by function, zword decompiles the whole binary at once and has the agent answer control-flow and data-structure questions with direct references to original bytes; clicking a pseudocode line shows the underlying instructions and bytes, removing the step of jumping back and forth between decompiler and disassembly views. Security researchers who need to quickly determine sample behavior while keeping conclusions trace</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus reading function by function, zword decompiles the whole binary at once and lets the agent follow references, attaching original-byte provenance to each answer, so users skip the &#39;locate the function manually, then read pseudocode&#39; step and can verify conclusions against bytes; reverse engineers handling large or unfamiliar binaries who need auditable answers would prefer it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A reverse engineer or security researcher analyzing a compiled binary without source (e.g., a malware sample or closed-source component) needs to recover function control flow and data structures and confirm each conclusion against the original bytes, to locate vulnerabilities or determine behavior.</p>
-      <p>Public materials record no user complaints, but the product description points to a pain in the old workflow: reading Ghidra/IDA decompiler output function by function is slow, and AI-generated pseudocode conclusions are hard to trace back to original instructions, requiring manual re-checking. This is structural inference from product capability and the legacy tool workflow, not user testimony.</p>
+      <p>A reverse engineer or security researcher who receives an unknown executable, firmware image or app package must first map function boundaries, cross-references and data structures, then answer &#39;what does this code do and how does data flow&#39; in order to judge vulnerabilities or malicious behavior.</p>
+      <p>Public materials show the old path is reading Ghidra/IDA decompiler output function by function, with large binaries crashing sweeps and float-return decompilation failing (fixed in 0.2.0); manual per-function checking is slow and error-prone, and AI answers that cannot be traced back to original bytes are not trustworthy.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Reverse engineers feed a compiled binary to zword&#39;s AI agent, which decompiles the whole file in seconds and answers control-flow or data-structure questions with byte-level provenance, replacing the manual function-by-function reading of Ghidra or IDA output.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with reading Ghidra/IDA output function by function, zword decompiles the whole binary at once and has the agent answer control-flow and data-structure questions with direct references to original bytes; clicking a pseudocode line shows the underlying instructions and bytes, removing the step of jumping back and forth between decompiler and disassembly views. Security researchers who need to quickly determine sample behavior while keeping conclusions trace</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus reading function by function, zword decompiles the whole binary at once and lets the agent follow references, attaching original-byte provenance to each answer, so users skip the &#39;locate the function manually, then read pseudocode&#39; step and can verify conclusions against bytes; reverse engineers handling large or unfamiliar binaries who need auditable answers would prefer it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-26</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -184,14 +184,14 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://zword.to/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">zword</span>
-        <span class="row-desc">Open-source signal · The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. | repository stars: 6,717</span>
-        <span class="row-tail">2026-12-07</span>
-      </div></a></li>
       <li><a href="https://github.com/sai2fast/zword" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - sai2fast/zword: The reverse engineering engine built for AI ...</span>
-        <span class="row-desc">Current workaround · The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. - sai2fast/zword</span>
+        <span class="row-desc">User pain · The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. - sai2fast/zword</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://zword.to/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Zword: reverse engineering engine for AI agents (official)</span>
+        <span class="row-desc">User pain · Open source / Apache-2.0 / Rust / CLI + MCP server The reverse engineering engine built for AI agents. Decompile whole binaries in seconds. Every answer is backed by the original bytes. Zword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://github.com/sai2fast/zword/releases" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -247,7 +247,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1384 in AI + Dev →
+        1398 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +339,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4633 cases · 178 business reads</span>
+    <span>4686 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-27</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

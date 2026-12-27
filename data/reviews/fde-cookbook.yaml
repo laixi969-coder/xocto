@@ -642,3 +642,54 @@
     learners follow a runnable example from design to deployment and reducing the steps of assembling
     a workflow and hunting for communication material; therefore engineers entering or already in an FDE
     role who need an end-to-end example would choose it during learning or project preparation.'
+- id: req-full-fde-cookbook-2026-12-27
+  project_slug: fde-cookbook
+  level: full
+  reviewed_at: '2026-12-27T01:55:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决FDE需要同时掌握AI系统设计与客户沟通技能、却缺少可运行端到端练习的需求；公开材料显示30个配方覆盖架构、数据管道、模型部署与客户技能，痛点在于技能链断裂且现有教程偏理论或单一技术栈，不解决的后果是难以独立完成现场交付。这是基于产品说明与任务结构的工作流推理，尚无用户反馈直接佐证痛点强度。
+    evidence_ids:
+    - ev-1a7393854ae997f0
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从349升至379，说明社区持续关注，但星标只反映关注度，不能证明目标FDE会持续使用或将其留在工作流中；缺少issue、discussion或用户评价说明实际采用场景与留存。
+    evidence_ids:
+    - ev-1a7393854ae997f0
+    - ev-91dba28a0f97de1b
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源学习资源，可能的付费方包括个人学习者、企业培训或赞助，但这只是判断而非已验证事实，缺少定价页或商业条款。
+    evidence_ids:
+    - ev-1a7393854ae997f0
+  - gate: truth
+    status: insufficient
+    reason: 公开材料承诺每日发布一个带可运行应用的配方，但未提供部署文档、运行环境要求或可复现实测记录，无法核验30个配方是否都能稳定运行，也未说明客户沟通技能如何交付与人工边界。
+    evidence_ids:
+    - ev-1a7393854ae997f0
+  next_validation: 追踪fde-cookbook仓库的issue、discussion与README部署文档，确认是否有用户报告实际运行配方、复现失败或将其用于工作流的具体记录。
+  market: ''
+  job: 一名准备转岗或刚入职的AI现场部署工程师（FDE），在需要独立把AI系统从设计推进到客户现场可运行交付时，处理30个系统设计配方与可运行应用，补齐架构、数据管道、模型部署和客户沟通的完整技能链。
+  job_en: A prospective or newly hired Forward Deployed Engineer, when needing to independently take an
+    AI system from design to a runnable customer-site delivery, works through 30 system design recipes
+    with runnable apps to build the full skill chain of architecture, data pipelines, model deployment,
+    and customer communication.
+  pain: 公开材料指出FDE需要同时掌握AI系统设计与“代码教不了的客户技能”，但现有学习资源多偏单一技术栈或纯理论，缺少可运行、端到端且贴近客户现场的练习；不解决的后果是入职后难以独立完成现场部署与客户沟通，技能链断裂。
+  pain_en: Public materials state that FDEs must master both AI system design and customer skills that
+    code alone does not teach, yet existing learning resources tend to be single-stack or purely theoretical,
+    lacking runnable, end-to-end, customer-site-oriented practice; the consequence of leaving this unsolved
+    is an inability to independently deliver on-site deployments and customer communication, leaving the
+    skill chain broken.
+  current_alternative: 当前替代方式包括零散的官方文档、通用AI课程、个人博客教程，以及在实际项目中边做边学；这些方式要么缺少可运行示例，要么不覆盖客户沟通与现场交付环节。
+  current_alternative_en: Current alternatives include scattered official documentation, generic AI courses,
+    personal blog tutorials, and learning on the job during real projects; these either lack runnable
+    examples or do not cover customer communication and on-site delivery.
+  usage_reason: 相较零散教程，fde-cookbook通过每日一个带可运行应用的系统设计配方，把架构、数据管道、模型部署和客户沟通串成可复现的端到端练习，减少了用户自行拼凑学习路径和搭建示例环境的负担；准备转岗或刚入职的FDE在需要快速补齐现场交付技能时会选择它（推断）。
+  usage_reason_en: Compared with scattered tutorials, fde-cookbook strings architecture, data pipelines,
+    model deployment, and customer communication into reproducible end-to-end exercises via one runnable
+    system design recipe per day, reducing the burden of assembling a learning path and setting up sample
+    environments; prospective or newly hired FDEs would choose it when needing to quickly build on-site
+    delivery skills (inference).

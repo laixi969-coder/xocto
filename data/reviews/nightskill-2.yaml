@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: compared with re-running the model or hand-writing scripts, nightskill
     freezes one run into a tested tool that replays with one command and no model call, so developers
     repeatedly operating API-less systems would choose it.'
+- id: req-full-nightskill-2-2026-12-27
+  project_slug: nightskill-2
+  level: full
+  reviewed_at: '2026-12-27T01:56:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无 API 网页或桌面系统无法被代理操作、每次重跑又慢又贵的需求；旧做法是人工点选或逐系统手写脚本，结构推理下痛点刚性且交付路径可描述，但录制与测试流程尚未公开核验。
+    evidence_ids:
+    - ev-6ac6ca50712b373a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 86 个星标，属关注度信号，不能证明持续采用；公开材料无用户评价、客户案例或重复使用记录，无法判断开发者是否已将其留在工作流。
+    evidence_ids:
+    - ev-6ac6ca50712b373a
+  - gate: model
+    status: insufficient
+    reason: 这是开源项目，未披露定价、付费路径或商业主体；钱可能来自 to B 的团队授权或 to VC 融资，但均为判断而非已验证事实，存在仅靠融资续命的风险。
+    evidence_ids:
+    - ev-6ac6ca50712b373a
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明目标应用界面变更后已录制工具是否仍可复用、测试如何执行，交付确定性无法核对；安全与人工边界也未披露。
+    evidence_ids:
+    - ev-6ac6ca50712b373a
+  next_validation: 收集该仓库的 issue 或 discussion，确认录制工具在目标应用更新后的复用、测试与失败处理情况。
+  market: ''
+  job: 开发者在需要让 AI 编程助手或代理操作没有 API 的内部网页、桌面系统时，把一次人工操作录制成可被 Claude Code、Codex 等 MCP 客户端重复调用的工具或技能，以完成跨系统重复任务。
+  job_en: A developer who needs an AI coding assistant or agent to operate an internal web or desktop
+    system that has no API records one manual operation into a tool or skill that MCP clients such as
+    Claude Code or Codex can call repeatedly to complete recurring cross-system tasks.
+  pain: 公开材料只说明产品把无 API 应用转为 MCP 工具，未直接给出用户抱怨；结构推理是：无 API 系统只能人工点选，代理无法直接操作，每次让模型从头执行既慢又贵且结果不稳定，而手写自动化脚本又需逐系统维护。
+  pain_en: Public material only states the product converts API-less apps into MCP tools and gives no
+    direct user complaints; the structural inference is that API-less systems can only be operated by
+    hand, agents cannot act directly, re-running the model from scratch is slow, costly and unstable,
+    and hand-written automation scripts must be maintained per system.
+  current_alternative: 人工重复点选操作；为每个系统单独编写浏览器或桌面自动化脚本；或每次让模型从头执行一遍操作。
+  current_alternative_en: Repeating the clicks manually; writing a separate browser or desktop automation
+    script per system; or having the model execute the whole operation from scratch each time.
+  usage_reason: 推断：相较每次让模型重新执行或逐系统手写脚本，nightskill 把一次操作固化为经过测试的 MCP 工具，之后一条命令即可复用且不再调用模型，因此需要反复操作无 API
+    系统的开发者会在该场景选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with re-running the model or hand-writing a script per system,
+    nightskill freezes one run into a tested MCP tool that replays with one command and no model call,
+    so developers repeatedly operating API-less systems would choose it in that situation; public material
+    has no user feedback confirming this motive.'

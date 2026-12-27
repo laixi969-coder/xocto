@@ -174,3 +174,46 @@
     the computer, users could skip rescheduling or asking someone to cover, so they might choose it when
     absent from routine calls; however, public material does not describe authorization scope, identity
     disclosure, or human confirmation, so the choice motive lacks factual support.'
+- id: req-full-antitype-2026-12-27
+  project_slug: antitype
+  level: full
+  reviewed_at: '2026-12-27T01:54:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决远程工作者缺席视频通话时无人应答、无法同时操作电脑的问题，但公开材料只有一句定位，没有用户抱怨、旧流程或采用行为，痛点强度与交付确定性均无法从证据还原。
+    evidence_ids:
+    - ev-fcff85cb861ca8b9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 antitype 官方仓库 README 与 issue/discussion，核对克隆体的授权范围、身份披露方式、人工确认环节及是否有实际使用反馈。
+  market: ''
+  job: 远程工作者在时间冲突或临时缺席时，处理视频通话与电脑操作材料，由外观与声音像本人的 AI 克隆体代为应答并操作电脑，完成通话应答与操作结果交付。
+  job_en: Remote workers facing schedule conflicts or temporary absence hand video calls and computer-operation
+    materials to an AI clone that looks and sounds like them, which answers the call and operates the
+    computer to deliver the response and operation results.
+  pain: 公开材料只有一句产品定位，未提供任何用户抱怨、工作流描述或采用行为；无法确认缺席视频通话对远程工作者造成的具体损失，也无法确认同时操作电脑是否构成真实痛点。
+  pain_en: Public material offers only a one-line positioning statement, with no user complaints, workflow
+    descriptions, or adoption behavior; it cannot be established what specific loss absence from a video
+    call causes remote workers, nor whether operating the computer simultaneously is a real pain point.
+  current_alternative: 公开材料未记录任何现有替代行为；从任务结构推断，常见做法是改期通话、请同事代答，或使用会议录制与文字纪要，但这些均无证据支持。
+  current_alternative_en: Public material records no existing alternative behavior; by task structure
+    one would infer rescheduling, asking a colleague to cover, or using meeting recordings and text notes,
+    but none of these is evidenced.
+  usage_reason: 推断：若克隆体能以本人形象与声音代接通话并操作电脑，用户可省去改期或请人代答的步骤，因此可能在临时缺席例行通话时选择它；但公开材料未说明授权范围、身份披露与人工确认，选择动机缺少事实支撑。
+  usage_reason_en: 'Inference: if the clone can answer calls in the user''s likeness and voice while operating
+    the computer, users could skip rescheduling or asking someone to cover, so they might choose it when
+    absent from routine calls; however, public material does not describe authorization scope, identity
+    disclosure, or human confirmation, so the motivation lacks factual support.'

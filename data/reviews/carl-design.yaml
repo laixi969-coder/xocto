@@ -344,3 +344,50 @@
     skills output usable revision notes and asset versions; however, public material does not show which
     concrete step it removes versus existing tools, nor delivery quality, so the reason to choose it is
     not established.'
+- id: req-full-carl-design-2026-12-27
+  project_slug: carl-design
+  level: full
+  reviewed_at: '2026-12-27T01:54:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决视觉与影像创作者在改稿、成片审查和配音中跨工具反复切换、逐项检查的痛点，任务与交付对象明确；此为基于技能清单的工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-96d73d7da8f45cee
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库 star 数从 46 增至 148 的关注度信号，缺少用户评价、客户案例或讨论说明创作者是否实际采用并留在工作流中。
+    evidence_ids:
+    - ev-5f56e3ea429f6817
+    - ev-96d73d7da8f45cee
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是工作室、平台或 to VC，但公开材料无采购、订阅或赞助证据，属判断而非已验证事实。
+    evidence_ids:
+    - ev-96d73d7da8f45cee
+  - gate: truth
+    status: insufficient
+    reason: 技能覆盖配色、导演、配音与 3D 绑定多个环节，但缺少可复现实测或示例输出证明成片审查与重配音的交付质量与确定性。
+    evidence_ids:
+    - ev-96d73d7da8f45cee
+  next_validation: 收集 carl-design 仓库的 issue、discussion 或示例输出，核验成片审查与重配音技能的实际交付质量。
+  market: ''
+  job: 视觉与影像创作者（海报设计师、剪辑/后期、动画与 3D 美术）在改稿、成片审查和配音环节，把海报、视频片段或 3D 素材交给 carl-design，完成配色判断、导演编排、重配音与低模绑定，拿到可交付的修改版本。
+  job_en: Visual and video creators (poster designers, editors/post-production, animation and 3D artists)
+    hand posters, footage, or 3D assets to carl-design during revision, review, and dubbing to get color
+    judgment, direction, redubbing, and low-poly rigging, ending with a deliverable revision.
+  pain: 改稿、成片审查与重配音分散在设计、剪辑、配音等多个工具和人工环节，创作者需反复切换并逐项检查，容易遗漏问题；公开材料只给出技能清单，未提供用户抱怨或案例佐证痛点强度。
+  pain_en: Revision, footage review, and redubbing are split across design, editing, and dubbing tools
+    plus manual steps, forcing repeated switching and item-by-item checking where omissions are likely;
+    public material only lists skills and offers no user complaints or cases to confirm pain intensity.
+  current_alternative: 创作者目前用设计软件、剪辑软件、配音工具和人工审片逐项完成配色、改稿、审查与配音，或直接向 AI 通用对话工具逐条提问。
+  current_alternative_en: Creators currently use design software, editing software, dubbing tools, and
+    manual footage review to handle color, revision, review, and dubbing item by item, or query general-purpose
+    AI chat tools one prompt at a time.
+  usage_reason: 推断：carl-design 把配色判断、成片审查、重配音和低模绑定封装成可调用的 Skill，创作者在改稿时可直接把素材交给它并拿到修改建议或资产版本，省去在多个工具间切换和逐项检查的步骤，因此处理多环节改稿的后期团队可能选择它。
+  usage_reason_en: 'Inference: carl-design packages color judgment, footage review, redubbing, and low-poly
+    rigging as callable skills, so creators can hand over assets during revision and receive revision
+    advice or asset versions, skipping tool switching and item-by-item checking; post-production teams
+    handling multi-step revisions may therefore choose it.'

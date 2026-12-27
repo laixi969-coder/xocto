@@ -1575,3 +1575,46 @@
     and blind attacking across two AIs that spar, removing the step of hand-writing attack cases and forcing
     perspective switches, while keeping the attacker free of source-code priors; security engineers doing
     pre-release self-checks without budget for a full pentest would pick it.'
+- id: req-full-adversarial-testing-skill-2026-12-27
+  project_slug: adversarial-testing-skill
+  level: full
+  reviewed_at: '2026-12-27T01:53:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让两个 AI 对打来测你的产品：一个读源码，一个蒙着眼当黑客”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找真实使用反馈、可复现的测试输出示例或定价说明，以核验持续采用与交付稳定性。
+  market: ''
+  job: 开发者在发布前需要自查代码安全漏洞时，把源码交给一个 AI 做白盒审计，同时让另一个不读源码的 AI 以黑盒黑客视角攻击产品，用两路结果交叉验证，完成一次对抗式安全测试。
+  job_en: Before shipping, a developer hands the source to one AI for white-box review while a second
+    AI attacks the product blind as a black-box hacker, cross-checking both outputs to complete an adversarial
+    security test.
+  pain: 公开材料只给出产品说明与仓库 43 个收藏，未提供用户抱怨或案例；从工作流结构推断，小团队缺少专职安全测试人力，人工渗透测试成本高、周期长，而单一路径的 AI 代码审查容易漏掉运行时与黑盒视角的问题，不测则漏洞可能直接上线。
+  pain_en: Public materials offer only the product description and 43 repository stars, with no user complaints
+    or cases; by workflow inference, small teams lack dedicated security testers, manual pentests are
+    costly and slow, and single-path AI code review misses runtime and black-box issues, so skipping testing
+    risks shipping vulnerabilities.
+  current_alternative: 公开材料未说明用户现有做法；结构上可推断的替代是人工渗透测试、静态扫描工具、单模型代码审查，或开发者自行手工构造攻击用例。
+  current_alternative_en: Public materials do not state current user practice; structurally inferable
+    alternatives are manual pentests, static scanners, single-model code review, or developers hand-crafting
+    attack cases.
+  usage_reason: 推断：相较单模型审查或人工渗透，它把白盒读码与黑盒盲攻拆成两个 AI 并行执行并交叉比对，省去开发者自己分别组织两种视角、手工汇总差异的步骤，因此缺少安全人力的开发者在发布前自查时会选择它。
+  usage_reason_en: 'Inference: versus single-model review or manual pentesting, it splits white-box reading
+    and blind black-box attack across two AIs and cross-checks results, removing the step of organizing
+    both perspectives and manually reconciling findings, so developers without security staff would pick
+    it for pre-release self-checks.'

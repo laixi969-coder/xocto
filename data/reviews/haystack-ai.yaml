@@ -125,3 +125,47 @@
   usage_reason_en: Cannot be determined. All evidence belongs to unrelated same-name products, and no
     material explains what specific action Haystack AI takes to reduce a search step, so why users would
     choose it cannot be explained.
+- id: req-full-haystack-ai-2026-12-27
+  project_slug: haystack-ai
+  level: full
+  reviewed_at: '2026-12-27T01:55:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 所引证据均为同名但不同产品（求职匹配、企业内网、新闻播放），无一条描述本地文档或邮件检索的任务、痛点或替代行为，需求结构无法从公开事实还原。
+    evidence_ids:
+    - ev-43e7da41e0461898
+    - ev-a29545f00868114f
+    - ev-a895b2b95dfc20ce
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 Haystack AI 桌面检索产品的官方页面或仓库，收集其索引范围、隐私说明与可复现实测结果，以确认该产品是否真实存在并描述本地检索任务。
+  market: ''
+  job: 个人用户在本地文档和邮件中查找信息时，用自然语言查询已索引材料，以找到相关文件或邮件。
+  job_en: Individual users searching local documents and email use plain-language queries over indexed
+    material to find relevant files or messages.
+  pain: 公开材料未提供任何关于本地检索痛点的用户证据：所引页面分别是求职匹配、企业内网和新闻播放，均不涉及本地文档或邮件检索，因此无法确认用户的具体痛点与不采用代价。
+  pain_en: 'No public evidence describes the pain of local search: the cited pages are a job-matching
+    agent, an intranet platform, and a news player, none of which concerns local document or email retrieval,
+    so the specific pain and cost of not solving it cannot be confirmed.'
+  current_alternative: 公开材料未记录用户当前的替代做法；只能从任务本身推断可能依赖系统搜索、邮件客户端搜索或手动翻找，但这是推理而非证据。
+  current_alternative_en: Public material records no current workaround; one can only infer from the task
+    that users may rely on system search, email-client search, or manual browsing, which is reasoning
+    rather than evidence.
+  usage_reason: 推断：若产品确实能对本地文档与邮件建立索引并接受自然语言查询，用户可省去回忆文件名和逐个打开文件的步骤；但现有证据未描述该产品能力，也未说明索引范围与隐私处理，因此无法判断哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the product truly indexes local documents and email and accepts plain-language
+    queries, users could skip recalling file names and opening files one by one; however, the evidence
+    does not describe that capability, indexing scope, or privacy handling, so which users would choose
+    it cannot be determined.'

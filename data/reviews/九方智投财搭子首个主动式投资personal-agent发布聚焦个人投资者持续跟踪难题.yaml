@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: a proactive agent continuously screens and pushes tracking information,
     reducing the step of checking market data and announcements one by one, so individual investors tracking
     multiple targets may choose it.'
+- id: req-full-九方智投财搭子首个主动式投资personal-agent发布聚焦个人投资者持续跟踪难题-2026-12-27
+  project_slug: 九方智投财搭子首个主动式投资personal-agent发布聚焦个人投资者持续跟踪难题
+  level: full
+  reviewed_at: '2026-12-27T01:58:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人投资者持续跟踪持仓与公告的需求，痛点是信息分散、需反复查看易漏看；报道标题直接点出该跟踪难题，属结构推理，交付细节未披露。
+    evidence_ids:
+    - ev-0a890e3458b6cf12
+  - gate: consensus
+    status: insufficient
+    reason: 仅有第一财经发布报道，无采用规模、用户反馈或留存证据；强场景存在但共识尚未形成，关注度不能替代持续使用。
+    evidence_ids:
+    - ev-0a890e3458b6cf12
+  - gate: model
+    status: insufficient
+    reason: 买方可能是个人投资者订阅或九方智投体系内付费服务，但材料未披露定价、收费方式或采购路径，此为判断而非已验证事实。
+    evidence_ids:
+    - ev-0a890e3458b6cf12
+  - gate: truth
+    status: insufficient
+    reason: 主动推送的触发条件、读取的行情与公告范围、交付确定性均未说明，投资建议的合规边界也未见披露。
+    evidence_ids:
+    - ev-0a890e3458b6cf12
+  next_validation: 九方智投官方页面或应用商店说明中关于财搭子的定价、跟踪标的范围与推送交付方式的公开描述。
+  market: ''
+  job: 个人投资者在持有或关注若干标的时，需要持续处理行情与公告信息，判断持仓变化并决定是否调整仓位。
+  job_en: Individual investors holding or watching several securities must continuously process market
+    and announcement information to judge position changes and decide whether to adjust.
+  pain: 公开报道标题明确指向“个人投资者持续跟踪难题”：标的分散、行情与公告需反复查看，容易漏看关键变化；这是报道所述痛点，具体漏看后果未量化。
+  pain_en: 'The report title explicitly names the ''continuous tracking difficulty'' for individual investors:
+    scattered targets and repeated checking of quotes and announcements make key changes easy to miss;
+    the specific cost of missing them is not quantified.'
+  current_alternative: 旧做法推断为自行盯盘、在行情软件中设置价格提醒、阅读券商研报或财经资讯，属工作流结构推理，材料未直接描述。
+  current_alternative_en: The prior practice is inferred to be self-monitoring, setting price alerts in
+    market software, and reading brokerage research or financial news; this is workflow reasoning, not
+    stated in the material.
+  usage_reason: 推断：主动式智能体接收用户的跟踪需求后持续推送相关信息，把用户逐条翻查行情与公告的动作改为被动接收筛选结果，因此跟踪多只标的、无暇盯盘的个人投资者可能选择它；材料未说明读取范围与推送触发方式。
+  usage_reason_en: 'Inference: a proactive agent receives the user''s tracking needs and continuously
+    pushes related information, replacing the step of manually scanning quotes and announcements with
+    receiving screened results, so individual investors tracking multiple targets without time to watch
+    the market may choose it; the material does not specify data sources or push triggers.'

@@ -552,3 +552,44 @@
     installed agents in parallel, saving users from manually launching generations and waiting during
     the day; however, outputs still need human review, and public materials do not explain why users would
     repeatedly choose it over on-demand generation.'
+- id: req-full-sleepytoken-2026-12-27
+  project_slug: sleepytoken
+  level: full
+  reviewed_at: '2026-12-27T01:57:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是把笔记里的想法变成项目骨架的需求，但公开材料只给出“配额未用尽”这一事实，未说明不采用会损失什么、发生频率或后果；夜间批量生成是否比白天按需生成更可用也无证据，属于可做可不做的自嗨型场景。
+    evidence_ids:
+    - ev-0691d3074cb88960
+    - ev-b2b354a1c220b419
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，查找用户报告的实际生成结果、可运行性反馈与部署场景，以判断夜间批量生成是否被真正采用。
+  market: ''
+  job: 持有 Claude、Copilot 等 AI 订阅的开发者或独立创作者，在夜间把笔记与灵感交给命令行工具，让 AI 编码代理自动挑选想法、写计划并生成项目骨架，醒来后审查并继续开发。
+  job_en: Developers or indie creators with Claude/Copilot subscriptions hand their notes and ideas to
+    a CLI overnight so AI coding agents pick ideas, write plans, and generate project skeletons to review
+    in the morning.
+  pain: 公开材料只说明订阅配额月末未用尽这一事实，未给出用户因此产生的具体损失、频率或后果；未用尽的配额本身不构成刚性痛点。
+  pain_en: Public materials only note that subscription quota goes unused at month-end; they give no cost,
+    frequency, or consequence of that waste, and unused quota alone is not a rigid pain point.
+  current_alternative: 公开材料未说明用户目前如何把笔记转化为项目，也未说明它替代了哪种旧做法（如手动开新仓库、直接与代理对话）。
+  current_alternative_en: Public materials do not show how users currently turn notes into projects or
+    what old practice this replaces, such as manually starting repos or chatting with an agent directly.
+  usage_reason: 推断：用户可能因“配额不用也浪费”而尝试，但产品未证明夜间批量生成的骨架比白天按需生成更可用；缺少输出质量与可运行性证据，选择理由不成立。
+  usage_reason_en: 'Inference: users might try it because unused quota feels wasted, but nothing shows
+    overnight batch skeletons are more usable than on-demand daytime generation; without output quality
+    or runnability evidence, the reason to choose it is unestablished.'

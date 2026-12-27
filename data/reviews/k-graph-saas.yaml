@@ -43,3 +43,50 @@
     extraction with cited question answering in one workflow, letting users verify answer sources directly
     and reducing file-by-file searching and cross-checking; enterprises that cannot send data outside
     will choose it when private deployment is required.'
+- id: req-full-k-graph-saas-2026-12-27
+  project_slug: k-graph-saas
+  level: full
+  reviewed_at: '2026-12-27T01:56:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨多份文档提问时人工翻阅和核对出处的问题，抽取实体关系并返回带来源引用的答案，价值结构成立；这是基于产品说明的工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-3dbc3e6038a7aa92
+  - gate: consensus
+    status: insufficient
+    reason: 946 个星标只说明开源关注度，没有用户反馈、客户案例或重复使用证据证明它已进入持续使用的工作流。
+    evidence_ids:
+    - ev-3dbc3e6038a7aa92
+  - gate: model
+    status: insufficient
+    reason: 项目支持私有化部署，但未披露定价、付费客户或收入路径，买方可能是企业 IT 或知识管理部门，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3dbc3e6038a7aa92
+  - gate: truth
+    status: insufficient
+    reason: 未核验图谱抽取在真实长文档上的准确率、引用是否可靠，以及人工确认边界如何设置；中文生态检索也未发现相关公开资料。
+    evidence_ids:
+    - ev-3dbc3e6038a7aa92
+    - ev-33c3903c6b9e3522
+  next_validation: 收集该仓库的 issue、讨论或演示材料，核验图谱抽取在真实长文档上的准确率与来源引用可靠性。
+  market: ''
+  job: 企业知识管理员或咨询顾问在需要回答跨多份 PDF、Word 和网页的问题时，把文档交给系统抽取实体与关系，构建知识图谱，并取得带来源引用的答案。
+  job_en: Enterprise knowledge managers or consultants answering questions that span multiple PDFs, Word
+    files, and web pages feed the documents into the system to extract entities and relationships, build
+    a knowledge graph, and receive answers with source citations.
+  pain: 跨文档问题需要人工翻阅多份材料并逐一核对出处，普通全文检索只返回零散片段，难以把分散在不同文件中的实体和关系串联起来；数据不能外传的企业还缺少可私有化部署的问答方案。
+  pain_en: Cross-document questions require manually reading multiple materials and checking sources one
+    by one; ordinary full-text search returns scattered fragments and struggles to connect entities and
+    relationships spread across files; enterprises that cannot send data outside also lack a privately
+    deployable question-answering option.
+  current_alternative: 人工检索与阅读、企业网盘搜索、传统全文检索，或把文档上传到通用聊天助手做问答。
+  current_alternative_en: Manual search and reading, enterprise file-storage search, traditional full-text
+    search, or uploading documents to general chat assistants for question answering.
+  usage_reason: 推断：相较人工翻阅和普通片段检索，它把实体关系抽取与带来源引用的问答放在同一流程中，用户可直接核对答案出处，减少逐份翻找和交叉比对；需要私有化部署的企业会在数据不能外传时选择它。
+  usage_reason_en: 'Inference: compared with manual reading and fragment search, it combines entity-relationship
+    extraction with cited question answering in one workflow, letting users verify answer sources directly
+    and reducing file-by-file searching and cross-checking; enterprises that cannot send data outside
+    will choose it when private deployment is required.'

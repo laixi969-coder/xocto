@@ -130,3 +130,46 @@
   usage_reason_en: 'No public evidence explains why users would choose it: all cited pages are unrelated
     to LLM evaluation, the product description comes only from the candidate summary, and there are no
     attributable docs, cases, or feedback, so the adoption motive cannot be established.'
+- id: req-full-freeplay-ai-2026-12-27
+  project_slug: freeplay-ai
+  level: full
+  reviewed_at: '2026-12-27T01:55:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决提示词或模型改动后回答质量退化难以及时发现的问题，但所引证据全部指向同名游戏站、服装订阅站与手游发行商，无一条可归因到该评估产品，需求与痛点无法由公开事实支撑。
+    evidence_ids:
+    - ev-2a7d296d75e46062
+    - ev-ad01c18c18100a7f
+    - ev-4b5c75660bd7123f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Freeplay AI 官方站点或仓库的 README、定价页与回归测试示例，确认所引证据可归因到该提示词评估产品而非同名游戏站点。
+  market: ''
+  job: AI 产品与工程团队在修改提示词、切换模型或更新知识库后，用历史会话和测试用例检查回答是否退化，并把可疑输出交给人工复核。
+  job_en: AI product and engineering teams check whether answers regressed after changing prompts, models,
+    or knowledge bases, using historical sessions and test cases, and route suspicious outputs to human
+    review.
+  pain: 公开材料中没有可归因到该产品的用户痛点证据：所引证据全部指向同名游戏站、服装订阅站和手游发行商，与提示词评估无关，无法确认团队在改动后逐条比对回答的负担或线上错误暴露的后果。
+  pain_en: 'No attributable pain evidence exists: every cited source points to unrelated same-name game,
+    apparel-subscription, or mobile-publisher sites, so the burden of manual answer comparison or the
+    cost of late-discovered errors cannot be confirmed.'
+  current_alternative: 无法从公开材料确认现有替代方式；同名站点与提示词评估无关，材料未显示团队用表格、手工重跑或临时脚本绕过该问题的行为。
+  current_alternative_en: The current alternative cannot be established from public material; the same-name
+    sites are unrelated to prompt evaluation and show no spreadsheet, manual rerun, or ad hoc script workaround.
+  usage_reason: 无法判断用户为何选择它：缺少可归因的产品说明、客户案例或用户反馈，无法说明相较旧做法减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: 'Why users would choose it cannot be judged: there is no attributable product description,
+    customer case, or user feedback showing which step is reduced or which verifiable result improves
+    versus the old approach.'

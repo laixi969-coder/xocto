@@ -134,3 +134,49 @@
     Scheduler and scripts, agent-e combines scheduling, scripts, and app control in one task configuration,
     reducing waiting and repeated clicking. Users needing reliable recurring desktop tasks would choose
     it, but reliability is not yet shown by public materials.'
+- id: req-full-agent-e-2026-12-27
+  project_slug: agent-e
+  level: full
+  reviewed_at: '2026-12-27T01:53:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决重复桌面操作需人工守候、逐步点击和跨应用切换的问题；公开材料确认其具备调度、脚本工作流与应用控制能力，旧流程与不采用代价可由工作流结构推理得出，但痛点强度尚无用户反馈佐证。
+    evidence_ids:
+    - ev-88fd048e9430997d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 78 增至 414，仅反映关注度上升，缺少用户反馈、客户案例或持续使用证据，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-88fd048e9430997d
+    - ev-c4e3c28c0940afef
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，买方与收入模式不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-88fd048e9430997d
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理执行失败、权限边界和人工确认机制，确定性交付仍待核验。
+    evidence_ids:
+    - ev-88fd048e9430997d
+  next_validation: 收集 agent-e 仓库的 issue、讨论或演示记录，核验其桌面任务执行成功率、失败处理和人工确认机制。
+  market: ''
+  job: Windows 办公人员在固定时间或重复场景下，需要打开多个桌面应用完成导出、录入或批处理，由代理按脚本调度并控制应用执行。
+  job_en: Windows office workers need to open multiple desktop applications at fixed times or in repeated
+    scenarios to complete export, data-entry, or batch tasks, with an agent scheduling and controlling
+    the apps by script.
+  pain: 公开材料只说明产品具备任务调度、脚本工作流和应用控制能力；重复桌面操作需人工守候、逐步点击、跨应用切换易漏步的痛点属于工作流结构推理，尚无用户反馈或案例直接佐证。
+  pain_en: Public materials only state that the product offers task scheduling, scripted workflows, and
+    app control; the pain of manual waiting, step-by-step clicking, and missed steps across apps is a
+    workflow-structure inference, not yet backed by user feedback or cases.
+  current_alternative: 用户目前依赖手工操作、Windows 任务计划程序配合脚本，或传统 RPA 工具；公开材料未说明 agent-e 与这些旧做法的对比。
+  current_alternative_en: Users currently rely on manual operations, Windows Task Scheduler with scripts,
+    or traditional RPA tools; public materials do not compare agent-e with these alternatives.
+  usage_reason: 推断：相较手工逐步点击，agent-e 把调度、脚本和应用控制合并到一次任务配置中，减少守候与重复点击；需要稳定执行重复桌面任务的用户会因此选择它，但执行可靠性尚未由公开材料证明。
+  usage_reason_en: 'Inference: compared with manual step-by-step clicking, agent-e combines scheduling,
+    scripts, and app control in one task configuration, reducing waiting and repeated clicking. Users
+    needing reliable recurring desktop tasks would choose it, but execution reliability is not yet shown
+    by public materials.'

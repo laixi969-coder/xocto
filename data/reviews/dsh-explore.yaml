@@ -245,3 +245,49 @@
   usage_reason_en: 'Inference: if the chat interface surfaces project summaries and opens originals directly,
     it could reduce cross-site searching and link copying; public materials do not show filtering quality,
     citation, or whether users choose it for this reason.'
+- id: req-full-dsh-explore-2026-12-27
+  project_slug: dsh-explore
+  level: full
+  reviewed_at: '2026-12-27T01:55:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图减少开发者寻找项目灵感时的跨站搜索，但公开材料只说明发现与灵感转化，未给出筛选、引用或交付流程，也未显示痛点刚性；现有榜单加收藏的替代成本很低，属于没有也行。
+    evidence_ids:
+    - ev-e960b4127151ad07
+    - ev-a443e43267588788
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 DSH Explore 仓库的 README、issue 与 discussion，确认项目来源与筛选规则，并查看是否有用户反馈其实际用于发现并复现项目。
+  market: ''
+  job: 开发者在 DeepSeek Harness 聊天界面内寻找下一个可构建的 AI 项目方向时，浏览来自网络的 AI 项目摘要，打开原项目查看细节，以决定自己要做什么。
+  job_en: Developers looking for their next build direction browse AI project summaries from across the
+    web inside the DeepSeek Harness chat interface, open the originals for detail, and decide what to
+    build.
+  pain: 公开材料只说明项目发现与灵感转化，未给出任何用户抱怨、采用行为或旧流程负担的证据；从结构上看，灵感分散在多个站点需要反复跳转筛选，但这一负担是否刚性、是否值得专门工具承载无法从现有材料确认。
+  pain_en: Public materials only describe project discovery and inspiration conversion, with no user complaints,
+    adoption behavior, or evidence of burden in the old workflow; structurally, inspiration is scattered
+    across sites requiring repeated jumping and filtering, but whether this burden is rigid or warrants
+    a dedicated tool cannot be confirmed from available materials.
+  current_alternative: 开发者通常直接浏览 公开代码仓库 榜单、公开资料、公开资料 和社区讨论，再手动收藏或搜索原项目；DeepSeek Harness 本身已支持文档、表格、代码与插件扩展，聊天界面内嵌发现并非不可替代。
+  current_alternative_en: Developers typically browse public code repository trending, public reporting,
+    public reporting, and community discussions, then manually save or search for originals; DeepSeek
+    Harness itself already supports documents, spreadsheets, code, and composable plugins, so in-chat
+    discovery is not irreplaceable.
+  usage_reason: 推断：若聊天界面能直接呈现项目摘要并一键打开原项目，可减少跨站搜索和复制链接的步骤；但公开材料未说明筛选标准、引用方式或交付闭环，且现有替代（榜单+收藏）成本很低，因此难以判断哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the chat interface surfaces project summaries and opens originals in
+    one click, it could reduce cross-site searching and link copying; however, public materials do not
+    describe filtering criteria, citation, or a delivery loop, and existing alternatives (leaderboards
+    plus bookmarking) are low-cost, so it is hard to say which users would choose it for this reason.'

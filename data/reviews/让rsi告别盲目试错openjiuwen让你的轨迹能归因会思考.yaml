@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if openJiuwen can automatically attribute a failed trajectory to a specific
     step with a checkable conclusion, engineers avoid replaying logs line by line and can go straight
     to the step to fix; teams frequently debugging multi-step agents would choose it when tasks keep failing.'
+- id: req-full-让rsi告别盲目试错openjiuwen让你的轨迹能归因会思考-2026-12-27
+  project_slug: 让rsi告别盲目试错openjiuwen让你的轨迹能归因会思考
+  level: full
+  reviewed_at: '2026-12-27T01:58:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决智能体失败后定位根因的需求，痛点在于人工翻日志、反复试错；结构上成立，但归因输出是否可核对尚未证实。
+    evidence_ids:
+    - ev-851d7baf5ef15ff6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有技术报道介绍，未见开发者社区讨论、采用案例或使用数据，场景共识无法判断。
+    evidence_ids:
+    - ev-851d7baf5ef15ff6
+  - gate: model
+    status: insufficient
+    reason: 报道未说明开源许可、部署方式与收费路径，买方可能是自建智能体的企业团队，属推断。
+    evidence_ids:
+    - ev-851d7baf5ef15ff6
+  - gate: truth
+    status: insufficient
+    reason: 未提供可复现的归因结果或人工复核边界，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-851d7baf5ef15ff6
+  next_validation: 查找 openJiuwen 的公开代码仓库或官方文档，确认是否提供可复现的轨迹归因示例与输出格式。
+  market: ''
+  job: AI 应用团队的工程师在智能体执行多步真实任务失败后，需要复盘整条执行轨迹，判断是哪一步的决策或工具调用出错，再据此修改提示、工具或流程。
+  job_en: Engineers on AI application teams, after a multi-step agent task fails in production, must review
+    the full execution trajectory, identify which decision or tool call went wrong, and then revise prompts,
+    tools, or workflows accordingly.
+  pain: 轨迹日志冗长且步骤相互依赖，人工逐条比对难以定位根因，团队常只改表面提示而反复试错；公开报道仅以“告别盲目试错”概括该痛点，缺少用户原话或案例佐证。
+  pain_en: Trajectory logs are long and steps are interdependent, so manual comparison rarely pinpoints
+    the root cause and teams often patch surface prompts and repeat the same trial-and-error; the public
+    report only summarizes this as 'ending blind trial-and-error' without user quotes or cases.
+  current_alternative: 人工阅读日志、逐条重放任务，或用通用日志与可观测性工具查看调用记录，再凭经验判断出错环节。
+  current_alternative_en: Manually reading logs and replaying tasks step by step, or using general logging
+    and observability tools to inspect call records, then judging the failing step by experience.
+  usage_reason: 推断：若 openJiuwen 能把失败轨迹自动归因到具体步骤并给出可核对的结论，工程师就不必逐条重放日志，可直接定位要改的环节；因此频繁调试多步智能体的团队会在任务反复失败时选择它。
+  usage_reason_en: 'Inference: if openJiuwen can automatically attribute a failed trajectory to a specific
+    step with a checkable conclusion, engineers avoid replaying logs line by line and can go straight
+    to the step to fix; teams frequently debugging multi-step agents would choose it when tasks keep failing.'

@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者手工创建目录、配置和样板代码，或使用云端编码助手生成后再复制回本地。</dd></div>
+      <div><dt>替代了什么</dt><dd>手工创建目录与样板代码，或使用云端编码助手生成后复制回本地，再自行检查。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理从云端转向本地，把代码和依赖留在开发机内。切入可放在受合规约束的团队：从项目初始化这一低风险环节进入，按可复现的脚手架交付收费，而不是卖通用聊天。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工搭骨架，它把规划与生成放在本地一次完成，减少逐文件创建和云端往返；受代码外传限制的 Windows 开发者更可能因此选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工逐文件搭建，它把规划与生成放在本地一次完成，省去逐文件创建和云端往返；受代码外传限制的 Windows 开发者在新项目起步时更可能选它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、discussion 或发布说明，核验本地生成骨架的实际输入输出、失败处理与人工确认流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在 Windows 上启动新项目时，把需求描述交给本地编码代理，由它先规划再执行，生成项目骨架和可读代码，并避免把代码上传到云端。</p>
-      <p>公开材料支持新项目初始化需要重复搭建骨架，且部分开发者不愿依赖云端编码代理；但未提供用户抱怨或不采用代价的量化证据，痛点强度属于结构推理。</p>
+      <p>Windows 上的开发者在启动新项目时，把一段需求描述交给本地编码代理，由它先规划再执行，生成项目骨架与可读代码，随后自行检查生成结果。</p>
+      <p>新项目初始化要反复手写目录、配置和样板代码；改用云端编码助手又受代码外传限制，且生成结果仍需人工逐文件核对。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决新项目初始化时重复搭骨架、又不想把代码交给云端的痛点，旧做法是手工创建或云端生成后复制；公开说明能还原输入、动作与交付，属工作流结构推理，痛点刚性成立。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工搭骨架，它把规划与生成放在本地一次完成，减少逐文件创建和云端往返；受代码外传限制的 Windows 开发者更可能因此选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决新项目初始化时重复搭骨架、又不想把代码交给云端的痛点，旧做法是手工创建或云端生成后复制；此为工作流结构推理，公开材料未给出用户抱怨或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工逐文件搭建，它把规划与生成放在本地一次完成，省去逐文件创建和云端往返；受代码外传限制的 Windows 开发者在新项目起步时更可能选它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、discussion 或发布说明，核验本地生成骨架的实际输入输出、失败处理与人工确认流程。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决新项目初始化时重复搭骨架、又不想把代码交给云端的痛点，旧做法是手工创建或云端生成后复制；公开说明能还原输入、动作与交付，属工作流结构推理，痛点刚性成立。</p>
+          <p>它解决新项目初始化时重复搭骨架、又不想把代码交给云端的痛点，旧做法是手工创建或云端生成后复制；此为工作流结构推理，公开材料未给出用户抱怨或采用数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库星数和产品说明，没有用户评价、客户案例或重复使用证据，无法判断采用共识。</p>
+          <p>仅有仓库星数从 223 增至 407 与产品说明，属关注度而非持续采用；缺少用户评价、客户案例或重复使用证据，无法判断共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://osen556.github.io/smol-developer/" target="_blank" rel="noopener">smol-developer · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目，公开材料未说明付费路径、部署方式或商业主体；这是判断，不是已验证事实。</p>
+          <p>开源项目，公开材料未说明付费路径、部署方式或商业主体；谁付钱是判断而非已验证事实，但需求本身不因此取消。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未说明生成结果如何校验、失败如何处理以及人工确认边界，交付确定性尚不清楚。</p>
+          <p>未说明生成结果如何校验、失败如何处理以及人工确认边界，交付确定性尚不清楚；仅知用户需自行检查可读输出。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

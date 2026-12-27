@@ -81,3 +81,46 @@
   usage_reason_en: Public materials show no concrete actions, delivered results, or user feedback for
     the alma client, so it is not possible to explain why developers would choose it over existing terminals
     or native tools.
+- id: req-full-alma-2026-12-27
+  project_slug: alma
+  level: full
+  reviewed_at: '2026-12-27T01:54:07Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向同名但无关的 Alma 心理医疗与 K-12 学生信息系统，未包含 alma 客户端连接 herdr 的产品说明、用户痛点或替代行为，无法还原具体任务与交付闭环。
+    evidence_ids:
+    - ev-50de4f7afcb9a9e0
+    - ev-5fd2bbf424242432
+    - ev-a289e5ee19987842
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 alma 客户端连接 herdr 的官方产品页、README 或发布说明，核验其跨平台会话管理、权限边界与结果交付方式。
+  market: ''
+  job: 开发者需要在 macOS、Windows、Linux 和移动端之间切换时，通过 alma 客户端连接 herdr，查看和管理 AI 代理会话与运行结果。
+  job_en: Developers switching among macOS, Windows, Linux, and mobile need to connect to herdr through
+    the alma client to view and manage AI agent sessions and results.
+  pain: 公开材料没有提供任何用户痛点证据；摘要只描述了跨平台客户端能力，未说明代理会话分散、上下文丢失或切换环境带来的具体负担。
+  pain_en: The public materials provide no user pain evidence; the summary only describes cross-platform
+    client capabilities and does not establish the burden of scattered agent sessions, lost context, or
+    environment switching.
+  current_alternative: 公开材料未记录开发者当前如何查看和管理 herdr 代理会话，也未说明终端、浏览器标签或原生工具等替代方式。
+  current_alternative_en: The public materials do not record how developers currently view and manage
+    herdr agent sessions, nor do they describe alternatives such as terminals, browser tabs, or native
+    tools.
+  usage_reason: 无法从公开证据判断用户为何选择 alma；现有证据均指向同名但无关的 Alma 心理医疗与 K-12 学生信息系统，未包含 alma 客户端连接 herdr 的产品说明或用户反馈。
+  usage_reason_en: Public evidence cannot explain why users would choose alma; all available evidence
+    points to unrelated same-name Alma mental-health and K-12 student-information products, with no product
+    description or user feedback for the alma client connecting to herdr.

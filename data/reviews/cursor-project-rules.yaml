@@ -77,3 +77,54 @@
   usage_reason_en: 'The task is: Development teams standardizing and sharing coding rules across multiple
     Cursor workspaces Public materials do not yet explain why users choose this product over their existing
     approach.'
+- id: req-full-cursor-project-rules-2026-12-27
+  project_slug: cursor-project-rules
+  level: full
+  reviewed_at: '2026-12-27T01:54:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发团队在多个 Cursor 工作区统一编码规则的需求，痛点是规则副本手工同步、更新不同步导致生成代码不一致；公开仓库说明已给出项目范围、版本与共享的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-423be095eae62ab5
+    - ev-79ca7012d578e183
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 272 升至 410，说明开发者社区注意到该项目，但收藏只反映关注度，不能证明团队已持续采用或形成强场景共识；缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-423be095eae62ab5
+    - ev-79ca7012d578e183
+  - gate: model
+    status: insufficient
+    reason: 这是开源规则集项目，公开材料未披露定价、付费主体或商业路径；钱可能来自企业团队订阅或托管服务，但属判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-423be095eae62ab5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料仅描述项目范围、版本与共享能力，未提供部署文档、可复现实测或 issue 记录来确认规则同步能否稳定交付，也未说明人工审核与安全边界。
+    evidence_ids:
+    - ev-423be095eae62ab5
+    - ev-79ca7012d578e183
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认是否有团队报告在多工作区部署规则、替代手工复制流程的具体场景。
+  market: ''
+  job: 使用 Cursor 的开发团队在多个项目工作区中处理 AI 编码规则文件时，需要把同一套编码规范按项目范围复用、版本化并同步给团队成员，使各工作区生成的代码遵循一致的团队约定。
+  job_en: Development teams using Cursor, when handling AI coding rule files across multiple project workspaces,
+    need to reuse, version, and share one set of coding conventions per project scope so that generated
+    code follows consistent team standards in every workspace.
+  pain: 公开材料只给出产品能力描述，未提供用户抱怨；从工作流结构推断，规则散落在各工作区时，成员需手工复制粘贴规则文件，规范更新后旧副本不会同步，导致不同工作区生成的代码风格与约束不一致，且难以追溯哪一版规则生效。
+  pain_en: Public materials only describe product capabilities, not user complaints; inferred from workflow
+    structure, when rules are scattered across workspaces, members must manually copy rule files, updates
+    do not propagate to old copies, generated code diverges in style and constraints across workspaces,
+    and it is hard to trace which rule version was in effect.
+  current_alternative: 公开材料未说明现有替代方式；结构上可推断的旧做法是各工作区各自维护 .cursorrules 或规则目录、靠口头约定或仓库内手工复制同步，团队共享则依赖聊天群转发或文档链接。
+  current_alternative_en: Public materials do not state current alternatives; structurally inferable old
+    practice is each workspace maintaining its own .cursorrules or rules directory, syncing by manual
+    copy or verbal agreement, and team sharing via chat forwarding or doc links.
+  usage_reason: 推断：相较手工复制规则文件，产品通过项目范围绑定、规则版本管理和跨工作区共享，省去成员逐个工作区粘贴与核对规则的步骤，并让规则更新可被追溯；因此当团队同时维护多个 Cursor
+    项目且规范需要统一时，会选择它而非各自维护副本。
+  usage_reason_en: 'Inference: compared with manually copying rule files, the product binds rules to project
+    scope, versions them, and shares them across workspaces, removing the step of pasting and checking
+    rules in each workspace and making updates traceable; teams maintaining several Cursor projects under
+    one standard would therefore choose it over per-workspace copies.'

@@ -137,3 +137,47 @@
     reducing interpreter installation, dependency resolution, and container runtime setup on target devices,
     so teams doing offline, edge, or on-site delivery would choose it when a small distributable artifact
     is needed; no user feedback yet confirms this choice.'
+- id: req-full-vok-2026-12-27
+  project_slug: vok
+  level: full
+  reviewed_at: '2026-12-27T01:58:21Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要描述了本地多模态推理免 Python 运行时的任务，但全部公开证据指向同名水疗、货运自行车与维基消歧页，无一条可归因到该推理引擎，需求与痛点均无项目证据支撑。
+    evidence_ids:
+    - ev-fd6e603dae5a5138
+    - ev-d0b55e932f9fe7eb
+    - ev-c6bddfc9fdc54703
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 vok 官方仓库 README、发布页与 issue/discussion，确认该推理引擎真实存在、支持模型列表、静态二进制交付方式及实际使用反馈。
+  market: ''
+  job: 开发者或团队希望在本地设备、边缘设备或自托管环境中运行图像、音频、视频与 3D 模型推理，并把推理能力打包成可分发的小体积二进制，同时管理本地数据。
+  job_en: Developers or teams want to run image, audio, video and 3D model inference on local, edge or
+    self-hosted machines, ship it as small distributable binaries, and manage local data.
+  pain: 公开材料中没有可归因到该项目的用户痛点证据；只能从摘要推断旧做法依赖 Python 运行时、体积大、在目标设备上配置依赖繁琐，但这一痛点尚未被任何项目证据证实。
+  pain_en: No pain evidence attributable to this project is present in the public materials; the claim
+    that the old approach depends on a heavy Python runtime and is cumbersome to configure on target devices
+    is only inferred from the summary and is unverified.
+  current_alternative: 公开证据未记录该项目的实际替代方式；按摘要所述任务，可能的旧做法是 Python 推理框架、容器化部署或云端推理 API，但均无项目证据支持。
+  current_alternative_en: The public evidence records no actual alternative for this project; for the
+    task described in the summary, the likely old approaches are Python inference frameworks, containerized
+    deployment or cloud inference APIs, none supported by project evidence.
+  usage_reason: 推断：若 vok 真能以不依赖 Python 的静态二进制交付多模态推理，用户可省去目标设备上的运行时安装与依赖配置；但现有证据全部指向同名水疗、货运自行车与维基消歧页，无法确认该产品存在或可交付。
+  usage_reason_en: 'Inference: if vok truly ships multimodal inference as Python-free static binaries,
+    users could skip runtime installation and dependency setup on target devices; however, all current
+    evidence points to a same-named spa, cargo-bike brand and Wikipedia disambiguation page, so the product''s
+    existence or deliverability cannot be confirmed.'

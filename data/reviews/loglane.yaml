@@ -94,3 +94,55 @@
     collection pipeline and checking multiple platforms. Development or operations teams using Cloudflare
     and troubleshooting agent failures would therefore choose it when running agents; public materials
     contain no user feedback or sustained-use evidence.'
+- id: req-full-loglane-2026-12-27
+  project_slug: loglane
+  level: full
+  reviewed_at: '2026-12-27T01:56:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决运行 AI 代理时定位失败请求与异常行为的需求，痛点是日志、追踪、指标分散且需跨来源比对；把数据落到自有 Cloudflare 账户并提供告警与 MCP 查询，可减少自行拼接收集链路的步骤，属工作流结构推理。
+    evidence_ids:
+    - ev-1f37b61bb623a8f1
+    - ev-be43bba2d074cd2f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 169 增至 184，说明存在关注与少量协作，但未提供用户反馈、采用规模或重复使用证据，不能据此确认持续采用。
+    evidence_ids:
+    - ev-be43bba2d074cd2f
+    - ev-17fe8db83018812d
+  - gate: model
+    status: insufficient
+    reason: 官网只写“自托管或由我们托管”，未披露定价、付费方或收入路径；托管服务可能变现，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-83436db28477e3d4
+    - ev-d5008d56d482a02a
+  - gate: truth
+    status: insufficient
+    reason: 未说明接入步骤、数据保留、部署限制、告警准确性或 MCP 服务器的具体动作，无法核对能否稳定定位代理失败。
+    evidence_ids:
+    - ev-1f37b61bb623a8f1
+    - ev-be43bba2d074cd2f
+  next_validation: 收集 loglane 仓库的 README、部署文档与开放 issue，确认接入步骤、数据保留、告警与 MCP 服务器的具体动作及维护状态。
+  market: ''
+  job: 开发或运维团队在运行 AI 代理时，把代理产生的日志、追踪和指标接入自己的 Cloudflare 账户，再通过仪表盘、告警或 MCP 服务器定位失败请求与异常行为。
+  job_en: Development or operations teams running AI agents send agent logs, traces, and metrics into
+    their own Cloudflare account, then use dashboards, alerts, or an MCP server to locate failed requests
+    and abnormal behavior.
+  pain: 代理运行会持续产生分散的日志、追踪和指标，排查失败请求与异常行为需要跨来源比对；公开材料没有用户抱怨，这一负担是从工作流结构推断的。
+  pain_en: Agent runs continuously produce scattered logs, traces, and metrics, and diagnosing failed
+    requests and abnormal behavior requires cross-source comparison; public materials contain no user
+    complaints, so this burden is inferred from workflow structure.
+  current_alternative: 旧做法可能是使用通用可观测性平台、自行搭建 OpenTelemetry 收集链路，或直接翻查 Cloudflare 日志；候选材料未确认这些替代方式的具体使用情况。
+  current_alternative_en: The prior approach is likely a general observability platform, a self-built
+    OpenTelemetry collection pipeline, or inspecting Cloudflare logs directly; the candidate does not
+    confirm which of these is actually used.
+  usage_reason: 推断：loglane 把日志、追踪和指标直接落到用户自己的 Cloudflare 账户，并以仪表盘、告警和 MCP 服务器提供查询入口，省去团队自行拼接收集链路和跨平台翻查的步骤，因此已在
+    Cloudflare 上运行代理、需要排查失败的开发或运维团队会在故障定位时选择它；公开材料尚无用户反馈或持续使用证据。
+  usage_reason_en: 'Inference: by landing logs, traces, and metrics directly in the user''s own Cloudflare
+    account and exposing dashboards, alerts, and an MCP server as query entry points, loglane removes
+    the steps of assembling a collection pipeline and checking multiple platforms. Development or operations
+    teams already running agents on Cloudflare would therefore choose it when diagnosing failures; public
+    materials contain no user feedback or sustained-use evidence.'

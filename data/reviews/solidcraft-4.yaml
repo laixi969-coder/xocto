@@ -41,3 +41,56 @@
   usage_reason_en: 'Inference: versus manual modeling or self-written scripts, it lets a coding agent
     take design intent directly and produce inspectable geometry, cutting the manual rebuild between intent
     and model, so engineers with frequent revisions would choose it at the revision step.'
+- id: req-full-solidcraft-4-2026-12-27
+  project_slug: solidcraft-4
+  level: full
+  reviewed_at: '2026-12-27T01:57:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决零件改版时手工重建几何的负担，旧流程是桌面 CAD 手工建模或自写脚本，结构上成立；公开材料仅说明约束草图、特征历史、装配、钣金、工程图与 STEP 导入导出，未直接陈述用户痛点，属工作流结构推理。
+    evidence_ids:
+    - ev-c2a9c886b44c4622
+    - ev-4c9e09cbbd651232
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位与下载页，无用户评价、客户案例或采用数据，尚不能判断编码代理生成 CAD 几何的场景是否被工程师接受；强场景存在但接受度未核验。
+    evidence_ids:
+    - ev-c2a9c886b44c4622
+    - ev-6a8f50b36f4a5b18
+  - gate: model
+    status: insufficient
+    reason: 开源免费项目，公开材料未披露付费路径；可能来自企业定制、托管服务或支持合同，属推断而非已验证事实，存在仅靠开源社区维持的风险。
+    evidence_ids:
+    - ev-c2a9c886b44c4622
+    - ev-4c9e09cbbd651232
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明编码代理的输入格式、导出格式、几何精度与人工确认边界，交付确定性无法核对；STEP 导入导出与特征历史是公开事实，但代理生成环节的可靠性未披露。
+    evidence_ids:
+    - ev-c2a9c886b44c4622
+    - ev-6a8f50b36f4a5b18
+  next_validation: 收集 SolidCraft 仓库的 README 与 issue，核对编码代理支持的 CAD 输入输出格式、几何精度说明及用户反馈。
+  market: ''
+  job: 机械工程师或产品设计师在零件需要改版或打样时，处理现有零件模型与设计意图，用编码代理生成或调整参数化 3D CAD 几何，并人工核对尺寸与装配关系，最终拿到可检查的模型文件。
+  job_en: Mechanical engineers or product designers revising or prototyping a part take existing part
+    models and design intent, use a coding agent to generate or adjust parametric 3D CAD geometry, then
+    manually verify dimensions and assembly fit to obtain an inspectable model file.
+  pain: 公开材料只说明产品提供约束草图、可编辑特征历史、装配、钣金、工程图与 STEP 导入导出，未直接陈述用户痛点；从工作流结构推断，零件改版时在桌面 CAD 中手工点选重建几何、重复调整参数耗时且易出错，把设计意图交给编码代理可减少手工重建步骤。
+  pain_en: Public materials only state that the product offers constrained sketches, editable feature
+    history, assemblies, sheet metal, drawings and STEP import/export, without directly stating user pain;
+    inferred from workflow structure, manual point-and-click rebuilding and repetitive parametric adjustment
+    in desktop CAD during part revision is slow and error-prone, and handing design intent to a coding
+    agent can cut manual rebuild steps.
+  current_alternative: 工程师在桌面 CAD 软件中手工建模，或自行针对脚本接口编写参数化脚本；公开材料未提供用户实际采用替代方式的证据。
+  current_alternative_en: Engineers model by hand in desktop CAD software or write their own parametric
+    scripts against scripting APIs; public materials provide no evidence of users actually adopting these
+    alternatives.
+  usage_reason: 推断：相较手工建模或自写脚本，它让编码代理直接接收设计意图并产出可检查的几何，减少从意图到模型之间的手工重建步骤，因此需要频繁改版的工程师会在改版环节选择它；公开材料未说明输入格式、导出格式与人工确认环节，选择动机属结构推断而非用户反馈。
+  usage_reason_en: 'Inference: versus manual modeling or self-written scripts, it lets a coding agent
+    take design intent directly and produce inspectable geometry, cutting the manual rebuild between intent
+    and model, so engineers with frequent revisions would choose it at the revision step; public materials
+    do not specify input format, export format or the human confirmation step, so the choice motive is
+    structural inference rather than user feedback.'

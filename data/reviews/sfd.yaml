@@ -462,3 +462,45 @@
     initial assessment, it would remove manual log-by-log review and sensitive-data uploads, suiting teams
     unwilling to send data out; however input format, investigation actions and deliverable are undisclosed,
     so the causal chain is unconfirmed.'
+- id: req-full-sfd-2026-12-27
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-27T01:57:38Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要只说明产品有本地 AI 调查员，未提供任何用户痛点、旧替代行为或采用记录；所引证据均为超流体物理与区块链支付协议，与安全运维无关，无法确认需求与痛点。
+    evidence_ids:
+    - ev-37fd30a49df10d8e
+    - ev-c15004f039d94673
+    - ev-2992fc33c41d5544
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判及人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警后，需要处理日志与监控数据，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert must process logs and monitoring data, complete
+    an initial assessment, and decide whether to escalate.
+  pain: 公开证据中没有关于告警排查痛点的任何材料；候选摘要只描述了产品能力，未提供用户抱怨、工作流记录或客户案例，因此无法确认痛点是否存在及其强度。
+  pain_en: The public evidence contains no material on alert-triage pain; the candidate summary only describes
+    product capability, with no user complaints, workflow records, or customer cases, so the existence
+    and intensity of the pain cannot be confirmed.
+  current_alternative: 公开证据未记录安全运维人员当前如何排查告警，也没有人工翻查日志或云端分析工具的使用记录。
+  current_alternative_en: The public evidence does not record how security operations staff currently
+    triage alerts, nor any use of manual log review or cloud analytics tools.
+  usage_reason: 公开证据未提供任何用户选择该产品的动机或采用记录；候选摘要中的本地 AI 调查员只是产品能力描述，不能作为使用理由。
+  usage_reason_en: The public evidence provides no user motivation or adoption record for choosing this
+    product; the local AI investigator in the candidate summary is only a capability description and cannot
+    serve as a usage reason.

@@ -222,3 +222,45 @@
   usage_reason_en: 'Inference: compared with manual sample testing, Optima lets teams generate benchmarks
     from their own use cases and compare candidate models side by side, reducing the steps of assembling
     examples and recording results item by item, so teams doing pre-launch model selection would try it.'
+- id: req-full-artificialanalysis-2026-12-27
+  project_slug: artificialanalysis
+  level: full
+  reviewed_at: '2026-12-27T01:54:17Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决团队用自有业务样本判断模型是否适配的需求，但所引证据均为“artificial”一词的词典释义、同名电影条目与一条检索查询，无任何产品说明、用户痛点或替代行为，需求与痛点无法从公开事实还原。
+    evidence_ids:
+    - ev-24e0d1d5932d6842
+    - ev-b493a06630a42d04
+    - ev-a3418968892e10a5
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Artificial Analysis 官网 Optima 产品页或官方文档，核验自定义基准的输入格式、评分口径与定价方式。
+  market: ''
+  job: AI 应用团队在模型选型或上线前，用自有业务样本搭建评测集，比较候选模型并决定采用哪一个。
+  job_en: AI application teams build evaluation sets from their own business samples to compare candidate
+    models and decide which to adopt before selection or launch.
+  pain: 公开榜单分数无法反映团队自身任务、数据分布与失败模式，团队只能靠零散试用或手工整理样例判断模型是否可用。
+  pain_en: Public leaderboard scores do not reflect a team's own tasks, data distribution and failure
+    modes, so teams rely on ad hoc trials or manually assembled examples to judge whether a model is usable.
+  current_alternative: 查阅公开榜单、在聊天界面手动试几个样例，或由工程师临时写脚本跑一批测试。
+  current_alternative_en: Checking public leaderboards, manually trying a few examples in chat interfaces,
+    or having engineers write ad hoc scripts to run a batch of tests.
+  usage_reason: 推断：若 Optima 能直接用团队自有用例生成基准并横向比较候选模型，可省去整理样例与逐项记录结果的步骤，因此上线前做选型的团队会尝试它；但现有证据未包含任何产品说明，此因果链尚未被公开材料支撑。
+  usage_reason_en: 'Inference: if Optima can generate benchmarks directly from a team''s own use cases
+    and compare candidate models side by side, it would remove the steps of assembling examples and recording
+    results item by item, so teams doing pre-launch model selection would try it; however, no product
+    documentation is present in the evidence, so this causal chain is not yet supported by public material.'

@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Manual operation on real devices, Appium/XCUITest scripts, or automation tools requiring jailbreak or Developer Mode.</dd></div>
+      <div><dt>What it replaces</dt><dd>Manual operation on real devices, scripted automation such as Appium/XCUITest, or automation tools requiring jailbreak, Developer Mode or an on-device test app.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is AI agents bypassing in-app APIs to operate real devices directly, handing the real-device verification step to the agent. A way in is mobile app testing and device farms, selling automation verification billed per device-hour or per regression task rather than selling a hardware kit.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with maintaining Appium scripts or manual tapping, it sends touch, Unicode typing and voice to the real device over AirPlay and ESP32-S3 Bluetooth HID, removing the step of writing and maintaining on-device scripts, so QA teams covering voice and complex-touch regressions would choose it for real-device verification.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with maintaining Appium scripts or manual tapping, it sends touch, Unicode typing and voice to the real device externally over AirPlay and ESP32-S3 Bluetooth HID, removing the step of installing an on-device test app or writing and maintaining scripts, so QA teams covering voice and complex-touch regressions would choose it for real-device verification.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Mobile QA engineers or iOS developers during regression testing and issue reproduction need an AI agent to perform multi-touch, Unicode typing and two-way voice interaction on real iPhones/iPads to verify on-device behavior.</p>
-      <p>Public materials indicate real-device automation usually relies on manual tapping or Appium/XCUITest scripts, which are costly to maintain and struggle with voice and complex touch; without a fix, regression cycles are long and reproduction unstable. This is structural inference from product capability and legacy workflow, not direct user feedback.</p>
+      <p>Mobile QA engineers or iOS developers during regression testing and bug reproduction need an AI agent to directly operate real iPhones/iPads—tapping, typing Unicode and holding voice conversations—to verify whether an issue reproduces.</p>
+      <p>Public materials show the product targets native multi-touch, Unicode typing and two-way voice without an iOS app, jailbreak or Developer Mode; by inference, manual tapping cannot cover voice and complex touch, while Appium/XCUITest scripts are costly to maintain and constrained on-device, leaving long regression cycles and unstable reproduction.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers doing iOS automation or device operation open it when an AI agent must act on a real iPhone or iPad: via AirPlay and an ESP32-S3 Bluetooth HID it delivers touch, Unicode typing and two-way voice into the device and connects to MCP and Gemini Live, so the agent taps, types and speaks on real hardware; the exact workflow and deliverable still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with maintaining Appium scripts or manual tapping, it sends touch, Unicode typing and voice to the real device over AirPlay and ESP32-S3 Bluetooth HID, removing the step of writing and maintaining on-device scripts, so QA teams covering voice and complex-touch regressions would choose it for real-device verification.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with maintaining Appium scripts or manual tapping, it sends touch, Unicode typing and voice to the real device externally over AirPlay and ESP32-S3 Bluetooth HID, removing the step of installing an on-device test app or writing and maintaining scripts, so QA teams covering voice and complex-touch regressions would choose it for real-device verification.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -115,6 +115,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://chenshaorong0118.github.io/apple-hid-agent/" target="_blank" rel="noopener">apple-hid-agent · 2026-12-11 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://chenshaorong0118.github.io/apple-hid-agent/" target="_blank" rel="noopener">apple-hid-agent · 2026-12-11 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-26</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -227,7 +233,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1384 in AI + Dev →
+        1398 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +325,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4633 cases · 178 business reads</span>
+    <span>4686 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-27</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -617,3 +617,53 @@
     constraints into a composable declarative layer so users declare goals and constraints instead of
     repeating build steps, reducing config duplication and drift; the execution engine and deployment
     path remain unverified, so this causal link is not yet confirmed by user feedback.'
+- id: req-full-open-factory-spec-2026-12-27
+  project_slug: open-factory-spec
+  level: full
+  reviewed_at: '2026-12-27T01:56:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多语言、多约束构建流水线难以统一声明与复用的需求，痛点是规格散落、每加约束即重写；公开材料仅有规范定位与仓库描述，痛点强度属工作流结构推理，交付闭环依赖尚未公开的执行引擎。
+    evidence_ids:
+    - ev-23f60ea7d44d93bf
+    - ev-8e9697ffec94637c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 1,765 升至 1,890，说明开发者持续关注该规范，但收藏只反映关注度，公开材料没有 issue、讨论或客户案例显示目标团队已把它放进构建流程。
+    evidence_ids:
+    - ev-23f60ea7d44d93bf
+    - ev-8e9697ffec94637c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或商业路径；作为开放规范，钱可能来自配套执行引擎或托管服务，这是判断而非已验证事实，需看是否有商业产品承接。
+    evidence_ids:
+    - ev-23f60ea7d44d93bf
+  - gate: truth
+    status: insufficient
+    reason: 规范本身可公开阅读，但执行引擎与部署方式未公开，无法核对声明能否稳定产出可追溯构建产物，也看不到人工与安全边界的设计。
+    evidence_ids:
+    - ev-23f60ea7d44d93bf
+    - ev-5833044569b828d1
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否公开执行引擎、部署文档及真实团队采用案例。
+  market: ''
+  job: 平台工程师或 CI/CD 架构师在团队需要同时产出多语言、多约束的构建流水线时，打开该规范，用声明式描述产出物规格与约束，交由执行引擎完成构建与验证，得到可追溯的构建产物。
+  job_en: A platform engineer or CI/CD architect whose team must produce multi-language, multi-constraint
+    build pipelines opens the spec, declares artifact specs and constraints, and lets an execution engine
+    build and verify them into traceable artifacts.
+  pain: 公开材料只给出规范定位，未记录用户抱怨；结构推理是：多语言、多约束流水线通常散落在各仓库的 YAML 与脚本中，规格与约束难以复用、难以审计，团队每接一种语言或一条合规约束就要重写一遍流水线。
+  pain_en: Public material states only the spec's positioning, with no recorded user complaints; the structural
+    inference is that multi-language, multi-constraint pipelines scatter across per-repo YAML and scripts,
+    so specs and constraints are hard to reuse or audit and each new language or compliance rule forces
+    a pipeline rewrite.
+  current_alternative: 公开材料未说明现有替代；按工作流推断，团队目前用各 CI 平台的原生配置（公开代码仓库 Actions、GitLab CI 等）加自研模板、脚本与内部脚手架来拼装流水线。
+  current_alternative_en: Public material names no current alternative; by workflow inference, teams today
+    assemble pipelines from native CI configs (public code repository Actions, GitLab CI, etc.) plus in-house
+    templates, scripts and internal scaffolding.
+  usage_reason: 推断：相较在各仓库手写并维护 CI 配置，该规范把产出物规格与约束抽成可组合的声明层，使同一份声明可被不同执行引擎复用，减少每新增一种语言或约束就重写流水线的那一步；平台工程师在需要跨团队统一构建标准时会选择它。
+  usage_reason_en: 'Inference: versus hand-maintaining CI config per repo, the spec lifts artifact specs
+    and constraints into a composable declarative layer so one declaration can be reused across execution
+    engines, removing the rewrite step each time a language or constraint is added; platform engineers
+    adopt it when they need a shared build standard across teams.'

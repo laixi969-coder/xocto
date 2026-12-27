@@ -86,3 +86,53 @@
     users can skip switching between applications and exporting by hand, so designers or content teams
     handling batches would choose it for offline, privacy or batch scenarios; whether it actually reduces
     steps still needs verification.'
+- id: req-full-creativeworkshop-for-agents-2026-12-27
+  project_slug: creativeworkshop-for-agents
+  level: full
+  reviewed_at: '2026-12-27T01:54:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多格式创意素材分散处理、需在多个软件间切换并手工导出的痛点；公开材料显示其为离线 MCP 服务器，覆盖图片、视频、音频、PDF、SVG、3D 与字体，结构上能形成输入—处理—交付闭环，但具体处理动作与输出质量未披露，属工作流推理。
+    evidence_ids:
+    - ev-f5d99f81ee7db93d
+    - ev-49150c7decec9fa5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 47 增至 118，说明有开发者关注，但公开材料没有用户评价、客户案例或采用场景，无法判断谁在什么情况下持续使用；星标只属关注度证据。
+    evidence_ids:
+    - ev-f5d99f81ee7db93d
+    - ev-49150c7decec9fa5
+  - gate: model
+    status: insufficient
+    reason: 项目为免费开源 MCP 服务器，未披露定价或付费路径；可能通过企业支持、托管服务或代理平台集成变现，但这是判断而非已验证事实，买方与收入来源均未公开。
+    evidence_ids:
+    - ev-f5d99f81ee7db93d
+    - ev-49150c7decec9fa5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只列出格式覆盖与离线 MCP 定位，未披露具体处理能力、输出质量、失败处理与人工确认边界，无法核对它是否确定性交付可用文件。
+    evidence_ids:
+    - ev-f5d99f81ee7db93d
+    - ev-49150c7decec9fa5
+  next_validation: 收集该仓库 README、发布说明与 issue/discussion，核对实际支持的格式、处理动作、输出示例及用户反馈。
+  market: ''
+  job: 设计师、内容制作者或使用 Claude 等 AI 代理的开发者，在需要把图片、视频、音频、PDF、SVG、3D 或字体素材批量转换、去背景或编辑时，把素材交给这个离线 MCP 工具箱，取得可交付文件。
+  job_en: Designers, content producers, or developers using AI agents such as Claude hand image, video,
+    audio, PDF, SVG, 3D, or font assets to this offline MCP toolbox for batch conversion, background removal,
+    or editing, and receive deliverable files.
+  pain: 公开材料只说明它覆盖多格式创意处理，未提供用户抱怨或案例；从工作流结构推断，痛点是同一批素材要在多个桌面软件或在线转换站之间切换、手工导出，且在线工具不适合离线或隐私敏感素材。
+  pain_en: Public materials only state multi-format creative coverage and provide no user complaints or
+    cases; by workflow inference, the pain is switching among desktop apps or online converters and exporting
+    by hand for one batch, while online tools are unsuitable for offline or privacy-sensitive assets.
+  current_alternative: 设计师通常用 Photoshop、ffmpeg、Blender 等桌面软件或在线转换站逐个处理素材；使用 AI 代理的开发者则需自行编写脚本或调用多个外部工具。
+  current_alternative_en: Designers typically process assets one by one with desktop software such as
+    Photoshop, ffmpeg, or Blender, or with online converters; developers using AI agents must write scripts
+    or call multiple external tools themselves.
+  usage_reason: 推断：若该 MCP 服务器能把多格式处理集中为代理可调用的一次离线操作，用户可省去在多个软件间切换、手工导出和拼接脚本的步骤，因此需要批量处理且在意离线或隐私的设计师、内容团队或代理开发者会在这些场景下选择它；实际减少步骤的程度尚无用户反馈佐证。
+  usage_reason_en: 'Inference: if the MCP server consolidates multi-format processing into one offline,
+    agent-callable operation, users can skip switching apps, exporting by hand, and stitching scripts,
+    so designers, content teams, or agent developers handling batches with offline or privacy needs would
+    choose it; the actual step reduction has no user-feedback support yet.'

@@ -127,3 +127,46 @@
   usage_reason_en: 'Inference: if opentv''s templates and coding agents combine storyboarding and generation
     into an adaptable workflow, teams would choose it for low-cost pilots and batch adaptation; public
     material gives no verifiable quality or delivery result.'
+- id: req-full-opentv-2-2026-12-27
+  project_slug: opentv-2
+  level: full
+  reviewed_at: '2026-12-27T01:56:55Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要称其提供短剧模板与编码代理工作流，但全部公开证据（公开代码仓库、官网）描述的是免费开源 IPTV 播放器，与短剧制作无关；既无用户痛点，也无旧替代与交付闭环，无法还原任何真实任务。
+    evidence_ids:
+    - ev-81bfe048638a9af0
+    - ev-04d0179f9e208b31
+    - ev-b5e78160335f8bcc
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 重新定位 opentv 短剧模板项目的真实仓库或官网（当前证据全部指向同名 IPTV 播放器），收集其 README、issue 与可复现实测，确认模板工作流的输入、人工确认与交付结果。
+  market: ''
+  job: 短剧或动态漫画制作团队在需要快速产出可改编剧集时，处理模板、分镜与生成流程，完成可发布的短剧内容。
+  job_en: Short-drama or motion-comic production teams needing to quickly produce adaptable episodes,
+    handling templates, storyboards, and generation workflows to complete publishable short-drama content.
+  pain: 公开材料未描述任何用户痛点；候选摘要中的“快速产出”是产品宣传语，不是用户抱怨或行为证据，无法确认团队在分镜、素材或生成环节实际卡在哪里。
+  pain_en: Public material describes no user pain; the candidate summary's 'fast production' is marketing
+    copy, not user complaint or behavioral evidence, so it is unknown where teams actually stall in storyboarding,
+    assets, or generation.
+  current_alternative: 公开材料未说明目标团队当前如何完成短剧制作，也未说明 opentv 与手工分镜、通用视频生成工具或现有短剧制作软件之间的差异。
+  current_alternative_en: Public material does not describe how target teams currently produce short dramas,
+    nor how opentv differs from manual storyboarding, general video-generation tools, or existing short-drama
+    production software.
+  usage_reason: 无法给出因果解释：现有证据全部指向一个免费 IPTV 播放器，与短剧模板、编码代理工作流无关，因此无法说明哪类用户会因哪项具体动作选择它。
+  usage_reason_en: 'No causal explanation is possible: all available evidence points to a free IPTV player
+    unrelated to short-drama templates or coding-agent workflows, so it cannot be said which users would
+    choose it for which concrete action.'

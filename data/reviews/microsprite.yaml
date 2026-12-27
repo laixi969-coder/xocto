@@ -80,3 +80,48 @@
   usage_reason_en: 'The task is: Indie game developers editing pixel-art characters or scenes and exporting
     them into Godot or Phaser projects Public materials do not yet explain why users choose this product
     over their existing approach.'
+- id: req-full-microsprite-2026-12-27
+  project_slug: microsprite
+  level: full
+  reviewed_at: '2026-12-27T01:56:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立开发者制作像素角色/场景素材并交付到 Godot/Phaser 的需求，痛点是绘图工具与引擎间手工导出导入的重复摩擦；公开页面确认编辑与导出能力，痛点强度属工作流结构推理，无用户抱怨数据。
+    evidence_ids:
+    - ev-832b9eef175289a1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅见产品页对编辑与导出能力的描述，未出现开发者讨论、评价或持续使用记录，无法判断场景共识是否形成；MCP 接口的实际使用情况亦未披露。
+    evidence_ids:
+    - ev-832b9eef175289a1
+    - ev-2460db803dab0e73
+  - gate: model
+    status: insufficient
+    reason: 公开页面未披露定价、付费主体或授权方式；按独立开发者工具惯例可能来自 to C 订阅或一次性买断，但这是判断而非已验证事实，单位经济无从核对。
+    evidence_ids:
+    - ev-832b9eef175289a1
+  - gate: truth
+    status: insufficient
+    reason: 导出到 Godot/Phaser 的交付格式、MCP 接口接收的输入与执行的编辑动作均未在公开材料中说明，缺少可复现的导出结果或文档来确认交付确定性。
+    evidence_ids:
+    - ev-832b9eef175289a1
+  next_validation: 追踪 Microsprite 官网的导出文档与 MCP 接口说明页，确认 Godot/Phaser 导出产物格式与 AI 可执行动作，并留意其定价页或公开开发者评价。
+  market: ''
+  job: 独立游戏开发者在制作像素角色或场景素材时，在编辑器里绘制像素画，并把成品导出到 Godot 或 Phaser 项目中使用。
+  job_en: Indie game developers drawing pixel-art characters or scenes in an editor and exporting the
+    finished assets into Godot or Phaser projects.
+  pain: 像素素材要在绘图工具与引擎之间来回搬运，需手工切图、对齐像素网格、按引擎要求整理文件与导入设置，重复且易出错；公开材料未给出用户抱怨或耗时数据，此为工作流结构推理。
+  pain_en: Pixel assets must be shuttled between drawing tools and the engine, with manual slicing, pixel-grid
+    alignment and engine-specific file/import setup; public materials give no user complaints or time
+    data, so this is workflow-structure inference.
+  current_alternative: Aseprite、Piskel 等像素编辑器配合手工导出，再在 Godot/Phaser 中手动导入与配置；或使用通用图像工具加脚本处理。
+  current_alternative_en: Pixel editors such as Aseprite or Piskel with manual export, then hand-import
+    and configuration in Godot/Phaser; or generic image tools plus scripts.
+  usage_reason: 推断：相较先画后手工导出导入的旧做法，产品把编辑与 Godot/Phaser 导出放在同一工具内，省去切图、命名与导入配置这一步，因此需要频繁产出引擎可用像素素材的独立开发者会在素材制作阶段选择它；尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: compared with draw-then-manually-export workflows, the product keeps editing
+    and Godot/Phaser export in one tool, removing the slicing, naming and import-configuration step, so
+    indie developers producing engine-ready pixel assets frequently would pick it at the asset-production
+    stage; no user feedback yet confirms this motive.'

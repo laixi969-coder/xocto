@@ -92,3 +92,52 @@
     the answer, removing cross-site lookup, format conversion and after-the-fact citation hunting; analysts
     who frequently cite Dutch official data and already use agent tools like Claude would choose it while
     drafting.'
+- id: req-full-dutch-data-2026-12-27
+  project_slug: dutch-data
+  level: full
+  reviewed_at: '2026-12-27T01:55:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决荷兰官方数据分散、需逐站检索整理并保证可引用出处的需求；痛点是引用准确性刚性要求，交付为可引用的数据结果。此为基于产品说明与工作流的结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 134 增至 140，显示开发者关注度上升，但缺少 issue、讨论或用户评价等采用与持续使用证据，无法判断是否进入日常工作流。
+    evidence_ids:
+    - ev-758283f96ca72d05
+    - ev-2bbc3bd47d6a1df6
+  - gate: model
+    status: insufficient
+    reason: 项目为开源免费，公开材料未披露定价、赞助或商业授权路径；可能的付费方为使用该工具的机构分析师或其雇主，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  - gate: truth
+    status: insufficient
+    reason: 公开说明列出数据源范围，但未披露数据更新频率、检索覆盖完整度与引用准确性验证方式，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  next_validation: 追踪 dutch-data 仓库的 issue、discussion 与 README 更新，收集真实检索案例、数据源覆盖范围与更新频率说明。
+  market: ''
+  job: 研究荷兰公共政策、司法或统计数据的分析师在撰写报告、需要引用官方来源时，通过 MCP 服务器、CLI 或 Claude 技能检索 CBS、Rechtspraak、Tweede Kamer、wetten
+    等荷兰官方数据，并整理成可引用的结果。
+  job_en: Analysts researching Dutch public policy, judicial, or statistical data use the MCP server,
+    CLI, or Claude skills to retrieve CBS, Rechtspraak, Tweede Kamer, and wetten data and organize citable
+    results when writing reports that must cite official sources.
+  pain: 荷兰官方数据分散在 CBS、Politie、Tweede Kamer、Rechtspraak、Rijkswaterstaat、data.overheid.nl 等多个站点，入口与格式不一；分析师需逐站检索、下载、转换并核对出处，重复劳动多且容易漏引或引错来源。
+  pain_en: Dutch official data is scattered across CBS, Politie, Tweede Kamer, Rechtspraak, Rijkswaterstaat,
+    and data.overheid.nl with inconsistent entry points and formats; analysts must search, download, convert,
+    and verify sources site by site, which is repetitive and prone to missed or misattributed citations.
+  current_alternative: 逐个访问各政府网站手工搜索和下载，再用表格或脚本转换格式，最后把链接与数据复制进报告；部分人也会用通用搜索引擎或直接让 LLM 凭记忆作答，但难以保证出处准确。
+  current_alternative_en: Manually searching and downloading from each government site, converting formats
+    with spreadsheets or scripts, then copying links and figures into reports; some also rely on general
+    search engines or LLM recall, which cannot guarantee accurate sourcing.
+  usage_reason: 推断：相较逐站手工检索，它把多个官方数据源封装为代理可直接调用的 MCP 工具与 CLI 命令，使分析师在写报告时能在同一对话或脚本中完成检索与取数，省去跨站查找、格式转换和手工粘贴出处这几步，因此需要频繁引用荷兰官方数据的分析师会在起草阶段选择它。
+  usage_reason_en: 'Inference: compared with site-by-site manual retrieval, it exposes multiple official
+    sources as agent-callable MCP tools and CLI commands, letting analysts retrieve and pull data within
+    the same conversation or script while drafting, removing cross-site lookup, format conversion, and
+    manual citation pasting; analysts who frequently cite Dutch official data would choose it at the drafting
+    stage.'

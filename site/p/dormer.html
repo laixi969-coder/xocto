@@ -87,17 +87,17 @@
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明开发者目前如何完成这项工作，也未说明它实际替代了哪套旧流程（如系统 WebKit 截图、CI 中的像素比对或手工复现）。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势是渲染与媒体处理开始强调可重复结果，这对自动化测试和内容生产链路有价值。切入可面向需要稳定复现界面或媒体输出的 macOS 开发团队，卖点应是确定性渲染；但公开材料未显示 AI 环节，是否属于 AI 应用机会仍需核验。</p></dd></div>
-      <div><dt>使用理由</dt><dd>用户要完成的任务是：macOS 应用开发者在需要可重复的界面或媒体渲染结果时，用该引擎处理 WebKit 视图和硬件媒体并取得确定性输出、开发团队在排查渲染结果不一致时，用该引擎复现并比对渲染输出；现有材料尚未说明，用户相较原有做法为什么会选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若渲染结果在 CI 或不同机器上不一致，确定性输出可省去逐台机器复现与人工比对的步骤；但公开材料未给出任何用户选择它的证据，该因果仅为结构推理。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该项目的公开代码仓库 README、issue 与 discussion，确认是否有开发者报告渲染不一致的具体场景、所用替代方案及部署记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>macOS 应用开发者在需要可重复的界面或媒体渲染结果时，用该引擎处理 WebKit 视图和硬件媒体并取得确定性输出、开发团队在排查渲染结果不一致时，用该引擎复现并比对渲染输出</p>
-      <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+      <p>macOS 应用开发者在需要可重复的界面或媒体渲染结果时，用该 Rust 渲染引擎处理 WebKit 视图与硬件媒体并取得确定性输出；开发团队在排查渲染结果不一致时，用它复现并比对输出。</p>
+      <p>公开材料只给出产品定位（确定性渲染、WebKit 视图、硬件媒体），没有任何用户反馈、issue 或案例说明渲染不一致带来的具体代价、发生频率或后果，痛点强度无法从公开事实确认。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>macOS 应用开发者在需要可重复的界面或媒体渲染结果时，可使用这个 Rust 渲染引擎处理 WebKit 视图和硬件媒体，取得确定性输出。公开材料未说明它是否包含 AI 能力、具体输入输出格式和适用场景，AI 改造属性仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：macOS 应用开发者在需要可重复的界面或媒体渲染结果时，用该引擎处理 WebKit 视图和硬件媒体并取得确定性输出、开发团队在排查渲染结果不一致时，用该引擎复现并比对渲染输出；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若渲染结果在 CI 或不同机器上不一致，确定性输出可省去逐台机器复现与人工比对的步骤；但公开材料未给出任何用户选择它的证据，该因果仅为结构推理。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的公开代码仓库 README、issue 与 discussion，确认是否有开发者报告渲染不一致的具体场景、所用替代方案及部署记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -121,21 +121,21 @@
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 447 个收藏、23 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://www.dormerpramet.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">dormerpramet.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://en.m.wikipedia.org/wiki/Dormer" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.m.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.thisoldhouse.com/roofing/dormer-types" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">thisoldhouse.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://dormer.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">dormer</span>
         <span class="row-desc">开源信息 · macOS 应用开发者在需要可重复的界面或媒体渲染结果时，可使用这个 Rust 渲染引擎处理 WebKit 视图和硬件媒体，取得确定性输出。公开材料未说明它是否包含 AI 能力、具体输入输出格式和适用场景，AI 改造属性仍待核验。</span>
@@ -227,7 +242,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +334,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

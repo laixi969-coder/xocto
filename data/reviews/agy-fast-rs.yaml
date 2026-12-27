@@ -131,3 +131,55 @@
     reads, and checks into fewer calls, directly reducing agent round-trips and token consumption. Developers
     who care about Antigravity agent run costs would choose it, but batched execution accuracy is not
     yet shown by public materials.'
+- id: req-full-agy-fast-rs-2026-12-27
+  project_slug: agy-fast-rs
+  level: full
+  reviewed_at: '2026-12-27T01:53:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Antigravity 代理逐文件读取导致调用多、token 消耗高、任务变慢的问题；项目页给出 outlines 少 93% token、symbol slices 少
+      85%、warm 搜索快 20.7 倍且内存少 74% 的基准，旧替代（原始读取、TypeScript 版）明确，属工作流结构推理。
+    evidence_ids:
+    - ev-e7ce5853e4414f92
+    - ev-9a7d5d74db83940c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 132 增至 133，仅说明开发者关注；缺少 issue、讨论、用户反馈或持续使用证据，无法判断采用共识是否形成。
+    evidence_ids:
+    - ev-e7ce5853e4414f92
+    - ev-9a7d5d74db83940c
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式；钱可能来自 to B 的团队支持或 to VC 的融资，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e7ce5853e4414f92
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明批量执行对代码修改准确性的影响、失败处理与人工确认边界，确定性交付仍缺可复现的公开证据。
+    evidence_ids:
+    - ev-e7ce5853e4414f92
+    - ev-9a7d5d74db83940c
+  next_validation: 收集 agy-fast-rs 仓库的 issue、discussion 或可复现实测，核验批量搜索与编辑的准确性及失败处理机制。
+  market: ''
+  job: 使用 Google Antigravity（App、IDE 或 agy CLI）的开发者，在让编码代理读取、搜索并修改代码库时，需要把搜索、编辑、读取和检查合并为更少的工具调用，以完成一次代码修改任务。
+  job_en: Developers using Google Antigravity (App, IDE, or agy CLI) need an agent to search, read, edit,
+    and check a codebase while completing a code-change task, with those operations batched into fewer
+    tool calls.
+  pain: 公开项目页称，代理逐文件读取会消耗大量 token（outlines 比原始文件读取少 93%，symbol slices 少 85%），且搜索、编辑、读取、检查分散为多次调用，任务变慢、成本上升；这是项目自述的基准，不是用户反馈。
+  pain_en: The project page states that file-by-file agent reads consume many tokens (outlines use 93%
+    fewer than raw file reads, symbol slices 85% fewer) and that searches, edits, reads, and checks are
+    fragmented into many calls, slowing tasks and raising cost; this is the project's own benchmark, not
+    user feedback.
+  current_alternative: 开发者目前依赖 Antigravity 代理的原始文件读取、TypeScript 版 agy-fast，或手工拆分代理调用；项目页以 TypeScript 版
+    agy-fast 作为对照（warm 4-query search 快 20.7 倍、内存少 74%）。
+  current_alternative_en: Developers currently rely on raw file reads by the Antigravity agent, the TypeScript
+    agy-fast, or manually splitting agent calls; the project page benchmarks against the TypeScript agy-fast
+    (20.7x faster warm 4-query search, 74% less RAM).
+  usage_reason: 推断：相较逐文件读取，agy-fast-rs 把搜索、编辑、读取和检查批量合并为更少调用，直接减少代理往返次数与 token 消耗；使用 Antigravity 且关注代理运行成本或内存占用的开发者会因此选择它，但批量执行的准确性尚未由公开材料证明。
+  usage_reason_en: 'Inference: compared with file-by-file reads, agy-fast-rs batches searches, edits,
+    reads, and checks into fewer calls, directly reducing agent round-trips and token consumption. Developers
+    using Antigravity who care about agent run cost or memory footprint would choose it, but batched execution
+    accuracy is not yet shown by public materials.'

@@ -92,3 +92,54 @@
     CLI wraps image, video and music generation into terminal commands and provides one-command MCP setup,
     letting creators trigger batch generation directly from existing scripts or coding agents and reducing
     item-by-item web operations and manual downloads, so teams needing batch assets would try it.'
+- id: req-full-cli-2-2026-12-27
+  project_slug: cli-2
+  level: full
+  reviewed_at: '2026-12-27T01:54:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量产出图像、视频、音乐素材时网页逐个操作、难以接入脚本与代理的痛点，旧做法是手工下载或自写接口脚本；这是基于产品形态与工作流结构的推理，尚无用户原话佐证。
+    evidence_ids:
+    - ev-9b3a8a6287257335
+    - ev-b3b9c09ec28a243e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 ImagineArt 平台面向品牌与创意团队的通用描述，没有 CLI 或 MCP 的用户反馈、采用案例或持续使用证据，无法判断创作者是否真的把它留在工作流里。
+    evidence_ids:
+    - ev-9b3a8a6287257335
+    - ev-201913ad851f51e8
+  - gate: model
+    status: insufficient
+    reason: 证据中的 pricing 条目只复述平台聚合 50+ 模型的介绍，未披露 CLI 的订阅、按次计费或额度规则；买方可能是内容团队或开发者，但付费路径属推断而非已验证事实。
+    evidence_ids:
+    - ev-bee2b43f32f20d45
+    - ev-96656e25abd3826e
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明批量生成结果的版权归属、内容审核与人工确认边界，也未给出 CLI 输出格式与失败重试机制，确定性交付缺少文档或可复现实测支撑。
+    evidence_ids:
+    - ev-e47324e2c469ab28
+    - ev-0fcc257b017428e9
+  next_validation: 收集 ImagineArt CLI 官方文档或定价页，核验生成调用计费方式、输出授权与人工审核边界。
+  market: ''
+  job: 内容创作者或小型制作团队在终端或 Claude Code、Cursor 等编码代理中，需要为广告、短视频或音乐项目批量产出图像、视频和音乐素材，并把生成结果直接接入已有脚本与制作流程。
+  job_en: Content creators or small production teams working in a terminal or coding agents such as Claude
+    Code and Cursor need to batch-produce image, video and music assets for ad, short-video or music projects
+    and feed the outputs directly into existing scripts and production pipelines.
+  pain: 公开材料显示 ImagineArt 把 50+ 模型聚合在一个工作区，但批量出素材仍要在网页界面逐个提交、逐个下载，难以被脚本或代理调用，重复操作多且结果难以回流到制作流程；这是从产品形态与工作流结构推出的痛点，尚无用户抱怨原文。
+  pain_en: Public material shows ImagineArt aggregates 50+ models in one workspace, but batch asset production
+    still means submitting and downloading item by item in a web UI, which scripts or agents cannot call,
+    creating repetitive work and making results hard to route back into production; this pain is inferred
+    from product shape and workflow structure, not from quoted user complaints.
+  current_alternative: 在 ImagineArt 网页端或同类 AI 生成网站逐个生成并手动下载，或自行编写调用生成接口的脚本、在多个模型站点之间切换。
+  current_alternative_en: Generating and manually downloading one by one in the ImagineArt web app or
+    similar AI generation sites, or writing custom scripts against generation APIs and switching between
+    multiple model sites.
+  usage_reason: 推断：相较网页逐个操作，CLI 把图像、视频、音乐生成封装为终端命令并提供一键 MCP 配置，使创作者能在已有脚本或编码代理里直接触发批量生成，省去逐条提交与手工下载的步骤；需要批量素材且已在终端或代理中工作的团队会因此选择它。
+  usage_reason_en: 'Inference: compared with item-by-item web operation, the CLI wraps image, video and
+    music generation into terminal commands with one-command MCP setup, letting creators trigger batch
+    generation from existing scripts or coding agents and skipping per-item submission and manual download;
+    teams needing batch assets who already work in a terminal or agent would therefore choose it.'

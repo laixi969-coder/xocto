@@ -83,3 +83,48 @@
   usage_reason_en: 'The task is: Developers choosing an AI API relay when using Claude Code or Cursor,
     checking each relay''s availability, time-to-first-token, degradation records and token-based price
     estimates Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-folkbench-mcp-2026-12-27
+  project_slug: folkbench-mcp
+  level: full
+  reviewed_at: '2026-12-27T01:55:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者选 AI API 中转站时难以判断稳定性、降智与按 Token 用量的成本这一需求，旧做法是社区打听或逐个试用，选错会中断与多花钱。
+    evidence_ids:
+    - ev-a3df850a42a32535
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 214 至 321 个星标，说明社区关注，但缺少用户反馈或持续使用证据，无法确认开发者已将其留在选型流程中。
+    evidence_ids:
+    - ev-a3df850a42a32535
+    - ev-5ce46a27ec5ee612
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费主体与定价，钱可能来自中转站推广、开发者订阅或 to VC，属判断而非已验证事实。
+    evidence_ids:
+    - ev-a3df850a42a32535
+  - gate: truth
+    status: insufficient
+    reason: 测评数据的采集方式、更新频率与降智检测的可复现性缺少公开文档或实测支撑，交付确定性未核验。
+    evidence_ids:
+    - ev-a3df850a42a32535
+  next_validation: 追踪 folkbench 仓库的 issue、discussion 与部署文档，确认测评数据的采集与更新方式及是否有用户反馈。
+  market: ''
+  job: 开发者在 Claude Code、Cursor 等工具中选择 AI API 中转站时，查询各中转站的可用率、首字延迟、降智记录和按 Token 用量估算的价格。
+  job_en: Developers choosing an AI API relay when using Claude Code or Cursor, checking each relay's
+    availability, time-to-first-token, degradation records and token-based price estimates.
+  pain: 中转站质量参差，开发者难以判断哪家稳定、是否降智、按实际 Token 用量要花多少钱，选错会带来中断与成本损失。
+  pain_en: Relay quality varies widely; developers struggle to judge which relay is stable, whether it
+    degrades model output, and what token usage will cost, so a wrong pick brings outages and cost losses.
+  current_alternative: 在社区帖子、群聊推荐中打听，或自己逐个注册试用、手工比价。
+  current_alternative_en: Asking around in community posts and group chats, or signing up and testing
+    each relay manually and comparing prices by hand.
+  usage_reason: 推断：相较逐个试用和手工比价，该 MCP 服务器在编辑器内按模型直接给出可用率、首字延迟、降智记录与按 Token 用量的费用预估，省去注册试用与手工汇总这一步，因此正在选型或切换中转站的开发者会在配置
+    API 时选择它。
+  usage_reason_en: 'Inference: compared with testing relays one by one and comparing prices by hand, the
+    MCP server returns per-model availability, time-to-first-token, degradation records and token-based
+    cost estimates inside the editor, removing sign-up testing and manual aggregation, so developers selecting
+    or switching relays would choose it when configuring an API.'

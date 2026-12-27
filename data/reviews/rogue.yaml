@@ -84,3 +84,47 @@
     and behavior data to make targeted edits and assess side effects, Model developers adjusting open-weight
     model behavior process weights and behavior data to make targeted edits and assess side effects Public
     materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-rogue-2026-12-27
+  project_slug: rogue
+  level: full
+  reviewed_at: '2026-12-27T01:57:30Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向健身器材品牌 Rogue Fitness 与词典释义，与开放权重模型编辑无关；产品摘要所述任务与痛点无任何用户材料支撑，无法确认刚性或交付确定性。
+    evidence_ids:
+    - ev-78a105ad81b88ad6
+    - ev-74c681445c1c0959
+    - ev-a2b5f67050394188
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Rogue 模型编辑项目的官方仓库 README、issue/discussion 与发布说明，确认其权重编辑流程、效果评估方法与真实开发者使用反馈。
+  market: ''
+  job: 模型开发者在对开放权重模型做行为调整时，输入模型与编辑目标，直接修改权重而非依赖拒绝向量，得到修改后的模型并评估副作用。
+  job_en: Model developers adjusting an open-weight model's behavior input the model and an edit target,
+    modify weights directly instead of relying on refusal vectors, and obtain an edited model with side
+    effects assessed.
+  pain: 公开材料未提供任何用户痛点证据：没有开发者抱怨拒绝向量失效、权重编辑副作用难评估或现有工具不足的记录，痛点只能从产品摘要推断，无法确认其强度与频率。
+  pain_en: 'Public materials contain no user pain evidence: no developer reports of refusal vectors failing,
+    side-effect assessment being hard, or existing tools falling short. The pain is only inferable from
+    the product summary, so its intensity and frequency cannot be confirmed.'
+  current_alternative: 公开材料未说明开发者目前如何完成定向行为修改，也未记录任何既有替代做法（如拒绝向量、微调、激活引导等）的实际使用情况。
+  current_alternative_en: Public materials do not describe how developers currently perform targeted behavior
+    edits, nor record actual use of any existing alternative such as refusal vectors, fine-tuning, or
+    activation steering.
+  usage_reason: 推断：若权重级编辑能避免拒绝向量被绕过或易失效的问题，开发者会在需要稳定移除或改变特定行为时选择它；但公开材料未给出任何用户反馈或案例支持这一动机。
+  usage_reason_en: 'Inference: if weight-level editing avoids refusal vectors being bypassed or degrading,
+    developers would choose it when they need stable removal or change of a specific behavior; however,
+    no public user feedback or case supports this motivation.'

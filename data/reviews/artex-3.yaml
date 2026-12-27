@@ -187,3 +187,53 @@
     with each finding carrying captured request/response — removing the step of moving results between
     tools and hand-assembling evidence chains; teams needing self-hosting, model choice and reproducible
     evidence would pick it for authorized testing.'
+- id: req-full-artex-3-2026-12-27
+  project_slug: artex-3
+  level: full
+  reviewed_at: '2026-12-27T01:54:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决授权渗透测试中工具串联、进度追踪与证据整理的人工负担，产出带证据的发现报告；仓库说明规划器拆分意图、worker 调用真实工具并写回两张关联图，旧流程与交付物清晰，属工作流结构推理。
+    evidence_ids:
+    - ev-c69b613cf19765d4
+    - ev-b4812388ad703ae4
+  - gate: consensus
+    status: insufficient
+    reason: 微软博客显示 ARTEX 被威胁行为者用于加速侦察、凭据攻击与 Web 利用，说明其能力被实际使用，但这是滥用场景而非安全从业者的采用反馈；缺少授权测试场景下的用户评价或客户案例。
+    evidence_ids:
+    - ev-b4812388ad703ae4
+    - ev-c69b613cf19765d4
+  - gate: model
+    status: insufficient
+    reason: 仓库仅说明自托管、模型无关与一键 Docker 部署，未披露定价或付费路径；推断可能由安全团队自托管或按测试项目收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c69b613cf19765d4
+  - gate: truth
+    status: challenged
+    reason: 自主渗透测试涉及授权边界与误报风险，微软博客显示该框架已被威胁行为者滥用，而公开材料未说明人工确认环节、授权范围控制与安全约束，交付确定性存疑。
+    evidence_ids:
+    - ev-b4812388ad703ae4
+    - ev-c69b613cf19765d4
+  next_validation: 收集 artex 仓库的 issue、讨论与发布说明，核验其授权范围控制、人工确认环节与报告样例。
+  market: ''
+  job: 安全工程师在获得授权的渗透测试项目中，针对目标系统执行侦察、扫描与漏洞验证，并把每一步结果整理成可复核的带证据发现报告。
+  job_en: Security engineers run reconnaissance, scanning and vulnerability validation against target
+    systems in authorized penetration-testing engagements, then compile evidence-backed finding reports.
+  pain: 公开材料显示 ARTEX 被用于加速网络侦察、凭据攻击与 Web 应用利用等既有工作流，说明这类测试动作本身耗时且需要串联多步工具；仓库说明其规划器把目标拆成意图、由 worker 调用真实工具并把结果写回两张关联图，指向人工在工具间搬运结果、追踪测试进度与整理证据的负担（工作流结构推理）。
+  pain_en: Public reporting shows ARTEX being used to accelerate existing workflows for network reconnaissance,
+    credential attacks and web application exploitation, indicating these steps are time-consuming and
+    require chaining multiple tools; the repository describes a planner splitting goals into intents,
+    workers executing real tools and results written back into two linked graphs, pointing to the burden
+    of manually moving results between tools, tracking progress and assembling eviden
+  current_alternative: 安全团队通常手工组合扫描器与利用工具，再人工汇总结果写成报告；部分团队使用商业渗透测试平台。
+  current_alternative_en: Security teams typically combine scanners and exploitation tools by hand and
+    write reports manually; some use commercial penetration-testing platforms.
+  usage_reason: 推断：相较手工串联工具，artex 由规划器把测试目标拆成意图、worker 直接调用真实工具执行，并把结果写回目标知识与测试进度两张关联图，减少工程师在工具间搬运结果、手工追踪进度这一步；自托管与模型无关则让需要控制数据与模型选择的团队在授权测试中更愿意采用。
+  usage_reason_en: 'Inference: compared with manually chaining tools, artex has a planner split the goal
+    into intents, workers execute real tools directly, and results are written back into two linked graphs
+    for target knowledge and test progress, removing the step where engineers move results between tools
+    and track progress by hand; self-hosting and model-agnosticism make it more attractive to teams that
+    need control over data and model choice in authorized testing.'

@@ -575,3 +575,61 @@
   usage_reason_en: 'Inference: if agx can reduce quota constraints and public exposure burden by bridging
     Gemini Web Agent with private HTTPS MCP channels, developers might choose it; however, public materials
     lack user feedback or cases supporting this motivation.'
+- id: req-full-agx-2026-12-27
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-27T01:53:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地或私有网络运行 Antigravity 子代理时 Gemini 配额受限、又不愿暴露端点的需求；公开仓库给出自动扫描浏览器登录、Tailscale 私有 HTTPS
+      MCP 与终端 TUI 的交付路径，结构上能减少手工复制 cURL 和配置隧道的负担，但痛点强度仍属工作流推理。
+    evidence_ids:
+    - ev-7378ce3aa39bb9f1
+    - ev-f4b0dcc2ba5f2f65
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库安装说明，没有可归因到 agx 的持续使用、留存或社区讨论证据；初始评审提到的收藏与复刻数未在本次证据中给出可引用来源，因此无法判断目标用户是否已把它留在工作流里。
+    evidence_ids:
+    - ev-7378ce3aa39bb9f1
+  - gate: model
+    status: insufficient
+    reason: 公开仓库未披露定价、付费主体或收入路径；从产品形态推断可能面向使用 Antigravity 与 Gemini 的开发者个人或团队，但这是判断而非已验证事实，且缺少单位经济与采购记录。
+    evidence_ids:
+    - ev-7378ce3aa39bb9f1
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明列出安装、登录、Keychain 授权、fallback cURL 与 Tailscale 链接等步骤，但未提供可复现的部署结果、配额翻倍实测或安全边界说明；交付能否稳定发生以及人工介入频率仍缺公开证据。
+    evidence_ids:
+    - ev-7378ce3aa39bb9f1
+    - ev-f4b0dcc2ba5f2f65
+  next_validation: 追踪 xsser/agx 仓库的 issue、discussion 与 release 说明，确认是否有用户报告实际部署场景、配额翻倍效果及 Tailscale/MCP
+    接入的稳定性。
+  market: ''
+  job: 开发者在本地或私有网络运行 Antigravity 子代理时，需要把 Gemini Web Agent 的推理能力接入现有 agent 工作流，并通过 Tailscale 私有 HTTPS
+    MCP 通道和终端 TUI 完成调用，同时避免把端点暴露到公网。
+  job_en: Developers running Antigravity subagents locally or on a private network need to bridge Gemini
+    Web Agent reasoning into their existing agent workflow, invoke it over a Tailscale private HTTPS MCP
+    channel and terminal TUI, and avoid exposing endpoints to the public internet.
+  pain: 公开仓库把“2x your Antigravity & Gemini quota”作为核心诉求，并列出登录时扫描本地 Chromium 浏览器、处理 macOS Keychain 授权、粘贴
+    fallback 浏览器 cURL、点击 Tailscale 链接等步骤；这支持配额受限和私有网络接入摩擦是真实痛点，但公开材料没有用户抱怨或量化数据说明不解决的代价。
+  pain_en: The public repository frames '2x your Antigravity & Gemini quota' as the core need and lists
+    steps such as scanning local Chromium browsers, handling macOS Keychain prompts, pasting a fallback
+    browser cURL, and clicking a Tailscale link; this supports quota limits and private-network access
+    friction as real pain points, but public materials lack user complaints or quantified data on the
+    cost of leaving them unsolved.
+  current_alternative: 公开材料未直接说明旧做法；从仓库描述的登录与接入步骤推断，用户当前可能手动在浏览器中操作 Gemini Web Agent、复制 cURL 或自行配置隧道与
+    MCP 端点，再手工把结果接回 Antigravity 子代理。
+  current_alternative_en: Public materials do not directly describe the old approach; inferred from the
+    repository's login and setup steps, users may currently operate Gemini Web Agent manually in a browser,
+    copy cURL, or configure tunnels and MCP endpoints by hand before feeding results back into Antigravity
+    subagents.
+  usage_reason: 推断：相较手工复制浏览器 cURL 和自行暴露端点，agx 通过自动扫描本地 Chromium 浏览器完成登录、用 Tailscale 提供私有 HTTPS MCP 通道、并以终端
+    TUI 直接驱动 agent，减少手工搬运凭据和配置公网隧道的步骤；受配额限制且不愿暴露端点的开发者会在本地或私有网络场景选择它。
+  usage_reason_en: 'Inference: compared with manually copying browser cURL and exposing endpoints, agx
+    automates login by scanning local Chromium browsers, provides a private HTTPS MCP channel via Tailscale,
+    and drives the agent through a terminal TUI, reducing manual credential handling and public tunnel
+    setup; developers hitting quota limits who do not want to expose endpoints would choose it in local
+    or private-network settings.'

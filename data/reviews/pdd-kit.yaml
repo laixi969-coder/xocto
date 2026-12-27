@@ -316,3 +316,49 @@
     agent produce the specification and proof during generation so the engineer only checks whether the
     proof passes, reducing line-by-line review and test-writing burden; teams with high correctness demands
     but little formal-methods experience would choose it for critical code changes.'
+- id: req-full-pdd-kit-2026-12-27
+  project_slug: pdd-kit
+  level: full
+  reviewed_at: '2026-12-27T01:57:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理改动关键代码时正确性难以确认的痛点：旧做法是人工逐行评审与补测试，关键代码出错代价高。仓库定位明确给出规格—证明—交付闭环，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-c08925121109dbf7
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从671升至1134只反映关注度，没有用户反馈、客户案例或讨论说明团队是否真的在关键代码改动中采用，也未说明卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-1b06f55fb26f56d3
+    - ev-c08925121109dbf7
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费方；买方可能是对正确性要求高的工程团队或企业，但这是判断而非已验证事实，公开材料中也没有付费或采购记录。
+    evidence_ids:
+    - ev-c08925121109dbf7
+  - gate: truth
+    status: insufficient
+    reason: 材料只有一句定位描述，未说明支持哪些语言、证明由谁检查、代理失败时如何回退，交付是否确定发生仍不清楚，安全与人工边界也未披露。
+    evidence_ids:
+    - ev-1b06f55fb26f56d3
+  next_validation: 收集该开源仓库 README 与 issue/discussion，确认支持的语言、证明检查方式，以及是否有团队报告在真实代码库的关键改动中使用。
+  market: ''
+  job: 软件工程师在让编码代理修改支付、并发、权限等关键代码前，要求代理先写出可检查的规格并给出形式化证明，再交付可验证的代码。
+  job_en: Before letting a coding agent modify critical code such as payments, concurrency, or permissions,
+    software engineers require the agent to write a checkable specification and a formal proof, then deliver
+    verifiable code.
+  pain: 编码代理生成的代码难以确认正确性，工程师只能逐行评审或事后补测试；关键代码一旦出错代价高，而手工写形式化规格与证明门槛又高。
+  pain_en: Code produced by coding agents is hard to confirm as correct; engineers must review line by
+    line or add tests afterward, errors in critical code are costly, and hand-writing formal specifications
+    and proofs has a high skill barrier.
+  current_alternative: 人工代码评审、单元测试与集成测试，或由工程师手工编写形式化规格与证明（如 TLA+、Coq、Lean 等工具链）。
+  current_alternative_en: Manual code review, unit and integration tests, or engineers hand-writing formal
+    specifications and proofs with toolchains such as TLA+, Coq, or Lean.
+  usage_reason: 推断：相较人工评审与事后补测试，它把规格与证明的产出交给编码代理在生成阶段完成，工程师只需检查证明是否通过，从而减少逐行评审和事后补测试的负担；对正确性要求高、又缺乏形式化方法经验的团队，会在关键代码改动时选择它。
+  usage_reason_en: 'Inference: compared with manual review and after-the-fact testing, it has the coding
+    agent produce the specification and proof during generation so engineers only check whether the proof
+    passes, reducing line-by-line review and late testing; teams with high correctness demands but little
+    formal-methods experience would choose it for critical code changes.'

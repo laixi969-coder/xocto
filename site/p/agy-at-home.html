@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常使用 IDE 内置编码助手或命令行代理，或手动把 Gemini 网页输出复制粘贴进编辑器，并自行配置容器隔离。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常使用 IDE 内置编码助手或命令行代理，或手动把 Gemini 网页输出复制粘贴进编辑器，并自行配置容器或虚拟机做隔离。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理的入口正从单一 IDE 插件转向可接入任意 ACP 客户端的通用层，且用户开始要求工具调用落在自己控制的沙箱里。切入可从需要隔离执行环境的开发团队入手，卖自托管沙箱与审计能力，而非再做一个编码助手。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：agy-at-home 把 Gemini 网页应用接入 ACP 客户端，并把工具调用统一路由到自建沙箱 MCP 服务器，省去开发者自行编写桥接与隔离配置的步骤，因此重视执行隔离、又想复用网页端模型能力的开发者会在需要代理改代码时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 agy-at-home 仓库 README 与 issue/discussion 中关于沙箱配置、支持任务范围及用户实际使用反馈的公开记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动复制粘贴网页输出再自行配容器，agy-at-home 把 Gemini 网页应用直接接入 ACP 客户端，并把工具调用统一路由到自建沙箱 MCP 服务器，省去开发者编写桥接与隔离配置的步骤，因此重视执行隔离、又想复用网页端模型能力的开发者会在处理代码修改任务时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 agy-at-home 仓库 README 与 issue/discussion 中关于沙箱配置、支持任务范围、失败处理及用户实际使用反馈的公开记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在终端或 Zed、T3 Code 等 ACP 客户端里处理代码修改任务时，把 Gemini 网页应用当作可调用工具的编码代理，并让代理发起的工具调用在自己搭建的沙箱 MCP 服务器中执行，最终拿到代码修改结果。</p>
-      <p>公开材料只给出产品定位，未直接记录用户抱怨；结构推理是：让代理在本地或云端直接执行命令存在越权与环境污染风险，而把网页端模型接入终端工作流需要自行搭建协议桥接与隔离层，步骤繁琐。</p>
+      <p>开发者在终端或 Zed、T3 Code 等 ACP 客户端中处理代码修改任务时，希望把 Gemini 网页应用当作可调用工具的编码代理，并让代理发起的命令与文件操作在自己控制的沙箱 MCP 服务器中执行，最终拿到代码修改结果。</p>
+      <p>公开材料只说明产品把 Gemini 网页应用接入终端与 ACP 客户端、并把工具调用路由到自建沙箱 MCP 服务器；据此推断，痛点在于网页端助手无法直接读写本地代码库，而让代理在本地或云端直接执行命令又带来越权与环境污染风险，自行搭建协议桥接和隔离环境步骤繁琐。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者在终端调用网页端编码代理并隔离工具执行的需求，痛点具体，旧替代是手动复制或自建容器；此为工作流结构推理，公开材料未含用户抱怨。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：agy-at-home 把 Gemini 网页应用接入 ACP 客户端，并把工具调用统一路由到自建沙箱 MCP 服务器，省去开发者自行编写桥接与隔离配置的步骤，因此重视执行隔离、又想复用网页端模型能力的开发者会在需要代理改代码时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 agy-at-home 仓库 README 与 issue/discussion 中关于沙箱配置、支持任务范围及用户实际使用反馈的公开记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在终端或编辑器里调用 Gemini 网页应用做代码修改、同时把工具调用限制在自建沙箱内的需求；痛点具体，旧替代是手动复制网页输出或自建容器隔离。这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制粘贴网页输出再自行配容器，agy-at-home 把 Gemini 网页应用直接接入 ACP 客户端，并把工具调用统一路由到自建沙箱 MCP 服务器，省去开发者编写桥接与隔离配置的步骤，因此重视执行隔离、又想复用网页端模型能力的开发者会在处理代码修改任务时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 agy-at-home 仓库 README 与 issue/discussion 中关于沙箱配置、支持任务范围、失败处理及用户实际使用反馈的公开记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者在终端调用网页端编码代理并隔离工具执行的需求，痛点具体，旧替代是手动复制或自建容器；此为工作流结构推理，公开材料未含用户抱怨。</p>
+          <p>它解决开发者在终端或编辑器里调用 Gemini 网页应用做代码修改、同时把工具调用限制在自建沙箱内的需求；痛点具体，旧替代是手动复制网页输出或自建容器隔离。这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库简介与约160星标，缺少用户反馈、issue 讨论或采用案例，无法判断开发者是否形成稳定使用；星标只反映关注度。</p>
+          <p>仓库简介与星标数只能说明存在关注度，缺少 issue、讨论或用户反馈来证明开发者已把它稳定用于日常编码流程，因此共识层证据不足。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Wizhill05/agy-at-home" target="_blank" rel="noopener">agy-at-home · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径，可能靠自托管服务或支持收费，这是判断而非已验证事实；Gemini 网页端本身为 Google 产品。</p>
+          <p>开源仓库未披露定价或付费路径，钱可能来自自托管支持、托管服务或捐赠，这属于推断而非已验证事实；星标增长不能替代付费证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>沙箱隔离与工具调用是否可靠、是否依赖 Gemini 网页端条款与登录态，公开材料未说明，交付确定性缺少文档支撑。</p>
+          <p>公开材料未说明沙箱隔离是否可靠、工具调用失败如何处理，也未说明依赖 Gemini 网页端是否受其条款限制，交付确定性尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
       </div>
     </div>
   </section>
@@ -183,15 +186,15 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Wizhill05/agy-at-home" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">agy-at-home</span>
-        <span class="row-desc">开源信息 · 开发者在终端或 T3 Code、Zed 等编辑器里处理代码修改时，打开 agy-at-home，把 Gemini 网页应用当作编码代理调用；代理发起的工具调用经用户自建的沙箱 MCP 服务器执行，最终返回代码修改结果。具体支持的任务范围和交付质量仍待核验。</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://gemini.google.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">gemini.google.com</span>
         <span class="row-desc">市场对照</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/Wizhill05/agy-at-home" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">agy-at-home</span>
+        <span class="row-desc">开源信息 · 开发者在终端或 T3 Code、Zed 等编辑器里处理代码修改时，打开 agy-at-home，把 Gemini 网页应用当作编码代理调用；代理发起的工具调用经用户自建的沙箱 MCP 服务器执行，最终返回代码修改结果。具体支持的任务范围和交付质量仍待核验。</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -231,7 +234,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1384 个 →
+        AI + 开发 共 1398 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -323,7 +326,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4633 个案例 · 178 份生意判断</span>
+    <span>4686 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-27</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>
