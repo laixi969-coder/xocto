@@ -141,3 +141,53 @@
     the same conversation or script while drafting, removing cross-site lookup, format conversion, and
     manual citation pasting; analysts who frequently cite Dutch official data would choose it at the drafting
     stage.'
+- id: req-full-dutch-data-2026-12-28
+  project_slug: dutch-data
+  level: full
+  reviewed_at: '2026-12-28T02:36:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决荷兰官方数据分散、手工检索整理耗时且易漏引的问题，交付可引用的数据结果；公开仓库显示其覆盖 CBS、Rechtspraak、Tweede Kamer 等多个官方源，痛点刚性与交付闭环属工作流结构推理。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 134 增至 141，显示开发者关注度上升，但公开材料缺少用户反馈、issue 讨论或重复使用证据，无法确认已进入持续工作流。
+    evidence_ids:
+    - ev-758283f96ca72d05
+    - ev-57167087982244c5
+  - gate: model
+    status: insufficient
+    reason: 项目为开源免费工具，公开材料未披露定价、付费路径或赞助模式；谁付钱尚不清楚，这是判断而非已验证事实，不因此否定需求。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明数据更新频率、各源覆盖范围与引用准确性，交付确定性缺少可核对依据；需看部署文档或实测结果。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  next_validation: 追踪 dutch-data 仓库的 issue、discussion 与 README/部署文档，收集真实检索案例、数据覆盖范围与更新频率说明。
+  market: ''
+  job: 研究荷兰公共政策、司法或统计数据的分析师在撰写需要引用官方来源的报告时，通过 MCP 服务器、CLI 或 Claude 技能检索并整理 CBS、Rechtspraak、Tweede Kamer
+    等公开数据，最终拿到可引用的数据结果。
+  job_en: Analysts researching Dutch public policy, judicial, or statistical data retrieve and organize
+    official public data such as CBS, Rechtspraak, and Tweede Kamer through an MCP server, CLI, or Claude
+    skills when writing reports that require official citations, aiming to obtain citable data results.
+  pain: 公开材料显示荷兰官方数据分散在 CBS、Politie、Tweede Kamer、Rechtspraak、wetten、Rijkswaterstaat、data.overheid.nl 等多个站点，入口与格式不一；结构推理：分析师需逐个站点手工检索、下载并核对来源，跨站查找和格式转换负担重，且容易漏引或引错来源。
+  pain_en: 'Public materials show Dutch official data is scattered across CBS, Politie, Tweede Kamer,
+    Rechtspraak, wetten, Rijkswaterstaat, and data.overheid.nl with inconsistent entry points and formats;
+    structural inference: analysts must manually search, download, and verify sources site by site, creating
+    heavy cross-site lookup and format-conversion burden and a risk of missing or mis-citing sources.'
+  current_alternative: 逐个访问 CBS、Rechtspraak、Tweede Kamer 等政府网站手工搜索和下载，再复制粘贴到文档中；或让 LLM 直接凭记忆生成引用，但无法保证来源可核对。
+  current_alternative_en: Manually searching and downloading from CBS, Rechtspraak, Tweede Kamer, and
+    other government sites one by one, then copying into documents; or letting an LLM generate citations
+    from memory, which cannot guarantee verifiable sources.
+  usage_reason: 推断：相较逐个网站手工检索，它把多个官方数据源封装成代理可调用的 MCP 接口、CLI 和 Claude 技能，使分析师在写作或分析流程中直接发起检索并拿到带来源的结果，减少跨站查找、下载和格式转换步骤；需要频繁引用荷兰官方数据的分析师在撰写报告或核查数据时会选择它。
+  usage_reason_en: 'Inference: compared with manual site-by-site searching, it packages multiple official
+    sources as agent-callable MCP interfaces, a CLI, and Claude skills, letting analysts issue retrieval
+    directly within their writing or analysis workflow and receive source-attributed results, reducing
+    cross-site lookup, download, and format-conversion steps; analysts who frequently cite Dutch official
+    data would choose it when drafting reports or checking figures.'

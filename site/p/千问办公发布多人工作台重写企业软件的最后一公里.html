@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1520" media="(prefers-color-scheme: dark)">
+<title>千问办公 · x-octo</title>
+<meta name="description" content="部门主管在需要一套轻量内部协作系统时，用自然语言说明有哪些角色、各自做什么、要保存哪些数据，系统据此生成可在线发布的协作应用，带角色权限、云端数据库和管理后台，最多支持百人同时在线；具体生成质量与人工确认环节仍待核验。">
+<link rel="canonical" href="https://xocto.vercel.app/p/千问办公发布多人工作台重写企业软件的最后一公里.html"><link rel="alternate" hreflang="zh-Hans" href="https://xocto.vercel.app/p/千问办公发布多人工作台重写企业软件的最后一公里.html">
+<link rel="alternate" hreflang="en" href="https://xocto.vercel.app/en/p/千问办公发布多人工作台重写企业软件的最后一公里.html">
+<link rel="alternate" hreflang="x-default" href="https://xocto.vercel.app/p/千问办公发布多人工作台重写企业软件的最后一公里.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="x-octo">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="千问办公 · x-octo">
+<meta property="og:description" content="部门主管在需要一套轻量内部协作系统时，用自然语言说明有哪些角色、各自做什么、要保存哪些数据，系统据此生成可在线发布的协作应用，带角色权限、云端数据库和管理后台，最多支持百人同时在线；具体生成质量与人工确认环节仍待核验。">
+<meta property="og:url" content="https://xocto.vercel.app/p/千问办公发布多人工作台重写企业软件的最后一公里.html"><meta property="og:image" content="https://xocto.vercel.app/logo/logo-on-light.png">
+<meta property="og:image:alt" content="x-octo · AI 应用的生意判断">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/png" href="../logo/mark-on-light.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/\u5343\u95ee\u529e\u516c\u53d1\u5e03\u591a\u4eba\u5de5\u4f5c\u53f0\u91cd\u5199\u4f01\u4e1a\u8f6f\u4ef6\u7684\u6700\u540e\u4e00\u516c\u91cc.html#webpage", "@type": "WebPage", "description": "\u90e8\u95e8\u4e3b\u7ba1\u5728\u9700\u8981\u4e00\u5957\u8f7b\u91cf\u5185\u90e8\u534f\u4f5c\u7cfb\u7edf\u65f6\uff0c\u7528\u81ea\u7136\u8bed\u8a00\u8bf4\u660e\u6709\u54ea\u4e9b\u89d2\u8272\u3001\u5404\u81ea\u505a\u4ec0\u4e48\u3001\u8981\u4fdd\u5b58\u54ea\u4e9b\u6570\u636e\uff0c\u7cfb\u7edf\u636e\u6b64\u751f\u6210\u53ef\u5728\u7ebf\u53d1\u5e03\u7684\u534f\u4f5c\u5e94\u7528\uff0c\u5e26\u89d2\u8272\u6743\u9650\u3001\u4e91\u7aef\u6570\u636e\u5e93\u548c\u7ba1\u7406\u540e\u53f0\uff0c\u6700\u591a\u652f\u6301\u767e\u4eba\u540c\u65f6\u5728\u7ebf\uff1b\u5177\u4f53\u751f\u6210\u8d28\u91cf\u4e0e\u4eba\u5de5\u786e\u8ba4\u73af\u8282\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "\u5343\u95ee\u529e\u516c", "url": "https://xocto.vercel.app/p/\u5343\u95ee\u529e\u516c\u53d1\u5e03\u591a\u4eba\u5de5\u4f5c\u53f0\u91cd\u5199\u4f01\u4e1a\u8f6f\u4ef6\u7684\u6700\u540e\u4e00\u516c\u91cc.html"}, {"@id": "https://xocto.vercel.app/p/\u5343\u95ee\u529e\u516c\u53d1\u5e03\u591a\u4eba\u5de5\u4f5c\u53f0\u91cd\u5199\u4f01\u4e1a\u8f6f\u4ef6\u7684\u6700\u540e\u4e00\u516c\u91cc.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + \u6548\u7387", "dateModified": "2026-09-10", "datePublished": "2026-09-09", "description": "\u90e8\u95e8\u4e3b\u7ba1\u5728\u9700\u8981\u4e00\u5957\u8f7b\u91cf\u5185\u90e8\u534f\u4f5c\u7cfb\u7edf\u65f6\uff0c\u7528\u81ea\u7136\u8bed\u8a00\u8bf4\u660e\u6709\u54ea\u4e9b\u89d2\u8272\u3001\u5404\u81ea\u505a\u4ec0\u4e48\u3001\u8981\u4fdd\u5b58\u54ea\u4e9b\u6570\u636e\uff0c\u7cfb\u7edf\u636e\u6b64\u751f\u6210\u53ef\u5728\u7ebf\u53d1\u5e03\u7684\u534f\u4f5c\u5e94\u7528\uff0c\u5e26\u89d2\u8272\u6743\u9650\u3001\u4e91\u7aef\u6570\u636e\u5e93\u548c\u7ba1\u7406\u540e\u53f0\uff0c\u6700\u591a\u652f\u6301\u767e\u4eba\u540c\u65f6\u5728\u7ebf\uff1b\u5177\u4f53\u751f\u6210\u8d28\u91cf\u4e0e\u4eba\u5de5\u786e\u8ba4\u73af\u8282\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/\u5343\u95ee\u529e\u516c\u53d1\u5e03\u591a\u4eba\u5de5\u4f5c\u53f0\u91cd\u5199\u4f01\u4e1a\u8f6f\u4ef6\u7684\u6700\u540e\u4e00\u516c\u91cc.html#webpage"}, "name": "\u5343\u95ee\u529e\u516c", "url": "https://xocto.vercel.app/p/\u5343\u95ee\u529e\u516c\u53d1\u5e03\u591a\u4eba\u5de5\u4f5c\u53f0\u91cd\u5199\u4f01\u4e1a\u8f6f\u4ef6\u7684\u6700\u540e\u4e00\u516c\u91cc.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/\u5343\u95ee\u529e\u516c\u53d1\u5e03\u591a\u4eba\u5de5\u4f5c\u53f0\u91cd\u5199\u4f01\u4e1a\u8f6f\u4ef6\u7684\u6700\u540e\u4e00\u516c\u91cc.html", "name": "\u5343\u95ee\u529e\u516c", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
+<link rel="stylesheet" href="../funding.css?v=5474137fbb55">
+<script>
+  (function () {
+    var saved = localStorage.getItem('xocto-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="top">
+  <div class="top-inner">
+    <div class="brand-block">
+      <a class="brand" href="../index.html" aria-label="x-octo 首页"><span>x-octo 首页</span></a>
+      <span class="brand-tag">AI 应用的生意判断</span>
+    </div>
+    <nav class="nav">
+      <a href="../index.html" class=""><svg class="ico" data-ico="home" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 11 L12 3 L21 11"/><path d="M5 10 L5 21 L10 21 L10 14 L14 14 L14 21 L19 21 L19 10"/></svg><span>今日机会</span></a>
+      <a href="../products.html" class="on" aria-current="page"><svg class="ico" data-ico="grid" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 3 L10 3 L10 10 L3 10 Z"/><path d="M14 3 L21 3 L21 10 L14 10 Z"/><path d="M3 14 L10 14 L10 21 L3 21 Z"/><path d="M14 14 L21 14 L21 21 L14 21 Z"/></svg><span>机会库</span></a>
+      <a href="../funding.html" class=""><svg class="ico" data-ico="trend" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 17 L9 11 L13 15 L21 5"/><path d="M15 5 L21 5 L21 11"/></svg><span>AI 融资</span></a>
+      <a href="../takeaways.html" class=""><svg class="ico" data-ico="bookmark" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3 L18 3 L18 21 L12 16 L6 21 Z"/></svg><span>打法库</span></a>
+    </nav>
+    <div class="top-tools">
+      <a class="lang-btn" href="../en/p/千问办公发布多人工作台重写企业软件的最后一公里.html" lang="en"
+         hreflang="en" aria-label="Switch to English"><svg class="ico" data-ico="globe" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12 L21 12"/><path d="M12 3 C15 6 16.5 9 16.5 12 C16.5 15 15 18 12 21 C9 18 7.5 15 7.5 12 C7.5 9 9 6 12 3 Z"/></svg><span>EN</span></a>
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="深色模式">
+        <span class="theme-ico theme-ico-sun" aria-hidden="true"><svg class="ico" data-ico="sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2 L12 4"/><path d="M12 20 L12 22"/><path d="M4.93 4.93 L6.34 6.34"/><path d="M17.66 17.66 L19.07 19.07"/><path d="M2 12 L4 12"/><path d="M20 12 L22 12"/><path d="M4.93 19.07 L6.34 17.66"/><path d="M17.66 6.34 L19.07 4.93"/></svg></span>
+        <span class="theme-ico theme-ico-moon" aria-hidden="true"><svg class="ico" data-ico="moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 15 A8.5 8.5 0 1 1 9 4 A7 7 0 0 0 20 15 Z"/></svg></span>
+        <span>明 / 暗</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<div class="wrap product-desk">
+
+  <header class="lede-bar desk-command product-command">
+    <div class="lede-main">
+      <a class="backlink" href="../products.html">← 机会库</a>
+      <div class="product-title-row">
+        <h1>千问办公</h1>
+      </div>
+      <p class="product-lede">部门主管在需要一套轻量内部协作系统时，用自然语言说明有哪些角色、各自做什么、要保存哪些数据，系统据此生成可在线发布的协作应用，带角色权限、云端数据库和管理后台，最多支持百人同时在线；具体生成质量与人工确认环节仍待核验。</p>
+      <div class="meta product-meta">
+<span class="tag sig">收费待核实</span>        <span class="tag">早期</span>
+<span class="tag">新应用 / 服务</span><span class="tag">AI + 效率</span>      </div>
+    </div>
+    <dl class="product-kv desk-stats">
+      <div><dt>本站首次收录</dt><dd class="num">2026-09-09</dd></div>
+      <div><dt>本站最近更新</dt><dd class="num">2026-09-10</dd></div>
+    </dl>
+  </header>
+
+  <section class="band desk-band product-story">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>它为什么会被需要</h2>
+        <p class="note">从用户的一天开始 · 公开事实 + 工作流推理 · 2026-12-28</p>
+      </div>
+    </div>
+    <dl class="decision-list">
+      <div><dt>替代了什么</dt><dd>用在线表格、群聊和手工权限管理拼凑流程，或采购现成 CRM、项目管理 SaaS 并自行配置。</dd></div>
+      <div><dt>商业模式</dt><dd>收费待核实</dd></div>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+        <p>趋势：企业软件的数据库、权限和后台正被 Agent 按业务描述临时组装，交付从买成品软件转向生成应用。切入：从没有 IT 预算的中小团队内部流程入手，按可用的协作应用或按在线人数收费，而非卖席位。</p></dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较表格加群聊，用户只需描述角色和数据，系统直接生成带权限、数据库和后台的应用，省去选型、配置和开发环节，因此无 IT 预算的中小团队在需要新流程时会先试用。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集千问办公多人工作台的官方定价页或客户案例，核验其按什么计费以及生成应用的交付与权限边界。</dd></div>
+    </dl>
+    <details class="use-case">
+      <summary>如果你正在做这项工作</summary>
+      <p>中小企业负责人或部门主管需要一套轻量内部协作系统时，用角色、职责和数据字段描述业务，生成带权限和数据库的在线应用并交付给团队使用。</p>
+      <p>这类团队通常没有 IT 预算，只能靠表格加群聊拼凑流程，或采购功能过重的 SaaS，配置和上线周期长。</p>
+      <strong>值得试用</strong>
+    </details>
+
+    <details class="product-evidence" open>
+      <summary>我们凭什么这样判断</summary>
+      <div class="product-evidence-grid">
+        <div><span class="field-k">公开事实</span><p>它解决无 IT 预算团队搭建内部协作系统的需求，痛点是用表格群聊拼凑或采购过重 SaaS，结构上成立。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较表格加群聊，用户只需描述角色和数据，系统直接生成带权限、数据库和后台的应用，省去选型、配置和开发环节，因此无 IT 预算的中小团队在需要新流程时会先试用。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集千问办公多人工作台的官方定价页或客户案例，核验其按什么计费以及生成应用的交付与权限边界。</p></div>
+      </div>
+      <div class="gate-audit">
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">价值</span>
+            <strong>已有支持</strong>
+          </div>
+          <p>它解决无 IT 预算团队搭建内部协作系统的需求，痛点是用表格群聊拼凑或采购过重 SaaS，结构上成立。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="http://www.geekpark.net/news/370061" target="_blank" rel="noopener">千问办公发布多人工作台，重写企业软件的最后一公里 · 2026-09-09 ↗</a>
+          </div>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">共识</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>材料只说明产品上线与能力，没有公开的采用规模、客户案例或持续使用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="http://www.geekpark.net/news/370061" target="_blank" rel="noopener">千问办公发布多人工作台，重写企业软件的最后一公里 · 2026-09-09 ↗</a>
+          </div>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">模式</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>未披露定价与付费路径；推断可能按应用或在线人数向企业收费，属判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="http://www.geekpark.net/news/370061" target="_blank" rel="noopener">千问办公发布多人工作台，重写企业软件的最后一公里 · 2026-09-09 ↗</a>
+          </div>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">求真</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>生成应用的权限、数据安全与人工确认边界未说明，交付确定性尚缺公开材料。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="http://www.geekpark.net/news/370061" target="_blank" rel="noopener">千问办公发布多人工作台，重写企业软件的最后一公里 · 2026-09-09 ↗</a>
+          </div>
+        </article>
+      </div>
+    </details>
+  </section>
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>中英文生态与跨国机会</h2>
+        <p class="note">市场对照</p>
+      </div>
+    </div>
+    <div class="meta">        <span class="tag">企业软件</span><span class="tag">办公协作</span><span class="tag">中小企业负责人或部门主管在需要一套轻量内部协作系统时，用角色、职责和数据字段描述业务，生成带权限和数据库的在线应用并交付给团队使用</span><span class="tag">中国</span>    </div>
+    <p class="noanalysis-sub">尚未完成中英文市场对照。待覆盖范围和可核验证据补齐后再给出结论。</p>
+  </section>
+
+  <section class="band desk-band">
+    <div class="noanalysis">
+      <p class="noanalysis-lead">完整分析尚未完成，可先阅读上方的方向判断。</p>
+      <p class="noanalysis-sub">
+目前公开信息有限，判断会随新证据更新。        它刚被收录，尚缺可验证的使用数据。
+      </p>
+      <p class="noanalysis-sub">
+        同类产品的完整分析：
+        <a href="../p/qm.html">qm</a>、        <a href="../p/genoffice.html">genoffice</a>      </p>
+    </div>
+  </section>
+
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>可核验公开证据</h2>
+        <p class="note">证据链</p>
+      </div>
+    </div>
+    <ul class="rows desk-list">
+      <li><a href="http://www.geekpark.net/news/370061" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">千问办公发布多人工作台，重写企业软件的最后一公里</span>
+        <span class="row-desc">market_signal · 作者｜Cynthia 编辑｜郑玄 2026 年 2 月 3 日，由 Anthropic 带头，华尔街替 SaaS 写好了讣告。 几天前，Anthropic 正式官宣把 Claude Cowork 的插件能力扩展到法律、销售、金融等知识工作。与普通聊天机器人不同，这些插件可以携带部门工作流、调用外部工具和数据，并按照预设规则完成一段具体工作。 市场很快把这种能力翻译成了另一个词：替代。2 月 3 日，高盛一篮子美国软件股单日下跌 6%；彭博统计，当天软件、金融服务和资产管理相关股票合计蒸发约 2850 亿美元。一天之后，Wind 香港 SaaS 指数又下跌 6.39%，板块总市值缩水近 150 亿港元。 七个月后，这个问题又进一步从资本市场蔓延到了产品端。 9 月 7 日，千问办公上线多人工作台。用户不再先选择我要做 CRM 或者我要做项目管理，只要说清有哪些角色、每个人要做什么、需要保存哪些数据。系统据此生成一个可以在线发布的协作应用，带角色权限、云端数据库和管理后台，最多支持百人同时在线。 「千问办公」产品首页 在这背后，数据库、权限、后台、状态流转这些过去构成一套专业企业软件的基本零件，开始由 Agent 根据一段业务描述临时组装出来。 而这，也让这 SaaS 与企业办公 Agent 之间的关系变得更加微妙：过去二十年，SaaS 解决了一个巨大的问题：寻找企业办公的公约数，然后将软件低成本复用，统一升级、云端部署、订阅收费，软件公司的边际交付成本因此大幅下降。 但它始终没有彻底解决另一个问题： 软件怎么低成本地适配一家具体公司甚至一段具体的业务流程。但办公 Agent 做到了。 01 国产 SaaS，为什么 20 年了还没爆发？ 中国 SaaS 大概是科技行业里最擅长过元年的赛道。 至少在 2007 年前后，SaaS 就已经逐渐在国内成为显学。那时中国管理软件市场还是一个很有江湖气的世界：南金蝶、北用友。两家公司从财务软件一路打到 ERP，全国铺销售、实施和服务团队。 到了 2015 年，伴随移动互联网、云计算和资本进入，行业再次迎来公认的大规模扩张期，中国 SaaS 市场规模就已经达到 10.5 亿美元，同比增长 30%。研究机构们，后来也将这一年称为中国 SaaS</span>
+        <span class="row-tail">2026-09-09</span>
+      </div></a></li>
+    </ul>
+  </section>
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>从产品名直接追到一手材料</h2>
+        <p class="note">产品官网缺失或当前链接只是线索时，从这些检索入口继续核验。</p>
+      </div>
+    </div>
+    <ul class="rows desk-list">
+      <li><a href="https://www.google.com/search?q=%22%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%22+official+documentation" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">官网与文档</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%22+pricing+plans" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">定价与套餐</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%22+customer+reviews+complaints" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">用户评价与抱怨</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%22+customer+case+study+results" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">客户案例与结果</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%22+alternatives+comparison" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">替代品与对比</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+    </ul>
+  </section>
+
+  <nav class="onward product-onward" aria-label="继续浏览">
+    <div class="sec-head desk-sec">
+      <div><h2>同类产品</h2></div>
+      <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
+        AI + 效率 共 737 个 →
+      </a>
+    </div>
+    <ul class="rows desk-list">
+      <li>
+        <a href="../p/qm.html">
+          <div class="row-head desk-row">
+            <span class="row-name">qm</span>
+            <span class="row-desc">公司里每个员工一个隔离助手，频道里又能一起使唤同一个，记忆不串味。</span>
+            <span class="row-tail">
+<span class="tag sig">收费待核实</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/genoffice.html">
+          <div class="row-head desk-row">
+            <span class="row-name">genoffice</span>
+            <span class="row-desc">改材料的人让 AI 直接改 Word、表格和幻灯片内部，没动过的部分按原样保留</span>
+            <span class="row-tail">
+<span class="tag sig">开始收费</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/cindy.html">
+          <div class="row-head desk-row">
+            <span class="row-name">cindy</span>
+            <span class="row-desc">把不同家的写代码助手收进同一工作区，中途换模型，记忆和任务不丢</span>
+            <span class="row-tail">
+<span class="tag sig">开始收费</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/needle2.html">
+          <div class="row-head desk-row">
+            <span class="row-name">Needle2</span>
+            <span class="row-desc">对手机、手表说开灯，不必联网、不必等云端，本机几十毫秒就能做完。</span>
+            <span class="row-tail">
+<span class="tag sig">收费待核实</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+    </ul>
+
+    <div class="pager">
+      <a class="pager-item pager-prev" href="../p/千问办公上线首月用户数突破-3000万企业用户占比过半.html">
+        <span class="pager-k">上一个</span>
+        <span class="pager-n">千问办公</span>
+      </a>
+
+      <a class="pager-item pager-next" href="../p/千问办公发布新ai硬件qwennote-a2ceo陈宇森可能卖出千万台-云栖大会-ai-agent-录音-设备-无痕-手.html">
+        <span class="pager-k">下一个</span>
+        <span class="pager-n">QwenNote A2</span>
+      </a>
+    </div>
+  </nav>
+
+</div>
+
+<script>
+  (function () {
+    var prev = document.querySelector('.pager-prev');
+    var next = document.querySelector('.pager-next');
+    document.addEventListener('keydown', function (e) {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      var tag = (e.target.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea') return;
+      if (e.key === 'ArrowLeft' && prev) location.href = prev.href;
+      if (e.key === 'ArrowRight' && next) location.href = next.href;
+    });
+  })();
+</script>
+</main>
+
+<aside class="analytics-consent" id="analytics-consent" hidden aria-label="帮助我们改进 x-octo">
+  <p><strong>帮助我们改进 x-octo</strong> 允许后，我们会用匿名汇总数据了解哪些页面有用、读者从哪里来以及停留多久。</p>
+  <div class="analytics-consent-actions">
+    <button class="linkish" id="analytics-decline" type="button">暂不允许</button>
+    <button class="consent-allow" id="analytics-allow" type="button">允许统计</button>
+  </div>
+</aside>
+
+<button class="totop" id="totop" type="button" aria-label="回到顶部">
+  <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M3 8l5-5 5 5"/></svg>
+</button>
+
+<div class="wrap">
+  <footer>
+    <span>x-octo · AI 应用的生意判断</span>
+    <span>·</span>
+    <span>4731 个案例 · 178 份生意判断</span>
+    <span class="gen">数据截至 2026-12-28</span>
+    <span>·</span>
+    <a href="../reports.html">判断档案</a>
+    <span>·</span>
+    <a href="../methodology.html">方法与口径</a>
+    <span>·</span>
+    <a href="../privacy.html">隐私与统计</a>
+  </footer>
+</div>
+
+<script>
+  // 回到顶部：列表页很长，滚下去之后没有回头的路
+  (function () {
+    var btn = document.getElementById('totop');
+    var ticking = false;
+    function update() {
+      btn.classList.toggle('show', window.scrollY > window.innerHeight);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    btn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+
+  // 主题切换：aria-pressed 要在初始就说对当前状态，
+  // 不然读屏用户听到的是"未按下"而实际正在暗色模式
+  (function () {
+    var btn = document.getElementById('theme-btn');
+    var el = document.documentElement;
+    function current() {
+      return el.getAttribute('data-theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    }
+    function sync() { btn.setAttribute('aria-pressed', current() === 'dark' ? 'true' : 'false'); }
+    sync();
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      el.setAttribute('data-theme', next);
+      localStorage.setItem('xocto-theme', next);
+      sync();
+    });
+    // 没手动选过的时候跟随系统，系统变了状态也要跟着变
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+      if (!el.getAttribute('data-theme')) sync();
+    });
+  })();
+
+  // 访问统计默认关闭。用户明确同意后才加载第三方脚本，拒绝也会被记住。
+  (function () {
+    var choiceKey = 'xocto-analytics-consent';
+    var measurementId = 'G-T8XFHL174W';
+    var clarityProjectId = 'y1spwygzjf';
+    var banner = document.getElementById('analytics-consent');
+    var choice = localStorage.getItem(choiceKey);
+    var enabled = false;
+
+    window.xoctoTrack = function (name, params) {
+      if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+    };
+
+    function loadScript(src) {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = src;
+      document.head.appendChild(script);
+    }
+
+    function enable() {
+      if (enabled) return;
+      enabled = true;
+      loadScript('/_vercel/insights/script.js');
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', measurementId);
+      loadScript('https://www.googletagmanager.com/gtag/js?id=' + measurementId);
+      (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, 'clarity', 'script', clarityProjectId);
+      bindEvents();
+    }
+
+    function bindEvents() {
+      document.addEventListener('click', function (event) {
+        var product = event.target.closest('a.card, .pick-id, .name a, .card-list a');
+        if (product) {
+          window.xoctoTrack('select_content', { content_type: 'product', item_id: product.getAttribute('href') });
+          return;
+        }
+        var report = event.target.closest('.obs-item, .pick-cta, .report-list a');
+        if (report) window.xoctoTrack('select_content', { content_type: 'daily_observation', item_id: report.getAttribute('href') });
+      });
+    }
+
+    if (choice === 'granted') enable();
+    else if (!choice) banner.hidden = false;
+
+    document.getElementById('analytics-allow').addEventListener('click', function () {
+      localStorage.setItem(choiceKey, 'granted');
+      banner.hidden = true;
+      enable();
+    });
+    document.getElementById('analytics-decline').addEventListener('click', function () {
+      localStorage.setItem(choiceKey, 'denied');
+      banner.hidden = true;
+    });
+  })();
+</script>
+
+</body>
+</html>

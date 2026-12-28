@@ -217,3 +217,42 @@
     the computer, users could skip rescheduling or asking someone to cover, so they might choose it when
     absent from routine calls; however, public material does not describe authorization scope, identity
     disclosure, or human confirmation, so the motivation lacks factual support.'
+- id: req-full-antitype-2026-12-28
+  project_slug: antitype
+  level: full
+  reviewed_at: '2026-12-28T02:35:39Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决无法亲自参加视频通话的需求，但公开材料只有一句定位，缺少授权范围、身份披露与人工确认说明，克隆体代答的交付确定性无法核对。
+    evidence_ids:
+    - ev-054dc7ed1049e021
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README 与 issue 讨论，核对克隆体的授权机制、身份披露方式及是否有实际使用反馈。
+  market: ''
+  job: 远程工作者在无法亲自参加视频通话时，处理通话与电脑操作材料，由 AI 克隆体代为应答并操作电脑。
+  job_en: Remote workers who cannot attend a video call in person, working with call and computer-operation
+    materials, have an AI clone answer on their behalf and operate the computer.
+  pain: 远程工作者在时间冲突或临时缺席时无法亲自参加视频通话，也难以同时操作电脑处理事务。
+  pain_en: Remote workers cannot attend video calls in person when schedules conflict or they are absent,
+    and find it hard to operate their computer at the same time.
+  current_alternative: 工作者通常改期通话、请同事代答，或使用普通会议录制与文字纪要。
+  current_alternative_en: Workers typically reschedule calls, ask a colleague to answer, or rely on ordinary
+    meeting recordings and text notes.
+  usage_reason: 推断：若 antitype 能以本人形象与声音代接通话并操作电脑，工作者可省去改期或请人代答的步骤，因此会在临时缺席例行通话时选择它；目前缺少使用反馈与授权机制说明。
+  usage_reason_en: 'Inference: if antitype can answer calls in the user''s likeness and voice while operating
+    the computer, workers can skip rescheduling or asking someone to cover, so they would choose it when
+    absent from routine calls; usage feedback and authorization details are currently missing.'

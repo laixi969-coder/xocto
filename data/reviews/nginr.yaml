@@ -143,3 +143,58 @@
     and rate limiting in one place and get a traffic entry point directly, cutting cross-tool configuration
     work; operators or developers proxying both web traffic and multiple model endpoints would choose
     it during deployment or local integration testing.'
+- id: req-full-nginr-2026-12-28
+  project_slug: nginr
+  level: full
+  reviewed_at: '2026-12-28T02:37:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把 Web 流量与多模型端点路由收敛到同一入口，痛点在于 nginx 与独立 AI 网关分头配置、规则难统一核对；公开说明确认产品以单一 Rust 进程提供反向代理、负载均衡与
+      AI 网关，交付物是可运行的流量入口，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-e4c5452c74e665a5
+    - ev-8d9c9b89a469501f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 48 升至 54，说明有开发者关注该项目，但收藏与关注只反映注意力，不能证明目标运维或开发团队已在真实部署中持续采用，也缺少 issue、讨论或部署案例说明强场景。
+    evidence_ids:
+    - ev-8d9c9b89a469501f
+    - ev-e4c5452c74e665a5
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、许可证商业模式或付费主体；按开源基础设施常见路径，钱可能来自企业支持、托管服务或云厂商合作，但这只是判断而非已验证事实，缺少任何付费或采购记录。
+    evidence_ids:
+    - ev-e4c5452c74e665a5
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称“Fast as nginx”与安全面向 Web 和 AI，但公开材料没有可复现的基准测试、部署文档或安全边界说明，无法核对性能承诺与配置交付是否稳定发生，也未见人工介入与限流边界的公开描述。
+    evidence_ids:
+    - ev-8d9c9b89a469501f
+    - ev-e4c5452c74e665a5
+  next_validation: 追踪 nginr 公开仓库的 README、部署文档与 issue/discussion，确认是否有真实部署场景、与 nginx/Caddy 的替代关系及可复现的性能与安全说明。
+  market: ''
+  job: 运维工程师或开发者在部署 Web 服务、接入多个模型接口时，用 nginr 配置反向代理、负载均衡与 AI 网关规则，把请求转发到不同后端或模型端点，并交付一个可运行的流量入口。
+  job_en: Operations engineers or developers deploying web services and calling multiple model endpoints
+    use nginr to configure reverse proxy, load balancing and AI gateway rules, route requests to different
+    backends or model endpoints, and deliver a working traffic entry point.
+  pain: 公开材料只给出产品定位（Rust 编写的 Web 服务器、反向代理、负载均衡与 AI 网关一体），未提供用户抱怨或案例；从工作流结构推断，痛点在于同一入口既要承载常规 Web 流量又要按模型端点分流，通常需分别维护
+    nginx 配置与额外的 AI 网关组件，配置分散、规则难以统一核对。
+  pain_en: Public materials give only the product positioning (a Rust web server, reverse proxy, load
+    balancer and AI gateway in one) with no user complaints or cases; by workflow inference, the pain
+    is that one entry point must carry both ordinary web traffic and model-endpoint routing, which normally
+    means maintaining nginx configs plus a separate AI gateway, so rules are scattered and hard to verify
+    together.
+  current_alternative: 公开材料未说明用户当前做法；按结构推断，常见替代是 nginx 或 Caddy 承担反向代理与负载均衡，再叠加独立的 AI 网关或自写转发脚本，分别配置与核对。
+  current_alternative_en: Public materials do not state current practice; by structural inference the
+    common alternative is nginx or Caddy for reverse proxy and load balancing plus a separate AI gateway
+    or hand-written forwarding scripts, configured and verified separately.
+  usage_reason: 推断：相较 nginx 加独立 AI 网关的分头配置，nginr 把反向代理、负载均衡与模型端点路由放在同一份配置与同一进程内，用户少维护一套组件、少做一次跨系统规则对齐，因此需要在同一入口同时服务
+    Web 与多模型调用的运维或开发团队会在新部署或测试环境搭建代理层时选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with split nginx plus separate AI gateway configuration, nginr
+    puts reverse proxy, load balancing and model-endpoint routing in one config and one process, so users
+    maintain one fewer component and skip one cross-system rule alignment; teams needing one entry point
+    for both web and multi-model traffic would pick it when standing up a proxy layer in new or test environments.
+    No public user feedback confirms this motive yet.'

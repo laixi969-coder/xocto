@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: versus hand-making animations, it has AI generate moving diagrams directly
     from the explanation, skipping drawing and animation production, which suits teachers or self-learners
     without animation skills who need quick lesson prep.'
+- id: req-full-learning-loop-lab-2026-12-28
+  project_slug: learning-loop-lab
+  level: full
+  reviewed_at: '2026-12-28T02:37:25Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决抽象概念讲解缺少动态图示的问题，但公开证据只有一句产品描述，未说明输入、动作与交付，也无用户痛点或旧替代行为，无法确认痛点刚性与交付确定性。
+    evidence_ids:
+    - ev-660735ae071eedb6
+    - ev-4a538dc306f43967
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Learning Loop Lab 官网或产品页的示例输出与输入说明（是否披露具体输入材料、生成动作与交付形态），以及是否出现学科覆盖范围或定价说明。
+  market: ''
+  job: 教师或自学者在讲解抽象概念（如物理过程、数学关系）时，需要一份能展示变化过程的动态图解，用于课堂讲解或自学理解。
+  job_en: Teachers or self-learners explaining abstract concepts (e.g., physical processes, mathematical
+    relationships) need a dynamic diagram showing how things change, for classroom explanation or self-study.
+  pain: 公开材料未提供任何用户痛点证据：现有证据仅为 LinkedIn Learning 登录页、词典释义与一条泛化检索，均未说明讲解抽象概念时遇到的具体困难或用户已采取的绕过行为。
+  pain_en: 'No user pain evidence is available: the cited sources are a LinkedIn Learning login page,
+    a dictionary definition, and a generic search query, none of which describe concrete difficulties
+    or workarounds when explaining abstract concepts.'
+  current_alternative: 公开材料未记录任何现有替代方式；仅能从任务结构推断可能使用静态图片、板书或专业动画工具，但无证据支持。
+  current_alternative_en: No current alternative is documented; only a structural inference that static
+    images, board work, or professional animation tools might be used, with no supporting evidence.
+  usage_reason: 无法给出有依据的使用理由：候选材料只有一句产品描述，未说明输入、动作与交付，也未说明相较旧做法减少哪一步负担，因此无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: 'No grounded usage reason can be given: the candidate material is a single-sentence
+    description with no input, action, or deliverable specified, and no explanation of which step it removes
+    versus existing practice.'

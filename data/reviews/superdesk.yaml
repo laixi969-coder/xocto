@@ -41,3 +41,49 @@
   usage_reason_en: 'Inference: if the AI desk can read multi-source market data and push conclusions,
     it could remove a manual aggregation step; but the material offers only feature descriptions and repository
     stars, so the reason to choose it is not yet established.'
+- id: req-full-superdesk-2026-12-28
+  project_slug: superdesk
+  level: full
+  reviewed_at: '2026-12-28T02:39:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决交易员跨代币化股票、RWA、IPO 与加密市场汇总行情并盯盘的需求，痛点是信息分散、人工汇总负担重且漏看有交易代价；公开材料给出 AI 分析台、MCP 与 Telegram
+      提醒的交付路径，属工作流结构推理。
+    evidence_ids:
+    - ev-7730d5935da9fa70
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数 2,051，属于关注度而非采用证据；缺少交易者实际使用、持续订阅或社区讨论，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-7730d5935da9fa70
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方；钱可能来自交易者订阅、交易所或数据方合作，这是判断而非已验证事实，公开材料无付费路径证据。
+    evidence_ids:
+    - ev-7730d5935da9fa70
+  - gate: truth
+    status: insufficient
+    reason: 未说明行情数据来源、分析准确性及人工确认边界；金融场景下 AI 结论的确定性交付无法核验，存在错误信号导致交易损失的风险。
+    evidence_ids:
+    - ev-7730d5935da9fa70
+  next_validation: 收集 superdesk 官方文档或定价页，核验其行情数据来源、分析交付物、人工确认边界与收费方式。
+  market: ''
+  job: 交易员在同时跟踪代币化股票、RWA、IPO 与加密资产行情时，需要把分散在多个终端和渠道的数据汇总成可执行的分析结论，并在价格或事件变化时及时收到提醒。
+  job_en: Traders tracking tokenized stocks, RWA, IPOs and crypto simultaneously need to consolidate data
+    scattered across terminals and channels into actionable analysis and receive timely alerts when prices
+    or events move.
+  pain: 公开材料显示这些新资产横跨股票、RWA 与加密市场，信息源分散；交易员需要人工切换终端、汇总数据并自行设置提醒，漏看或延迟的代价直接体现在交易决策上。
+  pain_en: Public material shows these new assets span equities, RWA and crypto markets with fragmented
+    information sources; traders must manually switch terminals, aggregate data and set their own alerts,
+    and missed or delayed signals directly affect trading decisions.
+  current_alternative: 交易者通常使用交易所终端、行情软件与人工整理的提醒；材料未给出可核对的替代流程细节。
+  current_alternative_en: Traders typically use exchange terminals, market data software and manually
+    curated alerts; the material gives no verifiable detail on the alternative workflow.
+  usage_reason: 推断：相较人工在多个终端间切换并手动设置提醒，superdesk 通过 AI 分析台读取多源行情、经 MCP 供 AI 代理调用并以 Telegram 推送结论，减少人工汇总与盯盘这一步；但数据来源与交付可靠性尚未公开，选择理由仅结构成立。
+  usage_reason_en: 'Inference: compared with manually switching between terminals and setting alerts,
+    superdesk''s AI desk reads multi-source market data, exposes it via MCP to AI agents and pushes conclusions
+    through Telegram, removing a manual aggregation and monitoring step; data sources and delivery reliability
+    are not public, so the reason is structural only.'

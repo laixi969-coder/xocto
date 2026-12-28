@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: Rust3D lets an AI agent operate modeling and export STL directly, removing
     the need to learn the modeling interface and manually fix export formats, so makers or engineers unfamiliar
     with Blender would try it; public evidence on geometric reliability is absent.'
+- id: req-full-rust3dblender-的全新开源替代方案支持-ai-智能体和-stl-导出-2026-12-28
+  project_slug: rust3dblender-的全新开源替代方案支持-ai-智能体和-stl-导出
+  level: full
+  reviewed_at: '2026-12-28T02:38:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从三维模型到可打印 STL 的建模与导出需求，痛点是 Blender 学习成本高、导出与几何修复繁琐；报道确认其开源替代定位与 STL 导出，交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-b716760747515a0b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一篇报道介绍其定位，缺少下载量、仓库 star、社区讨论或用户反馈等采用证据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-b716760747515a0b
+  - gate: model
+    status: insufficient
+    reason: 开源项目，推断钱可能来自托管服务、打印服务分成或企业支持，但公开材料未披露任何定价、商业路径或买方，属判断而非已验证事实。
+    evidence_ids:
+    - ev-b716760747515a0b
+  - gate: truth
+    status: insufficient
+    reason: AI 智能体可执行的具体动作、生成模型的几何正确性与 STL 导出可靠性均未说明，承诺能否确定性交付缺少公开核验。
+    evidence_ids:
+    - ev-b716760747515a0b
+  next_validation: Rust3D 开源仓库的 README 与 issue/discussion，含 AI 智能体可执行动作、STL 导出实测结果与用户反馈。
+  market: ''
+  job: 需要 3D 打印零件的工程师或创客在完成或构思三维模型后，用 Rust3D 把模型导出为 STL，交给切片软件或打印服务完成制作。
+  job_en: Engineers or makers who need 3D-printed parts use Rust3D after modeling to export STL for slicing
+    software or a printing service.
+  pain: 公开报道只说明 Rust3D 定位为 Blender 的开源替代并支持 STL 导出与 AI 智能体操作；据此推断，痛点在于 Blender 等工具学习曲线陡、从建模到可打印 STL 的导出与几何修复步骤繁琐，非专业用户容易卡在格式与几何错误上。
+  pain_en: Public coverage only states Rust3D is positioned as an open-source Blender alternative with
+    STL export and AI-agent operation; by inference, the pain is that tools like Blender have a steep
+    learning curve and the path from modeling to a printable STL involves tedious export and geometry-repair
+    steps, so non-experts get stuck on formats and geometry errors.
+  current_alternative: 用户通常用 Blender 等开源建模软件手动建模并导出 STL，或把模型交给打印服务商处理；报道本身也把 Blender 列为被替代对象。
+  current_alternative_en: Users typically model manually in open-source software such as Blender and export
+    STL, or hand the model to a printing service; the report itself names Blender as the incumbent being
+    replaced.
+  usage_reason: 推断：相较手动操作 Blender 界面再导出，Rust3D 让 AI 智能体直接执行建模动作并输出 STL，省去学习建模界面与手动修复导出格式的步骤，因此不熟悉 Blender
+    的创客或工程师会尝试它；智能体可执行动作与几何可靠性尚无公开证据。
+  usage_reason_en: 'Inference: compared with manually operating the Blender interface and then exporting,
+    Rust3D lets an AI agent perform modeling actions and output STL directly, removing the need to learn
+    the modeling UI and manually fix export formats, so makers or engineers unfamiliar with Blender would
+    try it; public evidence on agent actions and geometric reliability is absent.'

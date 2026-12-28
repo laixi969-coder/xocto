@@ -181,3 +181,53 @@
     at 4.6 MB and exposes CLI and MCP so agents can call it directly, cutting upload steps and manual
     per-file work, so privacy-sensitive teams and automation developers would choose it offline or in
     batch.'
+- id: req-full-paperbat-2026-12-28
+  project_slug: paperbat
+  level: full
+  reviewed_at: '2026-12-28T02:38:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决离线、隐私敏感环境下直接修改 PDF 正文与图片并拆分合并的需求；公开材料显示其离线运行并直接改写内容流，旧替代是订阅软件或在线上传，痛点刚性且交付可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-cf62fceb1b537b3e
+    - ev-0da8af6d756d1954
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与发布说明等关注度信号，缺少用户评价、客户案例或持续使用证据，无法确认用户已将其留在工作流中。
+    evidence_ids:
+    - ev-bba4749b67c9d167
+  - gate: model
+    status: insufficient
+    reason: 产品标注免费开源，未披露定价或付费路径；可能来自企业支持、托管服务或 to VC，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0da8af6d756d1954
+    - ev-bba4749b67c9d167
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 AI 参与的具体环节、MCP 沙箱的安全边界与人工确认流程，交付确定性缺少文档支撑。
+    evidence_ids:
+    - ev-cf62fceb1b537b3e
+    - ev-bba4749b67c9d167
+  next_validation: 追踪 paperbat 官方仓库 README 与发布说明中关于 MCP 沙箱安全边界、AI 处理环节及人工确认流程的文档更新。
+  market: ''
+  job: 办公人员在离线或隐私敏感环境下打开合同、论文等 PDF，直接修改正文文字与嵌入图片、拆分合并页面并导出文件；开发者在自动化流程中通过 CLI 或 MCP 服务批量处理 PDF 并取回结果。
+  job_en: Office staff open contract or paper PDFs in offline or privacy-sensitive settings to edit text
+    and embedded images, split or merge pages and export files; developers batch-process PDFs through
+    a CLI or MCP server in automated pipelines and retrieve results.
+  pain: 公开材料显示产品主打 100% 离线与直接改写 PDF 内容流中的文字和图片；由此推断，旧做法下隐私敏感文件需上传在线工具或依赖订阅制桌面软件，批量处理还要逐份手工操作，且修改正文往往要回到源文件重排。
+  pain_en: Public materials show the product is built around 100% offline operation and direct editing
+    of text and image content streams; by inference, the old path forces privacy-sensitive files through
+    online tools or subscription desktop software, batch work is manual per file, and editing body text
+    usually means going back to the source document to re-layout.
+  current_alternative: Adobe Acrobat 等订阅制桌面软件、在线 PDF 转换与编辑网站，以及逐份手工处理或回到源文件重新排版。
+  current_alternative_en: Subscription desktop software such as Adobe Acrobat, online PDF conversion and
+    editing sites, and manual per-file handling or returning to the source document to re-layout.
+  usage_reason: 推断：相较订阅软件或在线网站，paperbat 在本地直接改写 PDF 内容流中的文字与图片，省去上传文件与回到源文件重排的步骤，并以 4.6 MB 桌面端、CLI 与 MCP
+    服务让代理直接调用，因此隐私敏感团队和自动化开发者会在离线或批量场景选择它。
+  usage_reason_en: 'Inference: versus subscription software or online sites, paperbat edits text and images
+    directly in the PDF content stream locally, removing the upload step and the need to re-layout from
+    source, and its 4.6 MB desktop app plus CLI and MCP server let agents call it directly, so privacy-sensitive
+    teams and automation developers would choose it offline or in batch.'

@@ -133,3 +133,50 @@
     it assembles project context, scripts, and production requirements into one portable package, reducing
     the need to restate the brief to an assistant each time, so creators who frequently start new projects
     may try it.'
+- id: req-full-ai-video-workflow-2026-12-28
+  project_slug: ai-video-workflow
+  level: full
+  reviewed_at: '2026-12-28T02:35:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决视频项目启动时向 AI 助手反复交代背景与制作要求的需求，痛点具体；交付物是结构化项目包，输入—动作—交付闭环可还原，属工作流结构推理，尚无用户抱怨或采用数据佐证。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从84增至165，说明有持续关注，但星标只属关注度，缺少 issue、讨论或用户反馈证明创作者已把项目包留在实际策划流程中。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+    - ev-f3dc5dadb5a7dfc5
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、赞助或商业交付方式，付费方可能是个人创作者或团队，但这是判断而非已验证事实，公开材料没有收入或采购路径。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明生成个性化项目包，未展示实际输出样例、项目包能否稳定转化为可执行制作步骤，也未说明人工确认边界与安全约束。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  next_validation: 追踪该 公开代码仓库 仓库的 README 输出样例与 issue/discussion，核验项目包能否稳定转化为可执行的视频制作步骤及用户实际反馈。
+  market: ''
+  job: 独立视频创作者或小型内容团队在启动新视频项目时，把脚本、分镜、风格约束和制作要求整理成一份可移植的项目包，交给 ChatGPT、Claude 等助手推进前期策划。
+  job_en: Independent video creators or small content teams, when starting a new video project, assemble
+    scripts, storyboards, style constraints and production requirements into one portable project package
+    and hand it to assistants such as ChatGPT or Claude to advance pre-production planning.
+  pain: 公开材料只说明产品生成项目包，未直接记录用户抱怨；按工作流结构推理，视频前期策划要在多个对话与文档间反复交代项目背景、风格和约束，换助手或开新项目时容易遗漏、重复输入，导致策划返工。
+  pain_en: Public material only describes the package-generation capability and records no user complaints;
+    by workflow-structure inference, pre-production requires restating project context, style and constraints
+    across chats and documents, so switching assistants or starting a new project risks omission and repeated
+    input, causing rework in planning.
+  current_alternative: 创作者通常手写提示词、复制粘贴项目说明，或把脚本与素材说明分散在笔记、聊天记录和文档里，每次新对话重新交代。
+  current_alternative_en: Creators typically hand-write prompts, copy-paste project briefs, or keep scripts
+    and asset notes scattered across notes, chat history and documents, restating them in every new conversation.
+  usage_reason: 推断：相较手写提示词和逐次粘贴，它把脚本、分镜与制作要求一次性组装成可移植项目包，省去每次向助手重述背景的步骤，并让同一份材料在 ChatGPT 与 Claude 间复用；因此频繁开新项目、需要跨助手切换的独立创作者会尝试。
+  usage_reason_en: 'Inference: compared with hand-written prompts and repeated pasting, it assembles scripts,
+    storyboards and production requirements into one portable package, removing the step of restating
+    context to each assistant and letting the same material be reused across ChatGPT and Claude; creators
+    who start projects often and switch assistants would try it.'

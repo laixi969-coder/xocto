@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: versus general second-hand platforms, a vertical marketplace confines both
     sides to lab equipment, removing the step of filtering irrelevant listings, which suits budget-constrained
     universities and biopharma labs needing quick disposal or purchase.'
+- id: req-full-labstock-2026-12-28
+  project_slug: labstock
+  level: full
+  reviewed_at: '2026-12-28T02:37:24Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选称其为二手实验设备撮合市场，但所引证据分别来自畜牧实验室设备站、库存管理软件站和试剂库存站，均未描述撮合流程、用户痛点或替代行为，无法还原需求与交付。
+    evidence_ids:
+    - ev-2e9a57fdc6023e3c
+    - ev-11b6d71848658451
+    - ev-6d925b5a4ebd4f74
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 labstock.us 官网的二手设备挂牌页、交易流程说明或佣金定价页，确认该站是否实际提供二手实验设备撮合及其交付方式。
+  market: ''
+  job: 实验室管理员或科研采购人员在预算收紧时，把闲置或二手实验设备挂上市场寻找买家，或寻找二手货源完成采购。
+  job_en: Lab managers or research procurement staff, when budgets tighten, list idle or used lab equipment
+    to find buyers, or source used equipment to complete a purchase.
+  pain: 公开材料没有提供任何实验室管理员或采购人员关于闲置设备处置难、二手货源难辨成色或合规状态的痛点陈述、抱怨或行为证据；候选摘要中的痛点描述没有对应证据。
+  pain_en: The public materials contain no pain statements, complaints, or behavioral evidence from lab
+    managers or procurement staff about difficulty disposing of idle equipment or verifying the condition
+    and compliance of used sources; the pain described in the candidate summary has no supporting evidence.
+  current_alternative: 公开材料未说明用户当前如何处置闲置设备或采购二手设备；没有熟人介绍、行业群、综合二手平台或线下验货等替代行为的证据。
+  current_alternative_en: The public materials do not describe how users currently dispose of idle equipment
+    or source used equipment; there is no evidence of alternatives such as personal contacts, industry
+    groups, general second-hand platforms, or offline inspection.
+  usage_reason: 无法判断用户为什么会选择它：现有证据指向三个不同的 LabStock 站点（畜牧实验室设备、库存管理软件、试剂库存管理），没有任何材料说明二手设备撮合产品的具体动作、交付方式或相较旧做法的改善。
+  usage_reason_en: 'It is not possible to judge why users would choose it: the available evidence points
+    to three different LabStock sites (livestock lab equipment, inventory management software, reagent
+    inventory management), and no material describes the specific actions, delivery, or improvement over
+    current practice of a used-equipment marketplace.'

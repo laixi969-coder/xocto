@@ -129,3 +129,53 @@
     IDEs and browsers and support chat retrieval, developers could skip manual copying and repeated searching;
     however, capture scope, retrieval quality, and AI actions are unspecified, so the reason to choose
     it is not yet established.'
+- id: req-full-pieces-for-developers-2026-12-28
+  project_slug: pieces-for-developers
+  level: full
+  reviewed_at: '2026-12-28T02:38:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在 IDE 与浏览器间处理代码片段和上下文时反复查找、复制和整理的需求；公开材料说明 Pieces 在后台形成可搜索记忆，结构上可减少手动保存与跨工具检索，但捕获范围和检索效果尚未量化。
+    evidence_ids:
+    - ev-178584599599a8bc
+    - ev-10672b123888c8a2
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述，没有开发者评价、团队采用、持续使用或留存证据；现有证据不能说明用户是否已把它留在日常工作流中。
+    evidence_ids:
+    - ev-178584599599a8bc
+    - ev-e4406f8a1d910dfa
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、订阅或企业采购路径；买方可能是个人开发者或工程团队，但这只是推断，不能视为已验证的付费模式。
+    evidence_ids:
+    - ev-099bc9e3b2726e6e
+    - ev-178584599599a8bc
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明本地捕获的隐私边界、长期记忆的准确性，以及 AI 对话输出是否需要人工确认；这些交付确定性缺口尚未被证据覆盖。
+    evidence_ids:
+    - ev-178584599599a8bc
+    - ev-10672b123888c8a2
+  next_validation: 收集 Pieces 官方文档或定价页，确认跨 IDE 与浏览器捕获的具体范围、检索效果、本地数据边界及收费方式。
+  market: ''
+  job: 开发者在 Windows 桌面同时使用 IDE 与浏览器排查问题或复用代码时，需要把散落的代码片段、报错信息和上下文材料保存下来，并在之后通过对话或检索找回，以继续完成调试、实现或文档整理任务。
+  job_en: While working across an IDE and browser on a Windows desktop, developers need to capture scattered
+    code snippets, error messages, and context, then retrieve them later through chat or search to continue
+    debugging, implementation, or documentation work.
+  pain: 公开材料只说明 Pieces 在后台形成可搜索记忆，未直接描述开发者痛点；结构推理是：代码片段和上下文分散在 IDE、浏览器与聊天记录中，开发者需要反复查找、复制和整理，遗漏上下文会拖慢问题复现与代码复用。
+  pain_en: The public material only says Pieces forms a searchable memory in the background and does not
+    directly describe developer pain; the structural inference is that snippets and context scattered
+    across IDEs, browsers, and chat logs force repeated searching, copying, and organizing, and losing
+    context slows reproduction and code reuse.
+  current_alternative: 开发者通常使用剪贴板管理器、笔记软件、书签、聊天记录搜索或手动复制到文档中保存代码片段和上下文。
+  current_alternative_en: Developers typically use clipboard managers, note-taking apps, bookmarks, chat
+    search, or manually copy snippets and context into documents.
+  usage_reason: 推断：相较手动复制到笔记或依赖剪贴板历史，Pieces 在后台自动形成可搜索记忆，可减少一次手动保存和跨工具搜索的负担；当开发者需要找回此前在 IDE 或浏览器中处理过的材料时，会选择这种自动捕获方式。
+  usage_reason_en: 'Inference: compared with manually copying into notes or relying on clipboard history,
+    Pieces automatically forms a searchable memory in the background, reducing one manual save-and-search
+    step; developers would choose it when they need to retrieve material previously handled in an IDE
+    or browser.'

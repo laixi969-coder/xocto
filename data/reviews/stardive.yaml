@@ -41,3 +41,46 @@
     and calls background accessibility actions to execute operations directly, reducing button hunting
     and repeated clicks, so desktop users who frequently work across applications and want hands-free
     operation would try it.'
+- id: req-full-stardive-2026-12-28
+  project_slug: stardive
+  level: full
+  reviewed_at: '2026-12-28T02:39:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用任务中手动切换、查找按钮和重复点击的痛点；公开仓库说明其通过语音、屏幕读取与后台辅助功能执行操作，结构上能减少人工步骤，属工作流推理。
+    evidence_ids:
+    - ev-d3bb03b9d533a502
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标和分叉显示关注度，但没有用户评价、客户案例或重复使用证据，无法确认持续采用。
+    evidence_ids:
+    - ev-d3bb03b9d533a502
+  - gate: model
+    status: insufficient
+    reason: 开源且支持自带密钥与本地模型，但公开材料未说明付费路径、部署方式或谁为使用付费。
+    evidence_ids:
+    - ev-d3bb03b9d533a502
+  - gate: truth
+    status: insufficient
+    reason: 后台辅助功能操作涉及权限与误操作风险，公开材料未给出安全边界、人工确认机制或可复现实测结果。
+    evidence_ids:
+    - ev-d3bb03b9d533a502
+  next_validation: 收集 StarDive 仓库的 issue 与讨论，重点查找用户对后台操作可靠性、权限安全和人工确认边界的反馈。
+  market: ''
+  job: 桌面用户在跨应用处理任务时，用语音指令让代理读取屏幕并执行后台操作，最终完成具体操作或得到结果确认。
+  job_en: Desktop users handling cross-application tasks give voice instructions so the agent reads the
+    screen and performs background actions, ending with a completed action or confirmed result.
+  pain: 跨应用任务需要在多个窗口间手动切换、查找按钮并重复点击，语音输入虽快，但把意图落到具体界面操作仍需人工完成。
+  pain_en: Cross-application tasks require manual window switching, button hunting and repeated clicking;
+    voice input is fast, but turning intent into concrete interface actions still needs human effort.
+  current_alternative: 用户目前手动切换应用、复制粘贴或使用快捷键，部分人用脚本或宏工具处理固定流程。
+  current_alternative_en: Users currently switch applications manually, copy and paste or use shortcuts,
+    while some use scripts or macro tools for fixed workflows.
+  usage_reason: 推断：相较手动切换和点击，StarDive 通过读取屏幕并调用后台辅助功能直接执行操作，减少查找按钮和重复点击的步骤，因此需要频繁跨应用操作且希望免手操作的桌面用户会尝试它。
+  usage_reason_en: 'Inference: compared with manual switching and clicking, StarDive reads the screen
+    and calls background accessibility actions to execute operations directly, reducing button hunting
+    and repeated clicks, so desktop users who frequently work across applications and want hands-free
+    operation would try it.'

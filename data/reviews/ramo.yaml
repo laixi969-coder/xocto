@@ -82,3 +82,45 @@
   usage_reason_en: 'Inference: if users genuinely need agents to read and write map files directly, MCP
     could reduce content transfer and format conversion; but without user feedback or cases, it is unclear
     which users would choose it for that reason.'
+- id: req-full-ramo-2026-12-28
+  project_slug: ramo
+  level: full
+  reviewed_at: '2026-12-28T02:38:44Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决离线编辑 .xmind 时让智能体读写导图的需求，但全部公开证据均为同名电视剧条目，无任何用户痛点、旧替代或采用行为材料，无法确认需求刚性。
+    evidence_ids:
+    - ev-2f15bb8b0e0c3e2a
+    - ev-e3a0d48cac036d29
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 ramo 官方仓库 README、发布页与 issue/discussion 中关于 MCP 读写 .xmind、修改确认与回滚的公开说明，以替换当前全部指向同名电视剧的无效证据。
+  market: ''
+  job: 需要整理会议或项目思路的用户在离线编辑 .xmind 导图时，让 AI 智能体读取或修改导图内容，再人工确认结构。
+  job_en: Users organizing meeting or project ideas while editing .xmind maps offline let an AI agent
+    read or modify the map, then confirm the structure manually.
+  pain: 公开证据中没有任何关于该产品用户痛点的材料：现有证据全部指向同名土耳其电视剧，未出现导图录入负担、跨工具搬运或离线需求的用户陈述。
+  pain_en: 'No public evidence describes user pain for this product: all collected evidence refers to
+    the Turkish TV series of the same name, with no user statement about map entry burden, cross-tool
+    transfer, or offline needs.'
+  current_alternative: 公开材料未记录任何用户当前的替代做法；候选摘要提到的“手工编辑 .xmind 或复制到在线 AI 工具”属于产品说明的推断，不是可引用的用户行为证据。
+  current_alternative_en: No current user alternative is documented in public materials; the candidate
+    summary's 'manual .xmind editing or copying into online AI tools' is an inference from product description,
+    not citable user behavior evidence.
+  usage_reason: 推断：若 MCP 能让智能体直接读写导图文件，可减少内容搬运与格式转换，重视离线与文件控制的用户可能选择它；但该因果链缺少任何用户反馈或案例支撑。
+  usage_reason_en: 'Inference: if MCP lets agents read and write map files directly, it could reduce content
+    transfer and format conversion, and users valuing offline file control might choose it; but this causal
+    chain lacks any user feedback or case support.'

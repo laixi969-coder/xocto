@@ -232,3 +232,53 @@
     over WebRTC and turns voice or text commands into taps and typing, reducing manual step-by-step operation
     and the burden of writing ADB commands one by one, so users needing remote assistance or repetitive
     Android phone operations would choose it in those situations.'
+- id: req-full-skyphone-2026-12-28
+  project_slug: skyphone
+  level: full
+  reviewed_at: '2026-12-28T02:39:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多、逐条执行 ADB 命令负担高；仓库说明通过 ADB 镜像屏幕并由模型直接操作，结构上能完成从命令到点击输入的交付，但这是工作流推理，尚无用户采用证据。
+    evidence_ids:
+    - ev-aa5a5d76e361ff17
+    - ev-f4b214f24b0606a9
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库说明和通用市场覆盖查询，未提供可归因到该项目的星标、分叉、下载、讨论或用户反馈，无法判断开发者社区是否形成采用共识；skyphone.jp 的免费通话应用证据与该项目无关，不能作为共识依据。
+    evidence_ids:
+    - ev-aa5a5d76e361ff17
+    - ev-5d3b28c3639213c4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、商业模式或付费路径；买方可能是个人开发者、移动设备测试或运维团队，但这是判断而非已验证事实，且仓库未说明开源许可或商业支持方式。
+    evidence_ids:
+    - ev-aa5a5d76e361ff17
+  - gate: truth
+    status: challenged
+    reason: 仓库明确说明没有确认提示、应用白名单或速率限制，只要 ADB 能镜像屏幕模型就能操作，并要求用户保持 Ctrl+C 或 skyphone stop 可用；这使交付确定性受模型误操作和人工中断边界影响，公开材料未说明支持的操作范围与失败恢复机制。
+    evidence_ids:
+    - ev-aa5a5d76e361ff17
+    - ev-f4b214f24b0606a9
+  next_validation: 收集 skyphone 仓库的 README、issue 或发布说明，核验支持的操作范围、安全边界、人工确认机制和部署方式。
+  market: ''
+  job: 拥有或获授权控制 Android 手机的用户，在需要远程完成手机设置、查找信息或重复点击输入时，通过语音或文本命令让 AI 查看手机屏幕并执行点击、输入等操作。
+  job_en: Android users who own or are authorized to control a phone use voice or text commands to let
+    an AI view the screen and perform taps and typing when they need to complete setup, look up information,
+    or handle repetitive input remotely.
+  pain: 公开仓库说明该工具通过 ADB 镜像屏幕并由模型直接操作，且没有确认提示、应用白名单或速率限制；这从结构上说明旧流程需要用户逐步手动点击输入，或逐条编写 ADB 命令，重复任务和远程协助的步骤负担高。
+  pain_en: The public repository states that the tool mirrors the screen via ADB and lets the model operate
+    it without confirmation prompts, app allowlists, or rate limits; structurally, this implies that the
+    old workflow requires step-by-step manual tapping and typing or writing ADB commands one by one, creating
+    high step burden for repetitive tasks and remote assistance.
+  current_alternative: 用户目前手动操作手机，或使用 ADB 等命令行工具逐条执行指令；公开材料未显示其他已采用的替代方案。
+  current_alternative_en: Users currently operate phones manually or use command-line tools such as ADB
+    to execute instructions one by one; the public material does not show other adopted alternatives.
+  usage_reason: 推断：相较手动逐步点击或逐条输入 ADB 命令，skyphone 将手机屏幕流式传输给 Skydive 实时计算机使用引擎，并把语音或文本命令转成点击、输入动作，减少用户逐步操作和编写命令的负担；需要远程协助或重复操作
+    Android 手机的用户会在这些情况下选择它。
+  usage_reason_en: 'Inference: compared with manual step-by-step tapping or entering ADB commands one
+    by one, skyphone streams the phone screen to Skydive''s realtime computer-use engine and turns voice
+    or text commands into taps and typing, reducing the burden of step-by-step operation and command writing;
+    users needing remote assistance or repetitive Android phone operations would choose it in those situations.'

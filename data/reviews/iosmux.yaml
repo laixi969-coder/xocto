@@ -86,3 +86,54 @@
   usage_reason_en: 'Inference: the toolkit wraps remote xcodebuild, simulators, and USB device operations
     as interfaces coding agents can call, reducing switching between Linux and Mac and manual build steps
     for cross-platform teams without Macs; reliability lacks public feedback.'
+- id: req-full-iosmux-2026-12-28
+  project_slug: iosmux
+  level: full
+  reviewed_at: '2026-12-28T02:37:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Linux 团队无法直接构建测试 iOS、需额外维护 Mac 环境的问题；旧流程需手动 SSH 或走 CI 排队，代理无法自验，代价明确。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-cd8021d434fede35
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 117 增至 130 的关注度信号，缺少团队采用案例、issue 讨论或用户反馈，无法判断是否已进入持续工作流。
+    evidence_ids:
+    - ev-cd8021d434fede35
+    - ev-2fbd9d66b4bb9e9c
+  - gate: model
+    status: insufficient
+    reason: MIT 开源仓库未披露定价、托管服务或付费路径；团队订阅或企业支持均属推断，这是判断不是已验证事实。
+    evidence_ids:
+    - ev-cd8021d434fede35
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明远程 xcodebuild 与 USB/RSD 设备操作的稳定性、支持范围、失败处理及签名发布边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-cd8021d434fede35
+  next_validation: 追踪该仓库 README 与 issue/discussion 中关于远程 xcodebuild、USB/RSD 设备连接稳定性及实际使用反馈的公开记录。
+  market: ''
+  job: 在 Linux 工作站上开发跨平台应用的团队，需要让编码代理对 iOS 工程执行远程 xcodebuild、模拟器测试、USB/RSD 真机操作与发布，从而在无 Mac 的本地环境完成 iOS
+    构建与 QA 闭环。
+  job_en: Teams developing cross-platform apps on Linux workstations need coding agents to run remote
+    xcodebuild, simulator tests, USB/RSD device operations and shipping for iOS projects, closing the
+    iOS build-and-QA loop without a local Mac.
+  pain: iOS 构建、模拟器与真机测试强依赖 macOS 与 Xcode，Linux 环境无法直接执行；团队要么额外维护 Mac 构建机、要么在 Linux 与 Mac 之间手动切换并逐条敲 xcodebuild
+    命令，代理也无法自主完成验证。
+  pain_en: iOS builds, simulator and device testing depend on macOS and Xcode and cannot run directly
+    on Linux; teams must maintain extra Mac build machines or manually switch between Linux and Mac and
+    type xcodebuild commands, so agents cannot verify their own changes.
+  current_alternative: 维护本地 Mac 构建机或租用云端 Mac 服务，通过 SSH/CI 手动触发 xcodebuild，再人工查看模拟器与真机结果；编码代理只能停在代码生成阶段，验证由人补做。
+  current_alternative_en: Maintaining local Mac build machines or renting cloud Mac services, triggering
+    xcodebuild manually over SSH/CI, then checking simulator and device results by hand; coding agents
+    stop at code generation and humans do the verification.
+  usage_reason: 推断：相较手动 SSH 到 Mac 或走 CI 排队，该工具把远程 xcodebuild、x86 模拟器、USB/RSD 设备与 QA 步骤封装成单个二进制加 MCP 服务，代理可直接调用并拿到构建与测试结果，省去人工切换机器和逐条敲命令的环节；适合在
+    Linux 上跑代理、又必须交付 iOS 的团队，稳定性尚无公开反馈。
+  usage_reason_en: 'Inference: instead of manually SSHing into a Mac or queueing CI jobs, the toolkit
+    exposes remote xcodebuild, x86 simulators, USB/RSD devices and QA steps as one binary plus an MCP
+    server that agents can call and get build/test results back, removing machine switching and hand-typed
+    commands; suited to teams running agents on Linux that must still ship iOS, with stability not yet
+    publicly reported.'

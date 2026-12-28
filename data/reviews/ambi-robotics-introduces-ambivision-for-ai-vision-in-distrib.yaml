@@ -39,3 +39,52 @@
   usage_reason: 推断：视觉系统可自动识别包裹并指导机器人抓取，减少人工逐件判断和复核的步骤；但准确率与异常件处理能力尚无公开数据。
   usage_reason_en: 'Inference: a vision system can automatically identify parcels and guide robot picking,
     reducing manual per-item judgment and review; accuracy and exception handling lack public data.'
+- id: req-full-ambi-robotics-introduces-ambivision-for-ai-vision-in-distrib-2026-12-28
+  project_slug: ambi-robotics-introduces-ambivision-for-ai-vision-in-distrib
+  level: full
+  reviewed_at: '2026-12-28T02:35:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决配送中心分拣线上包裹识别与抓取引导的需求，痛点是人工逐件识别复核耗时、错分导致返工；公开报道确认产品定位，旧流程与交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-509675963a607ff7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 The Robot Report 的发布报道，未提供客户采用、分拣准确率或持续使用证据；中文与英文生态检索均未发现相关行业公开资料，关注度无法替代采用证据。
+    evidence_ids:
+    - ev-509675963a607ff7
+    - ev-29a409fd56780b29
+    - ev-a58f11d3ff9e3296
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明 AmbiVision 的定价、部署方式或与现有分拣设备的集成成本；按行业常规推断买方可能是配送中心运营方的自动化预算，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-509675963a607ff7
+  - gate: truth
+    status: insufficient
+    reason: 识别准确率、异常件处理与人工兜底边界均未披露，无法核对承诺能否确定性交付；报道仅确认产品发布，未涉及安全与人工介入规则。
+    evidence_ids:
+    - ev-509675963a607ff7
+  next_validation: 追踪 Ambi Robotics 官网 AmbiVision 产品页与客户案例，核验识别准确率、部署方式、异常件处理与定价信息。
+  market: ''
+  job: 配送中心分拣线运营人员在包裹到达分拣工位时，处理形状、尺寸、标签各异的包裹，需要识别每件包裹并引导机器人完成抓取与分拣，同时让仓储自动化负责人评估该视觉系统能否降低人工复核与分拣错误。
+  job_en: Distribution-center sorting-line operators handle parcels of varying shape, size and labeling
+    as they arrive at the sorting station, identifying each parcel and guiding robot picking and sorting,
+    while warehouse automation leads assess whether the vision system reduces manual review and mis-sorts.
+  pain: 公开报道仅说明 AmbiVision 面向配送中心提供 AI 视觉能力，未披露具体痛点数据；从任务结构推断，包裹形态与标签不统一使人工逐件识别和复核成为分拣线的固定负担，识别错误会带来返工与延误。
+  pain_en: The public report only states that AmbiVision provides AI vision for distribution centers and
+    discloses no pain-point data; inferred from the task structure, inconsistent parcel shapes and labels
+    make manual per-item identification and review a standing burden on sorting lines, and mis-identification
+    causes rework and delays.
+  current_alternative: 公开材料未描述现有替代方案；按行业常规推断，配送中心目前依靠人工分拣、条码或标签扫描以及固定规则的分拣设备完成包裹识别与分流。
+  current_alternative_en: The public material does not describe existing alternatives; by industry convention,
+    distribution centers currently rely on manual sorting, barcode or label scanning, and fixed-rule sorting
+    equipment for parcel identification and routing.
+  usage_reason: 推断：相较人工逐件判断与条码扫描，视觉系统通过自动识别包裹并直接输出抓取引导，省去人工识别和复核这一步，因此包裹形态复杂、人工复核占比高的分拣线运营方会在该场景下选择它；准确率与异常件处理尚无公开数据。
+  usage_reason_en: 'Inference: compared with manual per-item judgment and barcode scanning, a vision system
+    automatically identifies parcels and directly outputs picking guidance, removing the manual identification
+    and review step, so operators of sorting lines with complex parcel shapes and high manual-review share
+    would choose it in this scenario; accuracy and exception handling lack public data.'

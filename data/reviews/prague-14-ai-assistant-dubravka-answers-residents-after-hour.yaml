@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: Dubravka receives resident questions outside office hours and replies directly,
     removing the wait to call or search the website, so residents with urgent night or weekend questions
     would try it first; public evidence on accuracy and human handoff is absent.'
+- id: req-full-prague-14-ai-assistant-dubravka-answers-residents-after-hour-2026-12-28
+  project_slug: prague-14-ai-assistant-dubravka-answers-residents-after-hour
+  level: full
+  reviewed_at: '2026-12-28T02:38:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决居民非办公时间无人应答市政咨询的需求，痛点是窗口关闭后只能等上班或自行查官网；报道确认 Dubravka 在非办公时间回答居民问题，属工作流结构推理，尚无居民反馈佐证。
+    evidence_ids:
+    - ev-7ea6777cd130f302
+  - gate: consensus
+    status: insufficient
+    reason: 仅有报道称其回答居民问题，缺少居民使用量、满意度、转人工比例或重复使用等采用证据，无法判断是否形成稳定使用。
+    evidence_ids:
+    - ev-7ea6777cd130f302
+  - gate: model
+    status: insufficient
+    reason: 由布拉格第14区政府推出，推断买方为公共财政，但采购方式、预算规模与是否按结果付费均未披露，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7ea6777cd130f302
+  - gate: truth
+    status: insufficient
+    reason: 答复准确率、错误责任归属、能否转交工单及人工兜底机制均未说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-7ea6777cd130f302
+  next_validation: 布拉格第14区政府官网关于 Dubravka 的服务说明页，含可处理问题范围、人工转接方式与答复准确率或使用数据。
+  market: ''
+  job: 布拉格第14区居民在夜间或周末遇到市政服务问题时，向 Dubravka 提交问题并获取答复，以判断下一步该联系哪个部门、准备什么材料或何时再联系。
+  job_en: Residents of Prague 14 with municipal service questions at night or on weekends ask Dubravka
+    to determine which department to contact, what documents to prepare, or when to follow up.
+  pain: 市政窗口在非办公时间无人应答，居民只能等到上班时间再打电话或自行翻找区政府网站，问题被拖延；公开报道只确认该助手在非办公时间回答居民问题，未给出居民抱怨或使用量数据。
+  pain_en: Municipal offices are closed outside office hours, so residents must wait to call or search
+    the district website themselves, delaying resolution; the public report only confirms the assistant
+    answers residents after hours, with no complaint or usage data.
+  current_alternative: 居民通常等到办公时间致电市政部门、自行查阅区政府网站或亲自前往窗口办理。
+  current_alternative_en: Residents typically wait to call the municipality during office hours, search
+    the district website themselves, or visit the office in person.
+  usage_reason: 推断：Dubravka 在非办公时间直接接收居民问题并给出答复，省去等待上班时间再打电话或自行检索官网的步骤，因此夜间或周末有咨询需求的居民会先尝试它；答复准确率与能否转人工尚无公开证据。
+  usage_reason_en: 'Inference: Dubravka receives resident questions outside office hours and replies directly,
+    removing the wait to call or search the website, so residents with night or weekend questions would
+    try it first; public evidence on accuracy and human handoff is absent.'

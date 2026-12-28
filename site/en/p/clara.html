@@ -83,38 +83,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The old way is to keep tasks in Jira/Linear and manually paste descriptions, context and acceptance criteria into agent prompts, then hand-fill status after the agent finishes; or to keep tasks as Markdown/TODO files in the repo, which humans and agents each maintain separately without a shared read/write interface.</dd></div>
+      <div><dt>What it replaces</dt><dd>The old approach indicated by the public summary is manually copying and translating task context between Jira-like task systems and agent prompts; public materials do not state which specific toolchain teams actually replaced with Clara.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Problem identified, demand strength unclear</strong>
         <p>Trend: coding agents are shifting from solo helpers to team members; the shared human-agent task protocol layer is the next gap. Entry: small dev teams, sell hosted board or per-project pricing; stay at the task-format and sync layer, not the model.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus manually pasting tasks into prompts, Clara keeps the board as Markdown in the repo so agents read and write the same tasks via MCP while humans use CLI/web, removing the two manual hops of translating tasks into prompts and copying results back; teams already running coding agents with tightly coupled tasks and code would choose it when agents need to pick up and write back tasks themselves.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manually translating task context between Jira and agent prompts, Clara stores the board as Markdown in the repo so people and agents read and write the same file via CLI, web, and MCP, removing the manual context-copying step; software teams already using coding agents whose task system is disconnected from the agent would choose it for that reason. Public materials provide no user adoption motive.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>After wiring coding agents into daily development, tech leads and engineers must hand tasks, context and acceptance criteria to the agent, then track progress and write back status so the human board and the agent&#39;s work share one source of truth.</p>
-      <p>Public materials give only the product shape (Markdown board in the repo, CLI/web for humans, MCP for agents) with no user complaints or cases; by workflow inference the pain is that task context must be hand-copied between Jira and agent prompts, agents cannot read or write the board directly, status write-back is manual, and tasks drift from code.</p>
-      <strong>Worth trying</strong>
+      <p>After a software team adopts coding agents, engineers and tech leads maintain a task board inside the repository so people use a CLI or web board and agents read and write the same Markdown board via MCP, handing task context to agents and tracking progress.</p>
+      <p>The public summary states that the old workflow requires manually translating task context between Jira and agent prompts; this is a product-description workflow claim, with no user feedback or customer case quantifying the frequency or cost of that step.</p>
+      <strong>Worth dissecting</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Once a team adopts AI coding agents, Clara stores the task board as Markdown in the code repo. Humans use CLI or a web board; agents read and write the same board over MCP, removing the manual translation step between Jira and agent prompts.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manually pasting tasks into prompts, Clara keeps the board as Markdown in the repo so agents read and write the same tasks via MCP while humans use CLI/web, removing the two manual hops of translating tasks into prompts and copying results back; teams already running coding agents with tightly coupled tasks and code would choose it when agents need to pick up and write back tasks themselves.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually translating task context between Jira and agent prompts, Clara stores the board as Markdown in the repo so people and agents read and write the same file via CLI, web, and MCP, removing the manual context-copying step; software teams already using coding agents whose task system is disconnected from the agent would choose it for that reason. Public materials provide no user adoption motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Supported</strong>
+            <strong>Insufficient evidence</strong>
           </div>
-          <p>The assessment is recorded; an English explanation is pending.</p>
+          <p>The product claims to help users complete: “Once a team adopts AI coding agents, Clara stores the task board as Markdown in the code repo.”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://www.clara.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Clara | AI Spend Management for Teams in Any Country</span>
+        <span class="row-desc">User pain · Latin America’s leading spend platform. Now for the world. 45,000+ companies run their spend on Clara. Your team can too, in any country and currency.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Clara_(2018_film)" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Clara (2018 film) - Wikipedia</span>
+        <span class="row-desc">User pain · Clara is a 2018 Canadian-British science fiction film and the second feature film directed by Akash Sherman. The film stars husband and wife performers Patrick J. Adams and Troian Bellisario, playing astrophysicist Isaac and itinerant artist Clara, who become close while searching for signs of intelligent life in the universe.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Clara_(given_name)" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Clara (given name) - Wikipedia</span>
+        <span class="row-desc">User pain · Clara or Klara is a given name. It is the feminine form of the Late Latin name Clarus which meant &#34;clear, bright, famous&#34;.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://sherwinvishesh.github.io/bungee/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">bungee</span>
         <span class="row-desc">Open-source signal · The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. macOS and Linux. | repository stars: 78</span>
@@ -224,11 +239,6 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-desc">User pain · Clara is a 2018 Canadian-British science fiction film and the second feature film directed by Akash Sherman. The film stars husband and wife performers Patrick J. Adams and Troian Bellisario, playing astrophysicist Isaac and itinerant artist Clara, who become close while searching for signs of intelligent life in the universe.</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.clara.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Clara | AI Spend Management for Teams in Any Country</span>
-        <span class="row-desc">User pain · Clara is Latin America&#39;s leading spend platform, trusted by more than 45,000 companies, now with AI spend management for teams in any country and currency. Corporate cards in Mexico, Colombia and Brazil.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
     </ul>
   </section>
 
@@ -267,7 +277,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1398 in AI + Dev →
+        1410 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -359,7 +369,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4686 cases · 178 business reads</span>
+    <span>4731 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-28</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

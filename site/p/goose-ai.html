@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者自行编写脚本或 Makefile、使用通用聊天助手逐条执行命令，或手动操作本地工具链；这些做法要么需要自己维护脚本，要么无法直接驱动本地 MCP 工具。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者自行编写脚本、使用通用聊天助手，或手动操作本地工具与命令行；这些方式需要自己维护步骤与配置，复用性依赖个人脚本。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是本地代理开始把工具调用和可复用流程打包给特定平台开发者；切入可从 Windows 开发团队的重复性构建、脚本维护等旧流程入手，卖可复用的 recipe 或按任务交付，而非通用代理。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手写脚本，代理直接调用已接入的 MCP 工具并按 recipe 复用同一流程，省去逐步敲命令和每次重新配置的环节；需要本地执行、且同一任务会反复出现的 Windows 开发者会在这种情况下选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与官方文档，核验实际使用反馈、权限与人工确认边界以及 recipe 的交付方式。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手写脚本或通用助手，代理直接调用 MCP 工具并按 recipe 复现流程，减少逐步操作与重复配置；需要本地执行且流程可复用的 Windows 开发者会在重复任务场景下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、discussion 或官方文档，核验实际使用反馈、权限边界与交付方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Windows 开发者在本地处理重复性开发任务（如批量改代码、跑构建与测试、调用本地工具链）时，把任务交给本地代理，由代理调用 MCP 工具执行，并复用 recipe 复现同一套流程。</p>
-      <p>公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，重复性开发任务需要开发者手动切换工具、逐步执行并反复重配环境，流程难以沉淀复用，且把代码和工具链交给云端助手存在本地环境与数据边界顾虑。</p>
+      <p>Windows 开发者在本地处理重复性开发任务（如批量改代码、跑构建与测试、调用内部工具）时，把任务交给本地代理，由代理调用 MCP 工具执行，并复用 recipe 复现同一套流程。</p>
+      <p>公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，重复性开发任务需要开发者手动切换工具、逐步执行并反复重配环境，流程难以沉淀复用，且本地执行受限于 Windows 环境。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决重复性开发任务中手动切换工具、逐步执行、流程难复用的问题；公开材料显示本地代理调用 MCP 工具并复用 recipe，旧替代是手写脚本或通用助手。此为工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手写脚本，代理直接调用已接入的 MCP 工具并按 recipe 复用同一流程，省去逐步敲命令和每次重新配置的环节；需要本地执行、且同一任务会反复出现的 Windows 开发者会在这种情况下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与官方文档，核验实际使用反馈、权限与人工确认边界以及 recipe 的交付方式。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决重复性开发任务中手动切换工具、逐步执行、流程难复用的问题，旧替代是手写脚本或通用助手；公开说明已能还原输入、动作与交付闭环，属工作流结构推理，非用户采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手写脚本或通用助手，代理直接调用 MCP 工具并按 recipe 复现流程，减少逐步操作与重复配置；需要本地执行且流程可复用的 Windows 开发者会在重复任务场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、discussion 或官方文档，核验实际使用反馈、权限边界与交付方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决重复性开发任务中手动切换工具、逐步执行、流程难复用的问题；公开材料显示本地代理调用 MCP 工具并复用 recipe，旧替代是手写脚本或通用助手。此为工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决重复性开发任务中手动切换工具、逐步执行、流程难复用的问题，旧替代是手写脚本或通用助手；公开说明已能还原输入、动作与交付闭环，属工作流结构推理，非用户采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 79 增至 403 只反映关注度上升，不能证明持续采用；公开材料缺少 issue、discussion、用户反馈或客户案例，无法判断共识是否形成。</p>
+          <p>仓库星标从 79 增至 429 仅反映关注度上升，缺少用户反馈、客户案例或持续使用证据，无法判断共识是否形成。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://l3iborisov07.github.io/goose-ai/" target="_blank" rel="noopener">goose-ai · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或商业交付方式；钱可能来自 to B 企业支持或 to VC 融资，这是判断而非已验证事实，公开材料无收入或采购证据。</p>
+          <p>开源项目未披露定价、付费路径或商业交付方式，买方与收入来源尚不明确，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>本地代理自主执行任务涉及文件写入与命令执行权限，公开材料未说明人工确认边界、安全约束或交付确定性，无法核对承诺能否稳定兑现。</p>
+          <p>本地代理自主执行任务涉及权限与人工确认边界，公开材料未说明安全约束、失败回退与交付确定性。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

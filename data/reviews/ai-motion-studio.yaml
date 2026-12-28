@@ -387,3 +387,51 @@
     exposes 38 open-source tools to a coding agent, so staff can have the agent chain export and conversion
     steps from one instruction, cutting repeated configuration and manual moving, which is why small teams
     would choose it for batch asset production.'
+- id: req-full-ai-motion-studio-2026-12-28
+  project_slug: ai-motion-studio
+  level: full
+  reviewed_at: '2026-12-28T02:35:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多工具串联制作素材的需求，痛点在于软件间手工搬运与重复配置，属工作流结构推理；公开材料仅说明 38 个开源工具接给编码 Agent，未披露用户抱怨或采用行为。
+    evidence_ids:
+    - ev-f3057470ac81e52e
+    - ev-a652b206e0b6cdf6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 449 升至 670 属关注度信号，不能证明持续采用；未见用户评价、客户案例或 issue 讨论，强场景是否成立仍缺公开行为证据。
+    evidence_ids:
+    - ev-f3057470ac81e52e
+    - ev-f7c04910a87a5f39
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露收费方式，买方可能是制作团队或广告公司，这是判断而非已验证事实；公开材料无定价页或采购记录。
+    evidence_ids:
+    - ev-f3057470ac81e52e
+  - gate: truth
+    status: insufficient
+    reason: 38 个工具的实际可用性、Agent 调用方式与交付稳定性未在公开材料中说明，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-f3057470ac81e52e
+  next_validation: 查看该仓库的 README 与 issue/discussion，确认工具接入方式、实际可运行的流程与交付产物。
+  market: ''
+  job: 动效与三维制作人员在用编码 Agent 生成视频、3D 或音频素材时，需要把多个开源视频、3D、CAD、语音与音频工具串成一条可复用的制作流程，完成素材产出与格式转换。
+  job_en: Motion and 3D production staff using coding agents to generate video, 3D or audio assets need
+    to chain several open-source video, 3D, CAD, voice and audio tools into a reusable production pipeline
+    to produce and convert assets.
+  pain: 公开材料只说明该工具包把 38 个开源工具接给编码 Agent，未披露用户抱怨；从工作流结构推断，视频、3D、音频工具各自独立，制作人员要在多个软件间手工导出导入、重复配置参数，一条素材流程难以复用。
+  pain_en: Public material only states that the toolkit wires 38 open-source tools to coding agents and
+    discloses no user complaints; by workflow inference, video, 3D and audio tools are separate, so staff
+    manually export and import between programs and reconfigure parameters, making a single asset pipeline
+    hard to reuse.
+  current_alternative: 在多个专业软件间手工切换导出导入，或自己写脚本把开源工具串起来。
+  current_alternative_en: Manually switching and exporting between professional software, or writing scripts
+    to chain the open-source tools together.
+  usage_reason: 推断：相较手工切换软件或自写脚本，ai-motion-studio 把多个开源工具预先接给编码 Agent 调用，制作人员用一条指令即可让 Agent 串起导出、转换等步骤，减少重复配置与手工搬运，因此小团队在批量出素材时会选择它。
+  usage_reason_en: 'Inference: compared with switching software by hand or writing scripts, ai-motion-studio
+    pre-wires multiple open-source tools for a coding agent, so staff can have the agent chain export
+    and conversion steps from one instruction, cutting repeated configuration and manual moving, which
+    is why small teams would choose it for batch asset production.'

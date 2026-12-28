@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with opening each agent interface, it folds status checks, task
     dispatch and inter-agent calls into one local panel, removing the switching between interfaces and
     manual scripting, so solo developers managing many agents would choose it.'
+- id: req-full-muse-studio-2026-12-28
+  project_slug: muse-studio
+  level: full
+  reviewed_at: '2026-12-28T02:37:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行后状态分散、任务下发重复、代理间调用无统一入口的问题；痛点随代理数量增长而刚性，交付物是本地控制面板，结构上成立（工作流推理）。
+    evidence_ids:
+    - ev-1be7ffdff530e803
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标 116 与项目自述，属关注度信号；未见用户反馈、issue 讨论或持续使用证据，无法确认多代理场景已被实际采用。
+    evidence_ids:
+    - ev-1be7ffdff530e803
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未见定价、赞助或付费路径，钱可能来自个人开发者自用或 to VC 叙事，买方与收费方式均未在公开材料中体现。
+    evidence_ids:
+    - ev-1be7ffdff530e803
+  - gate: truth
+    status: insufficient
+    reason: 调度与监控能否稳定交付、50+ 代理上限是否可复现、MCP 接入是否可用，公开材料只有自述，缺少部署文档与实测结果。
+    evidence_ids:
+    - ev-1be7ffdff530e803
+  next_validation: 追踪该仓库的 issue 与 discussion，确认多代理调度是否被实际使用，并核对 README 中的部署说明与可复现实测结果。
+  market: ''
+  job: 同时运行数十个 Meta Muse 个人代理的个人开发者，在需要查看各代理运行状态、批量下发任务并让代理之间互相调用时，打开本地控制面板完成调度与监控。
+  job_en: A solo developer running dozens of Meta Muse personal agents opens a local control panel to
+    check each agent's status, dispatch tasks in bulk and let agents call each other.
+  pain: 代理数量增长到几十个后，逐个打开界面查看状态、逐个下发任务、人工盯守运行结果成为重复劳动，代理之间的调用也缺少统一入口，只能靠脚本自行拼接。
+  pain_en: Once the agent count reaches dozens, opening each interface to check status, dispatching tasks
+    one by one and manually watching results becomes repetitive work, and inter-agent calls lack a unified
+    entry point, forcing ad-hoc scripting.
+  current_alternative: 逐个登录各代理界面手动操作，或自行编写脚本拼接调用与状态检查。
+  current_alternative_en: Logging into each agent's interface manually, or writing scripts to stitch together
+    calls and status checks.
+  usage_reason: 推断：相较逐个打开代理界面或自写脚本，它把状态查看、任务下发和代理间调用收进一个本地面板，省去在多个界面间切换和手工拼接脚本的步骤，因此同时管理多个代理的个人开发者会选用它。
+  usage_reason_en: 'Inference: compared with opening each agent interface or writing scripts, it folds
+    status checks, task dispatch and inter-agent calls into one local panel, removing interface switching
+    and manual scripting, so solo developers managing many agents would choose it.'

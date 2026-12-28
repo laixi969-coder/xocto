@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-27</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state current practice; structurally inferable alternatives are editing code by hand in an editor and running git commands manually, asking a model in a browser/chat window for a patch and pasting it, or using Claude Code&#39;s own built-in terminal entry point.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not state the current practice; structurally inferable alternatives are editing files and running git commands manually in an editor or terminal, or using Claude Code&#39;s own terminal entry point and other coding agents.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is coding agents moving from IDE plugins to terminal and command-line entry points. The opening is for teams that need scripted, repeatable agent invocation, but this tool is only an entry-point wrapper with limited defensibility.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus hand-editing files and typing git commands one by one, the CLI lets the agent perform file edits and git actions directly in the terminal, removing patch copy-paste and window switching; developers needing a consistent terminal entry point on Windows and macOS would choose it. This is structural reasoning from the product description, not user feedback.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with editing files by hand and then typing git commands, this CLI lets the agent perform edits and git actions directly in the terminal, removing the step of moving context and commands between editor and terminal; developers on Windows or macOS who want the terminal as a single entry point would choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers working in a terminal need a Claude Code coding agent to take a task and directly perform file edits and git operations, returning the resulting changes in the terminal.</p>
-      <p>Public materials only state that the CLI runs Claude Code for file edits and git tasks in the terminal, with no user complaints or frequency data; by workflow inference, the pain is switching between editor, chat window and git CLI, manually copying changes, and inconsistent agent entry points across Windows and macOS.</p>
+      <p>Developers working in a terminal on code file edits and git operations open this CLI so the Claude Code coding agent takes the task and directly performs file edits and git actions, returning the change result in the terminal.</p>
+      <p>Public materials only state that it runs the coding agent in the terminal and give no user complaints or quantified pain; by workflow inference, the pain is switching between editor, terminal and agent to move context and commands by hand, plus cross-platform setup friction on Windows and macOS.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers open it in the terminal when editing code files or running git operations; the Claude Code coding agent receives the task and performs file edits and git actions, returning results in the terminal. The exact workflow and deliverables remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus hand-editing files and typing git commands one by one, the CLI lets the agent perform file edits and git actions directly in the terminal, removing patch copy-paste and window switching; developers needing a consistent terminal entry point on Windows and macOS would choose it. This is structural reasoning from the product description, not user feedback.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with editing files by hand and then typing git commands, this CLI lets the agent perform edits and git actions directly in the terminal, removing the step of moving context and commands between editor and terminal; developers on Windows or macOS who want the terminal as a single entry point would choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -115,6 +115,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://forgwe958.github.io/claude-code-cli/" target="_blank" rel="noopener">claude-code-cli · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://forgwe958.github.io/claude-code-cli/" target="_blank" rel="noopener">claude-code-cli · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -136,6 +142,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://forgwe958.github.io/claude-code-cli/" target="_blank" rel="noopener">claude-code-cli · 2026-12-23 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -184,15 +193,15 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://forgwe958.github.io/claude-code-cli/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">claude-code-cli</span>
-        <span class="row-desc">Open-source signal · For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on Windows and macOS. | repository stars: 438</span>
-        <span class="row-tail">2026-12-23</span>
-      </div></a></li>
       <li><a href="https://www.britannica.com/technology/artificial-intelligence" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Artificial intelligence (AI) | Definition, Examples, Types ...</span>
         <span class="row-desc">Market comparison · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://forgwe958.github.io/claude-code-cli/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">claude-code-cli</span>
+        <span class="row-desc">Open-source signal · For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on Windows and macOS. | repository stars: 438</span>
+        <span class="row-tail">2026-12-23</span>
       </div></a></li>
     </ul>
   </section>
@@ -232,7 +241,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1398 in AI + Dev →
+        1410 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -324,7 +333,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4686 cases · 178 business reads</span>
+    <span>4731 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-28</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

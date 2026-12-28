@@ -667,3 +667,57 @@
     and constraints into a composable declarative layer so one declaration can be reused across execution
     engines, removing the rewrite step each time a language or constraint is added; platform engineers
     adopt it when they need a shared build standard across teams.'
+- id: req-full-open-factory-spec-2026-12-28
+  project_slug: open-factory-spec
+  level: full
+  reviewed_at: '2026-12-28T02:38:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多语言、多约束构建流水线中规格与验证难以统一表达和追溯的需求；公开材料仅有规范定位与仓库描述，痛点强度属工作流结构推理而非用户口述，但任务、旧替代与不解决的后果可还原，交付物为可追溯构建产物。
+    evidence_ids:
+    - ev-5833044569b828d1
+    - ev-e9178eebec60596f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 1,785 升至 1,910，说明开发者持续关注该规范；但收藏与关注只反映关注度，公开材料没有 issue、讨论或部署案例证明平台团队已在真实流水线中采用，强场景尚未被公开行为确认。
+    evidence_ids:
+    - ev-5833044569b828d1
+    - ev-e9178eebec60596f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或商业模式；作为开放规范，钱可能来自企业支持、托管执行引擎或由母公司承担，这是判断而非已验证事实，缺少可核对的付费路径。
+    evidence_ids:
+    - ev-5833044569b828d1
+  - gate: truth
+    status: insufficient
+    reason: 规范声称由执行引擎完成构建与验证，但公开材料未给出执行引擎实现、部署文档或可复现的构建结果，承诺能否确定性交付以及人工与安全边界仍缺公开证据。
+    evidence_ids:
+    - ev-5833044569b828d1
+    - ev-266acb50d2c35a2b
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否已有执行引擎实现、部署文档或团队采用案例，以核对规范能否确定性交付构建产物。
+  market: ''
+  job: 平台工程师或 CI/CD 架构师在团队需要同时维护多语言、多约束的自动化构建流水线时，打开该规范，用声明式方式描述产出物规格与约束，交由执行引擎完成构建与验证，最终得到可追溯的构建产物。
+  job_en: A platform engineer or CI/CD architect, when a team must maintain automated build pipelines
+    across multiple languages and constraints, opens the spec to declaratively describe artifact specifications
+    and constraints, letting an execution engine perform builds and verification and deliver traceable
+    build artifacts.
+  pain: 公开材料只给出规范定位（声明式、可组合的软件工厂描述），未提供用户抱怨或案例；从工作流结构推断，痛点是多语言流水线中构建逻辑与约束分散在各自脚本里，规格与验证难以统一表达和追溯，不解决则每次新增语言或约束都要重复改造流水线。
+  pain_en: Public materials only state the spec's positioning (a declarative, composable description of
+    software factories) with no user complaints or cases; by workflow inference, the pain is that build
+    logic and constraints across multi-language pipelines are scattered in separate scripts, making specifications
+    and verification hard to express and trace uniformly, so each new language or constraint forces repeated
+    pipeline rework.
+  current_alternative: 公开材料未说明用户当前做法；结构上对应的是各团队手写 CI 配置（如 YAML 流水线、Makefile、Bazel 等构建规则）并各自维护验证脚本，规范本身尚未给出执行引擎与部署方式。
+  current_alternative_en: Public materials do not describe current practice; structurally the alternative
+    is teams hand-writing CI configuration (YAML pipelines, Makefiles, Bazel-style build rules) and maintaining
+    their own verification scripts, and the spec itself does not yet document an execution engine or deployment
+    path.
+  usage_reason: 推断：相较逐条手写并维护流水线配置，该规范把产出物规格与约束抽成可组合的声明层，使同一份描述可被不同执行引擎复用，减少为每种语言或约束重复编写构建与验证逻辑的负担；因此需要统一多语言构建约束的平台团队会在新建或整合流水线时选择它。
+  usage_reason_en: 'Inference: compared with hand-writing and maintaining pipeline configuration item
+    by item, the spec abstracts artifact specifications and constraints into a composable declarative
+    layer so one description can be reused by different execution engines, reducing the burden of re-authoring
+    build and verification logic per language or constraint; platform teams needing unified multi-language
+    build constraints would therefore choose it when creating or consolidating pipelines.'

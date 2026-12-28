@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: moving reasoning before the call removes the in-call model call step, cutting
     latency and per-call cost; teams with stable scripts and high call volume are more likely to choose
     it.'
+- id: req-full-answr-2026-12-28
+  project_slug: answr
+  level: full
+  reviewed_at: '2026-12-28T02:35:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决通话中实时推理带来的延迟与成本问题，话术固定的语音场景存在明确旧做法；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-b1138752edea02bd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库 47 个星标这一关注度信号，缺少客户案例或用户反馈说明谁在什么场景采用。
+    evidence_ids:
+    - ev-b1138752edea02bd
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自企业部署或按通话量收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b1138752edea02bd
+  - gate: truth
+    status: insufficient
+    reason: 预编译能否覆盖真实通话中的开放问答与异常分支，公开材料未给出可核对的延迟、成本或交付结果。
+    evidence_ids:
+    - ev-b1138752edea02bd
+  next_validation: 收集该仓库的文档或 issue，核对预编译代理在真实通话中的延迟、成本与异常分支处理结果。
+  market: ''
+  job: 客服团队与语音应用开发者在电话呼入或外呼前，把常见问答、话术和分支逻辑预编译进语音代理，使通话中无需实时调用大模型即可完成应答。
+  job_en: Customer service teams and voice app developers precompile FAQs, scripts and branching logic
+    into a voice agent before calls, so calls are answered without live LLM calls.
+  pain: 通话中实时调用大模型与语音服务会带来响应延迟、单次通话成本和并发压力；话术相对固定的场景反复付费推理并不划算。
+  pain_en: Live in-call LLM and voice calls bring response latency, per-call cost and concurrency pressure;
+    paying for repeated inference on script-stable scenarios is wasteful.
+  current_alternative: 现有做法是在通话中实时调用大模型与语音服务，或由人工坐席按话术应答。
+  current_alternative_en: The current approach is live in-call LLM and voice service calls, or human agents
+    following scripts.
+  usage_reason: 推断：把推理挪到通话前，可省去通话中的模型调用步骤，从而降低延迟与单次通话成本；话术稳定、呼叫量大的团队更可能选择它。
+  usage_reason_en: 'Inference: moving reasoning before the call removes the in-call model call step, cutting
+    latency and per-call cost; teams with stable scripts and high call volume are more likely to choose
+    it.'

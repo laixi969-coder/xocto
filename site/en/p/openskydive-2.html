@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-27</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Manual operation of desktop software, or automation scripts and desktop agents that occupy the foreground (such as OpenAI Skydive-class products), preventing the user from using the computer simultaneously.</dd></div>
+      <div><dt>What it replaces</dt><dd>Manual operation of desktop software, or automation scripts and agents that occupy the foreground; public materials also cite OpenAI Skydive as the reference being replaced.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is computer-use capability moving from built into agents to pluggable infrastructure, with background operation reducing desktop occupation. The entry is not a generic operation layer but controlled automation for specific desktop software or compliance scenarios, pending confirmation of stability and maintenance activity.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual clicking or foreground automation, OpenSkydive lets the agent operate desktop apps in the background via MCP, removing window-switching and waiting for foreground automation; developers who need desktop tasks handled without interrupting their own work would choose it in that situation.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with foreground automation, OpenSkydive lets the agent read each app&#39;s accessibility tree and screenshots and act via MCP in the background, reducing window switching and waiting for foreground automation; developers who need desktop tasks handled without interrupting their own work would choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers handling repetitive cross-app desktop tasks (bulk data entry, file organization, form filling) on macOS or Windows let an AI agent click and type in the background while they keep using foreground applications.</p>
-      <p>Public materials position the product as an agent that clicks and types through apps and highlight Mouse Escape and double-tap Esc for foreground takeover; this implies repetitive cross-app work requires manual window switching and foreground automation interrupts the user&#39;s current work. This is workflow-structure inference, not user-reported fact.</p>
+      <p>Developers let an AI agent handle repetitive cross-app desktop tasks (clicking, typing, dragging) on macOS or Windows while they keep using the computer in the foreground.</p>
+      <p>Public materials say the agent operates behind your windows without moving the foreground app and supports long tasks across several apps; the inferred pain is that the old way requires manual window switching and clicking, or foreground automation that occupies the screen and interrupts current work.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>OpenSkydive provides background MCP computer-use capability for AI agents on macOS and Windows, letting agents operate desktop applications without occupying the foreground. The candidate material does not specify tasks, deliverables, or human confirmation, so workflow details remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual clicking or foreground automation, OpenSkydive lets the agent operate desktop apps in the background via MCP, removing window-switching and waiting for foreground automation; developers who need desktop tasks handled without interrupting their own work would choose it in that situation.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with foreground automation, OpenSkydive lets the agent read each app&#39;s accessibility tree and screenshots and act via MCP in the background, reducing window switching and waiting for foreground automation; developers who need desktop tasks handled without interrupting their own work would choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -183,20 +183,25 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Mars-CRM-Agent/OpenSkydive" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">OpenSkydive</span>
-        <span class="row-desc">Open-source signal · Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI. | repository stars: 379</span>
-        <span class="row-tail">2026-12-15</span>
-      </div></a></li>
       <li><a href="https://openskydive.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">OpenSkydive | Open-Source Real-Time Alternative to OpenAI Skydive</span>
-        <span class="row-desc">User pain · OpenSkydive (openskydive.ai) by Approximate Labs: open-weights 9B real-time local computer-use model (5 Hz), canonical directory of 50+ OpenAI Skydive alternatives, and same-GPU benchmarks.</span>
+        <span class="row-desc">User pain · OpenSkydive is an open community effort to recreate what makes OpenAI’s Skydive feel magical, locally and privately. New apps, harnesses and models are shipping every day; we track, test and benchmark them on identical hardware so you can see what actually works today.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://openskydive.bot/zh-CN/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">openskydive.bot</span>
+        <span class="row-desc">User pain</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://github.com/thinkflowlab/openSkydive" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">openSkydive: the open-source alternative to OpenAI Skydive</span>
-        <span class="row-desc">User pain</span>
+        <span class="row-desc">User pain · It reads each app&#39;s accessibility tree as well as screenshots, and it is made for long tasks across several apps. openSkydive adds the overlay, installers for all three systems, an MCP server, Private mode for one app, and Dry run and Guide modes.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/Mars-CRM-Agent/OpenSkydive" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">OpenSkydive</span>
+        <span class="row-desc">Open-source signal · Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI. | repository stars: 379</span>
+        <span class="row-tail">2026-12-15</span>
       </div></a></li>
       <li><a href="https://openskydive.vercel.app/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">OpenSkydive — Open-source real-time AI desktop interface</span>
@@ -241,7 +246,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Productivity">
-        730 in AI + Productivity →
+        737 in AI + Productivity →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +338,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4686 cases · 178 business reads</span>
+    <span>4731 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-28</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常自行拼接应用日志、模型厂商控制台与自建埋点来排查，公开材料未给出这些旧做法的具体使用数据。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常自行拼接应用日志、模型厂商控制台和自建埋点来排查。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 LLM 应用从演示走向生产后，调试对象从代码报错变成提示词、token 与延迟的调用链。切入可从已有监控体系的团队入手，把 agent 调用追踪接到现有告警与排障流程，而不是再做一个独立仪表盘；是否按调用量收费尚未披露。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐条翻日志拼接现场，它把提示词、token 与延迟按调用链集中呈现，减少人工还原调用顺序这一步，因此生产环境出现 agent 故障、需要快速定位根因的 LLM 应用团队会考虑它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README、部署文档与 issue/discussion 讨论，核验追踪数据的采集方式、部署形态和实际排障案例。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较自行拼接日志，它把提示词、token 与延迟按调用链集中呈现，减少逐条翻日志还原现场这一步，因此需要快速定位生产故障的 LLM 应用团队会考虑它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README、部署文档与 issue 讨论，核验追踪数据的采集方式、部署形态和实际排障案例。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>LLM 应用开发者在生产环境 agent 出现失败或延迟异常时，处理跨多次模型调用的提示词、token 用量与延迟记录，还原调用链并定位根因。</p>
-      <p>公开材料显示 agent 调用链跨多次模型请求，出错时输入、消耗与耗时分散在不同环节，难以还原现场；这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。</p>
+      <p>LLM 应用开发者在生产环境排查 agent 调用异常时，处理模型调用产生的提示词、token 用量和延迟记录，还原调用链并定位失败或性能问题。</p>
+      <p>生产中的 agent 调用链跨多次模型请求，出错时难以还原当时的输入、消耗与耗时，排障依赖零散日志，定位成本高。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决生产环境 agent 调用链难以还原输入、消耗与耗时的问题，排障痛点具体，旧做法是拼接日志；此为工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐条翻日志拼接现场，它把提示词、token 与延迟按调用链集中呈现，减少人工还原调用顺序这一步，因此生产环境出现 agent 故障、需要快速定位根因的 LLM 应用团队会考虑它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README、部署文档与 issue/discussion 讨论，核验追踪数据的采集方式、部署形态和实际排障案例。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决生产环境 agent 调用链难以还原输入、消耗与耗时的问题，排障痛点具体，旧做法是拼接日志；此为工作流结构推理，非用户采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼接日志，它把提示词、token 与延迟按调用链集中呈现，减少逐条翻日志还原现场这一步，因此需要快速定位生产故障的 LLM 应用团队会考虑它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README、部署文档与 issue 讨论，核验追踪数据的采集方式、部署形态和实际排障案例。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决生产环境 agent 调用链难以还原输入、消耗与耗时的问题，排障痛点具体，旧做法是拼接日志；此为工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决生产环境 agent 调用链难以还原输入、消耗与耗时的问题，排障痛点具体，旧做法是拼接日志；此为工作流结构推理，非用户采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 82 增至 407 仅反映关注度，缺少用户评价、客户案例或 issue 讨论，无法判断开发者是否已把它纳入排障流程。</p>
+          <p>仅有仓库星标从 82 增至 436 的关注度信号，缺少用户评价或客户案例，无法判断开发者是否已把它纳入排障流程。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://kimberly-iyer.github.io/traceloop/" target="_blank" rel="noopener">traceloop · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、部署形态或买方，付费可能来自使用该平台的 LLM 应用团队，但这是判断而非已验证事实。</p>
+          <p>未披露定价、部署方式或买方，付费路径尚不明确；这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>追踪数据是否准确、能否稳定交付排障结果，公开材料未给出采集方式、部署文档或可复现的排障案例。</p>
+          <p>追踪数据是否准确、能否稳定交付排障结果，公开材料未给出可核验细节。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

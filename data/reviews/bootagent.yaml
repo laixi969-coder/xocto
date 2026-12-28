@@ -1380,3 +1380,46 @@
   usage_reason: 公开代码仓库有 88 个收藏、5 次复刻，说明开发者正在关注或试用；但缺少使用场景与留存证据，无法确认用户为何选择它。
   usage_reason_en: Its public repository has 88 stars and 5 forks, showing developer attention; but usage
     scenario and retention evidence are missing, so why users choose it cannot be confirmed.
+- id: req-full-bootagent-2026-12-28
+  project_slug: bootagent
+  level: full
+  reviewed_at: '2026-12-28T02:36:02Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“新电脑到手，把常用的AI助手一次配好，不用再逐个改设置”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 BootAgent 公开仓库的 README 与 issue/discussion，确认是否出现真实用户报告换机配置失败、漏项或重复使用记录，以及是否补充部署文档与安全边界说明。
+  market: ''
+  job: 开发者在换新电脑或重装系统后，需要把多个 AI 编程助手（各自的配置文件、密钥、模型与工具设置）一次性配到可用状态，并让这套配置可重复复现。
+  job_en: After a fresh machine or OS reinstall, a developer needs to bring several AI coding assistants
+    (each with its own config files, keys, model and tool settings) to a working state in one pass, with
+    a repeatable setup.
+  pain: 公开说明指出痛点是逐个手改各工具专属配置文件：步骤分散、易漏项、换机或重装后要重做一遍，且不同工具配置格式互不兼容。这是产品说明与工作流结构推理，尚无用户抱怨或案例佐证强度。
+  pain_en: 'The stated pain is hand-editing each tool''s own config files: steps are scattered, easy to
+    miss, must be redone on every new machine or reinstall, and formats differ per tool. This is product
+    description plus workflow inference, not user-reported evidence.'
+  current_alternative: 当前替代是手工逐个编辑各 AI 助手的配置文件，或依赖各工具自带的初始化命令与零散文档；公开材料未给出用户实际采用这些做法的记录。
+  current_alternative_en: The current alternative is manually editing each assistant's config files, or
+    relying on each tool's own init commands and scattered docs; public materials show no record of users
+    actually doing this.
+  usage_reason: 推断：相较逐个手改配置，BootAgent 用一次声明式配置把多工具设置收敛为可重复执行的步骤，省掉换机后逐文件重配与漏项排查，因此频繁换机、重装或需在多台机器间同步 AI
+    助手配置的开发者会在初始化阶段选择它。
+  usage_reason_en: 'Inference: versus hand-editing each file, BootAgent collapses multi-tool setup into
+    one repeatable declarative run, removing per-file reconfiguration and missed-item checks after a reinstall,
+    so developers who frequently switch machines or reinstall and want consistent assistant setups would
+    pick it at bootstrap time.'

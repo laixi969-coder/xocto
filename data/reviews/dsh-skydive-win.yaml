@@ -231,3 +231,50 @@
     panel keeps pending approvals beside the current work window and voice approval removes the window-switch
     and click steps, so Windows developers who let an agent drive desktop software but still want human
     sign-off would choose it while working across multiple windows.'
+- id: req-full-dsh-skydive-win-2026-12-28
+  project_slug: dsh-skydive-win
+  level: full
+  reviewed_at: '2026-12-28T02:36:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作桌面窗口时人工批准打断当前工作的需求，痛点是必须切走窗口逐条确认或让代理停等；旧替代是切到终端确认。这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 59 增至 153，说明开发者关注度上升，但星标只属关注度证据，没有 issue、用户反馈或采用案例证明它已进入日常批准流程。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+    - ev-481e9ea0edb59c10
+  - gate: model
+    status: insufficient
+    reason: 开源插件，可能的付费方是使用 DSH 的 Windows 团队或企业授权，但公开材料未披露任何收费、赞助或采购路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  - gate: truth
+    status: insufficient
+    reason: 系统级鼠标键盘控制与语音“允许”涉及权限和安全边界，公开材料未说明授权范围、误操作防护与人工确认机制，承诺能否确定性交付尚不明确。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  next_validation: 收集 dsh-skydive-win 仓库的 README、issue 与 discussion，核验系统级控制的授权范围、语音批准的安全边界，以及是否有用户报告实际使用。
+  market: ''
+  job: Windows 开发者在自己其他窗口继续写代码或调试时，通过常驻浮窗查看独立 DSH 会话的进展，并对代理请求的系统级鼠标键盘操作、窗口定位逐条批准，让代理在人工确认后继续操作桌面。
+  job_en: While continuing to code or debug in other windows, a Windows developer uses a persistent floating
+    panel to watch an independent DSH session and approve its requests for system-level mouse/keyboard
+    actions and window positioning, so the agent can proceed after human confirmation.
+  pain: 代理要操作桌面窗口或请求批准时，开发者必须切走当前窗口去处理，打断手头工作；若无人批准，代理只能停下等待，桌面自动化流程中断。
+  pain_en: When the agent needs to act on desktop windows or ask for approval, the developer must switch
+    away from the current window, interrupting their work; without approval the agent stalls and the desktop
+    automation flow breaks.
+  current_alternative: 切到终端或代理会话窗口逐条确认请求，或让代理在无人批准时停下等待，再回到原窗口继续工作。
+  current_alternative_en: Switch to the terminal or agent session window to confirm each request one by
+    one, or let the agent stop and wait for approval before returning to the original window.
+  usage_reason: 推断：相较切到终端逐条确认，常驻浮窗把会话状态和批准动作留在当前工作窗口旁，语音“允许”进一步省去点击步骤，因此需要代理操作桌面软件的 Windows 开发者会在多窗口并行工作时选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with switching to the terminal to confirm each request, the persistent
+    floating panel keeps session status and approval beside the current work window, and voice approval
+    removes the click step, so Windows developers who need an agent to operate desktop software would
+    choose it while working across multiple windows; public materials contain no user feedback confirming
+    this motive.'

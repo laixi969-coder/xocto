@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + commercial validation · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Manually adding keep-it-simple, minimal-change instructions to prompts, reviewing agent patches line by line, or refactoring and trimming afterward; teams may also rely on manual code-review conventions.</dd></div>
+      <div><dt>What it replaces</dt><dd>Manually adding keep-it-simple instructions to prompts, reviewing agent patches line by line, or refactoring and trimming afterward; ponytail itself is a single SKILL.md prompt plus an AGENTS.md rules file that encodes such rules.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is coding agents shifting from writing more code to changing less, using role prompts to curb over-engineering. A wedge is teams that need to control AI patch scope, turning minimal-change rules into a checkable review checklist; first confirm it is more than a prompt wrapper.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: ponytail encodes a lazy-senior-developer standard as a reusable prompt and JavaScript skill so the agent writes fewer unnecessary changes during generation, sparing developers a trimming review pass; teams controlling patch scope would choose it when agent edits are frequent.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: ponytail encodes a lazy-senior-developer standard as a reusable prompt and skill so the agent makes fewer unnecessary changes during generation, sparing developers a trimming review pass; teams controlling patch scope would choose it when agent edits are frequent.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers letting an AI agent edit code in Claude Code or Codex need the agent to judge which changes are unnecessary and write only the least code that works; tech leads reviewing AI-generated patches need the change scope trimmed by a senior-developer standard.</p>
-      <p>AI coding agents tend to produce changes beyond the requirement, extra abstractions and redundant code, forcing developers to review line by line and trim afterward; larger patches mean heavier review and higher token and time cost.</p>
-      <strong>Worth trying</strong>
+      <p>Developers letting an agent edit code in Claude Code or Codex need the agent to judge which changes are unnecessary and write the least code that works, avoiding over-engineering and extra abstractions.</p>
+      <p>AI coding agents often produce changes beyond the requirement and extra abstractions, forcing developers to review and trim line by line; larger patches mean heavier review. The project claims 53% less code, 45% fewer tokens and 26% lower cost, but these are self-reported benchmarks, not independent user feedback.</p>
+      <strong>Investigate further</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers invoke ponytail&#39;s prompt and JavaScript skill inside Claude Code or Codex so the AI agent handles coding tasks like the laziest senior developer, aiming to reduce unnecessary changes. How it constrains agent behavior and whether results are checkable remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: ponytail encodes a lazy-senior-developer standard as a reusable prompt and JavaScript skill so the agent writes fewer unnecessary changes during generation, sparing developers a trimming review pass; teams controlling patch scope would choose it when agent edits are frequent.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: ponytail encodes a lazy-senior-developer standard as a reusable prompt and skill so the agent makes fewer unnecessary changes during generation, sparing developers a trimming review pass; teams controlling patch scope would choose it when agent edits are frequent.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-26</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -184,14 +184,9 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://casoukmilert.github.io/chatgpt-prompts/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">chatgpt-prompts</span>
-        <span class="row-desc">Open-source signal · A searchable library of 5,000+ Chinese AI prompts | repository stars: 152</span>
-        <span class="row-tail">2026-12-21</span>
-      </div></a></li>
       <li><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - DietrichGebert/ponytail: Makes your AI agent think like the ...</span>
-        <span class="row-desc">User pain · Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. - DietrichGebert/ponytail</span>
+        <span class="row-desc">User pain · Ponytail uses the first turn&#39;s origin and Claude Desktop&#39;s session links to identify chats. Recorded benchmark series and standalone automated runs have their own sections.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://ponytail.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -201,8 +196,13 @@ Public information is limited; this view will update as more evidence appears.  
       </div></a></li>
       <li><a href="https://github.com/DietrichGebert/ponytail/blob/main/README.md" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ponytail/README.md at main · DietrichGebert/ponytail · GitHub</span>
-        <span class="row-desc">User pain · Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. - ponytail/README.md at main · DietrichGebert/ponytail</span>
+        <span class="row-desc">User pain · The prompt Ponytail is one prompt: skills/ponytail/SKILL.md. The compact version, for agents that read a rules file, is AGENTS.md. Everything else in this repo loads that prompt into different agents.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://casoukmilert.github.io/chatgpt-prompts/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">chatgpt-prompts</span>
+        <span class="row-desc">Open-source signal · A searchable library of 5,000+ Chinese AI prompts | repository stars: 152</span>
+        <span class="row-tail">2026-12-21</span>
       </div></a></li>
       <li><a href="https://casoukmilert.github.io/ponytail/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ponytail</span>
@@ -247,7 +247,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1398 in AI + Dev →
+        1410 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +339,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4686 cases · 178 business reads</span>
+    <span>4731 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-28</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -128,3 +128,55 @@
     scope, versions them, and shares them across workspaces, removing the step of pasting and checking
     rules in each workspace and making updates traceable; teams maintaining several Cursor projects under
     one standard would therefore choose it over per-workspace copies.'
+- id: req-full-cursor-project-rules-2026-12-28
+  project_slug: cursor-project-rules
+  level: full
+  reviewed_at: '2026-12-28T02:36:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发团队在多个 Cursor 工作区之间统一编码规则的需求，痛点是规则按工作区存放导致跨仓库漂移与 AI 输出不一致；公开材料给出项目范围、版本与共享能力，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-423be095eae62ab5
+    - ev-9aae803cf7265244
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 272 升至 441，说明开发者社区注意到该项目，但收藏属关注度证据，不能证明团队已持续采用或形成强场景共识；缺少 issue、讨论或部署记录。
+    evidence_ids:
+    - ev-423be095eae62ab5
+    - ev-79ca7012d578e183
+    - ev-9aae803cf7265244
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或分发方式；作为开源规则集项目，钱可能来自企业支持、托管共享服务或 to VC，这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-423be095eae62ab5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料仅描述规则集能力，未提供可复现的规则生效结果、版本冲突处理或安全边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-423be095eae62ab5
+    - ev-9aae803cf7265244
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认是否有团队报告在多工作区部署规则集、替代手工复制规则的具体场景与结果。
+  market: ''
+  job: 使用 Cursor 的开发团队在多个项目工作区之间，把团队约定的编码规范（如命名、目录结构、禁止模式）整理成可复用的规则集，并让不同成员、不同仓库的 AI 生成结果保持一致。
+  job_en: Development teams using Cursor maintain team coding conventions (naming, structure, forbidden
+    patterns) as reusable rule sets across multiple project workspaces so AI-generated code stays consistent
+    for every member and repository.
+  pain: 公开材料只说明产品提供项目范围、规则版本与跨工作区共享能力，未给出用户抱怨原文；结构推理上，Cursor 规则默认按工作区存放，团队在多个仓库间复制规则会漂移、版本不一致，导致 AI 输出风格与约束不统一，需要人工反复纠正。
+  pain_en: Public materials only describe project scoping, rule versioning and cross-workspace sharing;
+    no user complaints are quoted. By structural inference, Cursor rules live per workspace, so copying
+    them across repos drifts and versions diverge, leaving AI output inconsistent and requiring manual
+    correction.
+  current_alternative: 公开材料未记录用户现有做法；结构推理上，团队通常在各仓库手动复制 .cursorrules 或 rules 文件、在聊天中口头约定规范，或依赖 Cursor
+    内置的按项目规则配置。
+  current_alternative_en: Public materials do not record current user practice; by structural inference
+    teams manually copy .cursorrules or rule files into each repo, agree on conventions in chat, or rely
+    on Cursor's built-in per-project rule configuration.
+  usage_reason: 推断：相较逐仓库手工复制规则文件，该产品把规则集作为可版本化、可共享的单元，减少在每个新工作区重复粘贴和同步规则这一步，使多仓库团队在新增项目或成员时能直接复用同一套约束；公开材料尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: compared with manually copying rule files into each repo, the product treats
+    rule sets as versioned, shareable units, removing the repeated paste-and-sync step per workspace so
+    multi-repo teams can reuse one constraint set when onboarding projects or members; no public user
+    feedback yet confirms this choice.'

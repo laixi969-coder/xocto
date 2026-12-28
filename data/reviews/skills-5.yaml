@@ -132,3 +132,53 @@
     ready-made versioned packages so users can let agents call memory or data after installation, skipping
     from-scratch authoring and version management, so users needing to add domain capability quickly would
     try it.'
+- id: req-full-skills-5-2026-12-28
+  project_slug: skills-5
+  level: full
+  reviewed_at: '2026-12-28T02:38:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理缺少领域知识与可复用流程的需求，痛点是用户需自行编写提示与工具说明并难以保证版本一致；公开目录显示技能生态已具规模，交付物为可安装的 SKILL.md 与版本校验文件，属工作流结构推理。
+    evidence_ids:
+    - ev-bb3562d7a21ff142
+    - ev-64d4fa0402d5b76b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有技能目录规模与生态文档，缺少该目录的 issue、讨论或用户反馈，无法判断这些技能包是否被实际安装并持续使用。
+    evidence_ids:
+    - ev-bb3562d7a21ff142
+    - ev-64d4fa0402d5b76b
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露该目录的收费方式；推断可能来自企业技能库或托管服务，但这是判断而非已验证事实，也无付费或采购记录。
+    evidence_ids:
+    - ev-64d4fa0402d5b76b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明技能包在具体代理上的实际执行效果与适用边界，交付质量与安全边界无法核验。
+    evidence_ids:
+    - ev-64d4fa0402d5b76b
+    - ev-bb3562d7a21ff142
+  next_validation: 追踪该技能目录仓库的 issue、discussion 与技能包使用示例，核验技能是否被代理实际安装并产生可核对结果。
+  market: ''
+  job: 使用 AI 代理的开发者或研究人员，在需要让代理调用记忆、通过 MCP 访问数据或执行 PIA-mRNA 等特定领域流程时，安装对应技能包并按 SKILL.md 与参考文件执行任务。
+  job_en: Developers or researchers using AI agents who, when an agent must call memory, access data over
+    MCP, or run a domain workflow such as PIA-mRNA, install the matching skill package and execute the
+    task per its SKILL.md and reference files.
+  pain: 公开材料显示代理技能生态已出现大规模目录（SkillsMP 收录约 450 万技能），说明用户需要为代理补齐领域知识与可复用流程；痛点在于自行编写提示与工具说明、并保证技能版本一致，属于工作流结构推理，尚无用户抱怨的直接证据。
+  pain_en: Public material shows a large agent-skill ecosystem (SkillsMP indexes roughly 4.5 million skills),
+    indicating users need to supply agents with domain knowledge and reusable procedures; the pain of
+    hand-writing prompts and tool instructions and keeping versions consistent is a workflow-structure
+    inference, not direct user complaint evidence.
+  current_alternative: 自己编写提示词与工具说明、从零搭建代理的记忆与数据接入，或在公开 公开代码仓库 仓库中自行检索、比对并手工安装技能。
+  current_alternative_en: Hand-writing prompts and tool instructions, building agent memory and data access
+    from scratch, or manually searching, comparing and installing skills from public public code repository
+    repositories.
+  usage_reason: 推断：相较自行编写提示与工具说明，技能包以 SKILL.md、任务参考和带版本校验的完整性文件交付，安装后代理即可按说明调用记忆或数据，省去从零编写与版本核对这一步，因此需要快速给代理补齐领域能力的开发者会尝试。
+  usage_reason_en: 'Inference: compared with hand-writing prompts and tool instructions, each package
+    ships a SKILL.md, task references and a versioned integrity file, so after installation the agent
+    can call memory or data per the instructions, removing the from-scratch authoring and version-checking
+    step; developers needing to add domain capability quickly would try it.'

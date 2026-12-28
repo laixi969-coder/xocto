@@ -89,3 +89,54 @@
     spoken commands into clicks on real buttons in open apps plus on-screen annotation, removing manual
     window switching and menu navigation, so users with occupied hands or limited mobility would choose
     it for hands-free operation; no user feedback yet confirms this motive.'
+- id: req-full-terppilot-2026-12-28
+  project_slug: terppilot
+  level: full
+  reviewed_at: '2026-12-28T02:39:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决免手操作时跨应用执行指令的需求：手被占用或行动不便时，切换窗口、点击菜单都依赖键鼠，系统语音输入多数只能打字。公开说明称其会代按已打开应用的真实按钮，结构上能减少手动操作步骤；这是工作流推理，尚无用户抱怨或采用数据佐证。
+    evidence_ids:
+    - ev-61e41d048b8d6cfc
+    - ev-c073fb264986d263
+  - gate: consensus
+    status: insufficient
+    reason: 仓库约 663 个星标只反映关注度，不能说明持续使用；公开材料没有用户反馈、issue 或讨论说明用户是否在真实场景中反复使用，也未说明卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-75190a019801acb4
+  - gate: model
+    status: insufficient
+    reason: 项目为开源，公开材料未披露定价、付费路径或买方；可能来自 to C 个人订阅或 to B 授权，但这是判断而非已验证事实。Solflare 上的同名代币页面与产品付费无关，不能作为收入证据。
+    evidence_ids:
+    - ev-61e41d048b8d6cfc
+    - ev-c44f714389125236
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称其会代按真实按钮并可在后台运行，但未披露语音识别准确率、支持的应用范围、误操作防护与人工确认环节，交付确定性无法核对；后台运行与用户鼠标并用的说法也缺少实测或用户报告支持。
+    evidence_ids:
+    - ev-c073fb264986d263
+    - ev-61e41d048b8d6cfc
+  next_validation: 收集 TerpPilot 开源仓库的 issue 与 discussion，查看用户报告的语音识别准确率、支持的应用范围、误操作与人工确认情况。
+  market: ''
+  job: Windows 桌面用户在手被占用或行动不便、不方便使用键鼠时，对着已打开的应用说出指令，让助手代为点击按钮、切换标签并完成日常操作任务。
+  job_en: Windows desktop users whose hands are occupied or whose mobility is limited, and who cannot
+    easily use a keyboard and mouse, speak commands to their open applications so an assistant can click
+    buttons, switch tabs, and complete everyday tasks on their behalf.
+  pain: 公开材料只说明产品会代按真实按钮，未直接记录用户抱怨；从工作流结构推断，手被占用或行动不便时，切换窗口、点击菜单、输入文字都依赖键鼠，操作会被打断且费力，而系统语音输入多数只能打字，无法跨应用执行动作。
+  pain_en: The public material only states that the product presses real buttons and records no direct
+    user complaints; inferred from workflow structure, when hands are occupied or mobility is limited,
+    switching windows, clicking menus, and typing all depend on keyboard and mouse, interrupting work
+    and costing effort, while built-in voice typing mostly only enters text and cannot act across applications.
+  current_alternative: 使用 Windows 自带语音输入或语音控制，或请他人代操作；公开材料未提供这些替代方式的用户反馈，只能确认它们存在。
+  current_alternative_en: Using Windows built-in voice typing or voice control, or asking someone else
+    to operate the machine; the public material provides no user feedback on these alternatives and only
+    confirms they exist.
+  usage_reason: 推断：相较系统语音输入只能把语音转成文字，TerpPilot 把语音指令直接转成对已打开应用中真实按钮的点击，省去用户手动切换窗口和点击菜单的步骤，因此行动不便或双手被占用的用户会在免手操作场景选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with built-in voice typing that only converts speech to text,
+    TerpPilot turns spoken commands directly into clicks on real buttons in already-open applications,
+    removing manual window switching and menu clicking, so users with limited mobility or occupied hands
+    would choose it for hands-free operation; the public material has no user feedback confirming this
+    motivation.'

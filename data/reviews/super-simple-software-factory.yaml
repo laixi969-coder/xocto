@@ -1225,3 +1225,49 @@
   usage_reason_en: 'Inference: versus hand-driving agents or letting them plan autonomously, deterministic
     Python owns the call graph and bounds coding agents as nodes, removing the burden of re-sequencing
     steps and tracing drift; developers needing stable reruns would choose it for repetitive tasks.'
+- id: req-full-super-simple-software-factory-2026-12-28
+  project_slug: super-simple-software-factory
+  level: full
+  reviewed_at: '2026-12-28T02:39:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者把编码代理调用顺序固定为可重复流程的需求，痛点是代理自由发挥导致步骤不稳定、结果不可复现；公开说明给出确定性 Python 编排加受约束代理节点的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-f1765be082a2fe89
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有市场覆盖检索记录，未出现可归因到该产品的收藏、下载、讨论或采用数据；社区是否注意到它、目标用户是否持续使用均无公开证据。
+    evidence_ids:
+    - ev-f1765be082a2fe89
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费主体或分发方式；从产品形态推断可能面向开发者个人或团队以开源加付费支持变现，但这是判断而非已验证事实，缺少任何付费路径证据。
+    evidence_ids:
+    - ev-f1765be082a2fe89
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称确定性 Python 掌管编排、代理为受约束节点，但未提供可复现的部署文档、运行示例或人工确认与安全边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-f1765be082a2fe89
+  next_validation: 追踪该项目公开代码仓库的 README、issue 与 discussion，确认是否有开发者报告在真实仓库中部署该工作流、替代了何种旧流程以及运行结果是否可复现。
+  market: ''
+  job: 开发者在已有代码仓库中反复执行多步编码代理任务（如改代码、跑测试、提交）时，需要把代理调用顺序固定成可重复运行的流程，并让确定性代码掌控编排、代理只在受约束节点内执行。
+  job_en: Developers running multi-step coding-agent tasks (edit code, run tests, commit) in an existing
+    repository need to fix the agent call order into a repeatable workflow, with deterministic code owning
+    orchestration and agents acting only as bounded nodes.
+  pain: 公开材料未提供用户抱怨或案例；从产品说明可作工作流推理：编码代理每次自由发挥导致步骤顺序不稳定、结果不可复现，开发者需反复手动重跑和检查，不解决则同一任务每次结果不一致、难以信任和复用。
+  pain_en: 'No public user complaints or cases are provided; inferred from the product description: free-form
+    coding agents produce unstable step order and non-reproducible results, forcing developers to manually
+    rerun and inspect, and without a fix the same task yields inconsistent, hard-to-trust output.'
+  current_alternative: 公开材料未说明现有替代；结构上可推断开发者目前靠手工按顺序提示代理、在脚本或 CI 中临时串联命令，或依赖代理自身的自主规划。
+  current_alternative_en: 'Public materials do not state current alternatives; structurally inferred:
+    developers manually prompt agents in sequence, ad-hoc chain commands in scripts or CI, or rely on
+    the agent''s own autonomous planning.'
+  usage_reason: 推断：相较手工逐步提示或让代理自主规划，产品用确定性 Python 固定调用图、把代理限制为受约束节点，减少开发者每次重排步骤和核对顺序的负担，使同一流程可重复运行；需要稳定复现多步代理任务的开发者会在重复执行同类任务时选择它。
+  usage_reason_en: 'Inferred: versus manual step-by-step prompting or letting the agent plan autonomously,
+    the product fixes the call graph in deterministic Python and bounds agents as nodes, cutting the burden
+    of re-ordering steps and checking sequence each run so the workflow is repeatable; developers needing
+    reproducible multi-step agent tasks would choose it when repeating similar tasks.'

@@ -40,3 +40,57 @@
   usage_reason_en: 'Inference: if a unified interface centralizes agent dispatch and shows changes, it
     could reduce switching and manual comparison; but the material offers only a positioning statement,
     so dispatch capability and delivery are unconfirmed.'
+- id: req-full-t3-code-v0118-2026-12-28
+  project_slug: t3-code-v0118
+  level: full
+  reviewed_at: '2026-12-28T02:39:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时分散调度与改动核对的需求，痛点是切换与手动比对负担；公开材料点名 Codex 桌面应用、Conductor、Claude Desktop、Cursor Glass
+      等旧替代均未达其标准，并声明兼容用户自有电脑、代理与订阅。此为工作流结构推理，尚无采用数据。
+    evidence_ids:
+    - ev-97f35455242c2fd0
+    - ev-ad37999857da79ce
+    - ev-16244123c777ee2a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 发布条目与官网、仓库定位描述，没有开发者使用反馈、讨论或采用规模，无法判断多代理统一调度是否已形成使用共识；公开关注不等于持续采用。
+    evidence_ids:
+    - ev-97f35455242c2fd0
+    - ev-ad37999857da79ce
+  - gate: model
+    status: insufficient
+    reason: 项目为开源应用，公开材料未披露定价、收费或商业化路径；官网声明沿用用户自有订阅，暗示价值可能来自开发者自用而非直接付费，但买方与付费方式均未核验，这是判断而非事实。
+    evidence_ids:
+    - ev-16244123c777ee2a
+    - ev-df3d8e6dd7c59d1b
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明具体支持哪些代理、权限控制与人工确认流程，也未给出改动展示与采纳的交付细节；仓库仅称受 Codex 桌面应用等启发，交付确定性无法核验。
+    evidence_ids:
+    - ev-ad37999857da79ce
+    - ev-025f12b45eb2197a
+  next_validation: 收集 T3 Code 官方仓库 README 与文档，核验其支持的编码代理清单、权限控制与人工确认流程，以及改动展示与采纳的具体交付方式。
+  market: ''
+  job: 开发者在同一代码库上同时运行 Claude Code、Codex 等多个编码代理时，需要在一个应用里分别派发任务、查看各代理的改动并决定是否采纳，避免在多个终端或 IDE 之间来回切换。
+  job_en: Developers running multiple coding agents such as Claude Code and Codex on the same codebase
+    need to dispatch tasks to each agent, review their changes, and decide what to accept from one app
+    instead of switching between terminals or IDEs.
+  pain: 公开材料显示，团队认为现有 Codex 桌面应用、Conductor、Claude Desktop、Cursor Glass 等方案都未达到其要求，说明多代理并行时缺少统一调度与改动核对的入口；但材料未给出痛点强度或频率的量化数据。
+  pain_en: Public material states the team found existing options such as the Codex desktop app, Conductor,
+    Claude Desktop and Cursor Glass did not meet their bar, indicating a missing unified entry point for
+    dispatching and reviewing parallel agents; no quantitative pain intensity or frequency is provided.
+  current_alternative: 开发者通常在多个终端或 IDE 中分别启动各编码代理，再手动比对各自产生的改动；公开材料也点名了 Codex 桌面应用、Conductor、Claude Desktop、Cursor
+    Glass 等现有方案作为参照。
+  current_alternative_en: Developers typically launch each coding agent in separate terminals or IDEs
+    and manually compare the resulting changes; the public material also names the Codex desktop app,
+    Conductor, Claude Desktop and Cursor Glass as existing reference solutions.
+  usage_reason: 推断：相较在多个终端分别运行再手动比对，T3 Code 通过一个应用集中调度各代理并展示改动，减少切换窗口和逐处比对这一步负担；同时它声明沿用用户自己的电脑、代理与订阅，因此已订阅多个代理、又不想更换订阅的开发者会在并行处理同一代码库时选择它。
+  usage_reason_en: 'Inference: compared with running agents in separate terminals and manually comparing
+    output, T3 Code centralizes dispatch and change review in one app, removing the window-switching and
+    manual diff step; because it states it works with users'' own computers, agents and subscriptions,
+    developers already subscribed to multiple agents who want to keep those subscriptions would choose
+    it when working on one codebase in parallel.'

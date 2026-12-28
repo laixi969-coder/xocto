@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工逐步操作、编写批处理或 PowerShell 脚本、使用远程管理工具，或直接调用通用聊天助手但需自行复制粘贴执行。</dd></div>
+      <div><dt>替代了什么</dt><dd>手动逐步操作、临时编写批处理或 PowerShell 脚本，或使用远程管理/桌面自动化工具（如 RPA、AutoHotkey）。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是桌面操作开始被自然语言指令接管。切入可聚焦 IT 运维中的固定流程，如批量配置或故障排查，把执行结果做成可核验的工单记录，而非泛化的桌面助手。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若助手能把自然语言指令直接转成桌面操作，IT 人员处理零散请求时就不必先写脚本或逐步点击，省去“描述→翻译成脚本→执行”的中间环节；处理一次性、非标准化桌面任务的团队更可能选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 marvin-ai 仓库 README、issue 或 discussion，确认其实际支持的桌面操作范围、权限授权方式与执行结果核验机制。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若助手能把自然语言指令直接转成桌面操作，IT 人员处理零散请求时就不必先写脚本再调试，省去“把任务翻译成脚本”这一步；因此频繁接收一次性桌面请求的 IT 支持人员会在任务不值得写脚本时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 marvin-ai 仓库的 README、部署文档与 issue/discussion，确认其支持的桌面操作范围、权限授权与结果核验方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者和 IT 团队在 Windows 桌面上遇到零散、重复的界面操作（如批量点击、跨应用搬运数据、按步骤配置）时，用自然语言描述任务，让助手代为执行并返回结果。</p>
-      <p>公开材料只给出产品定位，未披露用户抱怨；从任务结构推断，这类桌面操作需人工逐步点击或临时写批处理/PowerShell 脚本，一次性请求写脚本成本高于手工，手工又易漏步出错。</p>
+      <p>IT 团队或开发者在 Windows 桌面上遇到零散的重复性操作（如批量整理文件、逐台调整设置、按步骤点击多个界面）时，用自然语言描述要完成的任务，让助手代为执行并返回结果。</p>
+      <p>公开材料只说明产品定位为“用自然语言提问并执行任务”，未给出用户抱怨；从工作流结构推断，桌面重复操作需人工逐步点击或临时编写批处理/PowerShell 脚本，一次性任务写脚本的成本高于手动执行，且非技术成员无法自行完成。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Windows 桌面重复操作需人工逐步执行或临时写脚本的需求，痛点具体且不采用代价明确；但可执行动作范围与交付核验方式未披露，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若助手能把自然语言指令直接转成桌面操作，IT 人员处理零散请求时就不必先写脚本或逐步点击，省去“描述→翻译成脚本→执行”的中间环节；处理一次性、非标准化桌面任务的团队更可能选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 marvin-ai 仓库 README、issue 或 discussion，确认其实际支持的桌面操作范围、权限授权方式与执行结果核验机制。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Windows 桌面重复操作需人工逐步执行或临时写脚本的需求，痛点具体；但可执行动作范围、授权方式与结果核验均未披露，价值判断基于工作流结构推理而非用户反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若助手能把自然语言指令直接转成桌面操作，IT 人员处理零散请求时就不必先写脚本再调试，省去“把任务翻译成脚本”这一步；因此频繁接收一次性桌面请求的 IT 支持人员会在任务不值得写脚本时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 marvin-ai 仓库的 README、部署文档与 issue/discussion，确认其支持的桌面操作范围、权限授权与结果核验方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Windows 桌面重复操作需人工逐步执行或临时写脚本的需求，痛点具体且不采用代价明确；但可执行动作范围与交付核验方式未披露，属工作流结构推理。</p>
+          <p>它解决 Windows 桌面重复操作需人工逐步执行或临时写脚本的需求，痛点具体；但可执行动作范围、授权方式与结果核验均未披露，价值判断基于工作流结构推理而非用户反馈。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有项目页定位描述与仓库关注数从 85 增至 410，属关注度而非采用证据；缺少用户反馈、issue 讨论或客户案例说明谁在什么场景下实际使用。</p>
+          <p>仅有项目页定位描述与仓库 star 数（85 至 435），star 只反映关注度，没有用户反馈、issue 讨论或采用案例说明谁在什么场景下使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://mariowatson09.github.io/marvin-ai/" target="_blank" rel="noopener">marvin-ai · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或企业采购方式；钱可能来自 to B 的 IT 团队订阅或 to VC 的开源叙事，这是判断而非已验证事实。</p>
+          <p>开源项目未披露定价、企业授权或采购路径；可能的付费方是 IT 团队所在企业（to B）或开发者个人（to C），这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>桌面代执行涉及权限授权、误操作回滚与人工接管边界，公开材料未说明如何控制这些风险，承诺能否确定性交付尚不可核对。</p>
+          <p>桌面操作涉及系统权限与误操作风险，材料未说明如何授权、如何回滚或核验执行结果，承诺能否确定性交付尚不可核对。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 730 个 →
+        AI + 效率 共 737 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

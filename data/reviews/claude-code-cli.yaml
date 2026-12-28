@@ -131,3 +131,58 @@
     the agent perform file edits and git actions directly in the terminal, removing patch copy-paste and
     window switching; developers needing a consistent terminal entry point on Windows and macOS would
     choose it. This is structural reasoning from the product description, not user feedback.'
+- id: req-full-claude-code-cli-2026-12-28
+  project_slug: claude-code-cli
+  level: full
+  reviewed_at: '2026-12-28T02:36:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在终端内让编码代理直接改文件并执行 git 操作的需求，痛点是在编辑器、终端与代理间手工搬运上下文和命令，且 Windows 与 macOS 环境差异带来配置负担；不采用则需手工改文件并逐条敲
+      git 命令。公开材料仅给出产品说明，价值判断属工作流结构推理，尚无用户抱怨或量化痛点证据。
+    evidence_ids:
+    - ev-e5a09104a31be983
+    - ev-cfe4f6e9c30609a5
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 272 增至 418 再到 438，说明社区持续关注该项目，但收藏只反映关注度，不能证明目标开发者已把它留在日常工作流；缺少 issue、discussion 或用户反馈说明谁在何种场景使用。
+    evidence_ids:
+    - ev-e5a09104a31be983
+    - ev-2671482d5aa3c94d
+    - ev-cfe4f6e9c30609a5
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；这是判断而非已验证事实：可能由使用 Claude Code 的个人开发者自付，或由团队采购，但均无公开证据支撑，也未说明该 CLI 与 Claude
+      Code 订阅的关系。
+    evidence_ids:
+    - ev-e5a09104a31be983
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称其可在 Windows 与 macOS 上处理文件编辑和 git 任务，但缺少部署文档、可复现实测或 issue 记录来确认交付是否稳定发生，以及代理执行写操作时的人工确认与安全边界。
+    evidence_ids:
+    - ev-e5a09104a31be983
+    - ev-cfe4f6e9c30609a5
+  next_validation: 追踪该项目仓库的 issue 与 discussion，以及官网或 README 中的安装与部署文档，确认实际使用场景、Windows/macOS 支持情况与代理执行写操作时的人工确认边界。
+  market: ''
+  job: 开发者在终端里处理代码文件修改和 git 操作时，打开该 CLI，让 Claude Code 编码代理接收任务并直接执行文件编辑与 git 动作，最终在终端内拿到改动结果。
+  job_en: Developers working in a terminal on code file edits and git operations open this CLI so the
+    Claude Code coding agent takes the task and directly performs file edits and git actions, returning
+    the change result in the terminal.
+  pain: 公开材料只说明它把编码代理放进终端，未给出用户抱怨或量化痛点；从工作流结构推断，痛点在于文件修改与 git 操作需在编辑器、终端和代理之间来回切换，手工搬运上下文与命令，且 Windows
+    与 macOS 环境差异增加配置负担。
+  pain_en: Public materials only state that it runs the coding agent in the terminal and give no user
+    complaints or quantified pain; by workflow inference, the pain is switching between editor, terminal
+    and agent to move context and commands by hand, plus cross-platform setup friction on Windows and
+    macOS.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的替代是直接在编辑器或终端里手工改文件并执行 git 命令，或使用 Claude Code 自带终端入口及其他编码代理工具。
+  current_alternative_en: Public materials do not state the current practice; structurally inferable alternatives
+    are editing files and running git commands manually in an editor or terminal, or using Claude Code's
+    own terminal entry point and other coding agents.
+  usage_reason: 推断：相较手工改文件再敲 git 命令，该 CLI 让代理在终端内直接完成编辑与 git 动作，省去在编辑器与终端间搬运上下文和命令的步骤；在 Windows 或 macOS
+    上希望以终端为单一入口的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with editing files by hand and then typing git commands, this
+    CLI lets the agent perform edits and git actions directly in the terminal, removing the step of moving
+    context and commands between editor and terminal; developers on Windows or macOS who want the terminal
+    as a single entry point would choose it.'

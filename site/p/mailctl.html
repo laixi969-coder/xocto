@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户目前可能通过 Apple Mail 图形界面手动检索整理、使用 AppleScript 或导出邮件后交给脚本处理；公开材料未说明这些替代方式的具体使用情况。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户目前可能在 Apple Mail 界面中手动逐封处理，或用 AppleScript、Mail 插件、第三方邮件客户端及导出文件配合脚本完成部分操作；公开材料未说明具体替代流程。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是邮件客户端开始向脚本和 AI 代理开放读写接口，但把发送权留在人工手里。切入可面向需要批量归档、检索和起草邮件的 macOS 知识工作者或小团队，先卖可审计的整理与草稿流程，而不是自动发信。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动在 Apple Mail 界面逐封操作或自行编写 AppleScript，mailctl 让终端或 AI 应用直接读取、搜索、整理邮件并保存草稿，把批量处理动作留在原工作流内，同时以“从不发送”把最终发送留给人工确认，因此需要 AI 辅助处理邮件又担心误发的 macOS 用户可能选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 mailctl 仓库的 README、issue 与 discussion，核验实际整理规则、草稿交付格式及用户报告的使用场景。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动在 Apple Mail 界面逐封操作，mailctl 把读取、搜索、整理和保存草稿暴露为终端与 AI 应用可调用的动作，减少逐封点击和切换窗口的负担；其“永不发送”的设计让需要批量处理但不愿让 AI 直接发信的用户更愿意采用。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 mailctl 公开仓库的 README、issue 与 discussion，确认实际部署场景、整理规则、草稿交付格式及“永不发送”边界的可复现记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>macOS 用户在终端或 AI 应用中处理 Apple Mail 邮件时，需要批量检索、整理邮件并把处理结果保存为草稿，同时保留人工最终发送确认。</p>
-      <p>公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，Apple Mail 的图形界面难以被终端脚本或 AI 应用直接调用，用户若要在 AI 流程中批量处理邮件，需手动复制、导出或逐封操作，且自动化发送存在误发风险。</p>
+      <p>macOS 用户在终端或 AI 应用中处理大量 Apple Mail 邮件时，需要批量检索、归类整理并把处理结果保存为草稿，同时保留人工最终发送的确认权。</p>
+      <p>公开材料只说明产品能力，未直接记录用户抱怨；结构推理是：Apple Mail 的图形界面难以被脚本或 AI 应用批量调用，逐封检索、归档、起草需要重复点击，且让 AI 直接发信存在误发风险。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 macOS 用户在终端或 AI 应用中批量检索、整理 Apple Mail 并保存草稿的需求；公开说明显示其通过读取、搜索、整理和保存草稿完成交付，并以不发送保留人工确认边界。痛点强度与旧流程细节属工作流结构推理，尚无用户反馈量化验证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动在 Apple Mail 界面逐封操作或自行编写 AppleScript，mailctl 让终端或 AI 应用直接读取、搜索、整理邮件并保存草稿，把批量处理动作留在原工作流内，同时以“从不发送”把最终发送留给人工确认，因此需要 AI 辅助处理邮件又担心误发的 macOS 用户可能选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 mailctl 仓库的 README、issue 与 discussion，核验实际整理规则、草稿交付格式及用户报告的使用场景。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 macOS 用户在终端或 AI 应用中批量检索、整理 Apple Mail 并保存草稿的需求；痛点是图形界面难以被脚本批量调用、逐封操作重复且 AI 直接发信有误发风险。公开说明确认读取、搜索、整理、存草稿且永不发送，交付闭环可确定，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动在 Apple Mail 界面逐封操作，mailctl 把读取、搜索、整理和保存草稿暴露为终端与 AI 应用可调用的动作，减少逐封点击和切换窗口的负担；其“永不发送”的设计让需要批量处理但不愿让 AI 直接发信的用户更愿意采用。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 mailctl 公开仓库的 README、issue 与 discussion，确认实际部署场景、整理规则、草稿交付格式及“永不发送”边界的可复现记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 macOS 用户在终端或 AI 应用中批量检索、整理 Apple Mail 并保存草稿的需求；公开说明显示其通过读取、搜索、整理和保存草稿完成交付，并以不发送保留人工确认边界。痛点强度与旧流程细节属工作流结构推理，尚无用户反馈量化验证。</p>
+          <p>它解决 macOS 用户在终端或 AI 应用中批量检索、整理 Apple Mail 并保存草稿的需求；痛点是图形界面难以被脚本批量调用、逐封操作重复且 AI 直接发信有误发风险。公开说明确认读取、搜索、整理、存草稿且永不发送，交付闭环可确定，属工作流结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.macstories.net" target="_blank" rel="noopener">mailctl · 2026-12-19 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库记录显示约 41–42 个收藏，说明开发者社区已注意到该项目，但收藏只反映关注度，不能证明目标用户持续使用或形成共识；缺少 issue、讨论或用户反馈说明实际采用场景。</p>
+          <p>公开仓库记录显示项目获得 41 至 45 个 star，说明开发者社区有初步关注，但缺少 issue、讨论或用户反馈证明目标用户持续使用或形成强场景共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.macstories.net" target="_blank" rel="noopener">mailctl · 2026-12-19 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未给出定价、付费主体或收入路径；作为开源工具，钱可能来自个人开发者赞助、企业支持或托管服务，但这只是判断而非已验证事实，也未发现融资叙事。</p>
+          <p>这是开源项目，公开材料未见定价、付费主体或商业路径；可能由开发者自用或社区维护，但谁付钱、单位经济均未核验，属商业证据缺口。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
-            <strong>已有支持</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>公开说明明确产品只读取、搜索、整理并保存草稿，从不发送，最终发送需人工确认，贴近邮件处理的第一性目标并划清安全边界；但整理规则、交付格式和可复现的稳定性仍缺公开文档验证。</p>
+          <p>公开说明承诺读取、搜索、整理、保存草稿且永不发送，但缺少部署文档、可复现实测或 issue 记录来确认整理规则、草稿格式与人工确认边界能否稳定交付。</p>
         </article>
       </div>
     </details>
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +233,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 730 个 →
+        AI + 效率 共 737 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +325,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

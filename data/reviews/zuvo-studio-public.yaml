@@ -43,3 +43,48 @@
     regions and native charts inside the same file, so users need not disassemble and reassemble old layouts;
     training and marketing teams that must keep old templates and PPTX files would choose it at the revision
     step. No user feedback or payment evidence is public.'
+- id: req-full-zuvo-studio-public-2026-12-28
+  project_slug: zuvo-studio-public
+  level: full
+  reviewed_at: '2026-12-28T02:39:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决演示文稿改稿时旧模板、版式和图表资产在重做中丢失、手工逐页调整费力的痛点，交付是可导出的 PPTX 与交互放映；这是基于产品说明的工作流结构推理。
+    evidence_ids:
+    - ev-120eefa7b3f2fc1e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库 53 个 star 的关注度，未见用户评价、客户案例或重复使用证据，无法判断改稿场景是否形成稳定采用。
+    evidence_ids:
+    - ev-120eefa7b3f2fc1e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费方或部署方式，开源项目可能的收入路径尚不明确，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-120eefa7b3f2fc1e
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 改稿的准确率、导出保真度与人工确认边界，交付确定性尚缺可核对结果。
+    evidence_ids:
+    - ev-120eefa7b3f2fc1e
+  next_validation: 收集该开源仓库的 issue 与讨论，核对用户反馈的 PPTX 导入导出保真度及 AI 改稿出错情况。
+  market: ''
+  job: 市场或培训人员拿到已有材料或旧版 PPTX 后，在编辑器里逐页让 AI 排版、框选改稿、编排动画并处理原生图表，最终导出可放映的 PPTX 或交互放映版本。
+  job_en: Marketing or training staff take existing material or an old PPTX into the editor, work page
+    by page with AI to lay out, box-select and revise, arrange animations and edit native charts, then
+    export a presentable PPTX or interactive show.
+  pain: 旧做法是在 PowerPoint 或 WPS 里手工逐页排版、调动画和图表，或把内容丢给生成式工具后整份重做，原有模板、版式和图表资产容易丢失，返工量大。
+  pain_en: The old way is manual page-by-page layout, animation and chart work in PowerPoint or WPS, or
+    pasting content into a generative tool and rebuilding the whole deck, which loses existing templates,
+    layouts and chart assets and forces heavy rework.
+  current_alternative: PowerPoint 或 WPS 手工排版，配合通用聊天工具生成大纲或整页内容后再复制回来。
+  current_alternative_en: Manual layout in PowerPoint or WPS, plus general chat tools that generate outlines
+    or whole slides to be copied back.
+  usage_reason: 推断：相较整份重做，它在同一份文稿里让 AI 直接对选中区域和原生图表动手，用户不必把旧版式拆开再拼回，因此需要沿用旧模板和旧 PPTX 的培训、市场团队会在改稿环节选择它；公开材料未见用户反馈或付费证据。
+  usage_reason_en: 'Inference: compared with rebuilding the whole deck, it lets AI act directly on selected
+    regions and native charts inside the same file, so users need not disassemble and reassemble old layouts;
+    training and marketing teams that must keep old templates and PPTX files would choose it at the revision
+    step. No user feedback or payment evidence is public.'

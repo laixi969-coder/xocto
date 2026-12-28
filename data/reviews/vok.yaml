@@ -181,3 +181,46 @@
     users could skip runtime installation and dependency setup on target devices; however, all current
     evidence points to a same-named spa, cargo-bike brand and Wikipedia disambiguation page, so the product''s
     existence or deliverability cannot be confirmed.'
+- id: req-full-vok-2026-12-28
+  project_slug: vok
+  level: full
+  reviewed_at: '2026-12-28T02:39:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地多模态推理部署依赖 Python、运行时体积大的需求与痛点；旧流程和替代方式清晰，交付形态为静态二进制。此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-51bd41d63fe12874
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库 42 星关注度，缺少采用规模、用户反馈或客户案例，无法判断开发者是否已将其留在工作流中。
+    evidence_ids:
+    - ev-51bd41d63fe12874
+  - gate: model
+    status: insufficient
+    reason: Apache-2.0 开源项目，付费路径未披露；可能通过企业支持或托管服务收费，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-51bd41d63fe12874
+  - gate: truth
+    status: insufficient
+    reason: 支持模型范围、推理性能与交付确定性缺少公开实测或部署文档，无法核对承诺能否稳定兑现。
+    evidence_ids:
+    - ev-51bd41d63fe12874
+  next_validation: 收集 vok 官方仓库的 README、部署文档与 issue/discussion 中的实际使用反馈，以及支持模型列表和性能基准。
+  market: ''
+  job: 开发者在本地设备或自托管环境中部署图像、音频、视频、3D 模型推理时，需要把推理能力打包成不依赖 Python 运行环境、可分发的小体积二进制，并在本地管理数据。
+  job_en: Developers deploying image, audio, video, or 3D model inference on local devices or self-hosted
+    environments need to package inference as small distributable binaries without a Python runtime and
+    manage data locally.
+  pain: 公开材料显示旧做法依赖 Python 环境与较重运行时，部署到边缘设备或客户现场时配置复杂、体积大、维护成本高；这是从产品定位与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material indicates the old approach depends on Python environments and heavier runtimes,
+    making edge or on-site deployment complex, large, and costly to maintain; this is inferred from product
+    positioning and workflow structure, not from user complaints or cases.
+  current_alternative: Python 推理框架、容器化部署，或调用云端推理 API。
+  current_alternative_en: Python inference frameworks, containerized deployment, or cloud inference APIs.
+  usage_reason: 推断：vok 以不依赖 Python 的静态二进制交付推理能力，减少目标设备上的运行时安装与依赖配置步骤，因此离线部署和边缘设备团队会在无法安装 Python 或需要控制分发体积时选择它。
+  usage_reason_en: 'Inference: vok delivers inference as static binaries without a Python runtime, reducing
+    runtime installation and dependency setup on target devices, so offline and edge deployment teams
+    would choose it when Python cannot be installed or distribution size must be controlled.'

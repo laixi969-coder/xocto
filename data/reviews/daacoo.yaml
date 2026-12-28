@@ -42,3 +42,47 @@
     into a ready chain, so developers avoid building connectivity and authentication from scratch and
     can run a voice dialogue prototype on ESP32, which is why teams building AI toys or companion devices
     would choose it during prototyping.'
+- id: req-full-daacoo-2026-12-28
+  project_slug: daacoo
+  level: full
+  reviewed_at: '2026-12-28T02:36:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决硬件开发者在 ESP32 上接入实时语音对话的需求，痛点是自行打通音频流、安全连接和多模型接口耗时且易卡在原型阶段；这是基于仓库说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-c3a79bcaea3dca6d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 207 个星标，说明有开发者关注，但没有用户反馈、issue 讨论或客户案例证明已形成持续采用。
+    evidence_ids:
+    - ev-c3a79bcaea3dca6d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；推断可能通过开发套件、语音服务或按设备计费变现，但尚无公开证据。
+    evidence_ids:
+    - ev-c3a79bcaea3dca6d
+  - gate: truth
+    status: insufficient
+    reason: 语音延迟、断网表现、量产稳定性和安全边界均未在材料中说明，交付确定性仍待核验。
+    evidence_ids:
+    - ev-c3a79bcaea3dca6d
+  next_validation: 收集 daacoo 仓库的 issue、讨论或示例文档，核验其在 ESP32 上的语音延迟、断网表现与量产可用性。
+  market: ''
+  job: 硬件开发者在为 AI 玩具、陪伴设备或 ESP32 设备接入实时语音对话时，处理 ESP32 固件与云端模型连接，要完成可运行的语音交互原型。
+  job_en: Hardware developers integrating realtime voice dialogue into AI toys, companion devices, or
+    ESP32 devices handle firmware and cloud model connections to produce a working voice interaction prototype.
+  pain: 在 ESP32 这类资源受限设备上自行打通安全 WebSocket、音频流和多家模型接口，需要反复处理连接、鉴权与音频链路，耗时且容易卡在原型阶段。
+  pain_en: Wiring secure WebSockets, audio streaming, and multiple model APIs on resource-constrained
+    devices like ESP32 requires repeated work on connectivity, authentication, and audio pipelines, which
+    is time-consuming and often stalls at the prototype stage.
+  current_alternative: 开发者通常自行拼接 ESP32 音频库、WebSocket 客户端和模型厂商 SDK，或使用通用语音助手平台，再手工适配硬件。
+  current_alternative_en: Developers typically stitch together ESP32 audio libraries, WebSocket clients,
+    and model vendor SDKs, or use general voice assistant platforms and manually adapt them to hardware.
+  usage_reason: 推断：daacoo 把安全 WebSocket、边缘函数和多模型接入封装成现成链路，开发者不必从零处理连接与鉴权，可直接在 ESP32 上跑通语音对话原型，因此做 AI 玩具或陪伴设备的团队会在原型期选择它。
+  usage_reason_en: 'Inference: daacoo packages secure WebSockets, edge functions, and multi-model access
+    into a ready chain, so developers avoid building connectivity and authentication from scratch and
+    can run a voice dialogue prototype on ESP32, which is why teams building AI toys or companion devices
+    would choose it during prototyping.'

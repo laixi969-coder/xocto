@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: FitCheck consolidates GPU specifications and model requirements into one
     estimate, reducing the need to download and test models one by one or search scattered documentation;
     developers buying a GPU or deploying local models for the first time would choose it for that reason.'
+- id: req-full-fitcheck-2026-12-28
+  project_slug: fitcheck
+  level: full
+  reviewed_at: '2026-12-28T02:36:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向服装搭配与尺码应用，未出现任何 GPU 或本地模型估算材料，无法确认该产品实际解决的任务与痛点。
+    evidence_ids:
+    - ev-81150a72c3f08898
+    - ev-4c0eb5b609062099
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 重新检索 FitCheck 的官方仓库或发布页，确认是否存在 GPU 模型估算功能及其输入输出说明，以排除同名服装应用造成的证据错配。
+  market: ''
+  job: 准备在本地运行 AI 模型的开发者，在购买或配置 GPU 前，根据显卡规格判断哪些模型可运行，以减少下载和试错。
+  job_en: Developers preparing to run AI models locally assess which models fit their GPU before buying
+    or configuring hardware, reducing downloads and trial and error.
+  pain: 本地模型的显存、算力和量化要求各不相同，逐个下载试跑成本高，买错硬件或选错模型会造成时间和金钱损失。
+  pain_en: Local models differ in memory, compute, and quantization requirements; downloading and testing
+    each one is costly, and wrong hardware or model choices waste time and money.
+  current_alternative: 开发者通常查阅模型卡、社区帖子或自行试跑，凭经验估算显存占用。
+  current_alternative_en: Developers typically read model cards and community posts or test models themselves,
+    estimating memory use from experience.
+  usage_reason: 推断：FitCheck 把显卡规格与模型运行要求集中到一次估算中，减少逐个下载试跑和查资料这一步；准备采购 GPU 或首次部署本地模型的开发者会因此选择它。
+  usage_reason_en: 'Inference: FitCheck consolidates GPU specifications and model requirements into one
+    estimate, reducing the need to download and test models one by one or search scattered documentation;
+    developers buying a GPU or deploying local models for the first time would choose it for that reason.'

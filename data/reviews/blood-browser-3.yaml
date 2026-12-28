@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: if the 26MB size holds, developers in constrained or embedded scenarios
     could replace full Chromium with a smaller component to cut distribution size; but the material gives
     no interfaces, compatibility or test results, so this advantage cannot be confirmed.'
+- id: req-full-blood-browser-3-2026-12-28
+  project_slug: blood-browser-3
+  level: full
+  reviewed_at: '2026-12-28T02:35:54Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决无头浏览器体积大、依赖重的问题，但材料只有一句体积描述，未说明具体使用场景、输入输出与不采用的后果。
+    evidence_ids:
+    - ev-bc218872f617832b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找该项目的代码仓库或官方页面，确认是否公开接口文档、兼容性说明与可复现实测结果。
+  market: ''
+  job: 开发者在自动化抓取或网页测试时，需要以无头方式加载页面并取回渲染结果；或在把网页渲染能力嵌入自有程序时，需要一个可嵌入的轻量无头浏览器组件。
+  job_en: Developers automating scraping or web testing need to load pages headlessly and retrieve rendered
+    output; or, when embedding web rendering into their own programs, need an embeddable lightweight headless
+    browser component.
+  pain: 公开材料只有“用 Blood 语言从零编写、26MB 无头浏览器”一句描述，没有说明现有无头浏览器在体积、依赖或嵌入环节造成的具体痛点，也没有用户抱怨或替代行为证据。
+  pain_en: The public material only states that it is a 26 MB headless browser written from scratch in
+    Blood; it does not identify a concrete pain in size, dependencies or embedding with existing headless
+    browsers, nor any user complaint or workaround evidence.
+  current_alternative: 开发者通常使用 Chromium 无头模式、Playwright 或 Puppeteer 等成熟方案完成页面加载与渲染。
+  current_alternative_en: Developers typically use mature options such as headless Chromium, Playwright
+    or Puppeteer to load and render pages.
+  usage_reason: 推断：若 26MB 体积属实，资源受限或需嵌入自有程序的开发者可能因分发体积更小而选择它；但材料未给出接口、兼容性与实测结果，无法确认这一选择理由成立。
+  usage_reason_en: 'Inference: if the 26 MB size holds, developers in constrained or embedding scenarios
+    might choose it for smaller distribution size; but no interfaces, compatibility or test results are
+    given, so this reason cannot be confirmed.'

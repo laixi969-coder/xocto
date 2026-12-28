@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>在社区帖子、群聊推荐中打听，或自己逐个注册试用、手工比价。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；按结构推理，开发者通常在论坛、群聊、博客或聚合推荐帖中零散收集中转站口碑，再自行注册试用、手动测延迟与比价，缺少按模型统一对比的入口。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：模型调用成本与稳定性成为开发者的日常决策项，中转站比价和可用率监测开始被做成可查询的数据服务。切入：可从独立开发者和小团队的 API 采购环节进入，卖持续监测与成本报告，但需核验测评数据是否独立采集、能否形成可信壁垒。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐个试用和手工比价，该 MCP 服务器在编辑器内按模型直接给出可用率、首字延迟、降智记录与按 Token 用量的费用预估，省去注册试用与手工汇总这一步，因此正在选型或切换中转站的开发者会在配置 API 时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 folkbench 仓库的 issue、discussion 与部署文档，确认测评数据的采集与更新方式及是否有用户反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在论坛帖和群聊里翻口碑再逐个试用，该 MCP 服务器让开发者在已打开的编码工具内按模型直接取到可用率、首字延迟、降智记录与按 Token 用量估算的费用，省去跨站搜集与手动比价这一步，因此正在选型或遇到中转站不稳、疑似降智的开发者会在切换前查询它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 folkbench-mcp 仓库的 README、issue 与 discussion，确认测评数据的采集方式与更新频率，以及是否有开发者报告据此完成中转站切换。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在 Claude Code、Cursor 等工具中选择 AI API 中转站时，查询各中转站的可用率、首字延迟、降智记录和按 Token 用量估算的价格。</p>
-      <p>中转站质量参差，开发者难以判断哪家稳定、是否降智、按实际 Token 用量要花多少钱，选错会带来中断与成本损失。</p>
+      <p>使用 Claude Code、Codex、Cursor 或 VS Code 的开发者，在需要为 GPT、Claude、Gemini 等模型挑选或更换 AI API 中转站时，处理各中转站的可用率、首字延迟、降智检测记录与按 Token 用量估算的价格，以决定接入哪一家。</p>
+      <p>中转站质量不透明：同一模型在不同中转站的实际可用率、首字延迟和是否被降智差异很大，价格又随 Token 用量变化，选错会直接导致编码会话中断、输出质量下降或成本超支；公开材料未给出用户抱怨原文，此痛点为基于产品说明的工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者选 AI API 中转站时难以判断稳定性、降智与按 Token 用量的成本这一需求，旧做法是社区打听或逐个试用，选错会中断与多花钱。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐个试用和手工比价，该 MCP 服务器在编辑器内按模型直接给出可用率、首字延迟、降智记录与按 Token 用量的费用预估，省去注册试用与手工汇总这一步，因此正在选型或切换中转站的开发者会在配置 API 时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 folkbench 仓库的 issue、discussion 与部署文档，确认测评数据的采集与更新方式及是否有用户反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在编码工具中挑选 AI API 中转站的需求，痛点是中转站可用率、延迟、降智与按 Token 计价不透明，选错会中断会话或超支；公开说明已给出输入、查询动作与排名/比价交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在论坛帖和群聊里翻口碑再逐个试用，该 MCP 服务器让开发者在已打开的编码工具内按模型直接取到可用率、首字延迟、降智记录与按 Token 用量估算的费用，省去跨站搜集与手动比价这一步，因此正在选型或遇到中转站不稳、疑似降智的开发者会在切换前查询它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 folkbench-mcp 仓库的 README、issue 与 discussion，确认测评数据的采集方式与更新频率，以及是否有开发者报告据此完成中转站切换。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者选 AI API 中转站时难以判断稳定性、降智与按 Token 用量的成本这一需求，旧做法是社区打听或逐个试用，选错会中断与多花钱。</p>
+          <p>它解决开发者在编码工具中挑选 AI API 中转站的需求，痛点是中转站可用率、延迟、降智与按 Token 计价不透明，选错会中断会话或超支；公开说明已给出输入、查询动作与排名/比价交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://folkbench.com" target="_blank" rel="noopener">folkbench-mcp · 2026-12-22 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 214 至 321 个星标，说明社区关注，但缺少用户反馈或持续使用证据，无法确认开发者已将其留在选型流程中。</p>
+          <p>仓库收藏数从 214 升至 321 再到 498，说明社区关注度在增长，但收藏与关注只反映注意力，公开材料没有部署记录、issue 讨论或用户反馈证明目标开发者已把它留在选型工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://folkbench.com" target="_blank" rel="noopener">folkbench-mcp · 2026-12-22 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明付费主体与定价，钱可能来自中转站推广、开发者订阅或 to VC，属判断而非已验证事实。</p>
+          <p>公开材料未披露定价页、付费主体或收入路径；可能的付费方是使用中转站的开发者个人或团队（to C/to B），也可能依赖中转站侧赞助，这是判断而非已验证事实，且测评数据采集与更新成本未公开。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
-            <strong>证据不足</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>测评数据的采集方式、更新频率与降智检测的可复现性缺少公开文档或实测支撑，交付确定性未核验。</p>
+          <p>产品承诺给出可用率、首字延迟与降智检测记录，但公开材料未说明这些测评数据的采集方式、样本量与更新频率，若数据陈旧或来源单一，排名与比价结论的确定性交付无法核对。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://folkbench.com" target="_blank" rel="noopener">folkbench-mcp · 2026-12-22 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

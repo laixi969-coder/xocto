@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: versus installing and configuring tools one by one, it bundles 33 modules
     with no API key, removing environment setup and key requests, which suits small security teams with
     limited budget needing quick authorized recon.'
+- id: req-full-kumo-domain-recon-2026-12-28
+  project_slug: kumo-domain-recon
+  level: full
+  reviewed_at: '2026-12-28T02:37:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据中没有任何一条指向该域名侦察工具：所列证据均为同名但无关的 NVIDIA Kumo、交易平台 Kumo 与游戏 Wiki，无法还原其输入、动作与交付，痛点与刚性均无支撑。
+    evidence_ids:
+    - ev-d3d8c14336ec418d
+    - ev-32b55f8c15aa0b41
+    - ev-d68c64d4f567a71f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 kumo-domain-recon 自身的仓库或官网页面，收集其 README、33 个模块清单、输出样例与 issue 反馈。
+  market: ''
+  job: 安全工程师在获得授权的渗透测试或资产盘点前，对目标域名收集子域、端口与暴露面信息，并整理成可交付的侦察结果。
+  job_en: Before an authorized penetration test or asset inventory, security engineers collect subdomain,
+    port and exposure data on a target domain and compile a deliverable recon result.
+  pain: 公开材料未提供任何关于该产品的用户痛点记录；仅从任务结构推断，侦察步骤多、工具分散、逐个配置 API 密钥耗时且易漏暴露面，但这一痛点没有该项目的公开证据支撑。
+  pain_en: Public material contains no user pain record for this product; by task structure only, recon
+    involves many steps, scattered tools and per-tool API key setup that is time-consuming and easily
+    misses exposure, but this pain has no public evidence tied to this project.
+  current_alternative: 推断的旧做法是手工组合子域枚举、端口扫描等开源工具，或使用需付费 API 密钥的商业侦察平台；公开材料未记录该产品的实际替代对象。
+  current_alternative_en: The inferred old practice is manually chaining open-source subdomain enumeration
+    and port scanning tools, or using commercial recon platforms requiring paid API keys; public material
+    records no actual alternative for this product.
+  usage_reason: 推断：若其 33 个模块确实免 API 密钥打包，可省去逐个安装配置与申请密钥这一步，适合预算有限的小型安全团队；但该能力与交付结果均无公开证据，无法确认用户会因此选择它。
+  usage_reason_en: 'Inference: if its 33 modules are truly bundled without API keys, it would remove per-tool
+    installation and key requests, suiting budget-limited small security teams; but neither the capability
+    nor the deliverable has public evidence, so user choice cannot be confirmed.'

@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>按任务结构推断，工程师可能在 PDF 阅读器里搜索关键词，或把笔记手工整理进文档。</dd></div>
+      <div><dt>替代了什么</dt><dd>在 PDF 阅读器中搜索关键词、手工摘录笔记到文档或 wiki、把书中的模式凭记忆复述进代码，或直接把整本书粘贴进对话上下文。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势：个人知识正从阅读笔记转向可被代理调用的技能文件，书的内容被拆成工作流里的可执行片段。切入：可从技术培训与出版社切入，把教材转成团队可复用的技能包；目前只有开源仓库，付费路径未披露。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若书的内容能变成编码时可直接调用的技能，可省去在 PDF 中反复检索的步骤；但公开材料未给出使用场景与留存证据，无法确认用户为何选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README 或 issue，确认转换流程、实际使用场景与产出质量。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在 PDF 中反复检索或整本粘贴，产品把书内容预先整理成可调用的技能，使编码时只需一次调用即可取到相关章节与示例，省去切换窗口、手工摘录和重复粘贴上下文的步骤；正在用 Claude Code 且手头有技术书 PDF 的工程师会在需要对照书中方法写代码时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 与 issue/discussion，确认转换流程、实际使用场景、产出质量与用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>工程师在学习技术书时，把 PDF 转成可在编码工作中随时调用的 Claude Code 技能，用于查阅与参考。</p>
-      <p>公开材料只说明可把 PDF 转成技能，没有说明原来查阅技术书时哪一步费时、痛点强度如何，无法还原具体痛点。</p>
+      <p>工程师在阅读技术书 PDF 并准备在编码工作中应用其中方法时，把书中的章节、模式与示例转成可在 Claude Code 会话中直接调用的技能，以便在写代码、查 API 用法或对照设计模式时即时参考。</p>
+      <p>公开材料只说明可把 PDF 转成技能，未描述旧流程中具体哪一步费时；从任务结构推断，痛点是技术书内容与编码现场分离：PDF 阅读器只能关键词搜索，书中的模式与示例无法在写代码时被直接引用，需要人工摘抄或凭记忆复述。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>工程师在学习技术书时打开它，把技术书 PDF 转成可在编码工作中调用的 Claude Code 技能，用于学习、查阅和参考；交付是转换后的技能文件，具体转换流程与效果仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若书的内容能变成编码时可直接调用的技能，可省去在 PDF 中反复检索的步骤；但公开材料未给出使用场景与留存证据，无法确认用户为何选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README 或 issue，确认转换流程、实际使用场景与产出质量。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在 PDF 中反复检索或整本粘贴，产品把书内容预先整理成可调用的技能，使编码时只需一次调用即可取到相关章节与示例，省去切换窗口、手工摘录和重复粘贴上下文的步骤；正在用 Claude Code 且手头有技术书 PDF 的工程师会在需要对照书中方法写代码时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 与 issue/discussion，确认转换流程、实际使用场景、产出质量与用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -200,7 +200,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 730 个 →
+        AI + 效率 共 737 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -292,7 +292,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

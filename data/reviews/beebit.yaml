@@ -41,3 +41,47 @@
     drop in one executable to load GGUF weights and call them through a compatible API, skipping dependency
     installation and compilation on constrained devices; developers in offline deployment scenarios would
     try it first.'
+- id: req-full-beebit-2026-12-28
+  project_slug: beebit
+  level: full
+  reviewed_at: '2026-12-28T02:35:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决离线或受限设备上运行本地模型的需求，痛点在于现有推理框架依赖重、部署步骤多；单文件零依赖直接减少安装环节，属于工作流结构推理。
+    evidence_ids:
+    - ev-ab61199f6caaa02d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 40 个星标，属于早期关注度，没有用户反馈或采用案例说明谁在用、为何持续使用。
+    evidence_ids:
+    - ev-ab61199f6caaa02d
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露任何付费路径或商业主体；作为基础层引擎，可能的收入来自托管、支持或嵌入授权，但这是推断而非事实。
+    evidence_ids:
+    - ev-ab61199f6caaa02d
+  - gate: truth
+    status: insufficient
+    reason: 未提供可复现实测、性能基准或与 llama.cpp 的对比数据，承诺的兼容接口与 BitNet 支持能否稳定交付尚未核验。
+    evidence_ids:
+    - ev-ab61199f6caaa02d
+  next_validation: 收集该仓库的 issue、讨论区与发布记录，确认是否有外部用户报告实际部署与兼容接口调用结果。
+  market: ''
+  job: 开发者在无外网或算力受限的设备上，需要把 GGUF 模型跑起来，并让已有桌面程序、C 程序或终端工具通过 OpenAI/Ollama 兼容接口或 C 动态库调用它。
+  job_en: Developers on offline or compute-constrained devices need to run GGUF models and let existing
+    desktop, C, or terminal tools call them through an OpenAI/Ollama-compatible API or a C dynamic library.
+  pain: 现有本地推理方案往往依赖大量外部库、体积大、构建链重，在受限环境里安装和分发成本高；云端 API 在离线场景不可用。
+  pain_en: Existing local inference options often pull in many external libraries, are large, and have
+    heavy build chains, making installation and distribution costly in constrained environments; cloud
+    APIs are unavailable offline.
+  current_alternative: 使用 llama.cpp 等成熟推理框架，或直接调用云端 API；前者依赖与构建链较重，后者在离线场景不可用。
+  current_alternative_en: Using mature frameworks such as llama.cpp or calling cloud APIs directly; the
+    former has heavier dependencies and build chains, the latter is unavailable offline.
+  usage_reason: 推断：beebit 以约 2.7MB 单文件、零外部 crate 的方式分发，开发者只需放入一个可执行文件即可加载 GGUF 权重并通过兼容接口调用，省去在受限设备上安装依赖和编译的步骤，因此离线部署场景的开发者会优先尝试它。
+  usage_reason_en: 'Inference: beebit ships as a ~2.7MB single file with zero external crates, so developers
+    drop in one executable to load GGUF weights and call them through a compatible API, skipping dependency
+    installation and compilation on constrained devices; developers in offline deployment scenarios would
+    try it first.'

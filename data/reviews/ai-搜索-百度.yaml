@@ -1651,3 +1651,48 @@
     deeper exploration, writing and image generation in one chat page, cutting tab switching and context
     re-pasting, so users handling one topic across multiple rounds would pick it; no public user feedback
     supports this yet.'
+- id: req-full-ai-搜索-百度-2026-12-28
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-28T02:35:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪百度 AI 搜索官方页面与帮助文档中关于答案引用来源、生成内容标识与会员/订阅定价的公开说明，并收集应用商店或公开社区中可归因到该功能的用户评价。
+  market: ''
+  job: 普通用户在 PC 端遇到需要多步查证或需要产出的问题（如写一份方案、查一个概念并延伸阅读、做一张配图）时，把问题丢进百度搜索框，希望在同一页面内得到答案、继续追问深挖，并顺手完成写作或做图，而不是在多个标签页之间搬运材料。
+  job_en: A PC user with a multi-step question or a deliverable to produce (a draft, a concept to dig
+    into, an image to make) types it into Baidu search and expects the answer, follow-up digging, writing
+    and image tools to stay on one page instead of shuttling material across tabs.
+  pain: 公开产品说明指向的痛点是：传统关键词搜索只给链接列表，用户要自己点开多篇、摘录、再切换到写作或绘图工具，信息整合与产出被拆成多段手工搬运；对复杂问题，一次检索往往答不全，需要反复改写关键词。这是从产品定位与旧搜索流程推出的结构判断，不是用户口述。
+  pain_en: 'The stated pain is structural: keyword search returns a link list, so the user must open several
+    pages, extract, then switch to writing or image tools, splitting integration and production into manual
+    hops; complex questions rarely resolve in one query and force keyword rewrites. This is inferred from
+    the product positioning and the legacy search flow, not from user testimony.'
+  current_alternative: 旧做法是百度/谷歌关键词检索加多标签页阅读，再切到文档或绘图工具手工整合；另一类替代是直接使用独立的对话式 AI 助手（如豆包、Kimi、ChatGPT 等）完成问答与写作。
+  current_alternative_en: The old way is keyword search on Baidu/Google plus multi-tab reading, then manual
+    assembly in a document or drawing tool; another substitute is going straight to a standalone chat
+    assistant (Doubao, Kimi, ChatGPT, etc.) for Q&A and drafting.
+  usage_reason: 推断：相较关键词检索加多标签页搬运，它在同一页把“回答—追问深挖—写作/做图”串成连续动作，省掉复制粘贴与工具切换这一步；相较独立对话助手，它保留了搜索入口的既有习惯与中文网页语料。因此习惯从搜索框起步、又需要边查边产出的
+    PC 用户会在复杂问题上选择它。公开材料未提供用户反馈或留存数据，此为结构推理。
+  usage_reason_en: 'Inference: versus keyword search plus tab-hopping, it chains answer, follow-up digging
+    and writing/imaging on one page, removing the copy-paste and tool-switch step; versus a standalone
+    chat assistant it keeps the familiar search-box entry and Chinese web corpus. So PC users who start
+    from search and need to produce while researching would pick it for complex questions. No user feedback
+    or retention data is public; this is structural reasoning.'

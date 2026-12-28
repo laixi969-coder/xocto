@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: it keeps traces and evaluation datasets in one place, removing manual log
     comparison and test-set rebuilding so regression results after a change are checkable; AI teams with
     production traffic are more likely to choose it.'
+- id: req-full-arize-phoenix-2026-12-28
+  project_slug: arize-phoenix
+  level: full
+  reviewed_at: '2026-12-28T02:35:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多步模型调用难以定位异常、改动缺少回归评测的需求；公开文档说明其捕获真实行为轨迹、发现反复出现的问题并按自定义标准评测，痛点由工作流结构推理得出，无用户抱怨佐证。
+    evidence_ids:
+    - ev-adfe3ab226bf6d93
+    - ev-6511981277ba9fc9
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有平台说明与框架集成列表，未提供团队采用案例、用户反馈或持续使用数据；集成覆盖广不等于目标团队已将其留在工作流中。
+    evidence_ids:
+    - ev-6511981277ba9fc9
+  - gate: model
+    status: insufficient
+    reason: 公开材料显示存在登录账户与平台形态，但未披露定价、付费主体或单位经济；收入可能来自托管服务或企业订阅，属推断而非已验证事实。
+    evidence_ids:
+    - ev-917c9c8af863ab7b
+  - gate: truth
+    status: insufficient
+    reason: 公开文档描述了捕获轨迹与评测流程，但缺少可复现实测、部署文档或客户案例来核对交付是否稳定发生，人工与安全边界亦未说明。
+    evidence_ids:
+    - ev-adfe3ab226bf6d93
+  next_validation: 追踪 Arize Phoenix 官方仓库与文档的部署说明、评测流程示例及公开客户案例，核对交付形态与是否有团队采用记录。
+  market: ''
+  job: AI 工程团队在代理或模型应用上线前后，收集真实调用链路与中间步骤，定位某一步输出异常，整理评测数据集并做离线评测，判断改动是否引入回归。
+  job_en: AI engineering teams collect real call traces and intermediate steps before and after launch,
+    locate which step produced a faulty output, curate evaluation datasets and run offline evals to judge
+    whether a change introduced regressions.
+  pain: 公开文档说明平台用于捕获真实行为轨迹、发现数据中反复出现的问题并按自定义标准评测质量；从工作流结构推断，痛点是多步调用出错时难以定位具体环节，改动后缺少可重复的回归评测，问题反复出现。
+  pain_en: Public docs state the platform captures traces of real behavior, surfaces recurring issues
+    in that data and evaluates quality against user-defined criteria; inferred from workflow structure,
+    the pain is that multi-step failures are hard to localize and changes lack repeatable regression evaluation,
+    so issues recur.
+  current_alternative: 现有做法是打印日志、手工比对输出，或用通用日志与监控工具拼凑；公开材料未说明这些替代方式的具体使用情况。
+  current_alternative_en: Current practice is printing logs, manually comparing outputs, or stitching
+    together generic logging and monitoring tools; public materials do not describe actual use of these
+    alternatives.
+  usage_reason: 推断：相较手工比对日志，它通过自动埋点把链路记录与评测数据集放在同一处，减少重建测试集和逐条比对的步骤，使改动后的回归结果可核对；有生产流量的 AI 团队更可能选择它。
+  usage_reason_en: 'Inference: versus manual log comparison, auto-instrumentation keeps traces and evaluation
+    datasets in one place, cutting test-set rebuilding and line-by-line comparison so regression results
+    after a change are checkable; AI teams with production traffic are more likely to choose it.'

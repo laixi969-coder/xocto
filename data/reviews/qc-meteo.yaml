@@ -420,3 +420,50 @@
     weather, warnings, forecasts, and historical data into unified zero-dependency CLI, AI Skill, and
     remote MCP interfaces, removing per-source integration and field conversion steps, so developers or
     AI-agent scenarios needing quick access to Chinese meteorological data would choose it.'
+- id: req-full-qc-meteo-2026-12-28
+  project_slug: qc-meteo
+  level: full
+  reviewed_at: '2026-12-28T02:38:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者接入中国城市天气、预警与数值预报数据时来源分散、格式不一的痛点，结构化数据交付路径清晰；此为工作流结构推理，公开材料未提供用户抱怨或客户案例。
+    evidence_ids:
+    - ev-6542f56ff0494211
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 236 增至 308，缺少用户评价、客户案例或持续采用证据，无法判断开发者是否长期留在工作流中。
+    evidence_ids:
+    - ev-6542f56ff0494211
+    - ev-171c480e16b5e699
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明数据授权、更新频率与收费方式，买方与付费路径不明；免费提供多源气象数据，但商业可持续性缺少公开依据。
+    evidence_ids:
+    - ev-6542f56ff0494211
+  - gate: truth
+    status: insufficient
+    reason: 免费提供多源气象数据，但数据来源合规性、更新频率与服务稳定性缺少公开说明，承诺能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-6542f56ff0494211
+  next_validation: 收集 qc-meteo 仓库 README 或文档中关于数据来源授权、更新频率与服务稳定性的公开说明。
+  market: ''
+  job: 开发者在构建天气相关应用或让 AI 代理查询气象数据时，需要把中国 3577 个城市的天气、中央气象台实时预警、ECMWF/GFS/GRAPES 数值预报与 ERA5 历史数据接入自己的程序，并拿到结构化结果。
+  job_en: Developers building weather-related applications, or letting AI agents query meteorological
+    data, need to integrate Chinese city weather, CMA real-time warnings, ECMWF/GFS/GRAPES numerical forecasts,
+    and ERA5 historical data into their programs and obtain structured results.
+  pain: 中国城市级天气、预警与数值预报数据分散在多个来源，接口格式、授权与更新频率不一致，自行抓取、清洗和拼接成本高；公开材料未提供用户抱怨或客户案例，此痛点属工作流结构推理。
+  pain_en: Chinese city-level weather, warning, and numerical forecast data are scattered across sources
+    with inconsistent formats, licensing, and update frequencies, making self-collection, cleaning, and
+    stitching costly; public materials provide no user complaints or customer cases, so this pain is a
+    workflow-structure inference.
+  current_alternative: 直接调用商业天气 API、抓取气象网站，或自行对接多个数据源并编写解析脚本。
+  current_alternative_en: Calling commercial weather APIs, scraping weather websites, or integrating multiple
+    data sources with custom parsing scripts.
+  usage_reason: 推断：相比自行抓取和拼接多个数据源，它把城市天气、预警、数值预报和历史数据封装为统一的命令行、AI Skill 与远程 MCP 接口，减少数据接入与格式转换步骤，因此需要快速接入中国气象数据的开发者会选择它。
+  usage_reason_en: 'Inference: compared with scraping and stitching multiple sources, it packages city
+    weather, warnings, forecasts, and historical data into unified CLI, AI Skill, and remote MCP interfaces,
+    reducing data integration and format conversion steps, so developers needing quick access to Chinese
+    meteorological data would choose it.'

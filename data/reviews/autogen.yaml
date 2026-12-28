@@ -96,3 +96,56 @@
     and workflow graphs as configuration objects and directly executes generated code, reducing the burden
     of syncing flow changes across multiple scripts; developers who frequently adjust multi-agent flows
     would choose it, though the official advice against production use is weakening that rationale.'
+- id: req-full-autogen-2026-12-28
+  project_slug: autogen
+  level: full
+  reviewed_at: '2026-12-28T02:35:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多智能体流程靠手写胶水代码拼接、状态传递与执行环境需自建、改动要同步多处的痛点；工作流图加自动执行的结构能还原旧流程，属工作流推理，非用户采用事实。
+    evidence_ids:
+    - ev-5b0083f9d9da37f7
+    - ev-7ba8798cc92fe6de
+  - gate: consensus
+    status: challenged
+    reason: 仅有 441 星与产品说明，无用户评价、客户案例或重复使用证据；且微软官方已归档该项目并建议新用户转向 Microsoft Agent Framework，社区共识方向存疑。
+    evidence_ids:
+    - ev-7ba8798cc92fe6de
+    - ev-594b677f591ebe7c
+    - ev-1e27edac36abf77a
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、赞助或商业交付路径；微软同名项目已归档且官方建议迁移，该 Windows 工具与微软项目的关系及买方收费方式均不明。
+    evidence_ids:
+    - ev-7ba8798cc92fe6de
+    - ev-594b677f591ebe7c
+  - gate: truth
+    status: insufficient
+    reason: 自动执行生成代码的沙箱、权限边界与人工确认环节未在材料中说明；微软官方亦建议不要用于生产，交付确定性与安全边界无法核对。
+    evidence_ids:
+    - ev-7ba8798cc92fe6de
+    - ev-1e27edac36abf77a
+  next_validation: 收集该仓库的 README 与 issue/discussion，确认其与微软 AutoGen 的关系、执行沙箱与人工确认机制，以及是否有真实用户报告使用。
+  market: ''
+  job: 在 Windows 上开发多智能体 LLM 应用的开发者，需要把多个智能体的对话、工具调用与工作流图编排成可运行流程，并让生成的代码自动执行以完成开发任务。
+  job_en: Developers building multi-agent LLM applications on Windows need to orchestrate conversations,
+    tool calls, and workflow graphs across multiple agents into a runnable flow, and let generated code
+    execute automatically to complete development tasks.
+  pain: 公开材料显示 AutoGen 定位为构建 AI 智能体并促进多智能体协作的开源编程框架；据此推断，多智能体流程若靠手写胶水代码拼接，状态传递、重试与执行环境都需自建，流程改动要同步多处代码。
+  pain_en: Public materials position AutoGen as an open-source programming framework for building AI agents
+    and facilitating cooperation among multiple agents; by inference, stitching multi-agent flows with
+    hand-written glue code forces developers to build state passing, retries, and execution environments
+    themselves, and flow changes must be synced across many code locations.
+  current_alternative: 开发者自己写 Python 脚本调用模型 API，或用 LangChain 等框架手工拼装流程，再在本地手动运行；公开材料未提供用户实际替代行为的直接描述。
+  current_alternative_en: Developers write Python scripts calling model APIs themselves, or hand-assemble
+    flows with frameworks such as LangChain, then run them locally by hand; public materials do not directly
+    describe users' actual alternative behavior.
+  usage_reason: 推断：相较手写脚本，AutoGen 把智能体对话框架与工作流图作为可配置对象，并直接执行生成的代码，减少把流程改动同步到多处脚本的负担；需要频繁调整多智能体流程的 Windows
+    开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with hand-written scripts, AutoGen treats agent conversation frameworks
+    and workflow graphs as configurable objects and directly executes generated code, reducing the burden
+    of syncing flow changes across multiple scripts; Windows developers who frequently adjust multi-agent
+    flows would choose it for this reason.'

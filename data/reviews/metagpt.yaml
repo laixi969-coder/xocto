@@ -88,3 +88,47 @@
     into one collaborative flow, reducing manual section-by-section transcription; however, public material
     does not describe output quality, the human-confirmation process, or specific improvements over existing
     practice, so the reason remains a structural inference.'
+- id: req-full-metagpt-2026-12-28
+  project_slug: metagpt
+  level: full
+  reviewed_at: '2026-12-28T02:37:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决一句话需求转为设计文档和代码初稿的需求，痛点是需求拆解、角色分工与多轮沟通的负担；公开材料显示角色化智能体按产品、架构、开发分工串联输出，工作流结构推理成立，但未量化节省。
+    evidence_ids:
+    - ev-7a904dcca5bf4363
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标和项目介绍，没有用户反馈、客户案例或持续采用证据；星标只说明关注度，不能证明团队已将其留在工作流。
+    evidence_ids:
+    - ev-7a904dcca5bf4363
+  - gate: model
+    status: insufficient
+    reason: 开源框架可能通过团队部署、支持服务或托管版本收费，但公开材料未给出定价、买方或付费路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-7a904dcca5bf4363
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明生成代码的测试与核验方式、人工确认边界或安全措施，无法核验其是否贴近软件开发的第一性目标。
+    evidence_ids:
+    - ev-7a904dcca5bf4363
+  next_validation: 收集 MetaGPT 仓库 README、发布说明或 issue 讨论，核验其生成流程、输出核验方式与人工确认边界。
+  market: ''
+  job: 软件开发团队在收到一句话需求后，需要把模糊需求拆解为设计文档和代码初稿，由产品、架构、开发等角色协作完成。
+  job_en: Software development teams receiving a one-line requirement need to break it down into design
+    documents and code drafts through product, architecture, and developer roles.
+  pain: 一句话需求到可执行设计文档和代码之间需要需求拆解、角色分工与多轮沟通，手工完成耗时且容易遗漏；公开材料未量化具体节省，但工作流结构显示这是真实负担。
+  pain_en: Turning a one-line requirement into actionable design documents and code requires requirement
+    breakdown, role division, and repeated communication; doing this manually is time-consuming and error-prone.
+    Public material does not quantify the savings, but the workflow structure shows a real burden.
+  current_alternative: 由产品经理、架构师和开发者手工拆解需求、编写设计文档和代码，或使用通用编程助手逐段生成。
+  current_alternative_en: Product managers, architects, and developers manually break down requirements
+    and write design documents and code, or use general coding assistants to generate sections.
+  usage_reason: 推断：相较手工逐角色拆解或通用助手逐段生成，MetaGPT 用角色化智能体按产品、架构、开发分工串联输出设计文档和代码初稿，减少团队在需求拆解和初稿编写上的往返沟通；希望快速获得结构化初稿的团队会在需求早期选择它。
+  usage_reason_en: 'Inference: compared with manual role-by-role breakdown or section-by-section generation
+    with general assistants, MetaGPT chains role-based agents across product, architecture, and development
+    to produce design documents and code drafts, reducing back-and-forth in requirement breakdown and
+    draft writing; teams seeking a structured first draft early in a requirement would choose it.'

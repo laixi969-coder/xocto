@@ -193,3 +193,51 @@
     edits, and multi-step planning, reducing switching among files and commands; developers who value
     local execution and sandbox control would choose it for multi-step repository changes. Public material
     gives no verifiable delivery result or user feedback.'
+- id: req-full-openhands-2026-12-28
+  project_slug: openhands
+  level: full
+  reviewed_at: '2026-12-28T02:38:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者处理多步代码仓库修改时需跨文件切换与手工验证的痛点；公开材料称其可规划、写入并应用跨代码库变更，属工作流结构推理，具体人工确认边界未披露。
+    evidence_ids:
+    - ev-c2e192178b96b268
+    - ev-0b5869dd64890835
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅说明可在笔记本、Mac Mini 或云服务器运行代理，未提供用户反馈、客户案例或采用数据，无法判断场景共识与持续使用。
+    evidence_ids:
+    - ev-0b5869dd64890835
+    - ev-16c8914506eff8a0
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价页或付费路径，钱可能来自团队采购、云服务或 to VC，但这是判断而非已验证事实，公开材料无收入或采购记录。
+    evidence_ids:
+    - ev-c2e192178b96b268
+    - ev-16c8914506eff8a0
+  - gate: truth
+    status: insufficient
+    reason: 公开材料称支持沙箱执行与端到端任务，但未说明实际交付结果、失败率与人工确认边界，无法核对承诺能否稳定兑现。
+    evidence_ids:
+    - ev-c2e192178b96b268
+    - ev-0b5869dd64890835
+  next_validation: 收集 OpenHands 仓库的 issue、discussion 或可复现实测，确认多步仓库修改的实际交付结果与人工确认边界。
+  market: ''
+  job: 开发者在终端或桌面环境中处理代码仓库的多步修改任务时，把跨文件变更交给代理执行，并检查、确认最终结果。
+  job_en: Developers handling multi-step code repository changes in terminal or desktop environments delegate
+    cross-file changes to an agent and review the final result.
+  pain: 公开材料称其可执行真实工程工作而非仅建议代码；从工作流结构推断，多步仓库修改需要在多个文件与命令间切换并手工验证，代理执行可减少这部分负担，但公开材料未给出用户痛点原话。
+  pain_en: Public material says it executes real engineering work rather than only suggesting code; inferred
+    from workflow structure, multi-step repository changes require switching among files and commands
+    and manual verification, which agent execution could reduce, though no user pain quotes are public.
+  current_alternative: 开发者目前可能使用现有编码助手、脚本或手工修改；公开材料未说明 openhands 与这些替代方式的具体差异。
+  current_alternative_en: Developers may currently use existing coding assistants, scripts, or manual
+    edits; public material does not explain how openhands differs from these alternatives.
+  usage_reason: 推断：相较仅给出代码建议的助手，openhands 通过规划、写入并应用跨代码库变更，减少开发者逐文件手工修改与切换命令的步骤，因此处理多步仓库变更的开发者会在需要端到端执行时选择它；公开材料未给出可核对的结果或用户反馈。
+  usage_reason_en: 'Inference: compared with assistants that only suggest code, openhands plans, writes,
+    and applies changes across the codebase, reducing manual per-file edits and command switching, so
+    developers handling multi-step repository changes would choose it when end-to-end execution is needed;
+    public material gives no verifiable result or user feedback.'

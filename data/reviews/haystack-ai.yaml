@@ -169,3 +169,44 @@
     queries, users could skip recalling file names and opening files one by one; however, the evidence
     does not describe that capability, indexing scope, or privacy handling, so which users would choose
     it cannot be determined.'
+- id: req-full-haystack-ai-2026-12-28
+  project_slug: haystack-ai
+  level: full
+  reviewed_at: '2026-12-28T02:37:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要称其解决本地文档与邮件难以用自然语言检索的问题，但所引证据全部指向求职匹配、文档自动化公司与新闻聚合服务，没有任何材料描述该检索任务、用户痛点或现有替代方式，连需求与痛点都无法从公开事实还原。
+    evidence_ids:
+    - ev-27da5f9f0547dbac
+    - ev-aae36bacf624bd42
+    - ev-2a5894668dcc4d02
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Haystack AI 桌面搜索产品的官方页面或仓库文档，确认其索引范围、隐私说明与自然语言检索的交付方式。
+  market: ''
+  job: 个人用户在本地文档和邮件中查找信息时，用自然语言查询已索引材料，以找到相关文件或邮件。
+  job_en: Individual users searching local documents and email use plain-language queries over indexed
+    material to find relevant files or messages.
+  pain: 公开材料未提供任何用户痛点证据：所引页面分别属于求职匹配、文档自动化公司和新闻聚合服务，均未描述本地文档或邮件检索的困难。
+  pain_en: 'The public evidence contains no user pain evidence: the cited pages belong to a job-matching
+    service, a document-automation company, and a news aggregator, none of which describe difficulties
+    in searching local documents or email.'
+  current_alternative: 公开材料未提及用户当前如何查找本地文件或邮件，无法确认系统搜索、邮件客户端搜索或手动翻找等替代方式。
+  current_alternative_en: The public material does not mention how users currently find local files or
+    email, so alternatives such as system search, email-client search, or manual browsing cannot be confirmed.
+  usage_reason: 公开材料未说明该产品如何减少查找步骤或改善可核对结果，无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The public material does not explain how the product reduces search steps or improves
+    a checkable result, so it is not possible to judge which users would choose it and when.

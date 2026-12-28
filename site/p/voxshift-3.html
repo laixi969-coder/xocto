@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>Voicemod 等云端或订阅制变声器、专业音频软件配合虚拟声卡，或直接使用原声；这些替代方式在公开证据中未被直接记录，属对同类产品的常识性对照。</dd></div>
+      <div><dt>替代了什么</dt><dd>Voicemod 等商业或订阅制变声器、专业音频软件配合虚拟声卡，或干脆使用原声；项目自述定位为这些商业变声器的开源替代。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是实时语音转换和本地声音克隆正在从云端订阅工具下沉到开源桌面软件，延迟和隐私成为卖点。切入可从游戏陪玩、直播公会或播客制作等具体人群入手，卖预设音色包、音效素材或托管部署，而不是只卖变声器本身。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较云端订阅变声器，voxshift 在本地完成克隆与约 30 毫秒实时转换，省去上传语音这一步并避免订阅费，再通过虚拟麦克风直接进入 Discord 或游戏，因此在意语音隐私和延迟的玩家与主播会在开播或开黑前选择它；该因果基于产品能力推导，尚无用户反馈佐证。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 release 说明，核验实时延迟、克隆音质、虚拟麦克风兼容性以及声音授权与滥用防护的实际用户反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较订阅制变声器，voxshift 在本地完成转换与克隆，省去上传语音的隐私顾虑和订阅支出，并通过虚拟麦克风直接进入 Discord、OBS 或游戏，减少手动配置音频路由的步骤；在意隐私与成本的玩家和主播会在开播或组队语音前选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 公开代码仓库 仓库的 issue、discussion 与 release 说明，核验实时延迟、克隆音质、虚拟麦克风在 Discord/OBS 的兼容性，以及声音授权与滥用防护的实际用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>主播、游戏玩家或配音者在 Discord、游戏语音或直播中需要改变声音时，把麦克风语音实时转换成目标音色并通过虚拟麦克风送入语音软件，同时用热键播放音效；内容创作者则用自己录制的约 10 分钟音频在本地克隆音色用于配音或直播。</p>
-      <p>公开材料显示产品主打本地实时转换与本地克隆，可推断其针对的痛点是云端变声服务需上传语音带来的隐私顾虑、订阅成本，以及专业音频软件加虚拟声卡配置门槛高；但用户抱怨本身未在公开证据中出现，属结构推理。</p>
+      <p>主播、游戏玩家或配音者在 Discord、游戏语音或直播中需要改变声音时，用虚拟麦克风把麦克风实时语音转换成目标音色并触发音效；内容创作者用自己录制的约 10 分钟音频在本地克隆声音，用于配音或直播。</p>
+      <p>公开材料显示旧做法依赖商业变声器或专业音频软件加虚拟声卡，存在订阅成本、配置门槛与语音上传的隐私顾虑；项目自述的本地处理、约 30 毫秒延迟与虚拟麦克风直连，正是针对这些负担，但音质与延迟稳定性尚无用户反馈佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决直播、游戏语音中实时变声与本地声音克隆的需求，痛点是云端变声的隐私与订阅负担、专业音频软件配置门槛；虚拟麦克风可直接接入常用语音软件，交付路径清晰。此为基于产品说明的工作流结构推理，尚无用户抱怨或采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较云端订阅变声器，voxshift 在本地完成克隆与约 30 毫秒实时转换，省去上传语音这一步并避免订阅费，再通过虚拟麦克风直接进入 Discord 或游戏，因此在意语音隐私和延迟的玩家与主播会在开播或开黑前选择它；该因果基于产品能力推导，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 release 说明，核验实时延迟、克隆音质、虚拟麦克风兼容性以及声音授权与滥用防护的实际用户反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决实时变声与本地声音克隆需求，痛点是商业变声器的订阅成本、配置门槛和语音上传隐私顾虑；虚拟麦克风直连 Discord、OBS 与游戏使交付路径可确定。此为工作流结构推理，音质与延迟稳定性尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较订阅制变声器，voxshift 在本地完成转换与克隆，省去上传语音的隐私顾虑和订阅支出，并通过虚拟麦克风直接进入 Discord、OBS 或游戏，减少手动配置音频路由的步骤；在意隐私与成本的玩家和主播会在开播或组队语音前选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 公开代码仓库 仓库的 issue、discussion 与 release 说明，核验实时延迟、克隆音质、虚拟麦克风在 Discord/OBS 的兼容性，以及声音授权与滥用防护的实际用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决直播、游戏语音中实时变声与本地声音克隆的需求，痛点是云端变声的隐私与订阅负担、专业音频软件配置门槛；虚拟麦克风可直接接入常用语音软件，交付路径清晰。此为基于产品说明的工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <p>它解决实时变声与本地声音克隆需求，痛点是商业变声器的订阅成本、配置门槛和语音上传隐私顾虑；虚拟麦克风直连 Discord、OBS 与游戏使交付路径可确定。此为工作流结构推理，音质与延迟稳定性尚无用户反馈佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ridgeboltpliers/voxshift" target="_blank" rel="noopener">voxshift · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库 124 个星标只反映开发者关注度，不能证明主播和玩家持续采用；公开材料缺少用户评价、下载量、issue 讨论或客户案例，无法判断普通用户是否形成使用共识。</p>
+          <p>仓库有 122 个星标，说明开发者关注，但星标只反映关注度；缺少用户评价、下载量或持续使用证据，无法判断普通玩家与主播是否真正采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ridgeboltpliers/voxshift" target="_blank" rel="noopener">voxshift · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价、付费路径或商业主体；收入可能来自音色包、托管服务或企业授权，但这是推断而非已验证事实，也未见任何实际付费或采购记录。</p>
+          <p>项目自述免费开源、无账号与订阅，未披露定价或商业主体；可能收入来自音色包、托管服务或企业授权，这是推断而非已验证事实，存在仅靠关注度而无付费路径的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>约 30 毫秒延迟、10 分钟克隆和 250 多个音色均为项目自述，缺少可复现实测、音质样本与长期稳定性证据；声音克隆还涉及授权与滥用边界，公开材料未说明防护机制。</p>
+          <p>约 30 毫秒延迟、10 分钟克隆与 250 多个音色均为项目自述，缺少可复现实测、音质样本与长期稳定性证据；声音克隆还涉及授权与滥用边界，需看实际反馈。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ridgeboltpliers/voxshift" target="_blank" rel="noopener">voxshift · 2026-12-23 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -241,7 +250,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 562 个 →
+        AI + 创作 共 569 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +342,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

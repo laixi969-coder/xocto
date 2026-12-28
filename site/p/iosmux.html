@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>团队通常维护 Mac 构建机或使用云端 Mac 服务，并手动执行 xcodebuild 与设备测试；这是基于 iOS 开发平台约束的推断，公开材料未记录具体替代流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>维护本地 Mac 构建机或租用云端 Mac 服务，通过 SSH/CI 手动触发 xcodebuild，再人工查看模拟器与真机结果；编码代理只能停在代码生成阶段，验证由人补做。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理开始接管移动端构建与发布链路；切入可面向没有 Mac 的跨平台团队提供按次或按团队的 iOS 构建与测试服务，但需先证明远程构建与设备操作的可靠性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：该工具把远程 xcodebuild、模拟器和 USB 设备操作封装为编码代理可调用的接口，减少在 Linux 与 Mac 之间切换和手动执行构建的步骤，适合没有 Mac 的跨平台团队；可靠性尚无公开反馈。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 与 issue 中关于远程 xcodebuild、设备连接稳定性和实际使用反馈的公开记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动 SSH 到 Mac 或走 CI 排队，该工具把远程 xcodebuild、x86 模拟器、USB/RSD 设备与 QA 步骤封装成单个二进制加 MCP 服务，代理可直接调用并拿到构建与测试结果，省去人工切换机器和逐条敲命令的环节；适合在 Linux 上跑代理、又必须交付 iOS 的团队，稳定性尚无公开反馈。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README 与 issue/discussion 中关于远程 xcodebuild、USB/RSD 设备连接稳定性及实际使用反馈的公开记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>在 Linux 上工作的移动开发团队，需要让编码代理完成 iOS 应用的构建、模拟器测试、设备操作和发布。</p>
-      <p>iOS 构建与设备测试依赖 macOS 和 Xcode，Linux 环境无法直接完成，团队需额外维护 Mac 机器或手动切换；这是基于工具定位与平台依赖的结构推理，公开材料未提供用户抱怨原文。</p>
+      <p>在 Linux 工作站上开发跨平台应用的团队，需要让编码代理对 iOS 工程执行远程 xcodebuild、模拟器测试、USB/RSD 真机操作与发布，从而在无 Mac 的本地环境完成 iOS 构建与 QA 闭环。</p>
+      <p>iOS 构建、模拟器与真机测试强依赖 macOS 与 Xcode，Linux 环境无法直接执行；团队要么额外维护 Mac 构建机、要么在 Linux 与 Mac 之间手动切换并逐条敲 xcodebuild 命令，代理也无法自主完成验证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Linux 团队无法直接构建和测试 iOS 应用、需额外维护 Mac 环境的问题；旧流程明确且代价高，交付物（构建、测试、发布）可确定。这是基于平台依赖的结构推理，公开材料未提供用户抱怨原文。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：该工具把远程 xcodebuild、模拟器和 USB 设备操作封装为编码代理可调用的接口，减少在 Linux 与 Mac 之间切换和手动执行构建的步骤，适合没有 Mac 的跨平台团队；可靠性尚无公开反馈。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 与 issue 中关于远程 xcodebuild、设备连接稳定性和实际使用反馈的公开记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Linux 团队无法直接构建测试 iOS、需额外维护 Mac 环境的问题；旧流程需手动 SSH 或走 CI 排队，代理无法自验，代价明确。此为工作流结构推理，非用户口述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动 SSH 到 Mac 或走 CI 排队，该工具把远程 xcodebuild、x86 模拟器、USB/RSD 设备与 QA 步骤封装成单个二进制加 MCP 服务，代理可直接调用并拿到构建与测试结果，省去人工切换机器和逐条敲命令的环节；适合在 Linux 上跑代理、又必须交付 iOS 的团队，稳定性尚无公开反馈。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README 与 issue/discussion 中关于远程 xcodebuild、USB/RSD 设备连接稳定性及实际使用反馈的公开记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Linux 团队无法直接构建和测试 iOS 应用、需额外维护 Mac 环境的问题；旧流程明确且代价高，交付物（构建、测试、发布）可确定。这是基于平台依赖的结构推理，公开材料未提供用户抱怨原文。</p>
+          <p>它解决 Linux 团队无法直接构建测试 iOS、需额外维护 Mac 环境的问题；旧流程需手动 SSH 或走 CI 排队，代理无法自验，代价明确。此为工作流结构推理，非用户口述。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有 117 个星标，缺少团队采用案例或用户反馈，无法判断是否进入持续工作流；星标只反映关注度，不证明采用共识。</p>
+          <p>仅有仓库星标从 117 增至 130 的关注度信号，缺少团队采用案例、issue 讨论或用户反馈，无法判断是否已进入持续工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/minpeter/iosmux" target="_blank" rel="noopener">iosmux · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径；团队订阅或托管服务均属推断，公开材料无付费方信息。</p>
+          <p>MIT 开源仓库未披露定价、托管服务或付费路径；团队订阅或企业支持均属推断，这是判断不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明远程构建与设备操作的稳定性、支持范围及失败处理方式，交付确定性尚不清楚。</p>
+          <p>材料未说明远程 xcodebuild 与 USB/RSD 设备操作的稳定性、支持范围、失败处理及签名发布边界，交付确定性无法核对。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -91,3 +91,51 @@
     the agent operate desktop apps in the background via MCP, removing window-switching and waiting for
     foreground automation; developers who need desktop tasks handled without interrupting their own work
     would choose it in that situation.'
+- id: req-full-openskydive-2-2026-12-28
+  project_slug: openskydive-2
+  level: full
+  reviewed_at: '2026-12-28T02:38:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨桌面应用重复操作需人工切换窗口、前台自动化打断当前工作的痛点；公开材料说明代理在窗口后操作、前台应用不动，并支持跨应用长任务，交付路径可还原，但具体任务与人工确认未披露，属结构推理。
+    evidence_ids:
+    - ev-2cd15543bce04646
+    - ev-920dca611dc3c909
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅说明开源社区在持续跟踪、测试和基准测试新应用与模型，未给出采用规模、留存或重复使用证据，无法确认开发者已将其留在工作流中。
+    evidence_ids:
+    - ev-2bce974e7d626f97
+  - gate: model
+    status: insufficient
+    reason: 项目以 MIT 开源发布，未披露定价、商业主体或付费路径；钱可能来自企业支持或托管服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2cd15543bce04646
+    - ev-1edc6544acee183c
+  - gate: truth
+    status: insufficient
+    reason: 公开材料提到每步在本机检查、Dry run 与 Guide 模式，但未说明后台操作失败处理、权限边界与人工确认方式，交付确定性仍缺公开证据。
+    evidence_ids:
+    - ev-920dca611dc3c909
+    - ev-8fe59548d1b234f7
+  next_validation: 收集 OpenSkydive 仓库的 issue 与发布说明，确认后台操作的实际稳定性、权限边界与维护活跃度。
+  market: ''
+  job: 开发者在 macOS 或 Windows 上让 AI 代理处理跨桌面应用的重复性任务（如点击、输入、拖动），同时自己继续在前台使用电脑。
+  job_en: Developers let an AI agent handle repetitive cross-app desktop tasks (clicking, typing, dragging)
+    on macOS or Windows while they keep using the computer in the foreground.
+  pain: 公开材料称产品让代理“在你的窗口后面”操作、前台应用不动，并支持长任务跨多个应用；由此推断，旧做法需要人工切换窗口逐步点击，或让前台自动化占用屏幕并打断当前工作。
+  pain_en: Public materials say the agent operates behind your windows without moving the foreground app
+    and supports long tasks across several apps; the inferred pain is that the old way requires manual
+    window switching and clicking, or foreground automation that occupies the screen and interrupts current
+    work.
+  current_alternative: 人工操作桌面软件，或使用占用前台的自动化脚本与代理；公开材料还提到 OpenAI Skydive 作为被替代的参照。
+  current_alternative_en: Manual operation of desktop software, or automation scripts and agents that
+    occupy the foreground; public materials also cite OpenAI Skydive as the reference being replaced.
+  usage_reason: 推断：相较前台自动化，OpenSkydive 通过 MCP 让代理在后台读取应用的无障碍树与截图并执行点击输入，减少用户切换窗口和等待前台自动化的负担；需要代理处理桌面任务又不打断自身工作的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with foreground automation, OpenSkydive lets the agent read each
+    app''s accessibility tree and screenshots and act via MCP in the background, reducing window switching
+    and waiting for foreground automation; developers who need desktop tasks handled without interrupting
+    their own work would choose it.'

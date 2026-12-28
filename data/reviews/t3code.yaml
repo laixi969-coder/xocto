@@ -245,3 +245,54 @@
     to take over a running session directly, removing the connection-setup step, so developers would choose
     it when away from the desk but still watching a long task or approving the next step; no user feedback
     yet confirms this motive.'
+- id: req-full-t3code-2026-12-28
+  project_slug: t3code
+  level: full
+  reviewed_at: '2026-12-28T02:39:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理长任务期间开发者离开工位就无法查看进度或继续指令的痛点，扫码接管运行中会话的交付路径清晰；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-dc1aa9af9b5ce220
+    - ev-7fc967b0471f7849
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目自述与用户指南，缺少用户评价、issue 讨论或重复使用证据，无法判断开发者是否已把它留在工作流里。
+    evidence_ids:
+    - ev-8d5503e445ccb178
+    - ev-7fc967b0471f7849
+  - gate: model
+    status: insufficient
+    reason: 项目为 MIT 开源且免费，公开材料未披露任何付费路径或买方，钱可能来自 to C 开发者或 to VC，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-dc1aa9af9b5ce220
+    - ev-36a8f3022dfaa682
+  - gate: truth
+    status: insufficient
+    reason: 产品在本机运行服务端并支持远程接管会话，但公开材料未说明自托管方式、会话接管的安全边界与人工确认机制，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-dc1aa9af9b5ce220
+    - ev-7fc967b0471f7849
+  next_validation: 收集 t3code 仓库的 issue 或讨论，确认部署方式、会话接管的安全边界与用户实际使用反馈。
+  market: ''
+  job: 开发者在离开工位或需要从另一台设备继续时，用手机或任意电脑扫码配对，接管正在运行的 Claude Code / Codex 会话并继续下达编码任务。
+  job_en: Developers away from their desk or needing to continue from another device scan to pair with
+    a phone or any computer, take over a running Claude Code / Codex session, and keep issuing coding
+    tasks.
+  pain: 编码代理执行长任务期间，开发者离开电脑就无法查看进度或追加指令，只能等回到工位，任务可能空转或中断；同时多个代理分散在不同界面，切换成本高。
+  pain_en: While a coding agent runs a long task, developers who leave their desk cannot check progress
+    or issue further instructions and must wait until back at the computer, during which the task may
+    idle or stall; agents are also scattered across separate interfaces, raising switching cost.
+  current_alternative: 开发者目前多留在电脑前等待，或通过远程桌面、SSH 连接本机终端；多代理场景下则在 Codex 桌面应用、Claude Desktop、Cursor 等各自界面间切换。
+  current_alternative_en: Developers currently mostly stay at the computer waiting, or connect to the
+    local terminal via remote desktop or SSH; in multi-agent setups they switch between separate interfaces
+    such as the Codex desktop app, Claude Desktop and Cursor.
+  usage_reason: 推断：相较远程桌面或 SSH 需要保持本机在线并手动配置，t3code 在本机运行服务端、用扫码配对在 30 秒内接管运行中的会话，省去连接配置这一步，并把多个代理收进同一界面，因此会在离开工位仍需盯住长任务或同时驱动多个代理时选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with remote desktop or SSH, which require the local machine to
+    stay online and manual setup, t3code runs a server on the local machine and uses scan-to-pair to take
+    over a running session within 30 seconds, removing the connection setup step and consolidating multiple
+    agents into one interface, so developers would choose it when away from their desk but still watching
+    long tasks or driving several agents; no user feedback yet confirms this motive.'

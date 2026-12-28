@@ -43,3 +43,46 @@
     AI puts queries and KTX booking in one assistant entry, potentially reducing switching steps; SK Telecom''s
     call-capacity expansion targets waiting during peak inquiries. Public data on sustained use is still
     missing.'
+- id: req-full-south-koreas-everyones-ai-fixes-answer-errors-expands-featur-2026-12-28
+  project_slug: south-koreas-everyones-ai-fixes-answer-errors-expands-featur
+  level: full
+  reviewed_at: '2026-12-28T02:39:07Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选摘要提到查询信息、KTX 订票和修复回答错误，但现有证据只有词典释义、AI 通用定义和检索查询页，没有可引用的报道原文或用户反馈，无法确认具体痛点与交付。
+    evidence_ids:
+    - ev-db46218cd7e6051f
+    - ev-78dbb70ca2d14f4d
+    - ev-b2ad0d1c96a3ffbe
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Everyone's AI 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 韩国用户在需要查询信息或预订 KTX 车票时，通过电话或 Everyone's AI 提交问题，希望得到可用答案或完成订票；电信客服在通话高峰处理咨询。
+  job_en: Korean users submit questions by phone or through Everyone's AI when they need information or
+    a KTX ticket, expecting a usable answer or completed booking; telecom customer service handles inquiries
+    during call peaks.
+  pain: 候选摘要提到上线两周后修复回答错误，暗示答案可靠性是痛点，但现有证据中没有可引用的报道原文或用户反馈来确认这一痛点。
+  pain_en: The candidate summary mentions answer errors fixed two weeks after launch, suggesting answer
+    reliability is a pain point, but no citable report text or user feedback in the evidence confirms
+    this pain.
+  current_alternative: 用户可能使用普通搜索、电信客服电话或 KTX 官方订票渠道；现有证据未提供这些替代方式的具体使用情况。
+  current_alternative_en: Users may use ordinary search, telecom customer-service calls, or KTX official
+    booking channels; the evidence provides no specifics on usage of these alternatives.
+  usage_reason: 推断：若 Everyone's AI 能把查询与 KTX 订票放进同一助手入口，用户可减少在搜索与订票渠道间切换的步骤；但现有证据未说明交互流程或订票是否真正完成，无法确认选择理由。
+  usage_reason_en: 'Inference: if Everyone''s AI puts queries and KTX booking in one assistant entry,
+    users could reduce switching between search and booking channels; however, the evidence does not describe
+    the interaction flow or whether booking completes, so the reason for choosing it cannot be confirmed.'

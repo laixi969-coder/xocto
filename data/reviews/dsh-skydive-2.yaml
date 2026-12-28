@@ -179,3 +179,48 @@
     commands with streaming micro-actions compress multi-step clicking into one utterance, and 20ms VAD
     barge-in lets users stop before an erroneous action lands, so frequent repetitive desktop operators
     would choose it when they need fast, interruptible cross-app operation.'
+- id: req-full-dsh-skydive-2-2026-12-28
+  project_slug: dsh-skydive-2
+  level: full
+  reviewed_at: '2026-12-28T02:36:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复桌面操作耗时、文本代理无法直接操作界面的问题，语音打断降低误操作代价；这是基于功能描述的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 44 增至 92，说明有开发者关注，但缺少用户反馈、采用案例或讨论，无法判断共识强度；星数只属关注度证据。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+    - ev-05ef1480fa326d4c
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或付费路径；可能由个人开发者或企业按部署付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: truth
+    status: insufficient
+    reason: 材料提到低于 1ms 安全制动，但未说明误操作边界、人工确认和失败恢复机制，交付确定性仍需核验。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  next_validation: 收集该仓库的 issue、讨论或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。
+  market: ''
+  job: Windows 用户在跨多个应用处理重复桌面任务（如批量点击、表单输入、窗口间复制粘贴）时，用语音向 DeepSeek Harness 发出指令，让桌面代理执行点击、输入等操作，并在代理偏离预期时立即打断。
+  job_en: Windows users handling repetitive cross-application desktop tasks (batch clicking, form entry,
+    copy-paste between windows) issue voice commands to DeepSeek Harness so a desktop agent clicks and
+    types, interrupting immediately when it deviates.
+  pain: 手动在多个窗口间切换和重复点击耗时；纯文本代理无法直接操作界面；语音操作若不能即时打断，错误动作会带来风险。公开材料仅以功能描述呈现这些痛点，缺少用户抱怨或案例佐证。
+  pain_en: Switching among windows and repeating clicks is time-consuming; text-only agents cannot operate
+    the interface; voice control without instant interruption risks erroneous actions. Public material
+    presents these pains only as feature descriptions, without user complaints or cases.
+  current_alternative: 用户目前手动操作，或使用脚本、宏和通用桌面自动化工具；这些方案对自然语言指令和即时打断支持有限。
+  current_alternative_en: Users currently act manually or rely on scripts, macros and general desktop
+    automation tools, which offer limited natural-language control and instant interruption.
+  usage_reason: 推断：相较手动切换窗口或预先编写脚本，语音指令加流式微动作可减少逐步点击的负担，20ms VAD 打断让用户能在错误发生前叫停，因此适合高频重复桌面操作者。
+  usage_reason_en: 'Inference: compared with manual window switching or pre-written scripts, voice commands
+    with streaming micro-actions reduce step-by-step clicking, and 20ms VAD barge-in lets users stop errors
+    before they occur, suiting frequent repetitive desktop operators.'

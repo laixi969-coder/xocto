@@ -128,3 +128,49 @@
   usage_reason_en: 'Inference: compared with editing config and restarting the client, it puts connecting,
     listing tools, and editing config in one command line, cutting switching and restarts for Windows
     developers who debug MCP servers often.'
+- id: req-full-mcp-cli-2026-12-28
+  project_slug: mcp-cli
+  level: full
+  reviewed_at: '2026-12-28T02:37:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 开发者接入和排查 MCP 服务器时配置分散、缺少命令行诊断手段的痛点，任务具体；此为工作流结构推理，尚无用户抱怨原文。
+    evidence_ids:
+    - ev-b83e4931573bf370
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数从 219 增至 438 的关注度记录，属规模信号，无 issue、评价或使用记录证明形成采用共识。
+    evidence_ids:
+    - ev-b83e4931573bf370
+    - ev-ba41253e9038308c
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未见定价、赞助或商业授权说明，付费方与收入路径无法判断；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-b83e4931573bf370
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与官方 MCP 检查工具及客户端内置调试的差异，也未确认配置编辑与连接结果能否确定性交付。
+    evidence_ids:
+    - ev-b83e4931573bf370
+  next_validation: 收集该仓库的 issue 与 discussion，确认用户实际反馈的连接失败、工具未暴露与 JSON 配置排查场景。
+  market: ''
+  job: Windows 开发者在接入或排查 MCP 服务器时，处理服务器 JSON 配置与工具清单，完成连接、查看暴露工具并定位连接失败原因。
+  job_en: Windows developers connecting to or troubleshooting MCP servers handle server JSON configuration
+    and tool listings to establish a connection, inspect exposed tools, and locate connection failures.
+  pain: 公开说明显示 MCP 服务器配置以 JSON 形式分散维护，连接失败或工具未暴露时缺少命令行诊断入口，只能反复手工改配置并重启客户端；这是从产品能力与旧流程推出的结构性痛点，尚无用户抱怨原文。
+  pain_en: Public materials show MCP server configuration is maintained as scattered JSON, and when a
+    connection fails or tools are not exposed there is no command-line diagnostic entry, forcing repeated
+    manual edits and client restarts; this is a structural inference from product capability and the old
+    workflow, not quoted user complaints.
+  current_alternative: 手工编辑 JSON 配置文件，配合各 AI 客户端自带的连接界面或日志排查，必要时重启客户端。
+  current_alternative_en: Manually editing JSON config files and relying on each AI client's built-in
+    connection UI or logs for troubleshooting, restarting the client as needed.
+  usage_reason: 推断：相较改配置后重启客户端再翻日志，它把连接、查看工具清单和编辑 JSON 配置收进同一命令行，省去在编辑器与客户端之间来回切换的步骤，适合频繁调试 MCP 服务器的 Windows
+    开发者。
+  usage_reason_en: 'Inference: compared with editing config, restarting the client, and reading logs,
+    it puts connecting, listing tools, and editing JSON config into one command line, removing the back-and-forth
+    between editor and client for Windows developers who debug MCP servers often.'

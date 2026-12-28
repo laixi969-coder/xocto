@@ -180,3 +180,50 @@
     users avoid uploading or pasting files and rewriting prompts before each query, so Windows desktop
     users who frequently process similar local documents would choose it; public material does not specify
     file types, model switching, or result saving, so the reason remains a structural inference.'
+- id: req-full-mentat-ai-2026-12-28
+  project_slug: mentat-ai
+  level: full
+  reviewed_at: '2026-12-28T02:37:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地文件反复上传与提示重写的问题，痛点具体；但文件类型、模型切换与结果保存方式未披露，属工作流结构推理。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页描述与仓库关注数增长，没有用户反馈、issue 讨论或采用证据，无法判断场景共识。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+    - ev-10d04c420a6d90a7
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业支持方式，买方与收入来源在公开材料中缺失。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: truth
+    status: insufficient
+    reason: 本地文件读取涉及隐私与权限边界，材料未说明数据是否上传、如何授权及结果如何保存。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  next_validation: 收集 mentat-ai 仓库 README、issue 与 release 说明，确认支持的文件类型、模型切换方式及本地数据处理与隐私边界。
+  market: ''
+  job: Windows 桌面用户在本地处理文档、笔记或代码文件时，需要让助手直接读取文件上下文来提问、总结或整理内容，并复用自己常用的提示模板完成重复任务。
+  job_en: Windows desktop users working on local documents, notes or code files need an assistant to read
+    file context directly to ask questions, summarize or organize content, and reuse their common prompt
+    templates for repeated tasks.
+  pain: 公开材料只说明产品具备本地文件上下文与可复用提示模板，未给出用户抱怨；据此推断，旧做法下用户需把本地文件反复上传或复制粘贴进网页聊天工具，常用提示每次重写，文件内容外传也带来顾虑。
+  pain_en: Public material only states the product offers local file context and reusable prompt templates,
+    with no user complaints; by inference, the old workflow requires repeatedly uploading or copy-pasting
+    local files into web chat tools and rewriting common prompts each time, with added concern about file
+    content leaving the machine.
+  current_alternative: 网页版聊天助手配合手动上传或复制粘贴文件，或本地脚本调用模型接口；部分桌面客户端也提供文件对话能力。
+  current_alternative_en: Web chat assistants with manual upload or copy-paste, or local scripts calling
+    model APIs; some desktop clients also offer file-based chat.
+  usage_reason: 推断：相较网页聊天需先上传或粘贴文件、再重写提示，产品把文件读取与模板复用放进桌面端同一会话，减少每次准备上下文的步骤；频繁处理同类本地文件的 Windows 用户会在重复任务中选择它。
+  usage_reason_en: 'Inference: compared with web chat requiring upload or paste and prompt rewriting,
+    the product puts file reading and template reuse into one desktop session, cutting the per-task context
+    preparation steps; Windows users handling similar local files repeatedly would choose it for recurring
+    tasks.'

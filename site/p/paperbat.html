@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>Adobe Acrobat 等订阅桌面软件，或在线 PDF 转换网站，以及手工逐份处理；公开材料未展示用户实际切换行为。</dd></div>
+      <div><dt>替代了什么</dt><dd>Adobe Acrobat 等订阅制桌面软件、在线 PDF 转换与编辑网站，以及逐份手工处理或回到源文件重新排版。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 PDF 处理从订阅制桌面软件转向本地离线、可被代理调用的轻量工具。切入可从律所、财税等对文件隐私敏感的团队入手，按批量处理或结果交付收费，而非卖席位。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较订阅软件或在线网站，paperbat 本地离线运行且体积仅 4.6 MB，并通过 CLI 与 MCP 服务让代理直接调用，减少上传步骤和逐份手工操作，因此隐私敏感团队和自动化开发者会在离线或批量场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 paperbat 官方文档或发布说明中关于 MCP 沙箱安全边界、AI 处理环节与人工确认流程的描述。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较订阅软件或在线网站，paperbat 在本地直接改写 PDF 内容流中的文字与图片，省去上传文件与回到源文件重排的步骤，并以 4.6 MB 桌面端、CLI 与 MCP 服务让代理直接调用，因此隐私敏感团队和自动化开发者会在离线或批量场景选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 paperbat 官方仓库 README 与发布说明中关于 MCP 沙箱安全边界、AI 处理环节及人工确认流程的文档更新。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>办公人员在离线或隐私敏感环境下处理合同、论文等 PDF，需要拆分、合并、批注并导出文件；开发者在自动化流程中调用 CLI 或 MCP 服务批量处理 PDF 并返回结果。</p>
-      <p>现有 PDF 工具多为订阅制或需联网上传，隐私敏感文件不便外传，批量处理还要手工重复操作；公开材料未提供用户抱怨或采用数据，痛点强度属于工作流结构推理。</p>
+      <p>办公人员在离线或隐私敏感环境下打开合同、论文等 PDF，直接修改正文文字与嵌入图片、拆分合并页面并导出文件；开发者在自动化流程中通过 CLI 或 MCP 服务批量处理 PDF 并取回结果。</p>
+      <p>公开材料显示产品主打 100% 离线与直接改写 PDF 内容流中的文字和图片；由此推断，旧做法下隐私敏感文件需上传在线工具或依赖订阅制桌面软件，批量处理还要逐份手工操作，且修改正文往往要回到源文件重排。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决离线、隐私敏感环境下处理 PDF 的需求，痛点明确，旧替代是订阅软件或在线网站；这是基于产品说明的工作流结构推理，尚无用户采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较订阅软件或在线网站，paperbat 本地离线运行且体积仅 4.6 MB，并通过 CLI 与 MCP 服务让代理直接调用，减少上传步骤和逐份手工操作，因此隐私敏感团队和自动化开发者会在离线或批量场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 paperbat 官方文档或发布说明中关于 MCP 沙箱安全边界、AI 处理环节与人工确认流程的描述。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决离线、隐私敏感环境下直接修改 PDF 正文与图片并拆分合并的需求；公开材料显示其离线运行并直接改写内容流，旧替代是订阅软件或在线上传，痛点刚性且交付可确定，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较订阅软件或在线网站，paperbat 在本地直接改写 PDF 内容流中的文字与图片，省去上传文件与回到源文件重排的步骤，并以 4.6 MB 桌面端、CLI 与 MCP 服务让代理直接调用，因此隐私敏感团队和自动化开发者会在离线或批量场景选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 paperbat 官方仓库 README 与发布说明中关于 MCP 沙箱安全边界、AI 处理环节及人工确认流程的文档更新。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决离线、隐私敏感环境下处理 PDF 的需求，痛点明确，旧替代是订阅软件或在线网站；这是基于产品说明的工作流结构推理，尚无用户采用数据。</p>
+          <p>它解决离线、隐私敏感环境下直接修改 PDF 正文与图片并拆分合并的需求；公开材料显示其离线运行并直接改写内容流，旧替代是订阅软件或在线上传，痛点刚性且交付可确定，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有 公开代码仓库 项目页与功能说明，缺少用户评价、客户案例或持续采用证据；YouTube 同名频道与 PDF 产品无关，不能作为共识证据。</p>
+          <p>仅有仓库星标与发布说明等关注度信号，缺少用户评价、客户案例或持续使用证据，无法确认用户已将其留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/TargetZero1/paperbat/releases/latest" target="_blank" rel="noopener">paperbat · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目标注免费开源，未披露付费路径；可能靠企业支持或托管服务变现，这是判断而非事实，公开材料没有采购或收入记录。</p>
+          <p>产品标注免费开源，未披露定价或付费路径；可能来自企业支持、托管服务或 to VC，这是判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/TargetZero1/paperbat/releases/latest" target="_blank" rel="noopener">paperbat · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明称可离线直接编辑 PDF 文本与图像，但未说明 AI 参与的具体环节、MCP 沙箱的安全边界及人工确认流程，交付确定性缺少文档支撑。</p>
+          <p>公开材料未说明 AI 参与的具体环节、MCP 沙箱的安全边界与人工确认流程，交付确定性缺少文档支撑。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/TargetZero1/paperbat/releases/latest" target="_blank" rel="noopener">paperbat · 2026-12-10 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -246,7 +255,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 730 个 →
+        AI + 效率 共 737 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -338,7 +347,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

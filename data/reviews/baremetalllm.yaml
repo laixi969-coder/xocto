@@ -209,3 +209,45 @@
     porting and starting a full OS, so developers validating on-device deployment might try it; but the
     repository only shows star growth, with no user feedback, performance data, or repeat-use evidence
     to confirm this rationale.'
+- id: req-full-baremetalllm-2026-12-28
+  project_slug: baremetalllm
+  level: full
+  reviewed_at: '2026-12-28T02:35:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是在无操作系统手机上直接跑 LLM 的实验任务，但公开材料只有“删掉系统仍能跑”的演示，没有用户痛点、性能收益或必须去掉系统层的场景；常规 Android/Linux 推理已可用，属于自嗨式技术演示，需求刚性不足。
+    evidence_ids:
+    - ev-a692c97ce0edf1a3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪仓库 README 与 issue 中公开的推理速度、内存占用、复现步骤及用户反馈，以核验裸机推理的交付确定性与真实使用场景。
+  market: ''
+  job: 嵌入式与端侧开发者在一台 POCO F3 手机上，不经过 Linux 或 Android，直接加载 Qwen3.5 模型并完成一次本地推理，以验证裸机推理路径是否可行。
+  job_en: Embedded and on-device developers want to load Qwen3.5 and complete a local inference run on
+    a POCO F3 phone without Linux or Android, to test whether a bare-metal inference path is feasible.
+  pain: 公开材料只说明删掉操作系统后手机仍能跑 LLM，没有给出用户抱怨、性能瓶颈或必须去掉系统层的理由；常规端侧推理在 Android/Linux 上已可运行，系统层占用内存与启动时间是否构成刚性痛点未被公开事实支持。
+  pain_en: The public material only states that the phone still runs an LLM after deleting the OS; it
+    gives no user complaints, performance bottlenecks, or reason the OS layer must be removed. On-device
+    inference already runs on Android/Linux, and whether OS memory and boot overhead is a rigid pain is
+    not supported by public facts.
+  current_alternative: 现有替代是在 Android 或 Linux 上运行 llama.cpp 等推理框架，或调用云端 API；这些做法保留操作系统层，但已能满足多数端侧推理任务。
+  current_alternative_en: Current alternatives run frameworks such as llama.cpp on Android or Linux, or
+    call cloud APIs; these keep the OS layer but already satisfy most on-device inference tasks.
+  usage_reason: 推断：它把 Rust 内核直接引导到 Qwen3.5 推理，省去移植和启动完整系统的步骤，因此做裸机实验或系统层研究的开发者会尝试；但公开材料没有用户反馈、性能数据或必须去掉系统的场景，无法证明这是刚性选择。
+  usage_reason_en: 'Inference: it boots a Rust kernel straight into Qwen3.5 inference, skipping the step
+    of porting and starting a full OS, so developers doing bare-metal experiments or OS-layer research
+    would try it; but public material has no user feedback, performance data, or scenario requiring OS
+    removal, so it cannot be shown as a rigid choice.'

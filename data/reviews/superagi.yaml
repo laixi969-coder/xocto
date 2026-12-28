@@ -169,3 +169,51 @@
   usage_reason_en: 'Inference: if the assistant can be configured in natural language to run cross-tool
     steps autonomously, teams skip building rules one by one and writing scripts, making it more likely
     to be chosen when processes change often; execution reliability and tool coverage are unverified.'
+- id: req-full-superagi-2026-12-28
+  project_slug: superagi
+  level: full
+  reviewed_at: '2026-12-28T02:39:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队跨工具重复搬运数据的任务，痛点在于人工操作易漏、脚本维护成本高；公开材料仅证明 Agent 可通过 Toolkits 连接外部系统，属工作流结构推理。
+    evidence_ids:
+    - ev-25343e958d5fa8e9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库星标从 267 增至 434 的关注度信号，无客户案例、用户评价或持续使用数据，无法判断团队是否认可其自动化效果。
+    evidence_ids:
+    - ev-6f914f0c527f7203
+    - ev-d27d8894a967d686
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价与付费方；可能按席位或执行量向团队收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-25343e958d5fa8e9
+  - gate: truth
+    status: challenged
+    reason: 官网称其为 24×7 销售 Agent，登录页称 All-in-One AI CRM，与开源仓库的通用 Agent 平台定位不一致，且未核验工具范围与人工确认机制。
+    evidence_ids:
+    - ev-858fe33fb265c672
+    - ev-5ade96630892b9cb
+    - ev-25343e958d5fa8e9
+  next_validation: 查看 SuperAGI 官方文档或定价页，确认支持的工具清单、执行失败时的人工确认机制与收费方式。
+  market: ''
+  job: 运营或业务团队在多个 SaaS 工具之间反复搬运数据、触发后续动作时，需要配置一个能跨工具执行步骤的助手，把整条流程自动跑完。
+  job_en: Operations or business teams that repeatedly move data and trigger follow-up actions across
+    multiple SaaS tools need to configure an assistant that executes steps across tools to complete the
+    whole workflow.
+  pain: 公开材料只说明 SuperAGI 的 Agent 可通过 Toolkits 与外部系统和第三方插件交互，未提供用户抱怨；按工作流结构推理，跨工具流程靠人工复制粘贴或维护脚本，步骤多、易漏、改动成本高。
+  pain_en: Public materials only state that SuperAGI agents interact with external systems and third-party
+    plugins via Toolkits, with no user complaints; by workflow inference, cross-tool processes rely on
+    manual copy-paste or maintained scripts, with many steps, easy omissions and high change cost.
+  current_alternative: 团队通常用 Zapier、Make 等规则式自动化，或由员工手工在工具间操作；公开材料未说明 SuperAGI 用户实际从哪种替代迁移而来。
+  current_alternative_en: Teams typically use rule-based automation such as Zapier or Make, or have staff
+    operate manually across tools; public materials do not show which alternative SuperAGI users actually
+    migrated from.
+  usage_reason: 推断：若助手能按自然语言配置跨工具步骤并自主执行，团队可省去逐条搭建规则和写脚本的步骤，在流程频繁变化时更可能选择；但执行可靠性与工具覆盖尚未核验。
+  usage_reason_en: 'Inference: if the assistant can be configured in natural language to run cross-tool
+    steps autonomously, teams skip building rules one by one and writing scripts, making it more likely
+    to be chosen when processes change often; execution reliability and tool coverage are unverified.'

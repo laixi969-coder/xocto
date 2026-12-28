@@ -289,3 +289,49 @@
     CorpDock deploys on a single 2C4G Docker host inside existing IM, executes actions through pluggable
     interfaces, and routes key steps through human approval, reducing setup and copy-paste burden, so
     budget-constrained teams needing local data would choose it for repetitive approvals and lookups.'
+- id: req-full-corpdock-2026-12-28
+  project_slug: corpdock
+  level: full
+  reviewed_at: '2026-12-28T02:36:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决中小企业在现有 IM 内处理审批与跨系统操作的需求，痛点是缺少 AI 工程团队且担心数据出域；2C4G 单机部署与人工审批接口使交付路径可确定，属工作流结构推理，具体业务系统覆盖未核验。
+    evidence_ids:
+    - ev-8896b3e77d9272ac
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 528 增至 833，说明开发者关注度上升，但缺少用户评价、客户案例或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-b298980628b93dc3
+    - ev-8896b3e77d9272ac
+  - gate: model
+    status: insufficient
+    reason: 开源自托管模式可能通过部署服务或企业支持收费，但公开材料没有定价、付费客户或采购记录，买方与收费路径未核验。
+    evidence_ids:
+    - ev-8896b3e77d9272ac
+  - gate: truth
+    status: insufficient
+    reason: 产品提供通用 HITL 审批接口，方向上贴近可控交付，但缺少实际部署案例、审批流程覆盖与结果核验材料，承诺能否确定性交付尚未证实。
+    evidence_ids:
+    - ev-8896b3e77d9272ac
+  next_validation: 收集 CorpDock 官方文档或仓库 issue/discussion 中的实际部署案例与审批流程示例，确认其接入的业务系统与人工审批边界。
+  market: ''
+  job: 中小企业 IT 或运营人员在飞书、钉钉、企微里收到审批、查询或跨系统操作请求时，把请求交给自托管的 AI Agent，由 Agent 调用可插拔接口执行，关键动作经人工审批后交付结果。
+  job_en: SME IT or operations staff who receive approval, lookup, or cross-system requests inside Feishu,
+    DingTalk, or WeCom hand them to a self-hosted AI agent that calls pluggable interfaces and completes
+    key actions after human approval.
+  pain: 公开材料只说明产品定位，未给出用户抱怨；结构推理是：中小企业没有专职 AI 工程团队，跨系统操作要在多个后台间切换，而直接用公有云 Agent 又担心数据出域与权限失控。
+  pain_en: Public materials state only the product positioning, not user complaints; the structural inference
+    is that SMEs lack dedicated AI engineering staff, must switch among backends for cross-system actions,
+    and hesitate to use public-cloud agents over data-residency and permission-control concerns.
+  current_alternative: 人工在 IM 与各业务后台之间复制粘贴、逐条审批，或采购价格较高的企业级 Agent 平台。
+  current_alternative_en: Staff manually copy between IM and business backends and approve item by item,
+    or buy expensive enterprise agent platforms.
+  usage_reason: 推断：相较人工跨后台切换，CorpDock 把 Agent 部署在 2C4G 单机并接入现有 IM，关键动作走人工审批，减少自建 Agent 基础设施与逐条搬运的负担，因此预算有限又要求数据留在本地的团队会优先试用。
+  usage_reason_en: 'Inference: versus manual backend switching, CorpDock runs the agent on a single 2C4G
+    machine inside existing IM and routes key actions through human approval, cutting the burden of building
+    agent infrastructure and manual copying, so budget-constrained teams needing local data will try it
+    first.'

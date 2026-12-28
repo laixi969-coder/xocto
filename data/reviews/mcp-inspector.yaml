@@ -127,3 +127,47 @@
     and lists tools and resources, compressing repeated calls into a single post-connection checklist
     review; developers building or integrating MCP servers would choose it when they need to confirm capability
     exposure.'
+- id: req-full-mcp-inspector-2026-12-28
+  project_slug: mcp-inspector
+  level: full
+  reviewed_at: '2026-12-28T02:37:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 MCP 服务器开发者确认工具与资源是否正确暴露的需求；公开说明支持连接并展示清单，痛点与交付闭环属工作流推理，任务具体且不核对就无法确认能力。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 220 增至 437 只反映关注度，不能证明持续采用；缺少 issue、讨论或用户反馈说明开发者是否实际用它完成能力核对。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+    - ev-5b12357f116c45a4
+  - gate: model
+    status: insufficient
+    reason: 公开材料仅显示为开源调试工具，未见定价、赞助或商业授权说明；钱可能来自开发者自用或企业工具链采购，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  - gate: truth
+    status: insufficient
+    reason: 未核验它与官方 MCP 检查器的差异，也未确认连接失败、清单为空等边界下能否确定性交付可核对的列表。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  next_validation: 收集该仓库的 issue 与 discussion，确认开发者实际反馈的 MCP 服务器连接与工具资源清单核对场景。
+  market: ''
+  job: 开发者在调试自己编写或接入的 MCP 服务器时，连接该服务器并核对它实际暴露的工具与资源清单，确认能力是否按预期注册。
+  job_en: Developers debugging an MCP server they built or integrated connect to it and verify the tools
+    and resources it actually exposes, confirming capabilities are registered as intended.
+  pain: 公开材料只说明该工具用于连接 MCP 服务器并展示工具与资源；痛点来自工作流推理：服务器暴露清单错误时，开发者缺少直接查看手段，只能靠日志或客户端试错，排查成本高。
+  pain_en: 'Public material only states the tool connects to MCP servers and shows exposed tools and resources;
+    the pain is inferred from workflow structure: when exposure is wrong, developers lack a direct view
+    and must rely on logs or client trial and error, making diagnosis costly.'
+  current_alternative: 在 AI 客户端里逐个调用工具试错，或阅读服务器日志排查暴露问题。
+  current_alternative_en: Trying tools one by one in an AI client, or reading server logs to troubleshoot
+    exposure issues.
+  usage_reason: 推断：相较在客户端里逐个试错，它直接连接服务器并列出工具与资源，省去反复调用和翻日志的步骤，适合正在开发或接入 MCP 服务器的开发者。
+  usage_reason_en: 'Inference: compared with trial and error in a client, it connects directly and lists
+    tools and resources, removing repeated calls and log reading for developers building or integrating
+    MCP servers.'

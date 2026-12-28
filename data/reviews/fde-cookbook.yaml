@@ -693,3 +693,56 @@
     system design recipe per day, reducing the burden of assembling a learning path and setting up sample
     environments; prospective or newly hired FDEs would choose it when needing to quickly build on-site
     delivery skills (inference).
+- id: req-full-fde-cookbook-2026-12-28
+  project_slug: fde-cookbook
+  level: full
+  reviewed_at: '2026-12-28T02:36:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 FDE 需要同时掌握 AI 系统设计与客户沟通技能、却缺少端到端可运行范例的需求；公开材料（ev-5b81aa5381fa05e0）显示其以 30 个配方加可运行应用覆盖架构、数据管道、部署与客户技能，痛点与交付闭环可由工作流结构推理成立，但属推理而非用户口述。
+    evidence_ids:
+    - ev-5b81aa5381fa05e0
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 357 增至 464（ev-5b81aa5381fa05e0、ev-5b171f48711cb6ca），说明社区关注度上升，但收藏与关注只属规模信号，缺少 issue、讨论或用户反馈证明目标
+      FDE 会持续使用或将其留在学习工作流中。
+    evidence_ids:
+    - ev-5b81aa5381fa05e0
+    - ev-5b171f48711cb6ca
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或变现路径；作为开源学习资源，钱可能来自 to C 订阅、to B 培训或 to VC 赞助，这是判断而非已验证事实，缺少付费或采购记录。
+    evidence_ids:
+    - ev-5b81aa5381fa05e0
+  - gate: truth
+    status: insufficient
+    reason: 公开材料仅说明每日发布配方并附可运行应用（ev-5b81aa5381fa05e0），缺少部署文档、可复现实测或 issue 记录来确认 30 个应用能否稳定运行，以及客户沟通类内容的人工与安全边界如何界定。
+    evidence_ids:
+    - ev-5b81aa5381fa05e0
+  next_validation: 追踪 fde-cookbook 公开仓库的 issue、discussion 与 README 部署文档，确认是否有目标 FDE 报告实际运行配方应用、替代了何种旧学习流程，以及是否出现付费或赞助记录。
+  market: ''
+  job: 一名准备或正在从事 Forward Deployed Engineer（AI 现场部署工程师）工作的开发者，在需要把 AI 系统从设计推进到客户现场可运行部署时，处理架构设计、数据管道、模型部署与客户沟通等材料，要完成一套可复用的端到端部署方案。
+  job_en: A developer preparing for or working as a Forward Deployed Engineer, when moving an AI system
+    from design to a runnable customer-site deployment, works through architecture design, data pipelines,
+    model deployment and customer communication materials to produce a reusable end-to-end deployment
+    plan.
+  pain: 公开材料（ev-5b81aa5381fa05e0）显示 FDE 需要同时掌握 AI 系统设计与“代码教不了的客户技能”，但未给出用户抱怨或采用数据；从工作流结构推断，这类角色常缺少把架构、数据管道、部署与客户沟通串成一条可运行链路的现成范例，只能零散拼凑教程与模板，不解决的后果是现场交付反复试错、方案难以复用。
+  pain_en: Public material (ev-5b81aa5381fa05e0) shows FDEs must combine AI system design with 'customer
+    skills code won't teach', but gives no user complaints or adoption data; by workflow-structure inference,
+    this role often lacks ready examples that chain architecture, data pipelines, deployment and customer
+    communication into one runnable path, forcing piecemeal tutorials and templates, with the consequence
+    of repeated trial-and-error on site and hard-to-reuse plans.
+  current_alternative: 公开材料未直接描述替代方式；从项目定位推断，用户当前多依赖零散的官方文档、通用 AI 教程、个人博客与临时拼凑的示例代码来学习 FDE 技能，缺少按日推进、附带可运行应用的成套配方。
+  current_alternative_en: Public material does not directly describe alternatives; inferred from the project's
+    positioning, users currently rely on scattered official docs, generic AI tutorials, personal blogs
+    and ad-hoc sample code to learn FDE skills, lacking a day-by-day set of recipes with runnable apps.
+  usage_reason: 推断：相较零散教程，该资源以每日一个配方并附可运行应用的方式，把架构设计、数据管道、模型部署与客户沟通放进同一条可执行链路，减少用户自行拼装示例、验证代码能否跑通的那一步负担，因此准备转岗或需要快速补齐
+    FDE 端到端能力的开发者会在系统学习时选择它。
+  usage_reason_en: 'Inference: compared with scattered tutorials, this resource pairs one recipe per day
+    with a runnable app, placing architecture design, data pipelines, model deployment and customer communication
+    in one executable chain, removing the step of assembling samples and checking whether code runs; developers
+    preparing to move into FDE roles or quickly building end-to-end FDE capability would therefore choose
+    it for structured learning.'

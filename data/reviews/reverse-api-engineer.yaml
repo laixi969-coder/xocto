@@ -41,3 +41,46 @@
     analyzing each page and hand-writing type definitions; teams needing stable calls to specific sites
     would choose it when no public API exists, but accuracy and maintenance cost of generated code are
     unverified.'
+- id: req-full-reverse-api-engineer-2026-12-28
+  project_slug: reverse-api-engineer
+  level: full
+  reviewed_at: '2026-12-28T02:38:49Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要称其把无公开 API 的网站转为带类型客户端，但所引证据均为反向音频、反向电话查询等无关页面，无法还原用户任务、痛点或交付闭环。
+    evidence_ids:
+    - ev-fb5ddb203846c158
+    - ev-e2448c1a0f3d4ceb
+    - ev-f3548a2ab37a482d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Reverse API Engineer 官网或仓库 README 中关于输入网站、生成代码类型与可运行性的官方说明。
+  market: ''
+  job: 开发者在目标网站没有公开 API 时，希望把网站页面转换为带类型的 API 客户端，以便程序稳定调用页面数据。
+  job_en: Developers want to convert a website without a public API into a typed API client so programs
+    can reliably call its page data.
+  pain: 公开材料没有提供任何开发者关于手写爬虫、维护类型定义或网站改版后失效的痛点证据；现有证据全部指向反向音频、反向电话查询等无关产品。
+  pain_en: The public materials provide no developer evidence about the pain of hand-writing scrapers,
+    maintaining type definitions, or breakage after site redesigns; all available evidence points to unrelated
+    products such as reverse audio and reverse phone lookup.
+  current_alternative: 公开材料未记录目标用户当前如何绕过该问题；手写爬虫、无代码抓取工具或第三方数据接口只是基于任务类型的推测，没有证据支持。
+  current_alternative_en: The public materials do not record how target users currently work around this
+    problem; hand-written scrapers, no-code scraping tools, or third-party data APIs are only inferences
+    from the task type and are not supported by evidence.
+  usage_reason: 无法从现有证据判断用户为何会选择它：材料没有说明产品如何解析页面、生成何种代码、交付是否可运行，也没有任何用户反馈或案例。
+  usage_reason_en: 'It is impossible to judge from the available evidence why users would choose it: the
+    materials do not explain how the product parses pages, what code it generates, or whether the output
+    is runnable, and there is no user feedback or case study.'

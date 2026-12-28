@@ -39,3 +39,51 @@
   usage_reason_en: 'Inference: compared with switching among government portals, the agent takes a request
     in one conversational entry and points to the matching service, cutting the step of deciding which
     department to use, so citizens handling infrequent procedures would choose it.'
+- id: req-full-大武汉客户端升级为新闻服务城市应用智能体-2026-12-28
+  project_slug: 大武汉客户端升级为新闻服务城市应用智能体
+  level: full
+  reviewed_at: '2026-12-28T02:39:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决市民在分散的政务与生活服务入口间查找困难、不知该找哪个部门的需求，旧替代是分别搜索网站、公众号或打热线；报道确认客户端升级为“新闻+服务”智能体，但未说明接收材料、执行动作与交付，价值判断为工作流结构推理。
+    evidence_ids:
+    - ev-c7d03d6c5320b5b5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有升级为智能体的报道，缺少用户使用量、服务办结率、采用规模或用户评价，无法判断市民是否已形成使用共识；其余检索结果为通用AI定义，不能归因到该产品。
+    evidence_ids:
+    - ev-c7d03d6c5320b5b5
+    - ev-8d032ec36aca1b46
+  - gate: model
+    status: insufficient
+    reason: 买方可能是地方媒体或政务部门，但报道未披露定价、采购、收费或分成方式，付费路径为推断而非已验证事实。
+    evidence_ids:
+    - ev-c7d03d6c5320b5b5
+  - gate: truth
+    status: insufficient
+    reason: 报道未说明智能体能否真正办结服务、信息准确性如何保障、人工兜底边界在哪，交付确定性无法核对。
+    evidence_ids:
+    - ev-c7d03d6c5320b5b5
+  next_validation: 追踪大武汉客户端或长江日报官方发布的升级说明与功能页，核验智能体可办理的具体服务清单、办结率及人工兜底机制。
+  market: ''
+  job: 武汉市民在需要办理或查询本地政务、生活服务及本地新闻时，在“大武汉”客户端内用自然语言提出需求，由智能体给出对应信息或办理指引，完成一次查询或找到正确办理入口。
+  job_en: Wuhan residents who need to look up or handle local government, life services or local news
+    state their need in natural language inside the Da Wuhan client and receive matching information or
+    handling guidance, completing a lookup or locating the right service entry.
+  pain: 本地政务与生活服务分散在多个网站、公众号和热线之间，市民往往不清楚该找哪个部门或哪个页面，需要反复搜索、切换入口或打电话询问；公开报道只确认客户端升级为“新闻+服务”智能体，未披露具体痛点数据，痛点为基于入口分散的结构推理。
+  pain_en: Local government and life services are scattered across websites, official accounts and hotlines,
+    so residents often do not know which department or page to use and must search repeatedly, switch
+    entries or call in; the public report only confirms the client was upgraded into a news-plus-service
+    agent and gives no pain data, so the pain is a structural inference from fragmented entry points.
+  current_alternative: 市民分别搜索政务网站、微信公众号、拨打热线电话，或在新闻客户端内自行翻找栏目与链接。
+  current_alternative_en: Residents separately search government websites, WeChat official accounts, call
+    hotlines, or manually browse sections and links inside the news client.
+  usage_reason: 推断：相较在多个政务入口间逐个切换，智能体在一个对话入口内接收自然语言请求并直接指向对应服务或给出办理指引，省去市民自行判断该找哪个部门、该点哪个页面的步骤，因此办理低频政务事项、不熟悉入口的市民会在客户端内选择它；报道未说明具体动作与交付，此为结构推理而非用户反馈。
+  usage_reason_en: 'Inference: instead of switching among several government entries, the agent takes
+    a natural-language request in one conversational entry and points directly to the matching service
+    or gives handling guidance, removing the step of deciding which department or page to use, so residents
+    handling infrequent procedures and unfamiliar with the entries would choose it; the report does not
+    specify the actions or delivery, so this is structural reasoning rather than user feedback.'

@@ -591,3 +591,52 @@
     and batch PDF conversion directly into MCP/CLI calls inside an AI coding environment, removing the
     CAD install/licensing and format-conversion steps; engineering or manufacturing teams lacking CAD
     licenses that need batch DWG/DXF processing would choose it when drawings arrive.'
+- id: req-full-maiyulao-cad-2026-12-28
+  project_slug: maiyulao-cad
+  level: full
+  reviewed_at: '2026-12-28T02:37:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程图纸算量、审图和改图依赖 CAD 软件及人工核对的问题，输入、动作和交付可还原；具体精度仍待核验。
+    evidence_ids:
+    - ev-fcf7f3e5d77b3f23
+    - ev-0ebed0dda3efa624
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从782增至1,019，说明开发者关注上升，但没有用户评价或客户案例证明工程团队已持续采用。
+    evidence_ids:
+    - ev-fcf7f3e5d77b3f23
+    - ev-0ebed0dda3efa624
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费客户或收入路径；可能的买方是工程与制造团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-fcf7f3e5d77b3f23
+    - ev-0ebed0dda3efa624
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明算量、审图和改图的精度、人工复核边界及错误责任，尚不能确认交付可确定性发生。
+    evidence_ids:
+    - ev-fcf7f3e5d77b3f23
+    - ev-0ebed0dda3efa624
+  next_validation: 收集仓库 issue、讨论或可复现实测，核验 DWG/DXF 算量、审图和改图结果的精度及人工复核边界。
+  market: ''
+  job: 工程或制造团队收到 DWG/DXF 图纸后，需要在没有 AutoCAD 或 ODA 的环境中读取图纸，提取材料清单、尺寸和版本差异，完成算量或审图，并修改图纸或导出矢量 PDF。
+  job_en: Engineering or manufacturing teams receiving DWG/DXF drawings need to read them without AutoCAD
+    or ODA, extract bills of materials, dimensions and version differences, complete quantity takeoff
+    or drawing review, and edit drawings or export vector PDFs.
+  pain: 公开材料显示，图纸算量、审图和改图通常依赖 AutoCAD、ODA 或人工逐项核对；软件许可、格式转换和重复检查会拖慢交付，缺少这些工具的团队难以直接处理 DWG/DXF。
+  pain_en: Public materials indicate that quantity takeoff, drawing review and editing usually depend
+    on AutoCAD, ODA or manual item-by-item checks; software licenses, format conversion and repeated checks
+    slow delivery, and teams without these tools struggle to process DWG/DXF directly.
+  current_alternative: 使用 AutoCAD、ODA 工具或人工在图纸中测量、统计材料并比对版本，再把结果整理成表格或 PDF。
+  current_alternative_en: Using AutoCAD, ODA tools or manual measurement and material counting in drawings,
+    then comparing versions and compiling results into spreadsheets or PDFs.
+  usage_reason: 推断：它把图纸读取、测量、材料清单和差异检查放进 AI 编程环境，减少先安装 CAD 软件、转换格式再人工逐项核对的步骤；需要快速处理 DWG/DXF 且缺少 CAD 许可的工程或制造团队可能因此选择它。
+  usage_reason_en: 'Inference: it places drawing reading, measurement, bill-of-materials and difference
+    checks inside an AI coding environment, reducing the steps of installing CAD software, converting
+    formats and manually checking items; engineering or manufacturing teams needing fast DWG/DXF processing
+    without CAD licenses may choose it.'

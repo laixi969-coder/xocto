@@ -633,3 +633,44 @@
     and drives the agent through a terminal TUI, reducing manual credential handling and public tunnel
     setup; developers hitting quota limits who do not want to expose endpoints would choose it in local
     or private-network settings.'
+- id: req-full-agx-2026-12-28
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-28T02:35:14Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 产品摘要描述了配额受限与私有网络暴露两个痛点，但公开证据中没有用户抱怨、issue 或案例说明不解决的代价与频率，无法确认痛点刚性。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 agx 项目仓库的 README、issue 与 discussion，确认是否有开发者报告 Gemini 配额限制或私有端点暴露的具体场景及采用记录。
+  market: ''
+  job: 开发者在本地或私有网络中运行 Antigravity/Gemini 子代理时，需要把 Gemini Web Agent 能力接入自己的 agent 工作流，并通过私有 HTTPS MCP 通道和终端
+    TUI 驱动任务完成。
+  job_en: Developers running Antigravity/Gemini subagents locally or in a private network need to bridge
+    Gemini Web Agent capabilities into their agent workflow and drive tasks through a private HTTPS MCP
+    channel and terminal TUI.
+  pain: 公开材料只给出产品摘要，未提供用户抱怨、issue 或案例来证明 Gemini API 配额限制和端点暴露风险造成了何种具体代价、发生频率或后果。
+  pain_en: Public materials provide only a product summary; no user complaints, issues, or cases show
+    the concrete cost, frequency, or consequence of Gemini API quota limits or endpoint exposure risk.
+  current_alternative: 公开材料未说明开发者目前如何绕过配额限制或私有网络暴露问题，例如直接使用 Gemini API、自建代理或手动切换账号等旧做法。
+  current_alternative_en: Public materials do not describe how developers currently work around quota
+    limits or private-network exposure, such as using the Gemini API directly, self-hosting a proxy, or
+    manually switching accounts.
+  usage_reason: 推断：若配额确实受限且端点不能公网暴露，开发者可能因 agx 把 Web Agent 能力桥接到子代理并走 Tailscale 私有通道而选择它；但公开材料未给出用户反馈或案例支持这一动机。
+  usage_reason_en: 'Inference: if quota is genuinely constrained and endpoints cannot be exposed publicly,
+    developers might choose agx because it bridges Web Agent capabilities into subagents over a private
+    Tailscale channel; however, public materials provide no user feedback or cases supporting this motivation.'

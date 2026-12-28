@@ -83,3 +83,51 @@
   usage_reason_en: 'Inference: versus manual searching, it centralizes prompts and offers status diagnostics
     and one-click rollback, cutting the steps to locate a broken version and restore it; DSH users who
     switch modes often and need to return to a working config would pick it when troubleshooting.'
+- id: req-full-dsh-pojia-2-2026-12-28
+  project_slug: dsh-pojia-2
+  level: full
+  reviewed_at: '2026-12-28T02:36:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决提示词在模式切换后失效、出错难定位与难恢复的需求；公开说明给出多模式适配、状态诊断与一键回滚的输入—动作—交付闭环，属工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与自测 100% 通过的声明，星标只反映关注度，缺少 issue、讨论或用户反馈证明提示词维护者已形成稳定采用。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+    - ev-bf46737a3deb8893
+  - gate: model
+    status: insufficient
+    reason: 项目标注免费开源，未披露定价、赞助或企业交付路径；可能的付费方是使用 DSH 的开发者或团队，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  - gate: truth
+    status: insufficient
+    reason: 自测通过不等于真实 DSH 环境中回滚可确定性交付，公开材料缺少部署文档、适配范围说明与可复现实测记录。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  next_validation: 追踪该仓库的 issue、discussion 与发布说明，收集真实用户报告的提示词失效排查与回滚实测记录。
+  market: ''
+  job: 使用 DSH 的开发者或提示词维护者在切换模式、排查提示词失效时，需要管理多套提示词配置，并在出错后回滚到可用版本，以继续完成当前任务。
+  job_en: Developers or prompt maintainers using DSH need to manage multiple prompt configurations when
+    switching modes or diagnosing prompt failures, and roll back to a working version so they can continue
+    their current task.
+  pain: 公开材料显示该工具主打多模式适配、状态诊断与一键回滚，说明其针对的痛点是提示词在模式切换后失效、出错时难以定位原因、也难恢复到上一可用版本；这是基于产品说明的结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: The public description emphasizes multi-mode adaptation, status diagnostics and one-click rollback,
+    implying the pain is that prompts break after mode switches and are hard to diagnose or restore to
+    a previous working version; this is structural inference from product documentation, not user-reported
+    pain.
+  current_alternative: 旧做法是手工复制粘贴提示词、在聊天记录或零散文本文件中翻找旧版本，出错后凭记忆重写；公开材料未提供用户实际采用这些替代方式的记录。
+  current_alternative_en: The old approach is manually copying prompts, searching chat history or scattered
+    text files for old versions, and rewriting from memory after a failure; public materials contain no
+    record of users actually doing this.
+  usage_reason: 推断：相较手工翻找与重写，它把多套提示词集中管理，并通过状态诊断指出失效环节、用一键回滚直接恢复上一可用版本，减少定位和手工复原的步骤，因此频繁切换模式的 DSH 用户会在提示词失效时选择它。
+  usage_reason_en: 'Inference: compared with manual searching and rewriting, it centralizes multiple prompt
+    sets, uses status diagnostics to pinpoint the failing step, and restores the last working version
+    with one-click rollback, cutting the steps to locate and manually rebuild a broken prompt, so DSH
+    users who switch modes often would choose it when a prompt fails.'

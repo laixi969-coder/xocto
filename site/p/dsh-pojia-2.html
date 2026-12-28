@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>手工复制提示词、在聊天记录中翻找旧版本，或自行维护零散文件来保存可用配置。</dd></div>
+      <div><dt>替代了什么</dt><dd>旧做法是手工复制粘贴提示词、在聊天记录或零散文本文件中翻找旧版本，出错后凭记忆重写；公开材料未提供用户实际采用这些替代方式的记录。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是提示词维护正从手工复制走向版本化与回滚；切入可从需要稳定复现提示词的开发团队或垂直工作流入手，卖可审计的配置管理，而非再做一个提示词库。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工翻找，它把提示词集中管理并提供状态诊断与一键回滚，减少定位失效版本和手工恢复的步骤；频繁切换模式、需要快速回到可用配置的 DSH 用户会在排查失效时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 issue、讨论或发布说明中的真实使用反馈与回滚实测记录，确认适配范围与回滚可复现性。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工翻找与重写，它把多套提示词集中管理，并通过状态诊断指出失效环节、用一键回滚直接恢复上一可用版本，减少定位和手工复原的步骤，因此频繁切换模式的 DSH 用户会在提示词失效时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与发布说明，收集真实用户报告的提示词失效排查与回滚实测记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 DSH 的开发者或提示词维护者在切换模式、排查提示词失效时，需要管理多套提示词、运行状态诊断，并把配置回滚到可用版本。</p>
-      <p>公开材料称其解决提示词管理、多模式适配与状态诊断、一键回滚，推断痛点在提示词分散、切换模式后失效、出错时难以定位并恢复上一版。</p>
+      <p>使用 DSH 的开发者或提示词维护者在切换模式、排查提示词失效时，需要管理多套提示词配置，并在出错后回滚到可用版本，以继续完成当前任务。</p>
+      <p>公开材料显示该工具主打多模式适配、状态诊断与一键回滚，说明其针对的痛点是提示词在模式切换后失效、出错时难以定位原因、也难恢复到上一可用版本；这是基于产品说明的结构推理，尚无用户抱怨或案例直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决提示词切换后失效、出错难恢复的需求，回滚与诊断对应可核对结果；这是基于产品动作与旧流程的结构推理，公开材料未给出用户反馈或失败率数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工翻找，它把提示词集中管理并提供状态诊断与一键回滚，减少定位失效版本和手工恢复的步骤；频繁切换模式、需要快速回到可用配置的 DSH 用户会在排查失效时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 issue、讨论或发布说明中的真实使用反馈与回滚实测记录，确认适配范围与回滚可复现性。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决提示词在模式切换后失效、出错难定位与难恢复的需求；公开说明给出多模式适配、状态诊断与一键回滚的输入—动作—交付闭环，属工作流结构推理，尚无用户反馈佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工翻找与重写，它把多套提示词集中管理，并通过状态诊断指出失效环节、用一键回滚直接恢复上一可用版本，减少定位和手工复原的步骤，因此频繁切换模式的 DSH 用户会在提示词失效时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与发布说明，收集真实用户报告的提示词失效排查与回滚实测记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决提示词切换后失效、出错难恢复的需求，回滚与诊断对应可核对结果；这是基于产品动作与旧流程的结构推理，公开材料未给出用户反馈或失败率数据。</p>
+          <p>它解决提示词在模式切换后失效、出错难定位与难恢复的需求；公开说明给出多模式适配、状态诊断与一键回滚的输入—动作—交付闭环，属工作流结构推理，尚无用户反馈佐证痛点强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有 61 个仓库星标与自测声明，属关注度与自述，缺少用户反馈或重复使用证据，无法判断是否形成稳定采用共识。</p>
+          <p>仅有仓库星标与自测 100% 通过的声明，星标只反映关注度，缺少 issue、讨论或用户反馈证明提示词维护者已形成稳定采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://joranemla.github.io/dsh-pojia/" target="_blank" rel="noopener">dsh-pojia · 2026-12-24 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目免费开源，未披露付费路径或商业交付方式；付费方可能是个人开发者或团队，这是判断而非已验证事实。</p>
+          <p>项目标注免费开源，未披露定价、赞助或企业交付路径；可能的付费方是使用 DSH 的开发者或团队，但这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>自测 100% 通过不等于真实环境可确定性回滚，缺少部署文档、适配范围说明与可复现实测记录。</p>
+          <p>自测通过不等于真实 DSH 环境中回滚可确定性交付，公开材料缺少部署文档、适配范围说明与可复现实测记录。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -232,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -324,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

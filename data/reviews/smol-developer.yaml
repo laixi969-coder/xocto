@@ -128,3 +128,49 @@
   usage_reason_en: 'Inference: versus file-by-file hand-building, it plans and generates locally in one
     pass, removing per-file creation and cloud round trips; Windows developers under code-egress restrictions
     are more likely to pick it when starting a project.'
+- id: req-full-smol-developer-2026-12-28
+  project_slug: smol-developer
+  level: full
+  reviewed_at: '2026-12-28T02:39:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决新项目初始化时重复搭骨架、又不想把代码交给云端的痛点，旧做法是手工创建或云端生成后复制；公开材料仅说明定位，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数从 223 增至 437 的关注度变化，没有用户评价、客户案例或重复使用证据，无法判断采用共识；星数只反映关注度。
+    evidence_ids:
+    - ev-4ad4c49860516835
+    - ev-8f0a41fa350ec4b4
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径、部署方式或商业主体；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成结果如何校验、失败如何处理以及人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  next_validation: 收集该仓库的 issue、discussion 或发布说明，核验本地生成骨架的实际输入输出、失败处理与人工确认流程。
+  market: ''
+  job: 开发者在 Windows 上启动新项目时，把需求描述交给本地编码代理，先得到规划再生成项目骨架和可读代码，随后自行检查结果。
+  job_en: When starting a new project on Windows, a developer hands a requirements description to a local
+    coding agent, gets a plan first, then generated project scaffolding and readable code, and reviews
+    the output themselves.
+  pain: 新项目初始化要重复创建目录、配置和样板代码；若改用云端编码助手，代码需上传，受代码外传限制的团队无法采用。公开材料只说明产品定位，未给出用户抱怨或采用数据，痛点强度属工作流结构推理。
+  pain_en: Project initialization means repetitive directory, config, and boilerplate creation; cloud
+    coding assistants require uploading code, which teams under code-egress restrictions cannot do. Public
+    material states only the product positioning, with no user complaints or adoption data, so pain intensity
+    is a workflow-structure inference.
+  current_alternative: 开发者手工创建目录、配置与样板代码，或使用云端编码助手生成后再复制回本地，也可用脚手架模板工具。
+  current_alternative_en: Developers hand-create directories, configs, and boilerplate, or use cloud coding
+    assistants and copy results back locally, or use scaffold template tools.
+  usage_reason: 推断：相较手工逐文件搭建，它把规划与生成放在本地一次完成，省去逐文件创建和云端往返；受代码外传限制的 Windows 开发者在新项目起步时会因此选择它。
+  usage_reason_en: 'Inference: compared with hand-building file by file, it plans and generates locally
+    in one pass, removing file-by-file creation and cloud round trips; Windows developers under code-egress
+    restrictions would choose it when starting a new project.'

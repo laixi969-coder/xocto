@@ -128,3 +128,55 @@
     centralizes coding-agent skill materials into directly usable entries, removing the step of rewriting
     and adapting per agent; developers standardizing task instructions across several coding agents would
     choose it at configuration time.'
+- id: req-full-skills-6-2026-12-28
+  project_slug: skills-6
+  level: full
+  reviewed_at: '2026-12-28T02:38:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者为编码代理整理可复用任务指令的需求，痛点是技能来源分散、需手工甄别；公开材料显示约450万技能来自公开仓库且强调安装前查来源，旧做法是公开代码仓库仓库与聚合市场检索。这是工作流结构推理，非量化验证。
+    evidence_ids:
+    - ev-f6c9b21099a1a44f
+    - ev-12b30656133f0856
+    - ev-d1ab6806397e4c94
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明存在开放技能生态与聚合市场，未提供该产品自身的下载、安装、复购或持续使用数据；生态规模不能归因到本产品，共识强度无法确认。
+    evidence_ids:
+    - ev-12b30656133f0856
+    - ev-f6c9b21099a1a44f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明谁付费、定价或收入路径；技能生态与市场检索是公开事实，但付费主体与单位经济缺失，这是模式缺口而非需求不存在。
+    evidence_ids:
+    - ev-12b30656133f0856
+  - gate: truth
+    status: insufficient
+    reason: 仓库未说明具体输入、执行动作与最终交付，也未见可复现的部署文档或安全边界说明；交付能否确定发生尚缺公开证据。
+    evidence_ids:
+    - ev-d1ab6806397e4c94
+    - ev-12b30656133f0856
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认技能包的具体输入、执行动作、交付结果及安装来源检查的实际使用记录。
+  market: ''
+  job: 开发者在为 Codex、Claude 等编码代理配置可复用任务指令时，需要把提示词与操作步骤整理成可检索、可安装、可复用的技能包，让代理按预设步骤处理开发任务。
+  job_en: Developers configuring coding agents such as Codex and Claude need to organize prompts and operating
+    steps into searchable, installable, reusable skill packages so the agent follows preset steps for
+    development tasks.
+  pain: 公开材料显示 Agent Skills 生态已出现约 450 万个来自公开 公开代码仓库 仓库的技能，并强调安装前检查来源；这从结构上说明技能数量大、来源杂，开发者手工整理和甄别可复用指令存在负担，但公开材料未给出具体耗时或失败率。
+  pain_en: Public materials show an ecosystem of roughly 4.5 million Agent Skills from public public code
+    repository repositories and emphasize checking sources before installation; this structurally indicates
+    a burden in manually organizing and vetting reusable instructions, though no specific time cost or
+    failure rate is published.
+  current_alternative: 公开材料显示开发者目前依赖 公开代码仓库 上的公开仓库、公开代码仓库 Skills 的 Issues/Actions/Codespaces 工作流，以及 SkillsMP
+    这类聚合市场进行搜索、对比和来源检查。
+  current_alternative_en: Public materials show developers currently rely on public public code repository
+    repositories, public code repository Skills workflows using Issues/Actions/Codespaces, and aggregator
+    markets such as SkillsMP for search, comparison, and source checking.
+  usage_reason: 推断：相较在 公开代码仓库 仓库间逐个翻找和手工复制提示词，Skills 通过文档化的技能格式与市场式搜索、对比、安装前来源检查，减少整理和甄别步骤；需要为编码代理配置可复用指令的开发者会在技能来源分散时选择它。
+  usage_reason_en: 'Inference: compared with browsing public code repository repositories one by one and
+    manually copying prompts, Skills reduces organizing and vetting steps through a documented skill format
+    plus market-style search, comparison, and pre-install source checks; developers configuring reusable
+    coding-agent instructions would choose it when skill sources are scattered.'

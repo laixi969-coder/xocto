@@ -555,3 +555,46 @@
     voice commands straight into the local coding agent and returns spoken replies, removing the input
     and screen-checking steps when away from the keyboard; developers needing hands-free or local execution
     would pick it when hands are occupied or tasks run in parallel.'
+- id: req-full-icode-dive-2026-12-28
+  project_slug: icode-dive
+  level: full
+  reviewed_at: '2026-12-28T02:37:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决开发者免手操作编码代理并接收语音反馈的需求，但公开材料只有产品定位与仓库关注数，未显示该痛点刚性、高频或用户已采取替代行为；双手被占用的窄场景下，键盘与远程界面仍可完成同一任务，属于工作流结构推理下的弱需求。
+    evidence_ids:
+    - ev-2dea0579d6e9f07c
+    - ev-f1eb65e5a9619d16
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该项目的使用文档、演示或 issue 讨论，核验语音操作的实际动作范围、权限边界和用户反馈。
+  market: ''
+  job: 开发者在双手不便、离开键盘或需要口头下达指令时，用语音操作 Claude Code、Cursor 等编码代理，并让代理以语音反馈结果。
+  job_en: Developers use voice to operate coding agents such as Claude Code and Cursor and receive spoken
+    feedback when their hands are occupied or they are away from the keyboard.
+  pain: 编码代理通常依赖键盘输入和屏幕查看，开发者在双手被占用或离开键盘时难以持续下达指令和接收反馈；但公开材料未显示这一痛点具有刚性或高频。
+  pain_en: Coding agents usually depend on keyboard input and screen viewing, making it hard for developers
+    to keep issuing instructions and receiving feedback when their hands are occupied or they are away
+    from the keyboard; however, public materials do not show that this pain is rigid or frequent.
+  current_alternative: 继续使用键盘和终端输入，或切换到手机等远程界面手动操作；公开材料未显示开发者已为语音操作编码代理形成稳定的替代行为。
+  current_alternative_en: Continuing with keyboard and terminal input, or switching to a phone or other
+    remote interface for manual operation; public materials do not show developers have formed a stable
+    alternative behavior of voice-operating coding agents.
+  usage_reason: 推断：相较键盘逐条输入，它把语音指令直接交给本地编码代理并让代理语音回应，减少离开键盘时的输入和查看负担；但该收益只在双手被占用的窄场景成立，公开材料未证明用户会因此持续选择它。
+  usage_reason_en: 'Inference: compared with typing each instruction, it passes voice commands directly
+    to local coding agents and lets them respond by voice, reducing input and screen-checking burden away
+    from the keyboard; however, this benefit holds only in the narrow scenario where hands are occupied,
+    and public materials do not show users would persistently choose it.'

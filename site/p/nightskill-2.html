@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工重复点选操作；为每个系统单独编写浏览器或桌面自动化脚本；或每次让模型从头执行一遍操作。</dd></div>
+      <div><dt>替代了什么</dt><dd>人工重复操作，或为每个系统单独写浏览器自动化脚本，或每次让模型从头执行。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 代理开始接管没有 API 的旧系统，把人工操作沉淀为可复用工具。切入：从企业内部系统、ERP 或行业软件这类无 API 的环节进入，按工具数量或执行次数收费，而不是卖通用代理。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较每次让模型重新执行或逐系统手写脚本，nightskill 把一次操作固化为经过测试的 MCP 工具，之后一条命令即可复用且不再调用模型，因此需要反复操作无 API 系统的开发者会在该场景选择它；公开材料尚无用户反馈证实这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue 或 discussion，确认录制工具在目标应用更新后的复用、测试与失败处理情况。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较每次让模型重新执行或手写脚本，nightskill 把一次操作固化为经过测试的工具，之后一条命令即可复用且不再调用模型，因此需要反复操作无 API 系统的开发者会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue 或讨论，确认工具在目标应用更新后的复用与测试情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在需要让 AI 编程助手或代理操作没有 API 的内部网页、桌面系统时，把一次人工操作录制成可被 Claude Code、Codex 等 MCP 客户端重复调用的工具或技能，以完成跨系统重复任务。</p>
-      <p>公开材料只说明产品把无 API 应用转为 MCP 工具，未直接给出用户抱怨；结构推理是：无 API 系统只能人工点选，代理无法直接操作，每次让模型从头执行既慢又贵且结果不稳定，而手写自动化脚本又需逐系统维护。</p>
+      <p>开发者在需要让 AI 编程助手操作没有 API 的内部网页或桌面系统时，把一次人工操作录制成可被代理重复调用的 MCP 工具或技能，以完成跨系统重复任务。</p>
+      <p>无 API 的系统只能靠人手工点选，代理无法直接操作；每次让模型从头执行既慢又贵，结果也不稳定。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决无 API 网页或桌面系统无法被代理操作、每次重跑又慢又贵的需求；旧做法是人工点选或逐系统手写脚本，结构推理下痛点刚性且交付路径可描述，但录制与测试流程尚未公开核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较每次让模型重新执行或逐系统手写脚本，nightskill 把一次操作固化为经过测试的 MCP 工具，之后一条命令即可复用且不再调用模型，因此需要反复操作无 API 系统的开发者会在该场景选择它；公开材料尚无用户反馈证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue 或 discussion，确认录制工具在目标应用更新后的复用、测试与失败处理情况。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决无 API 系统无法被代理操作、每次重跑又慢又贵的痛点，旧做法是人工或手写脚本，结构上成立。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较每次让模型重新执行或手写脚本，nightskill 把一次操作固化为经过测试的工具，之后一条命令即可复用且不再调用模型，因此需要反复操作无 API 系统的开发者会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue 或讨论，确认工具在目标应用更新后的复用与测试情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决无 API 网页或桌面系统无法被代理操作、每次重跑又慢又贵的需求；旧做法是人工点选或逐系统手写脚本，结构推理下痛点刚性且交付路径可描述，但录制与测试流程尚未公开核验。</p>
+          <p>它解决无 API 系统无法被代理操作、每次重跑又慢又贵的痛点，旧做法是人工或手写脚本，结构上成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 86 个星标，属关注度信号，不能证明持续采用；公开材料无用户评价、客户案例或重复使用记录，无法判断开发者是否已将其留在工作流。</p>
+          <p>仓库有 86 个星标和 13 个分叉，但无用户评价或采用记录，无法判断持续使用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源项目，未披露定价、付费路径或商业主体；钱可能来自 to B 的团队授权或 to VC 融资，但均为判断而非已验证事实，存在仅靠融资续命的风险。</p>
+          <p>未披露定价或付费路径，开源项目如何变现不明。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明目标应用界面变更后已录制工具是否仍可复用、测试如何执行，交付确定性无法核对；安全与人工边界也未披露。</p>
+          <p>未说明工具在目标系统变更后是否仍可复用，交付确定性无法核对。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

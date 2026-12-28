@@ -449,3 +449,48 @@
     svgdiagram renders locally from JSON using 1,073 fixed templates, reducing style rework and editability
     problems; it suits content teams needing consistent chart standards, though no user feedback confirms
     this choice.'
+- id: req-full-svgdiagram-2026-12-28
+  project_slug: svgdiagram
+  level: full
+  reviewed_at: '2026-12-28T02:39:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决内容团队让 AI 代理生成统一、可编辑 SVG 图表的需求，痛点是 AI 自由生成图表样式不统一、不可编辑且人工重绘耗时；公开材料给出 1,073 个模板、本地 CLI 与
+      MCP 的交付路径，属工作流结构推理。
+    evidence_ids:
+    - ev-2c9c1e4fe4742b1b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 265 增至 353 仅反映开源关注度，缺少内容团队或报告制作方的使用反馈与持续采用证据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-eb4e733c03ac0141
+    - ev-2c9c1e4fe4742b1b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露模板库授权、渲染次数或订阅定价；钱可能来自模板库商业授权或托管服务，这是判断而非已验证事实，付费路径尚不明确。
+    evidence_ids:
+    - ev-2c9c1e4fe4742b1b
+  - gate: truth
+    status: insufficient
+    reason: 本地渲染与模板能力有说明，但缺少可复现实测验证 JSON 到 SVG 的输出质量、模板覆盖与人工确认边界，确定性交付无法核验。
+    evidence_ids:
+    - ev-2c9c1e4fe4742b1b
+  next_validation: 收集 svgdiagram 官方文档或可复现实测，核验 JSON 输入到 SVG 输出的模板覆盖、渲染质量与授权方式。
+  market: ''
+  job: 内容或产品团队在制作报告和文档图表时，把结构化数据交给 AI 代理，需要生成样式统一、可编辑的 SVG 图表并直接嵌入文档。
+  job_en: Content or product teams making charts for reports and documents hand structured data to an
+    AI agent and need consistent, editable SVG diagrams ready to embed in documents.
+  pain: 公开材料将其定位为 Napkin 的开源替代；AI 直接生成图表常出现样式不统一、不可编辑或需反复调整的问题，人工重绘又耗时，团队难以维持统一图表规范。
+  pain_en: Public material positions it as an open-source alternative to Napkin; charts generated directly
+    by AI often have inconsistent styles, are not editable or need repeated adjustment, while manual redrawing
+    is time-consuming, making it hard for teams to maintain consistent chart standards.
+  current_alternative: 团队通常使用 Napkin 等设计工具手工绘图、套用零散模板，或让 AI 输出代码后再人工修改。
+  current_alternative_en: Teams typically draw manually in design tools such as Napkin, use scattered
+    templates, or have AI output code and then edit it by hand.
+  usage_reason: 推断：相较让 AI 自由生成图表再人工修图，svgdiagram 用 1,073 个固定模板从 JSON 本地渲染 SVG，减少样式返工和不可编辑的问题，适合需要统一图表规范的内容团队。
+  usage_reason_en: 'Inference: compared with letting AI freely generate charts and then editing them,
+    svgdiagram renders SVG locally from JSON using 1,073 fixed templates, reducing style rework and editability
+    problems; it suits content teams needing consistent chart standards.'

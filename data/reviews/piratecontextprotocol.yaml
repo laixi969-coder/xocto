@@ -169,3 +169,50 @@
   usage_reason_en: 'Inference: versus writing plugins one by one or waiting for approval, PCP lets an
     agent open a link to reach user-controlled resources, cutting integration work and approval waits,
     so developers of self-hosted systems would use it for fast onboarding.'
+- id: req-full-piratecontextprotocol-2026-12-28
+  project_slug: piratecontextprotocol
+  level: full
+  reviewed_at: '2026-12-28T02:38:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自建系统开发者让 AI 代理访问自有资源时需插件、SDK 或厂商审批的接入痛点；旧替代是逐个写插件或等平台开放，不接入则代理无法操作自有数据。此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-aeaa9c9eca20139b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 515 增至 1,197，说明开发者关注度上升，但星标只属关注度，缺少 issue、讨论或用户评价证明其被持续用于工作流。
+    evidence_ids:
+    - ev-aeaa9c9eca20139b
+    - ev-4a38a1d484beac99
+  - gate: model
+    status: insufficient
+    reason: 公开材料显示为开源免费项目，未披露定价或付费路径；可能靠托管网关或企业支持收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-aeaa9c9eca20139b
+  - gate: truth
+    status: challenged
+    reason: 项目自述用 GET 请求执行写入并承认“we know it's evil”，公开材料未说明权限控制、幂等与人工确认边界，写入型操作的安全与确定性交付存疑。
+    evidence_ids:
+    - ev-aeaa9c9eca20139b
+  next_validation: 收集 PCP 仓库 issue/discussion 与官方文档中关于 GET 写入的权限控制、幂等与人工确认边界的公开说明。
+  market: ''
+  job: 自建服务或内部系统的开发者，在需要让 AI 代理读取或写入自己控制的资源（如内部数据、文件、业务接口）时，用 PCP 让代理通过打开一个链接完成跨系统数据操作，而不必为每个系统单独开发接入。
+  job_en: Developers of self-hosted or internal systems who need an AI agent to read or write resources
+    they control (internal data, files, business APIs) use PCP so the agent can complete cross-system
+    data operations by opening a link, without building a separate integration per system.
+  pain: 公开材料称接入代理通常需要插件、SDK 或厂商审批；结构推理：对自建系统而言，逐个写插件或等平台开放意味着接入周期长、受制于第三方，且很多代理只具备打开链接这一种通用能力。
+  pain_en: 'Public material states connecting an agent usually requires a plugin, SDK or vendor approval;
+    structural inference: for self-hosted systems, writing a plugin per system or waiting for platform
+    approval means long integration cycles, third-party dependency, and many agents only have the generic
+    ability to open a link.'
+  current_alternative: 为每个系统编写 MCP 插件或 SDK，或等待平台/厂商开放审批与接口。
+  current_alternative_en: Writing an MCP plugin or SDK per system, or waiting for platform/vendor approval
+    and API access.
+  usage_reason: 推断：相较逐个写插件或等审批，PCP 让代理仅凭打开链接即可访问用户自控资源，省去为每个系统开发接入与等待审批的步骤，因此需要快速把内部系统暴露给代理的开发者会在原型或内部工具场景选用它。
+  usage_reason_en: 'Inference: versus writing a plugin per system or waiting for approval, PCP lets an
+    agent reach user-controlled resources by simply opening a link, removing the per-system integration
+    build and approval wait, so developers who need to expose internal systems to agents quickly would
+    pick it for prototypes or internal tools.'

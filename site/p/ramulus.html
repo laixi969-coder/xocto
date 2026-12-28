@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>在多个终端或 IDE 中分别启动各编码代理，手动复制任务描述与输出，再自行合并结果。</dd></div>
+      <div><dt>替代了什么</dt><dd>在多个终端或 IDE 中分别启动各编码代理，手动复制任务描述、切换窗口查看输出并人工汇总结果。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理从单会话走向多代理并行，调度与结果汇总成为新的负担。切入可从多代理工作台的编排与审查环节进入，面向使用多个编码代理的团队按席位或用量收费，但需确认它是否只是界面聚合而非真正改变代理协作方式。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较在多个终端间逐个切换并手工搬运结果，它在单一工作台内统一调度多个代理并汇总输出，省去任务分发与结果收集的重复步骤，因此同时使用多个编码代理的开发者会在并行任务场景下选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README 与开放 issue/discussion，核验多代理调度机制、结果汇总与审查方式，以及是否出现团队使用案例或付费/赞助信息。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在多个终端间手动切换与复制，它在单一工作台内统一调度 18+ 编码代理并集中呈现输出，减少任务派发与结果收集的步骤，因此同时使用多个编码代理的开发者会在并行任务场景下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README 与开放 issue/discussion，核验多代理调度机制、结果汇总与审查方式，以及是否有团队使用案例或部署文档。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发团队或开发者在同一项目里同时让 Codex、Claude Code 等多个编码代理分别处理不同子任务时，用该工作台统一派发任务、查看各代理会话输出，并把结果汇总成可用的工作成果。</p>
-      <p>公开材料只说明它编排 18+ 编码代理，未给出用户抱怨；从工作流结构推断，并行使用多个代理时开发者要在多个终端或 IDE 间切换、手工分配任务并逐份复制结果，协调与汇总成本随代理数量上升。</p>
+      <p>开发团队或开发者在同一迭代中同时让 Codex、Claude Code 等多个编码代理处理不同任务时，用该工作台统一派发任务、查看各代理会话并汇总结果，以完成代码改动。</p>
+      <p>公开材料仅说明产品定位为多代理编排工作台，未直接给出用户抱怨；按工作流结构推理，多个代理并行时任务分配、会话切换与结果收集分散在多个终端或 IDE 中，协调与核对成本高，且容易遗漏某个代理的输出。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多编码代理并行时需手动切换、分配任务与汇总输出的需求；公开材料仅说明可编排 18+ 代理，痛点与交付闭环属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较在多个终端间逐个切换并手工搬运结果，它在单一工作台内统一调度多个代理并汇总输出，省去任务分发与结果收集的重复步骤，因此同时使用多个编码代理的开发者会在并行任务场景下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README 与开放 issue/discussion，核验多代理调度机制、结果汇总与审查方式，以及是否出现团队使用案例或付费/赞助信息。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多编码代理并行时任务分配、会话切换与结果汇总分散的问题；公开材料显示其为本地优先的多代理编排工作台，可统一调度 Codex、Claude Code 等 18+ 代理。此为工作流结构推理，尚无用户抱怨或采用数据佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在多个终端间手动切换与复制，它在单一工作台内统一调度 18+ 编码代理并集中呈现输出，减少任务派发与结果收集的步骤，因此同时使用多个编码代理的开发者会在并行任务场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README 与开放 issue/discussion，核验多代理调度机制、结果汇总与审查方式，以及是否有团队使用案例或部署文档。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多编码代理并行时需手动切换、分配任务与汇总输出的需求；公开材料仅说明可编排 18+ 代理，痛点与交付闭环属工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <p>它解决多编码代理并行时任务分配、会话切换与结果汇总分散的问题；公开材料显示其为本地优先的多代理编排工作台，可统一调度 Codex、Claude Code 等 18+ 代理。此为工作流结构推理，尚无用户抱怨或采用数据佐证痛点强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 60 星，仅反映关注度；缺少用户反馈、讨论或团队使用案例，无法判断多代理编排场景是否形成共识。</p>
+          <p>仓库星标从 60 增至 80，说明有开发者关注，但公开材料缺少用户反馈、issue 讨论或团队采用案例，无法确认多代理编排场景已形成使用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://ramulus.dev" target="_blank" rel="noopener">ramulus · 2026-12-11 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或商业主体，团队或企业是否付费及以何种方式付费均无公开依据。</p>
+          <p>项目为开源且未披露定价或付费路径，团队或企业是否付费、以何种方式付费均无公开事实，属于判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明代理间如何协作、结果如何合并与审查，也未给出安全边界，承诺能否确定性交付尚无法核对。</p>
+          <p>公开材料未说明代理间如何协作、冲突如何解决、结果如何合并与审查，也未给出部署文档或实测，交付确定性缺少可核对依据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://ramulus.dev" target="_blank" rel="noopener">ramulus · 2026-12-11 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +233,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +325,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

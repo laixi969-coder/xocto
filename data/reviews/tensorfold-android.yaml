@@ -659,3 +659,53 @@
     so users get answers without connectivity or uploading voice/text, removing the network and data-egress
     step; Android users offline or unwilling to send content to the cloud would therefore pick it for
     on-the-spot Q&A.'
+- id: req-full-tensorfold-android-2026-12-28
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-28T02:39:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决断网或隐私敏感时手机端无法使用大模型对话、且不愿上传语音与文本的需求；公开仓库显示 Qwen4-35B-A3B 经 Vulkan 在手机 GPU 本地推理，交付路径可确定，属工作流结构推理，尚无用户痛点原话。
+    evidence_ids:
+    - ev-22c51934ad038693
+    - ev-1db94072d22b2da4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 173 星、174 星仅反映开发者关注度，未见 issue、讨论或用户评价说明目标用户是否在离线或隐私场景持续使用，也未说明强场景是否成立。
+    evidence_ids:
+    - ev-22c51934ad038693
+    - ev-758f93811858bf5f
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0 开源，未见定价、捐赠、企业版或付费主体；钱可能来自 to C 付费或 to VC，这是判断而非已验证事实，存在每日优鲜风险。
+    evidence_ids:
+    - ev-22c51934ad038693
+    - ev-41b16d6bfac52e84
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未给出可复现的端侧推理速度、内存占用、机型兼容列表或语音识别是否同样离线，交付确定性与安全边界尚缺实测证据。
+    evidence_ids:
+    - ev-22c51934ad038693
+    - ev-1db94072d22b2da4
+  next_validation: 追踪 公开代码仓库.com/ThinkOffApp/tensorfold-android 的 issue、discussion 与 release 说明，确认目标机型上的实测推理速度、离线语音链路及用户报告的使用场景。
+  market: ''
+  job: Android 用户在无网络或不便联网时（如飞行、地铁、野外、涉密办公），用手机语音或文字向本地大模型提问、整理笔记或起草文本，并希望对话内容不离开设备。
+  job_en: Android users in offline or privacy-sensitive situations (flights, subways, field work, confidential
+    offices) use voice or text on their phone to query a local LLM, summarize notes, or draft text while
+    keeping the conversation on-device.
+  pain: 云端聊天助手在断网时完全不可用，且把语音、笔记等敏感内容上传到第三方服务器；用户要么放弃使用，要么承担数据外泄与按量计费的风险。
+  pain_en: Cloud chat assistants are unusable without connectivity and upload sensitive voice or notes
+    to third-party servers, forcing users to either give up or accept data-leak and metered-cost risk.
+  current_alternative: 公开材料未记录用户当前的替代做法；结构上可推断为断网时放弃 AI 对话、改用手机自带离线输入法或备忘录，隐私场景下则手动删改敏感内容后再粘贴到云端助手。
+  current_alternative_en: Public materials do not record current alternatives; structurally, users likely
+    abandon AI chat offline, fall back to on-device keyboards or notes, or manually redact sensitive text
+    before pasting into cloud assistants.
+  usage_reason: 推断：相较云端助手，TensorFold 把 Qwen4-35B-A3B 通过 Vulkan 直接跑在手机 GPU 上，用户无需联网、无需上传语音或文本即可获得对话结果，因此断网或处理敏感材料时会选择它；仓库
+    173 星仅说明开发者关注，不证明持续使用。
+  usage_reason_en: 'Inference: unlike cloud assistants, TensorFold runs Qwen4-35B-A3B directly on the
+    phone GPU via Vulkan, so users get chat results without connectivity or uploading voice/text, which
+    is why they would choose it offline or with sensitive material; 173 stars only show developer attention,
+    not sustained use.'

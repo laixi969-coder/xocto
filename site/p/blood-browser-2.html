@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常用 Playwright、Puppeteer 或 Selenium 驱动 Chromium，再自行封装截图逻辑与 MCP 接入层。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常用 Playwright、Puppeteer 或 Selenium 驱动 Chromium，再自行封装截图逻辑与 MCP 接入，形成多层适配。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 代理需要可被程序调用的浏览器执行层，而现有方案多依赖 Chromium 等重型运行时；切入可从需要轻量、可嵌入浏览器内核的自动化测试与数据采集团队入手，按部署或调用量收费，但需先证明渲染与兼容性足以替代现有运行时。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若其单文件实现能稳定渲染并兼容现有协议，团队可省去安装重型浏览器运行时和逐层适配的步骤，在需要轻量部署或把浏览器能力嵌入代理流程时选择它；目前缺少兼容性与稳定性实测，因此这是结构推理而非已证实的采用动机。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若其单文件实现能稳定渲染并兼容现有协议，团队可省去安装重型浏览器运行时和逐层适配的步骤，在需要轻量部署或把浏览器能力嵌入代理流程时选择它；目前缺少兼容性与稳定性实测，因此这是结构推理而非已观察到的采用行为。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、讨论与发布说明，核验渲染兼容性、稳定性及是否有企业采用或赞助记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在为 AI 代理搭建网页抓取或端到端自动化测试流程时，需要把 HTML/Markdown 页面渲染成可截图、可交互的浏览器会话，并通过 Playwright、Puppeteer、Selenium 或 MCP 接口交给代理调用，以完成数据采集或验证任务。</p>
-      <p>公开材料显示现有无头浏览器通常依赖 Chromium 等重型运行时，部署体积大、启动慢；同时把渲染、截图与多种自动化协议拼在一起需要额外适配。这是从产品说明与旧替代方式推导出的工作流痛点，尚无用户抱怨或案例直接佐证。</p>
+      <p>开发者在为 AI 代理搭建网页抓取或端到端自动化测试流程时，需要把 HTML/Markdown 页面渲染成可截图、可交互的浏览器会话，并通过 Playwright、Puppeteer、Selenium 或 MCP 接口把控制能力交给代理调用，以完成数据采集或流程验证。</p>
+      <p>公开材料显示现有无头浏览器多依赖 Chromium 等重型运行时，部署体积大、启动慢；同时把渲染、截图与多种自动化协议拼在一起需要额外适配层。这是从产品定位与旧流程结构推出的痛点，尚无用户抱怨或案例直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 代理与自动化测试需要可编程浏览器执行层的需求，痛点在于重型运行时部署与多协议适配；公开说明可还原输入、动作与交付闭环，结构上成立，但稳定性未核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若其单文件实现能稳定渲染并兼容现有协议，团队可省去安装重型浏览器运行时和逐层适配的步骤，在需要轻量部署或把浏览器能力嵌入代理流程时选择它；目前缺少兼容性与稳定性实测，因此这是结构推理而非已证实的采用动机。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 代理与自动化测试需要可编程浏览器执行层的需求，痛点在于重型运行时部署与多协议适配；结构上成立，但稳定性未核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若其单文件实现能稳定渲染并兼容现有协议，团队可省去安装重型浏览器运行时和逐层适配的步骤，在需要轻量部署或把浏览器能力嵌入代理流程时选择它；目前缺少兼容性与稳定性实测，因此这是结构推理而非已观察到的采用行为。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、讨论与发布说明，核验渲染兼容性、稳定性及是否有企业采用或赞助记录。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,7 +114,7 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 代理与自动化测试需要可编程浏览器执行层的需求，痛点在于重型运行时部署与多协议适配；公开说明可还原输入、动作与交付闭环，结构上成立，但稳定性未核验。</p>
+          <p>它解决 AI 代理与自动化测试需要可编程浏览器执行层的需求，痛点在于重型运行时部署与多协议适配；结构上成立，但稳定性未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

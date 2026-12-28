@@ -176,3 +176,50 @@
     actions, IT staff handling ad-hoc requests avoid writing scripts or clicking step by step, removing
     the describe→script→execute middle step; teams facing one-off, non-standard desktop tasks are more
     likely to choose it.'
+- id: req-full-marvin-ai-2026-12-28
+  project_slug: marvin-ai
+  level: full
+  reviewed_at: '2026-12-28T02:37:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 桌面重复操作需人工逐步执行或临时写脚本的需求，痛点具体；但可执行动作范围、授权方式与结果核验均未披露，价值判断基于工作流结构推理而非用户反馈。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页定位描述与仓库 star 数（85 至 435），star 只反映关注度，没有用户反馈、issue 讨论或采用案例说明谁在什么场景下使用。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+    - ev-66190eb9a0696745
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、企业授权或采购路径；可能的付费方是 IT 团队所在企业（to B）或开发者个人（to C），这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  - gate: truth
+    status: insufficient
+    reason: 桌面操作涉及系统权限与误操作风险，材料未说明如何授权、如何回滚或核验执行结果，承诺能否确定性交付尚不可核对。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  next_validation: 追踪 marvin-ai 仓库的 README、部署文档与 issue/discussion，确认其支持的桌面操作范围、权限授权与结果核验方式。
+  market: ''
+  job: IT 团队或开发者在 Windows 桌面上遇到零散的重复性操作（如批量整理文件、逐台调整设置、按步骤点击多个界面）时，用自然语言描述要完成的任务，让助手代为执行并返回结果。
+  job_en: When IT teams or developers face ad-hoc repetitive operations on Windows desktops (batch file
+    cleanup, per-machine setting changes, multi-step UI clicking), they describe the task in plain language
+    and have the assistant execute it and return results.
+  pain: 公开材料只说明产品定位为“用自然语言提问并执行任务”，未给出用户抱怨；从工作流结构推断，桌面重复操作需人工逐步点击或临时编写批处理/PowerShell 脚本，一次性任务写脚本的成本高于手动执行，且非技术成员无法自行完成。
+  pain_en: Public material only states the positioning of answering questions and running tasks from plain-language
+    prompts, with no user complaints; inferred from workflow structure, repetitive desktop operations
+    require manual step-by-step clicking or ad-hoc batch/PowerShell scripting, where scripting one-off
+    tasks costs more than doing them by hand and non-technical staff cannot do it alone.
+  current_alternative: 手动逐步操作、临时编写批处理或 PowerShell 脚本，或使用远程管理/桌面自动化工具（如 RPA、AutoHotkey）。
+  current_alternative_en: Manual step-by-step operation, ad-hoc batch or PowerShell scripting, or remote
+    management/desktop automation tools such as RPA and AutoHotkey.
+  usage_reason: 推断：若助手能把自然语言指令直接转成桌面操作，IT 人员处理零散请求时就不必先写脚本再调试，省去“把任务翻译成脚本”这一步；因此频繁接收一次性桌面请求的 IT 支持人员会在任务不值得写脚本时选择它。
+  usage_reason_en: 'Inference: if the assistant converts plain-language instructions directly into desktop
+    actions, IT staff handling ad-hoc requests skip the step of writing and debugging a script first;
+    therefore IT support staff who frequently receive one-off desktop requests would choose it when a
+    task is not worth scripting.'

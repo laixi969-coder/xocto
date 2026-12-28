@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with manual entry, AI drafts records directly from dictation and
     examination data, cutting the step of typing from scratch and filling templates so physicians only
     review and edit, which makes it attractive to time-pressed clinical departments.'
+- id: req-full-全诊医学借ai病历书写切入医疗工作流2025年签约合同额达4496万元-2026-12-28
+  project_slug: 全诊医学借ai病历书写切入医疗工作流2025年签约合同额达4496万元
+  level: full
+  reviewed_at: '2026-12-28T02:39:50Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医生病历书写耗时且合规要求高的痛点，旧流程是手工录入或模板套用，价值结构成立。
+    evidence_ids:
+    - ev-346982d33e58f4c7
+  - gate: consensus
+    status: supported
+    reason: 2025 年签约合同额达 4496 万元，说明医院侧已有采购行为，但客户数量与续约情况未披露。
+    evidence_ids:
+    - ev-346982d33e58f4c7
+  - gate: model
+    status: insufficient
+    reason: 买方为医院或科室，但定价方式、按份还是按年收费、交付与质控责任划分均未在材料中说明。
+    evidence_ids:
+    - ev-346982d33e58f4c7
+  - gate: truth
+    status: insufficient
+    reason: 病历生成需医生确认，材料未说明错误率、人工复核比例及是否满足病历质控与监管要求。
+    evidence_ids:
+    - ev-346982d33e58f4c7
+  next_validation: 收集全诊医学官网或公开报道中的客户医院案例与定价/计费方式说明，以核验交付流程与收费模式。
+  market: ''
+  job: 医生在门诊或查房后，把问诊口述、检查结果和处置意见整理成符合规范的病历并提交。
+  job_en: Physicians turn dictated consultation notes, examination results and treatment plans into compliant
+    medical records after outpatient visits or ward rounds.
+  pain: 病历书写占用医生大量时间，且格式与合规要求严格，漏写或错写会带来质控与纠纷风险。
+  pain_en: Record writing consumes substantial physician time and is bound by strict format and compliance
+    rules, where omissions or errors create quality-control and dispute risk.
+  current_alternative: 医生手工录入或使用传统电子病历模板，部分医院由病案人员事后补录与质控。
+  current_alternative_en: Physicians type manually or use traditional electronic record templates, with
+    some hospitals having coders backfill and check records afterward.
+  usage_reason: 推断：相较手工录入，AI 直接根据口述与检查信息生成病历草稿，减少医生从零打字和套模板的步骤，医生只需核对修改，因此时间紧张的临床科室更可能选择它。
+  usage_reason_en: 'Inference: compared with manual entry, AI drafts records directly from dictation and
+    examination data, cutting the step of typing from scratch and filling templates so physicians only
+    review and edit, which makes it attractive to time-pressed clinical departments.'

@@ -173,3 +173,52 @@
   usage_reason_en: 'Inference: versus manual backend switching or script maintenance, the server exposes
     configured workflows, app integrations and event sources as actions an AI assistant can call, cutting
     manual switching and script upkeep, so teams already on Pipedream would choose it for cross-app tasks.'
+- id: req-full-pipedream-mcp-2026-12-28
+  project_slug: pipedream-mcp
+  level: full
+  reviewed_at: '2026-12-28T02:38:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 助手无法直接触发既有 Pipedream 工作流、跨应用任务需手工切换后台或写脚本的问题；公开说明支持触发工作流、调用集成与事件源及自定义 HTTP 请求，交付路径可确定，但痛点强度属工作流结构推理。
+    evidence_ids:
+    - ev-8e0c3c130b595104
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 83 增至 435 仅反映关注度，公开材料没有用户反馈、客户案例或重复使用证据，无法确认持续采用；中文生态覆盖检索也未发现相关公开资料。
+    evidence_ids:
+    - ev-8e0c3c130b595104
+    - ev-cfaff00cac37628c
+    - ev-6df8b0dbf0e8e670
+  - gate: model
+    status: insufficient
+    reason: 公开材料显示为开源项目，未披露定价、付费路径或托管服务；可能由已付费的 Pipedream 团队顺带采用，或靠托管部署收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8e0c3c130b595104
+  - gate: truth
+    status: insufficient
+    reason: 公开说明仅覆盖 Windows 上的工作流触发、应用集成、事件源与自定义 HTTP 请求，未说明权限范围、凭据管理或人工确认边界，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-8e0c3c130b595104
+  next_validation: 追踪 pipedream-mcp 仓库 README 或 issue/discussion 中关于权限范围、凭据管理与人工确认边界的公开说明。
+  market: ''
+  job: 运营或开发人员在 Windows 上使用 AI 助手处理跨应用任务时，需要让助手直接触发已配置的 Pipedream 工作流、调用应用集成与事件源并发送自定义 HTTP 请求，以完成原本需在多个后台之间切换的操作。
+  job_en: Operations staff or developers on Windows use an AI assistant for cross-app tasks and need it
+    to directly trigger configured Pipedream workflows, call app integrations and event sources, and send
+    custom HTTP requests, completing work that otherwise requires switching between multiple backends.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，跨应用任务需要在多个应用后台手工切换并触发工作流，或为每次调用编写脚本，AI 助手无法直接操作既有自动化，导致操作步骤分散且脚本维护负担落在运营或开发人员身上。
+  pain_en: The public material describes product capability rather than user complaints; inferred from
+    workflow structure, cross-app tasks require manual switching and triggering across app backends or
+    writing scripts for each call, and AI assistants cannot directly operate existing automations, leaving
+    steps fragmented and script maintenance on operations staff or developers.
+  current_alternative: 人工登录各应用后台手动触发工作流，或编写脚本调用 Pipedream API；公开材料未提供其他替代方式的用户反馈。
+  current_alternative_en: Manually logging into each app backend to trigger workflows, or writing scripts
+    to call the Pipedream API; the public material provides no user feedback on other alternatives.
+  usage_reason: 推断：相较手工切换后台或写脚本，pipedream-mcp 让 AI 助手在对话中直接触发已配置工作流并调用集成与事件源，减少人工切换和脚本维护；已使用 Pipedream
+    的团队在 Windows 上处理跨应用任务时更可能选择它。
+  usage_reason_en: 'Inference: versus manual backend switching or scripting, pipedream-mcp lets an AI
+    assistant directly trigger configured workflows and call integrations and event sources from the conversation,
+    reducing manual switching and script maintenance; teams already on Pipedream are more likely to choose
+    it for cross-app tasks on Windows.'

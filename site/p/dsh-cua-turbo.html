@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>在 DeepSeek Harness 中逐条执行电脑操作并人工确认，或改用其他桌面自动化脚本/工具（如通用 GUI 自动化框架）自行编排批量动作。</dd></div>
+      <div><dt>替代了什么</dt><dd>在 DeepSeek Harness 中逐条下发并等待电脑操作，或改用其他桌面自动化脚本（如自写脚本、通用 GUI 自动化工具）完成批量动作。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是电脑操作代理开始把命令流和批量动作作为可观察接口；切入可面向需要重复操作桌面软件的测试或运维团队，卖带审计记录的受控执行服务，而非通用代理框架。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐条触发，插件把命令改为流式输出并在授权窗口内批量执行，减少开发者逐条等待与手动拼接动作的步骤，并让命令流可被连续检查；因此需要让代理连续完成多步桌面操作、又要求操作范围受授权窗口约束的 DeepSeek Harness 开发者会在长任务场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 README、issue 与 release 说明，确认授权窗口边界、批量动作失败处理及是否脱离 WIP 状态。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐条触发，插件把命令以流式方式下发并批量执行动作，减少每步之间的手动触发与等待，同时让开发者能在授权窗口内边看命令流边核对结果，因此需要连续多步桌面操作并要可观察执行过程的 Harness 用户会在这种场景下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README 与发布说明、开放 issue/discussion，确认授权窗口边界、批量动作失败处理与可复现任务结果，并观察是否出现用户使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 DeepSeek Harness 的开发者，在需要让代理操作本机或远程桌面完成一串界面操作（如批量点击、填表、跑脚本）时，安装该插件，在授权窗口内让代理流式执行命令并批量处理动作，同时检查命令流确认每一步结果。</p>
-      <p>公开材料只说明插件用于“更快地使用电脑”，未给出用户抱怨或案例；从工作流结构推断，代理逐条触发电脑操作时，开发者需反复等待、逐条确认并人工拼接动作序列，长任务中等待与核对负担累积。</p>
+      <p>使用 DeepSeek Harness 的开发者，在需要让代理操作本机或授权窗口内的桌面环境时，安装该插件，把一串命令与动作交给代理批量执行，并实时查看命令流以确认每一步是否按预期发生。</p>
+      <p>公开材料只说明插件用于“更快地”执行电脑操作，未给出用户抱怨或案例；从工作流结构推断，逐条触发、逐条等待代理动作会让多步桌面任务被人工往返打断，且命令流不可见时难以判断哪一步出错。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者在 DeepSeek Harness 中让代理连续操作电脑时逐条触发、逐条等待与人工拼接动作的负担；公开说明支持“流式命令+授权窗口内批量动作”的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐条触发，插件把命令改为流式输出并在授权窗口内批量执行，减少开发者逐条等待与手动拼接动作的步骤，并让命令流可被连续检查；因此需要让代理连续完成多步桌面操作、又要求操作范围受授权窗口约束的 DeepSeek Harness 开发者会在长任务场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 README、issue 与 release 说明，确认授权窗口边界、批量动作失败处理及是否脱离 WIP 状态。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的需求是让代理在授权窗口内连续完成多步电脑操作并可观察命令流；痛点在于逐条触发与等待打断任务、执行过程不可见。仓库自述为 DeepSeek Harness 的电脑操作加速插件，属工作流结构推理，非用户口述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐条触发，插件把命令以流式方式下发并批量执行动作，减少每步之间的手动触发与等待，同时让开发者能在授权窗口内边看命令流边核对结果，因此需要连续多步桌面操作并要可观察执行过程的 Harness 用户会在这种场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README 与发布说明、开放 issue/discussion，确认授权窗口边界、批量动作失败处理与可复现任务结果，并观察是否出现用户使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者在 DeepSeek Harness 中让代理连续操作电脑时逐条触发、逐条等待与人工拼接动作的负担；公开说明支持“流式命令+授权窗口内批量动作”的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p>
+          <p>它解决的需求是让代理在授权窗口内连续完成多步电脑操作并可观察命令流；痛点在于逐条触发与等待打断任务、执行过程不可见。仓库自述为 DeepSeek Harness 的电脑操作加速插件，属工作流结构推理，非用户口述。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/howtomakeaname/dsh-cua-turbo" target="_blank" rel="noopener">dsh-cua-turbo · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数从 154 升至约 173 后持平，仅表明开发者关注度，未出现 issue、讨论、下载或复用的公开记录，无法判断是否形成持续采用共识。</p>
+          <p>仓库星标在 169–174 之间小幅波动，仅表明开发者关注度，未出现 issue、讨论或用户反馈证明持续采用；且项目自述仍在建设中、禁止用于生产环境。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/howtomakeaname/dsh-cua-turbo" target="_blank" rel="noopener">dsh-cua-turbo · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源插件未披露定价、赞助或商业授权路径；买方可能是使用 DeepSeek Harness 的个人开发者或团队，这是判断而非已验证事实，也无付费证据。</p>
+          <p>开源插件未披露定价或商业路径，潜在买方可能是使用 DeepSeek Harness 的个人开发者或团队，但公开材料无付费、赞助或采购记录，属判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/howtomakeaname/dsh-cua-turbo" target="_blank" rel="noopener">dsh-cua-turbo · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>存在反证</strong>
           </div>
-          <p>仓库自述为 WIP 且明确“勿用于生产环境”，授权窗口边界、批量动作失败处理与人工确认机制均未在公开材料中说明，交付确定性存疑。</p>
+          <p>仓库明确标注 WIP 且禁止用于生产环境，授权窗口的权限边界、批量动作失败后的回滚与人工确认机制均未在公开材料中说明，交付确定性尚不成立。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/howtomakeaname/dsh-cua-turbo" target="_blank" rel="noopener">dsh-cua-turbo · 2026-12-16 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -226,7 +238,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +330,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

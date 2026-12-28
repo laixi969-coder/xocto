@@ -37,3 +37,52 @@
   usage_reason: 仅有功能描述，无法说明相较旧做法减少了哪一步负担或改善了哪项可核对结果。
   usage_reason_en: Only a feature description is available, so it cannot explain which step burden is
     reduced or which verifiable result improves versus legacy practice.
+- id: req-full-zllm-2026-12-28
+  project_slug: zllm
+  level: full
+  reviewed_at: '2026-12-28T02:39:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地大模型在显存受限机器上跑不动的问题，痛点是显存容量与成本刚性约束；公开事实仅有“CPU、GPU 与 NVMe 加速原语”一句，交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-b6be4dbdb4fcb05c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅有一句功能描述，未见 issue、讨论或下载采用数据；英文生态标注为早期信号，中文生态未检索到，无法判断开发者是否已形成使用共识。
+    evidence_ids:
+    - ev-b6be4dbdb4fcb05c
+    - ev-8ff650a4f106164c
+  - gate: model
+    status: insufficient
+    reason: Apache-2.0 开源说明代码可自由使用，但公开材料未披露任何付费路径、商业支持或企业采购线索，钱可能来自 to B 支持服务或 to VC，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b6be4dbdb4fcb05c
+  - gate: truth
+    status: insufficient
+    reason: 未说明适用硬件、调用接口与可复现的加速结果，无法核对承诺能否确定性交付；NVMe 加速涉及数据落盘与安全边界，公开材料也未提及。
+    evidence_ids:
+    - ev-b6be4dbdb4fcb05c
+  next_validation: 追踪 zLLM 仓库 README 与 issue/discussion，核对适用硬件、调用方式及可复现的加速基准结果。
+  market: ''
+  job: 本地部署大模型的开发者或小团队，在显存不足或只有 CPU 的机器上运行开源模型时，需要把模型权重与 KV 缓存放到 NVMe 上并借助 CPU/GPU 协同计算，以完成本地推理而不必购买更大显存的
+    GPU。
+  job_en: Developers or small teams running open-weight LLMs locally on machines with limited VRAM or
+    CPU-only hardware need to place weights and KV cache on NVMe and combine CPU/GPU compute to complete
+    local inference without buying a larger-VRAM GPU.
+  pain: 公开材料只给出“CPU、GPU 与 NVMe 加速原语”这一功能描述，未提供用户抱怨或旧流程记录；从结构推理看，本地推理的痛点是显存容量与成本约束，模型放不下时只能降级到更小模型或放弃本地部署。
+  pain_en: Public material only states the feature 'CPU, GPU and NVMe acceleration primitives' with no
+    user complaints or legacy-workflow records; by structural inference the pain is VRAM capacity and
+    cost, where an oversized model forces downgrading to a smaller model or abandoning local deployment.
+  current_alternative: 公开材料未列出替代方案；按工作流推理，现有做法是使用 llama.cpp、vLLM 等推理框架的 CPU 卸载或 mmap 权重加载，或直接租用云端 GPU
+    推理。
+  current_alternative_en: No alternatives are listed publicly; by workflow inference, current practice
+    is CPU offload or mmap weight loading in frameworks such as llama.cpp and vLLM, or renting cloud GPU
+    inference.
+  usage_reason: 推断：相较手动配置卸载层数与 mmap 加载，zLLM 以加速原语形式把 NVMe 读取与 CPU/GPU 计算编排成可调用组件，减少开发者自行拼装存储与计算调度的工作量，因此显存受限、希望留在本地的开发者在模型超出显存时会选择它。
+  usage_reason_en: 'Inference: versus manually tuning offload layers and mmap loading, zLLM packages NVMe
+    reads and CPU/GPU compute orchestration as callable primitives, reducing the work of hand-assembling
+    storage and compute scheduling, so VRAM-constrained developers who want to stay local would choose
+    it when a model exceeds VRAM.'

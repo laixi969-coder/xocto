@@ -83,38 +83,41 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-27</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how users complete this job today or which of firewalls, least-privilege permissions, or manual approval it actually replaces.</dd></div>
+      <div><dt>What it replaces</dt><dd>Blocking agent requests with firewalls, least-privilege permissions or manual approval, or simply forbidding agents from accessing production systems.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Problem identified, demand strength unclear</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that as autonomous agents enter enterprise systems, security shifts from blocking humans to identifying and misleading machine behavior. An entry point is enterprise security teams that must let agents access internal APIs, priced per agent traffic or seat; whether agents bypass the proxy or misjudge decoys still needs verification.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Public materials provide no user feedback or customer cases; inferred from product capability, it may reduce exposure of real systems by diverting agent requests to fake credentials and simulated writes, but this choice rationale lacks public evidence.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with blocking or forbidding access, chicane diverts agents into fake credentials and simulated writes, letting security teams observe agent behavior without exposing real systems, so enterprises that want agents to use internal APIs but fear mistakes would try it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
       <p>Enterprise security engineers, when autonomous AI agents may touch production credentials or APIs, process agent requests by diverting them to fake credentials and decoy endpoints, producing observable agent behavior records while avoiding real writes.</p>
-      <p>Public materials provide no user pain evidence; the candidate summary only describes product capabilities and cannot establish the cost, frequency, or consequence of agent mistakes causing real writes or leaks.</p>
-      <strong>Worth dissecting</strong>
+      <p>Agents autonomously call credentials and APIs, and a mistake can cause real writes or data leaks; traditional firewalls only block and cannot observe agent intent.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>chicane is an open-source Go deception proxy from Manifold Security for scenarios where autonomous AI agents may misuse credentials or call APIs. Once deployed by security engineers, it diverts agent requests into fake credentials, decoy APIs and simulated writes, letting teams observe agent behavior without touching real systems; deployment details and interception scope remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Public materials provide no user feedback or customer cases; inferred from product capability, it may reduce exposure of real systems by diverting agent requests to fake credentials and simulated writes, but this choice rationale lacks public evidence.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with blocking or forbidding access, chicane diverts agents into fake credentials and simulated writes, letting security teams observe agent behavior without exposing real systems, so enterprises that want agents to use internal APIs but fear mistakes would try it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “chicane is an open-source Go deception proxy from Manifold Security for scenarios where autonomous A”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://manifold.security" target="_blank" rel="noopener">chicane · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://manifold.security" target="_blank" rel="noopener">chicane · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -129,6 +135,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://manifold.security" target="_blank" rel="noopener">chicane · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -136,6 +145,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://manifold.security" target="_blank" rel="noopener">chicane · 2026-12-17 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +170,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -262,7 +274,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1398 in AI + Dev →
+        1410 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -354,7 +366,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4686 cases · 178 business reads</span>
+    <span>4731 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-28</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

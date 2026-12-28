@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with scattered social posts, StartScreen offers a dedicated sharing
     entry that reduces organizing links and descriptions, so creators who just made a small game with
     AI and want player playtesting would try it.'
+- id: req-full-startscreen-2026-12-28
+  project_slug: startscreen
+  level: full
+  reviewed_at: '2026-12-28T02:39:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成小游戏完成后缺少集中分享与试玩入口的需求，创作者需要可访问的作品页面来触达玩家；公开材料仅有一句产品定位，痛点与交付闭环属工作流结构推理，尚无用户采用证据。
+    evidence_ids:
+    - ev-d2627fec28ca8d43
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网一句“share your vibe coded games”的定位，没有创作者上传记录、玩家试玩或社区讨论，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-d2627fec28ca8d43
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、收费对象或收入来源；按产品形态推断可能向创作者收费或靠平台流量变现，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d2627fec28ca8d43
+  - gate: truth
+    status: insufficient
+    reason: 未披露作品托管方式、版权归属、内容审核与玩家反馈机制，能否确定性交付可访问的作品页面仍不清楚。
+    evidence_ids:
+    - ev-d2627fec28ca8d43
+  next_validation: 追踪 StartScreen 官网的作品列表与创作者上传记录，确认是否有真实游戏被持续分享并获得玩家反馈。
+  market: ''
+  job: 用 AI 生成小游戏的独立创作者在作品完成后，把游戏上传到 StartScreen，获得一个可访问的作品页面，并分享给其他玩家试玩或获取反馈。
+  job_en: Indie creators who have just built a small game with AI upload it to StartScreen to get an accessible
+    game page and share it with other players for playtesting or feedback.
+  pain: AI 降低了做小游戏的门槛，但作品完成后缺少集中的展示与试玩入口，容易停留在本地或零散链接中，创作者难以触达玩家、拿到反馈。
+  pain_en: AI lowers the barrier to making small games, but once a game is finished there is no central
+    place to display and playtest it; works stay local or scattered across links, so creators struggle
+    to reach players and get feedback.
+  current_alternative: 创作者目前把游戏发到社交平台、游戏论坛或自建页面，手动整理链接、说明和试玩方式。
+  current_alternative_en: Creators currently post games to social platforms, game forums or self-built
+    pages, manually organizing links, descriptions and how to play.
+  usage_reason: 推断：相较在社交平台零散发帖并手动整理链接，StartScreen 以专门的作品分享入口承接上传与展示，减少整理和分发步骤，因此刚用 AI 做出小游戏、希望有人试玩的创作者会尝试它。
+  usage_reason_en: 'Inference: compared with scattered social posts and manually organizing links, StartScreen
+    offers a dedicated sharing entry that handles upload and display, cutting the organizing and distribution
+    steps, so creators who just made a small AI game and want playtesters would try it.'

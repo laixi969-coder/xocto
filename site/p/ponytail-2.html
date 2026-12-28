@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>在提示词里手动写“保持简单、最小改动”，逐条审查代理生成的补丁，或事后重构删减；团队也可能靠代码审查规范人工把关。</dd></div>
+      <div><dt>替代了什么</dt><dd>在提示词里手动写“保持简单”、逐条审查代理生成的补丁、或事后重构删减；ponytail 本身也是把这类规则固化为一个 SKILL.md 提示词和 AGENTS.md 规则文件。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 编码代理从“多写代码”转向“少改代码”，用角色提示约束过度设计。切入可面向需要控制 AI 补丁范围的技术团队，把“最小改动”规则做成可检查的评审清单；但需确认它是否只是提示词套壳。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：ponytail 把“最懒的资深开发者”取舍标准固化为可复用的提示词和 JavaScript 技能，代理在生成阶段就少写不必要代码，开发者因此省掉一轮删减审查；需要控制补丁范围的团队在代理改动频繁时会选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：ponytail 把“最懒的资深开发者”取舍标准固化为可复用的提示词和技能，代理在生成阶段就减少不必要改动，开发者因此少做一轮删减审查；需要控制补丁范围的团队会在代理改动频繁时选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 ponytail 仓库的 issue 或讨论区，查看开发者对代理改动范围与实际效果的反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在 Claude Code 或 Codex 中让 AI 代理修改代码时，需要代理在动手前判断哪些改动不必要，只写能解决问题的最少代码；技术负责人审查 AI 生成补丁时，也需要按资深开发者的取舍标准压缩改动范围。</p>
-      <p>AI 编码代理倾向生成超出需求的改动、多余抽象和冗余代码，开发者要逐行审查并事后删减，补丁越大审查负担越重、token 与时间成本越高。</p>
-      <strong>值得试用</strong>
+      <p>开发者在 Claude Code 或 Codex 中让代理修改代码时，需要代理先判断哪些改动不必要，只写能工作的最少代码，避免过度设计和多余抽象。</p>
+      <p>AI 编码代理常生成超出需求的改动和多余抽象，开发者要逐行审查并删减，补丁越大审查负担越重；公开材料称 ponytail 5 可减少 53% 代码、45% token 与 26% 成本，但这是项目自述基准，非独立用户反馈。</p>
+      <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 编码代理过度设计、补丁过大导致审查负担重的问题，以“最懒资深开发者”角色约束减少不必要改动；这是基于产品说明的工作流结构推理，尚无用户反馈佐证痛点强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：ponytail 把“最懒的资深开发者”取舍标准固化为可复用的提示词和 JavaScript 技能，代理在生成阶段就少写不必要代码，开发者因此省掉一轮删减审查；需要控制补丁范围的团队在代理改动频繁时会选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 编码代理过度设计、补丁过大导致审查负担重的问题，以角色约束在生成阶段减少不必要改动；公开材料给出 53% 更少代码等自述基准，但缺少独立用户反馈，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：ponytail 把“最懒的资深开发者”取舍标准固化为可复用的提示词和技能，代理在生成阶段就减少不必要改动，开发者因此少做一轮删减审查；需要控制补丁范围的团队会在代理改动频繁时选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 ponytail 仓库的 issue 或讨论区，查看开发者对代理改动范围与实际效果的反馈。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 编码代理过度设计、补丁过大导致审查负担重的问题，以“最懒资深开发者”角色约束减少不必要改动；这是基于产品说明的工作流结构推理，尚无用户反馈佐证痛点强度。</p>
+          <p>它解决 AI 编码代理过度设计、补丁过大导致审查负担重的问题，以角色约束在生成阶段减少不必要改动；公开材料给出 53% 更少代码等自述基准，但缺少独立用户反馈，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有官网与仓库自述，没有用户评价、issue 讨论或持续使用证据；官网的 53% 代码减少等数字为项目自报，缺少独立复现。</p>
+          <p>公开材料只有项目自述的基准数字与提示词结构，没有用户评价、issue 讨论或持续使用证据，无法判断开发者是否真的把它留在工作流里。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源提示词与技能未披露任何收费或商业路径，买方可能是个人开发者或团队，尚无付费证据；这是判断，不是已验证事实。</p>
+          <p>项目以开源提示词和技能形式分发，未披露定价或收费路径；买方可能是个人开发者或团队，这是判断而非已验证事实，尚无付费证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>提示词和技能能否稳定约束代理行为、减少的改动是否可核对，公开材料未提供独立实测；官网自报的 98% 风险逻辑带测试也未经第三方验证。</p>
+          <p>提示词能否稳定约束代理行为、减少的改动是否可核对，公开材料只给出项目自述基准，缺少可复现实测或独立验证结果。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-26。未发现仅限该覆盖范围。 · 2026-12-26</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://casoukmilert.github.io/chatgpt-prompts/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">casoukmilert.github.io</span>
-        <span class="row-desc">开源信息 · 开发者在 Claude Code 或 Codex 中调用 ponytail 的提示词和 JavaScript 技能，让 AI 代理按“最懒的资深开发者”方式处理代码任务，目标是减少不必要的改动。具体如何约束代理行为、是否可核对结果仍待核验。</span>
-        <span class="row-tail">2026-12-21</span>
-      </div></a></li>
       <li><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
@@ -203,6 +198,11 @@
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://casoukmilert.github.io/chatgpt-prompts/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">casoukmilert.github.io</span>
+        <span class="row-desc">开源信息 · 开发者在 Claude Code 或 Codex 中调用 ponytail 的提示词和 JavaScript 技能，让 AI 代理按“最懒的资深开发者”方式处理代码任务，目标是减少不必要的改动。具体如何约束代理行为、是否可核对结果仍待核验。</span>
+        <span class="row-tail">2026-12-21</span>
       </div></a></li>
       <li><a href="https://casoukmilert.github.io/ponytail/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ponytail</span>
@@ -247,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

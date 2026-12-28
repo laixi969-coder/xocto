@@ -86,3 +86,47 @@
     planning, sandboxed execution, and diff review into one task delivery, reducing switching between
     command execution and change verification; Windows developers needing controlled multi-step edits
     would choose it.'
+- id: req-full-plandex-2026-12-28
+  project_slug: plandex
+  level: full
+  reviewed_at: '2026-12-28T02:38:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多步代码修改中的规划、执行与审查负担，旧流程是手工编辑、运行命令并逐项核对；公开说明已能还原输入、动作与交付闭环，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-ce167a0ec98f954d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 414 增至 437 只反映关注度，不能证明开发者已持续采用；缺少使用反馈、issue 讨论或重复使用证据。
+    evidence_ids:
+    - ev-ce167a0ec98f954d
+    - ev-1d219ed89cb86eed
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过托管服务或企业支持收费，但公开材料未披露定价、付费客户或收入路径；这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ce167a0ec98f954d
+  - gate: truth
+    status: insufficient
+    reason: 沙箱执行与差异审查贴近开发任务，但公开说明未交代沙箱边界、失败处理与人工确认机制，交付确定性仍缺证据。
+    evidence_ids:
+    - ev-ce167a0ec98f954d
+  next_validation: 收集 Plandex 官方文档或仓库 issue 中关于沙箱边界、差异审查与失败处理的公开说明。
+  market: ''
+  job: 开发者在 Windows 终端中处理跨多个文件的多步代码修改时，需要代理先规划步骤、在沙箱中执行改动，再逐项审查差异后决定是否保留。
+  job_en: Developers handling multi-file, multi-step code changes in a Windows terminal need an agent
+    to plan the steps, execute edits in a sandbox, then review diffs before deciding what to keep.
+  pain: 多步改动要反复切换文件、手工执行命令并核对结果；缺少受控执行与差异审查时，错误改动更难被发现，回滚成本也更高。
+  pain_en: Multi-step changes require repeated file switching, manual command execution, and result checking;
+    without controlled execution and diff review, bad edits are harder to catch and costlier to roll back.
+  current_alternative: 开发者手工编辑并逐条运行命令，或用通用编码助手逐段生成代码后自行检查改动。
+  current_alternative_en: Developers edit files and run commands manually, or use general coding assistants
+    to generate code piece by piece and inspect the changes themselves.
+  usage_reason: 推断：相较逐段生成后手工核对，Plandex 把规划、沙箱执行与差异审查串成一次任务交付，减少在命令执行与改动核对之间的切换，需要受控执行多步改动的 Windows 开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with piece-by-piece generation and manual checking, Plandex links
+    planning, sandboxed execution, and diff review into one task delivery, reducing switching between
+    command execution and change verification; Windows developers needing controlled multi-step edits
+    would choose it.'

@@ -219,3 +219,49 @@
     it could remove the step of dictating and then operating manually; however, the range of actions,
     confirmation mechanism and delivered result are undisclosed, so the specific burden reduced versus
     the old way cannot be checked.'
+- id: req-full-wingsuit-2026-12-28
+  project_slug: wingsuit
+  level: full
+  reviewed_at: '2026-12-28T02:39:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决双手被占用时操作 Mac 的需求，痛点是语音助手只回答不代做、旧流程需手动点按或转文字再操作；公开材料确认其为开源语音控制与 AI 代理，结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-0dfc75d0a7a2cb90
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 582 个星标只反映关注度，不是采用或持续使用证据；公开材料没有用户反馈、客户案例或重复使用记录，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-0dfc75d0a7a2cb90
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能靠托管服务、团队部署或本地模型支持收费，这是判断而非已验证事实，买方与收入来源仍不清。
+    evidence_ids:
+    - ev-0dfc75d0a7a2cb90
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理可执行哪些操作、出错时如何确认或撤销，交付确定性无法核对；语音误识别与误操作的安全边界也未知。
+    evidence_ids:
+    - ev-0dfc75d0a7a2cb90
+  next_validation: 收集 wingsuit 仓库 README 与 issue 讨论，确认其支持的具体语音动作、人工确认机制及用户实际使用反馈。
+  market: ''
+  job: Mac 用户在双手被占用或不便敲键盘时，对着电脑说出指令，让 AI 代理在本机完成打开应用、整理文件或执行命令等具体操作。
+  job_en: Mac users whose hands are busy or who cannot easily type speak commands to have an AI agent
+    open apps, organize files or run commands on their machine.
+  pain: 公开材料只说明产品是语音控制与 AI 代理，未直接记录用户抱怨；结构推理是：旧流程需放下手头动作去点菜单、敲命令或把语音转成文字再粘贴给聊天助手，语音助手通常只回答而不代做，打断当前动作。
+  pain_en: Public materials only describe voice control and an AI agent, with no direct user complaints;
+    the structural inference is that the old flow requires stopping the current action to click menus,
+    type commands or transcribe speech and paste it into a chat assistant, and voice assistants usually
+    answer rather than act, interrupting the task.
+  current_alternative: 手动使用键盘鼠标、系统自带听写、Siri，或把语音转文字后粘贴给聊天助手再自行操作。
+  current_alternative_en: Manual keyboard and mouse use, built-in dictation, Siri, or transcribing speech
+    and pasting it into a chat assistant before acting manually.
+  usage_reason: 推断：相较听写后还要自己执行，wingsuit 把语音直接交给所选模型并让代理执行动作，省去“转成文字再手动操作”的一步；双手被占用的 Mac 用户会因此选择它。但可执行动作范围与人工确认机制未披露，实际减少多少步骤尚不能核对。
+  usage_reason_en: 'Inference: compared with dictating and then acting manually, wingsuit passes speech
+    straight to the chosen model and lets the agent perform the action, removing the step of converting
+    speech to text and then operating by hand; hands-busy Mac users would choose it for that reason. The
+    range of actions and confirmation mechanism are undisclosed, so the actual step reduction cannot yet
+    be checked.'

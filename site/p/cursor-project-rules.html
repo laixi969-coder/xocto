@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；结构上可推断的旧做法是各工作区各自维护 .cursorrules 或规则目录、靠口头约定或仓库内手工复制同步，团队共享则依赖聊天群转发或文档链接。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构推理上，团队通常在各仓库手动复制 .cursorrules 或 rules 文件、在聊天中口头约定规范，或依赖 Cursor 内置的按项目规则配置。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 编码助手进入团队协作后，规则配置成为需要版本管理的资产。切入可从团队规则治理入手，卖点是跨工作区一致性和可审计的规则版本，而非单个提示词。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工复制规则文件，产品通过项目范围绑定、规则版本管理和跨工作区共享，省去成员逐个工作区粘贴与核对规则的步骤，并让规则更新可被追溯；因此当团队同时维护多个 Cursor 项目且规范需要统一时，会选择它而非各自维护副本。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 更新，确认是否有团队报告在多工作区部署规则、替代手工复制流程的具体场景。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐仓库手工复制规则文件，该产品把规则集作为可版本化、可共享的单元，减少在每个新工作区重复粘贴和同步规则这一步，使多仓库团队在新增项目或成员时能直接复用同一套约束；公开材料尚无用户反馈证实这一选择。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 更新，确认是否有团队报告在多工作区部署规则集、替代手工复制规则的具体场景与结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Cursor 的开发团队在多个项目工作区中处理 AI 编码规则文件时，需要把同一套编码规范按项目范围复用、版本化并同步给团队成员，使各工作区生成的代码遵循一致的团队约定。</p>
-      <p>公开材料只给出产品能力描述，未提供用户抱怨；从工作流结构推断，规则散落在各工作区时，成员需手工复制粘贴规则文件，规范更新后旧副本不会同步，导致不同工作区生成的代码风格与约束不一致，且难以追溯哪一版规则生效。</p>
+      <p>使用 Cursor 的开发团队在多个项目工作区之间，把团队约定的编码规范（如命名、目录结构、禁止模式）整理成可复用的规则集，并让不同成员、不同仓库的 AI 生成结果保持一致。</p>
+      <p>公开材料只说明产品提供项目范围、规则版本与跨工作区共享能力，未给出用户抱怨原文；结构推理上，Cursor 规则默认按工作区存放，团队在多个仓库间复制规则会漂移、版本不一致，导致 AI 输出风格与约束不统一，需要人工反复纠正。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发团队在多个 Cursor 工作区统一编码规则的需求，痛点是规则副本手工同步、更新不同步导致生成代码不一致；公开仓库说明已给出项目范围、版本与共享的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工复制规则文件，产品通过项目范围绑定、规则版本管理和跨工作区共享，省去成员逐个工作区粘贴与核对规则的步骤，并让规则更新可被追溯；因此当团队同时维护多个 Cursor 项目且规范需要统一时，会选择它而非各自维护副本。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 更新，确认是否有团队报告在多工作区部署规则、替代手工复制流程的具体场景。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发团队在多个 Cursor 工作区之间统一编码规则的需求，痛点是规则按工作区存放导致跨仓库漂移与 AI 输出不一致；公开材料给出项目范围、版本与共享能力，属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐仓库手工复制规则文件，该产品把规则集作为可版本化、可共享的单元，减少在每个新工作区重复粘贴和同步规则这一步，使多仓库团队在新增项目或成员时能直接复用同一套约束；公开材料尚无用户反馈证实这一选择。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 更新，确认是否有团队报告在多工作区部署规则集、替代手工复制规则的具体场景与结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发团队在多个 Cursor 工作区统一编码规则的需求，痛点是规则副本手工同步、更新不同步导致生成代码不一致；公开仓库说明已给出项目范围、版本与共享的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p>
+          <p>它解决开发团队在多个 Cursor 工作区之间统一编码规则的需求，痛点是规则按工作区存放导致跨仓库漂移与 AI 输出不一致；公开材料给出项目范围、版本与共享能力，属工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://chauhanfatih.github.io/cursor-project-rules/" target="_blank" rel="noopener">cursor-project-rules · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库收藏数从 272 升至 410，说明开发者社区注意到该项目，但收藏只反映关注度，不能证明团队已持续采用或形成强场景共识；缺少 issue、讨论或使用反馈。</p>
+          <p>公开仓库收藏数从 272 升至 441，说明开发者社区注意到该项目，但收藏属关注度证据，不能证明团队已持续采用或形成强场景共识；缺少 issue、讨论或部署记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://chauhanfatih.github.io/cursor-project-rules/" target="_blank" rel="noopener">cursor-project-rules · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源规则集项目，公开材料未披露定价、付费主体或商业路径；钱可能来自企业团队订阅或托管服务，但属判断而非已验证事实，缺少定价页与采购记录。</p>
+          <p>公开材料未披露定价、付费主体或分发方式；作为开源规则集项目，钱可能来自企业支持、托管共享服务或 to VC，这是判断而非已验证事实，缺少付费路径证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料仅描述项目范围、版本与共享能力，未提供部署文档、可复现实测或 issue 记录来确认规则同步能否稳定交付，也未说明人工审核与安全边界。</p>
+          <p>公开材料仅描述规则集能力，未提供可复现的规则生效结果、版本冲突处理或安全边界说明，交付能否稳定发生尚缺公开证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://chauhanfatih.github.io/cursor-project-rules/" target="_blank" rel="noopener">cursor-project-rules · 2026-12-23 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

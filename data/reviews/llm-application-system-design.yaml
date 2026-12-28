@@ -527,3 +527,55 @@
     retrieval, tools, agents, evaluation and operations in one engineering reference, cutting the cross-source
     lookup and stitching steps, so engineers and tech leads at project kickoff or architecture review
     would choose it when they need a shared reference.'
+- id: req-full-llm-application-system-design-2026-12-28
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-28T02:37:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 LLM 应用团队在项目启动时把推理、检索、工具、agent、评估与运维知识整合为统一设计参考的需求；公开材料只给出覆盖范围，痛点强度属工作流结构推理，但任务、旧替代与交付形态可确定。
+    evidence_ids:
+    - ev-663f0c1b12880402
+    - ev-9fabe35f56e5e4a5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 88 增至 94，说明有开发者关注；但公开材料没有 issue、讨论或用户反馈证明目标团队持续使用或把它留在工作流中，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-663f0c1b12880402
+    - ev-9fabe35f56e5e4a5
+  - gate: model
+    status: insufficient
+    reason: 公开材料未显示定价、赞助、企业授权或采购记录，付费方可能是团队或企业，但这是判断而非已验证事实；开源仓库本身不构成收入路径。
+    evidence_ids:
+    - ev-663f0c1b12880402
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有仓库简介与收藏数，没有部署文档、可复现实测或案例证明该指南能稳定交付可用的系统设计参考，也未说明安全与人工边界。
+    evidence_ids:
+    - ev-663f0c1b12880402
+    - ev-9fabe35f56e5e4a5
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有团队报告将其用于实际 LLM 应用设计并替代原有文档流程。
+  market: ''
+  job: LLM 应用工程师或技术负责人在新项目启动、需要把推理、检索、工具调用、agent 编排、评估与运维串成可上线系统时，处理分散在技术博客、会议演讲和框架文档中的材料，形成一份团队可执行的系统设计参考。
+  job_en: An LLM application engineer or technical lead starting a new project needs to turn scattered
+    blog posts, conference talks, and framework docs into an executable system-design reference covering
+    inference, retrieval, tool use, agent orchestration, evaluation, and operations.
+  pain: 公开材料只说明该指南覆盖推理、上下文、检索、工具、工作流、agent、评估与运维，未直接给出用户抱怨；结构推理是：这些环节分散在多个来源且更新快，团队在启动期需要反复检索、比对并自行拼装，容易遗漏评估与运维环节，导致返工或上线后可靠性问题。
+  pain_en: Public materials only describe the guide's coverage of inference, context, retrieval, tools,
+    workflows, agents, evaluation, and operations, not user complaints; the structural inference is that
+    these topics are scattered across fast-moving sources, so teams must repeatedly search, compare, and
+    assemble them, risking omitted evaluation or operations work and rework or reliability problems after
+    launch.
+  current_alternative: 当前替代方式是分散阅读技术博客、会议演讲、框架官方文档与社区讨论，由工程师自行汇总成内部设计文档；公开材料未显示已有统一替代品。
+  current_alternative_en: The current alternative is reading scattered blog posts, conference talks, framework
+    documentation, and community discussions, then having engineers assemble an internal design document
+    themselves; public materials show no single established substitute.
+  usage_reason: 推断：相较逐篇检索博客与会议材料，该指南把推理、检索、工具、agent、评估与运维放在同一份工程参考中，减少团队在启动期跨来源比对和拼装设计文档的步骤，因此需要快速形成统一系统设计基线的
+    LLM 应用团队会在项目启动时选择它。
+  usage_reason_en: 'Inference: compared with searching blog posts and conference talks one by one, the
+    guide places inference, retrieval, tools, agents, evaluation, and operations in one engineering reference,
+    reducing the cross-source comparison and assembly work needed to draft a design document; therefore
+    LLM application teams needing a shared system-design baseline quickly would choose it at project kickoff.'

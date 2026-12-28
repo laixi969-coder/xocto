@@ -480,3 +480,47 @@
   usage_reason_en: 'Inference: PaperDraw lets coding agents such as Claude Code and Codex receive experimental
     data and generate figures and tables directly, reducing manual switching between plotting scripts
     and typesetting tools; researchers who need multiple paper-figure versions quickly would choose it.'
+- id: req-full-paperdraw-2026-12-28
+  project_slug: paperdraw
+  level: full
+  reviewed_at: '2026-12-28T02:38:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决科研人员把实验数据转成论文图表时反复调整样式、在绘图脚本与排版工具间手工切换的需求；不采用会增加稿件准备负担。公开材料仅给出产品定位，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-51cae8ebddc3ecf2
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 1,091 增至 1,272，显示开发者关注，但没有科研团队采用、投稿使用或重复使用的公开证据；关注度不能证明持续采用。
+    evidence_ids:
+    - ev-51cae8ebddc3ecf2
+    - ev-df759db6baf803aa
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能由实验室按稿件或图表服务付费，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-51cae8ebddc3ecf2
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成图表的数据准确性、期刊格式兼容性和人工校对边界，无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-51cae8ebddc3ecf2
+  next_validation: 收集 PaperDraw 仓库的 README、示例输出或 issue，核验它接收的数据格式、生成图表的准确性以及人工校对步骤。
+  market: ''
+  job: 科研人员在撰写论文时，需要把实验数据整理成符合期刊版式的图表和表格，并把这些图表嵌入稿件以完成可投稿的版本。
+  job_en: Researchers writing a paper need to turn experimental data into journal-formatted figures and
+    tables and embed them in the manuscript to produce a submittable version.
+  pain: 论文图表需要反复调整数据、样式和排版，科研人员常在绘图脚本、表格软件和排版工具之间手工切换；公开材料只说明产品定位，未提供用户抱怨或采用数据，痛点强度属工作流结构推理。
+  pain_en: Paper figures require repeated adjustment of data, style and layout, and researchers often
+    switch manually between plotting scripts, spreadsheet software and typesetting tools; public material
+    only states the product positioning, so pain intensity is a workflow-structure inference.
+  current_alternative: 科研人员通常手写绘图脚本、使用表格软件或请合作者修改图表，再手工放入论文。
+  current_alternative_en: Researchers typically write plotting scripts by hand, use spreadsheet software
+    or ask collaborators to revise figures, then place them into the paper manually.
+  usage_reason: 推断：PaperDraw 让 Claude Code、Codex 等编码代理直接接收数据并生成论文图表和表格，减少科研人员在绘图脚本与排版工具之间手工切换的步骤；需要快速产出多版论文图表的科研人员会因此选择它。
+  usage_reason_en: 'Inference: PaperDraw lets coding agents such as Claude Code and Codex receive data
+    and generate paper figures and tables directly, reducing manual switching between plotting scripts
+    and typesetting tools; researchers who need multiple paper-figure versions quickly would choose it.'

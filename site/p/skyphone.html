@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户目前手动操作手机，或使用 ADB 等命令行工具逐条执行指令；公开材料未提供这些替代方式的使用数据。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户目前手动操作手机，或使用 ADB 等命令行工具逐条执行指令；公开材料未显示其他已采用的替代方案。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是手机操作开始被实时计算机使用引擎接管。切入可从 Android 设备测试、远程协助或重复操作场景进入，卖点是命令行接入与实时屏幕流；是否收费和商业交付未披露。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：skyphone 通过 WebRTC 将手机屏幕实时流式传输给 ChatGPT 的 Skydive 计算机使用引擎，并把语音或文本命令转成点击、输入等动作，减少用户手动逐步操作和逐条编写 ADB 指令的负担，因此需要远程协助或重复操作 Android 手机的用户会在这些情况下选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动逐步点击或逐条输入 ADB 命令，skyphone 将手机屏幕流式传输给 Skydive 实时计算机使用引擎，并把语音或文本命令转成点击、输入动作，减少用户逐步操作和编写命令的负担；需要远程协助或重复操作 Android 手机的用户会在这些情况下选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 skyphone 仓库的 README、issue 或发布说明，核验支持的操作范围、安全边界、人工确认机制和部署方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Android 用户或移动设备测试/运维人员在需要远程操作或批量操作手机时，通过命令行工具连接手机，用语音或文本命令让 AI 查看屏幕并执行点击、输入等操作，以完成设置、查找或重复任务。</p>
-      <p>公开材料仅说明产品能力，未直接记录用户痛点；从工作流结构推断，手机上的重复操作和远程协助需要用户手动逐步点击、输入，步骤多且难以自动化，批量操作时负担更重。</p>
-      <strong>值得深入研究</strong>
+      <p>拥有或获授权控制 Android 手机的用户，在需要远程完成手机设置、查找信息或重复点击输入时，通过语音或文本命令让 AI 查看手机屏幕并执行点击、输入等操作。</p>
+      <p>公开仓库说明该工具通过 ADB 镜像屏幕并由模型直接操作，且没有确认提示、应用白名单或速率限制；这从结构上说明旧流程需要用户逐步手动点击输入，或逐条编写 ADB 命令，重复任务和远程协助的步骤负担高。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多、批量操作负担重；公开材料仅说明产品能力，未记录用户痛点，价值判断基于工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：skyphone 通过 WebRTC 将手机屏幕实时流式传输给 ChatGPT 的 Skydive 计算机使用引擎，并把语音或文本命令转成点击、输入等动作，减少用户手动逐步操作和逐条编写 ADB 指令的负担，因此需要远程协助或重复操作 Android 手机的用户会在这些情况下选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多、逐条执行 ADB 命令负担高；仓库说明通过 ADB 镜像屏幕并由模型直接操作，结构上能完成从命令到点击输入的交付，但这是工作流推理，尚无用户采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐步点击或逐条输入 ADB 命令，skyphone 将手机屏幕流式传输给 Skydive 实时计算机使用引擎，并把语音或文本命令转成点击、输入动作，减少用户逐步操作和编写命令的负担；需要远程协助或重复操作 Android 手机的用户会在这些情况下选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 skyphone 仓库的 README、issue 或发布说明，核验支持的操作范围、安全边界、人工确认机制和部署方式。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多、批量操作负担重；公开材料仅说明产品能力，未记录用户痛点，价值判断基于工作流结构推理。</p>
+          <p>它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多、逐条执行 ADB 命令负担高；仓库说明通过 ADB 镜像屏幕并由模型直接操作，结构上能完成从命令到点击输入的交付，但这是工作流推理，尚无用户采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
-            <strong>已有支持</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>仓库星数从 988 增至 1,229，显示开发者社区有明确关注；但星数只反映关注度，不能证明持续采用或留存，公开材料缺少 issue、讨论或用户反馈。</p>
+          <p>公开材料只有仓库说明和通用市场覆盖查询，未提供可归因到该项目的星标、分叉、下载、讨论或用户反馈，无法判断开发者社区是否形成采用共识；skyphone.jp 的免费通话应用证据与该项目无关，不能作为共识依据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或商业模式，买方可能是个人开发者或移动设备运维团队；这是判断，不是已验证事实，公开材料没有付费路径或采购记录。</p>
+          <p>公开材料未披露定价、商业模式或付费路径；买方可能是个人开发者、移动设备测试或运维团队，但这是判断而非已验证事实，且仓库未说明开源许可或商业支持方式。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
-            <strong>证据不足</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>材料未说明支持的操作范围、安全边界、人工确认机制和交付确定性；产品依赖 ChatGPT 的 Skydive 实时计算机使用引擎，其可用性和权限边界也未在公开材料中核验。</p>
+          <p>仓库明确说明没有确认提示、应用白名单或速率限制，只要 ADB 能镜像屏幕模型就能操作，并要求用户保持 Ctrl+C 或 skyphone stop 可用；这使交付确定性受模型误操作和人工中断边界影响，公开材料未说明支持的操作范围与失败恢复机制。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://skyphone.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">skyphone</span>
-        <span class="row-desc">开源信息 · Android 用户在需要远程操作手机时使用 skyphone，它通过 WebRTC 将手机屏幕流式传输给 ChatGPT 的 Skydive 实时计算机使用引擎，接收语音或文本命令并执行点击、输入等操作；具体支持的操作范围和人工确认边界仍待核验。</span>
-        <span class="row-tail">2026-12-21</span>
-      </div></a></li>
       <li><a href="https://www.skyphone.jp/en/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">skyphone.jp</span>
         <span class="row-desc">用户痛点</span>
@@ -198,6 +193,16 @@
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.skyphone.jp/en/download/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">skyphone.jp</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://skyphone.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">skyphone</span>
+        <span class="row-desc">开源信息 · Android 用户在需要远程操作手机时使用 skyphone，它通过 WebRTC 将手机屏幕流式传输给 ChatGPT 的 Skydive 实时计算机使用引擎，接收语音或文本命令并执行点击、输入等操作；具体支持的操作范围和人工确认边界仍待核验。</span>
+        <span class="row-tail">2026-12-21</span>
       </div></a></li>
       <li><a href="https://www.skyphone.jp/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">SkyPhone 高音質でシンプルな無料通話アプリ</span>
@@ -242,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 730 个 →
+        AI + 效率 共 737 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

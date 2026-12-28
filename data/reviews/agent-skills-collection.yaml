@@ -1621,3 +1621,44 @@
   usage_reason: 公开仓库有 209 个收藏、4 次复刻，只说明开发者注意到它；材料未给出任何用户反馈或案例说明为何选择它，因此无法解释使用理由。
   usage_reason_en: The public repository's 209 stars and 4 forks only show developer attention; no user
     feedback or case explains why anyone would choose it, so no usage reason can be stated.
+- id: req-full-agent-skills-collection-2026-12-28
+  project_slug: agent-skills-collection
+  level: full
+  reviewed_at: '2026-12-28T02:35:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“自称给 AI 助手装技能，安装却要关杀毒、用管理员权限跑安装包”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 release 说明，确认安装流程是否仍要求关闭杀毒与管理员权限，以及是否有用户报告实际使用场景。
+  market: ''
+  job: 开发者想给基于 LLM 的 AI 助手加装模块化技能，在本地或工作流中扩展助手能力。
+  job_en: Developers want to add modular skills to LLM-based AI assistants to extend assistant capabilities
+    locally or within a workflow.
+  pain: 公开材料只给出“安装需关闭杀毒、以管理员权限运行安装包”这一安装摩擦，未说明用户为何必须装技能、不装会损失什么，也未给出任何用户抱怨或采用证据；痛点强度无法从公开事实确认。
+  pain_en: Public material only shows installation friction—turning off antivirus and running a setup
+    file as administrator—without explaining why users must install skills, what they lose by not doing
+    so, or any user complaints or adoption evidence; pain intensity cannot be confirmed from public facts.
+  current_alternative: 公开材料未说明用户目前如何给 AI 助手扩展能力；按常见做法推断，用户可能直接使用助手内置工具、自行编写提示或脚本，或从官方技能市场安装，但这不是候选披露的事实。
+  current_alternative_en: Public material does not state how users currently extend AI assistants; by
+    common practice they may use built-in tools, write their own prompts or scripts, or install from official
+    skill markets, but this is not a fact disclosed by the candidate.
+  usage_reason: 推断：相较手动编写提示或脚本，该集合把技能打包成可安装模块，减少逐个配置的步骤；但安装要求关闭杀毒并以管理员权限运行，反而增加安全负担，且无用户反馈证明其被持续选用。
+  usage_reason_en: 'Inference: compared with hand-writing prompts or scripts, the collection packages
+    skills as installable modules, reducing per-skill setup steps; however, installation requires disabling
+    antivirus and running as administrator, adding security burden, and no user feedback shows sustained
+    adoption.'

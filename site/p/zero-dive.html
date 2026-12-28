@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；按常见做法推断，用户目前依赖 Windows 自带语音识别、系统辅助功能、屏幕键盘、语音助手，或请他人代为操作。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；结构上可推断的旧做法是Windows自带语音识别与讲述人、第三方语音控制软件，或请他人代为操作、改用手机等设备。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：语音控制从固定指令走向由AI模型理解自然语言并操作桌面。切入：面向行动不便人群或双手被占用的办公场景，做垂直的语音操作层，而非通用助手。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较系统自带语音识别只能做听写、语音助手只能处理有限指令，zero-dive 声称可用任意 AI 模型把自然语言语音指令转成打开应用、输入文字等具体操作，减少用户手动切换工具或请人代操作的步骤；行动不便或双手被占用的用户会在需要连续完成多步电脑操作时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 zero-dive 仓库的 README、issue 与 discussion，确认实际部署场景、支持的指令范围、准确率反馈及用户替代的旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较Windows自带语音识别只能做听写、第三方语音控制需逐条配置固定命令，zero-dive把自然语言指令交给任意AI模型再落到系统动作，用户不必记住命令语法或逐键操作，因此行动不便者与双手被占用者会在需要连续完成多步电脑操作时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该公开代码仓库仓库的README、issue与discussion，确认实际部署场景、支持的指令范围与准确率反馈，以及是否出现付费或采购线索。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>行动不便或双手被占用的 Windows 用户，在需要打开应用、输入文字或执行常用操作时，用语音指令让 AI 模型代为操作电脑，完成原本依赖键盘鼠标的任务。</p>
-      <p>公开材料只给出产品定位，未提供用户抱怨或案例；从任务结构推断，行动不便者若无法使用键鼠，就难以独立完成打开应用、输入文字等基本电脑操作，双手被占用者则需中断当前动作去操作电脑，存在操作中断与依赖他人的代价。</p>
+      <p>行动不便或双手被占用的用户在操作Windows电脑时，用语音指令让AI模型打开应用、输入文字并完成常用操作，从而在不依赖鼠标键盘的情况下完成日常电脑任务。</p>
+      <p>公开材料只给出产品定位（语音控制Windows、可接任意AI模型），未提供用户抱怨或案例；从工作流结构推断，行动不便者与双手被占用者若无法用键鼠，任务会被迫中断或需要他人代劳，这是刚性且高频的摩擦。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决行动不便或双手被占用者操作 Windows 电脑的需求，痛点在于无法使用键鼠时打开应用、输入文字等基本任务受阻；公开仓库仅给出产品定位，未提供用户抱怨或案例，价值判断基于任务结构推理，而非用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较系统自带语音识别只能做听写、语音助手只能处理有限指令，zero-dive 声称可用任意 AI 模型把自然语言语音指令转成打开应用、输入文字等具体操作，减少用户手动切换工具或请人代操作的步骤；行动不便或双手被占用的用户会在需要连续完成多步电脑操作时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 zero-dive 仓库的 README、issue 与 discussion，确认实际部署场景、支持的指令范围、准确率反馈及用户替代的旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决行动不便或双手被占用者无法用键鼠操作Windows、任务被迫中断或需他人代劳的需求；公开仓库说明其以语音加任意AI模型执行打开应用、输入文字等操作，痛点刚性且交付路径可描述，但属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较Windows自带语音识别只能做听写、第三方语音控制需逐条配置固定命令，zero-dive把自然语言指令交给任意AI模型再落到系统动作，用户不必记住命令语法或逐键操作，因此行动不便者与双手被占用者会在需要连续完成多步电脑操作时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该公开代码仓库仓库的README、issue与discussion，确认实际部署场景、支持的指令范围与准确率反馈，以及是否出现付费或采购线索。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决行动不便或双手被占用者操作 Windows 电脑的需求，痛点在于无法使用键鼠时打开应用、输入文字等基本任务受阻；公开仓库仅给出产品定位，未提供用户抱怨或案例，价值判断基于任务结构推理，而非用户采用证据。</p>
+          <p>它解决行动不便或双手被占用者无法用键鼠操作Windows、任务被迫中断或需他人代劳的需求；公开仓库说明其以语音加任意AI模型执行打开应用、输入文字等操作，痛点刚性且交付路径可描述，但属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ZeroTheGOAT/zero-dive" target="_blank" rel="noopener">zero-dive · 2026-12-24 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库显示 75 至 158 个收藏，说明开发者社区注意到该项目，但收藏属于关注度而非持续采用；缺少 issue、讨论或用户反馈证明目标用户实际使用并留在工作流中。</p>
+          <p>仓库收藏数从75升至158、176，说明开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标用户已将其留在工作流；公开材料缺少issue、讨论或用户反馈说明谁在何种场景实际使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ZeroTheGOAT/zero-dive" target="_blank" rel="noopener">zero-dive · 2026-12-24 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或商业模式；作为开源项目，可能的付费路径包括企业授权、辅助功能机构采购或模型调用分成，但这只是判断，不是已验证事实。</p>
+          <p>这是开源仓库，公开材料未见定价、付费主体或商业路径；可能的付费方是个人用户、辅助技术采购方或企业，但均属判断而非已验证事实，缺少任何收入或采购证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库仅给出“用任意 AI 模型语音控制 Windows”的定位，未提供指令范围、识别准确率、隐私处理或安全边界文档，交付能否稳定发生尚缺可复现证据。</p>
+          <p>仓库仅给出“语音控制Windows、可接任意AI模型”的定位，未见指令覆盖范围、识别准确率、误操作回滚与隐私处理文档，交付能否稳定发生及人工安全边界缺少可复现公开证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 730 个 →
+        AI + 效率 共 737 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

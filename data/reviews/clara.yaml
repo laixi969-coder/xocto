@@ -173,3 +173,47 @@
     two manual hops of translating tasks into prompts and copying results back; teams already running
     coding agents with tightly coupled tasks and code would choose it when agents need to pick up and
     write back tasks themselves.'
+- id: req-full-clara-2026-12-28
+  project_slug: clara
+  level: full
+  reviewed_at: '2026-12-28T02:36:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“软件团队引入 AI 编码代理后，Clara 把任务看板以 Markdown 文件存在代码仓库里，人通过 CLI 和网页操作，代理通过 MCP 协议读写同一份看板，消除在
+      Jira”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Clara 官方仓库的 README、issue 与 discussion，查找团队部署案例或可复现的 MCP 看板读写实测。
+  market: ''
+  job: 软件团队引入 AI 编码代理后，工程师和技术负责人在代码仓库内维护任务看板，让人通过 CLI 或网页、代理通过 MCP 读写同一份 Markdown 看板，完成把任务上下文交给代理并跟踪进展的工作。
+  job_en: After a software team adopts coding agents, engineers and tech leads maintain a task board inside
+    the repository so people use a CLI or web board and agents read and write the same Markdown board
+    via MCP, handing task context to agents and tracking progress.
+  pain: 公开摘要指出旧流程需要在 Jira 与代理 prompt 之间手动翻译任务上下文；这属于产品说明中的工作流描述，尚无用户反馈或客户案例量化该步骤的频率与代价。
+  pain_en: The public summary states that the old workflow requires manually translating task context
+    between Jira and agent prompts; this is a product-description workflow claim, with no user feedback
+    or customer case quantifying the frequency or cost of that step.
+  current_alternative: 公开摘要指向的旧做法是在 Jira 等任务系统与代理 prompt 之间手工复制和翻译任务上下文；公开材料未说明团队实际使用 Clara 替代了哪套具体工具链。
+  current_alternative_en: The old approach indicated by the public summary is manually copying and translating
+    task context between Jira-like task systems and agent prompts; public materials do not state which
+    specific toolchain teams actually replaced with Clara.
+  usage_reason: 推断：相较在 Jira 与代理 prompt 之间手工翻译任务上下文，Clara 让看板以 Markdown 存在仓库中，人和代理通过 CLI、网页与 MCP 读写同一份文件，减少手工复制任务上下文这一步，因此会在已用编码代理且任务系统与代理脱节的软件团队中被选择；公开材料未提供用户采用动机。
+  usage_reason_en: 'Inference: compared with manually translating task context between Jira and agent
+    prompts, Clara stores the board as Markdown in the repo so people and agents read and write the same
+    file via CLI, web, and MCP, removing the manual context-copying step; software teams already using
+    coding agents whose task system is disconnected from the agent would choose it for that reason. Public
+    materials provide no user adoption motive.'

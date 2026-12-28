@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-27</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically hand-write SQL against Supabase&#39;s official pgvector extension, or switch to standalone vector databases such as Pinecone, Weaviate or Qdrant; some assemble a retrieval layer via frameworks like LangChain.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically hand-write SQL against Supabase&#39;s official pgvector extension, or switch to standalone vector databases such as Pinecone, Weaviate or Qdrant, and some use retrieval wrappers from frameworks like LangChain.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is vector search moving down into the Postgres ecosystem as developers prefer reusing existing databases. A wedge could be retrieval quality for a vertical, such as hybrid-search and filtering templates for legal or customer-support use, rather than another generic vector-store wrapper.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: if the toolkit packages index creation, metadata filtering and hybrid queries into reusable interfaces, developers skip writing and debugging SQL and avoid filter/recall combination errors; teams already on Postgres/Supabase that do not want a separate vector database are more likely to pick it. Packaging quality and increment over the official extension remain unverified.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: if the toolkit packages index creation, metadata filtering and hybrid queries into reusable interfaces, developers skip writing and debugging SQL and teams already on Postgres/Supabase avoid adding a separate vector store; packaging quality and incremental value over the official extension remain unverified.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>AI application developers building retrieval-augmented generation apps need to store chunk embeddings in a database and retrieve relevant chunks by similarity combined with metadata filters (tenant, source, date) for the model.</p>
-      <p>Public materials give only a feature description, no user complaints; by workflow inference, self-built vector retrieval must handle index choice, metadata filtering and hybrid keyword+vector ranking together, where hand-written SQL is error-prone, hard to reuse, and mis-combined filters degrade RAG answer quality.</p>
+      <p>AI application developers building RAG apps need to store chunked document embeddings in a database and retrieve relevant chunks by vector similarity combined with metadata filters (tenant, date, doc type) before feeding them to the model.</p>
+      <p>Public materials give only capability descriptions, not user complaints; by workflow inference the pain is that indexing, metadata filtering and hybrid queries must be combined, and hand-written pgvector SQL is error-prone on filter/recall ordering and index parameters and hard to reuse, with poor retrieval directly causing wrong model answers.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>AI application developers building retrieval-augmented generation apps need to store document embeddings and run similarity and metadata-filtered queries. supabase-vector claims to be a vector database toolkit offering pgvector indexing, metadata filtering and hybrid queries; its exact packaging, relationship to Supabase&#39;s official pgvector and delivery form remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: if the toolkit packages index creation, metadata filtering and hybrid queries into reusable interfaces, developers skip writing and debugging SQL and avoid filter/recall combination errors; teams already on Postgres/Supabase that do not want a separate vector database are more likely to pick it. Packaging quality and increment over the official extension remain unverified.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: if the toolkit packages index creation, metadata filtering and hybrid queries into reusable interfaces, developers skip writing and debugging SQL and teams already on Postgres/Supabase avoid adding a separate vector store; packaging quality and incremental value over the official extension remain unverified.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://abhisheklabs6585.github.io/supabase-vector/" target="_blank" rel="noopener">supabase-vector · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        523 in Infrastructure →
+        525 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4686 cases · 178 business reads</span>
+    <span>4731 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-28</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

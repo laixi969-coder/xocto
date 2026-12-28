@@ -41,3 +41,50 @@
     koubou-video-edit processes talking-head footage directly through an AI editing skill, reducing manual
     steps and coordination cost, so solo creators or bloggers publishing frequently would choose it for
     batch editing.'
+- id: req-full-koubou-video-edit-2026-12-28
+  project_slug: koubou-video-edit
+  level: full
+  reviewed_at: '2026-12-28T02:37:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决竖屏口播素材去停顿、加字幕、调节奏的剪辑需求，痛点是逐段手工处理重复耗时、外包增加成本；公开材料仅有仓库定位与 198 星，未记录用户抱怨，故为工作流结构推理而非用户口述。
+    evidence_ids:
+    - ev-eafc46467744a159
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 198 星说明有开发者关注，但缺少创作者实际使用、成片质量或重复使用的公开记录，关注度不能证明持续采用。
+    evidence_ids:
+    - ev-eafc46467744a159
+  - gate: model
+    status: insufficient
+    reason: 项目开源且未披露定价；推断可能由创作者自用或服务方按条收费，这是判断而非已验证事实，公开材料未见付费路径。
+    evidence_ids:
+    - ev-eafc46467744a159
+  - gate: truth
+    status: insufficient
+    reason: 仓库描述未说明具体剪辑步骤、输入输出格式与人工确认环节，成片能否确定性交付尚不明确。
+    evidence_ids:
+    - ev-eafc46467744a159
+  next_validation: 收集 koubou-video-edit 仓库 README 与 issue/discussion，确认具体剪辑步骤、输入输出格式及用户反馈。
+  market: ''
+  job: 口播视频创作者（尤其是一人公司或高频更新的博主）在拿到原始竖屏口播素材后，需要完成去停顿、加字幕、调节奏等剪辑，最终拿到可直接发布的成片。
+  job_en: Talking-head video creators, especially solo operators or frequently publishing bloggers, need
+    to take raw vertical talking-head footage, cut pauses, add subtitles and adjust pacing, and end up
+    with a publish-ready final video.
+  pain: 公开材料只给出产品定位（竖屏口播 AI 剪辑 skill），未直接记录用户抱怨；从任务结构推断，逐段去停顿、加字幕、调节奏是重复性手工劳动，外包又增加成本与沟通环节，这是口播创作者的高频负担。
+  pain_en: Public material only states the product positioning (an AI editing skill for vertical talking-head
+    video) and records no user complaints; by task structure, segment-by-segment pause cutting, subtitling
+    and pacing are repetitive manual work, and outsourcing adds cost and coordination, a high-frequency
+    burden for talking-head creators.
+  current_alternative: 创作者通常用剪映等剪辑软件手动逐段处理，或把素材交给剪辑师外包；仓库描述暗示作者本人以“一人公司剪辑秘密”的方式自剪。
+  current_alternative_en: Creators typically edit manually segment by segment in tools such as CapCut,
+    or outsource footage to an editor; the repo description implies the author's own solo-company editing
+    practice.
+  usage_reason: 推断：相较在剪辑软件里逐段手动操作或外包沟通，该 skill 直接以原始口播素材为输入、由 AI 完成去停顿与加字幕等步骤，减少逐段操作和外包协调这两步负担，因此高频更新竖屏口播的一人公司或博主会在批量剪辑时选择它。
+  usage_reason_en: 'Inference: compared with manual segment-by-segment editing in video software or outsourcing
+    coordination, the skill takes raw talking-head footage as input and has AI perform pause cutting and
+    subtitling, removing the manual segment work and outsourcing coordination, so solo operators or bloggers
+    publishing vertical talking-head video frequently would choose it for batch editing.'

@@ -642,3 +642,47 @@
     standard library with no login or key, removing credential application and API-version adaptation
     steps, so developers who need to wire X data into an agent pipeline quickly would choose it for prototyping
     or lightweight monitoring.'
+- id: req-full-muse-xkit-2026-12-28
+  project_slug: muse-xkit
+  level: full
+  reviewed_at: '2026-12-28T02:37:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向 Meta 的 Muse 个人 AI agent 下载页与介绍页，与 X 数据读取工具包无关；没有任何材料说明开发者读取 X 帖文与趋势时遇到什么痛点、现有替代方式及不解决的后果，需求与痛点均无法从公开事实还原。
+    evidence_ids:
+    - ev-843322ec5c615ec0
+    - ev-d239b42720d75ad4
+    - ev-6c4990b73241757f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该工具包的公开代码仓库（README、issue、discussion）与 PyPI 发布记录，确认其实际功能、使用场景与用户反馈，以替换当前误指向 Meta Muse
+    的证据。
+  market: ''
+  job: AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，引入该 Python 工具包，把五种语言的帖文与趋势列表作为可直接嵌入管线的社交数据读取模块。
+  job_en: AI agent developers building agents that need X posts, comments, or trending topics embed this
+    Python toolkit as a social-data reading module that pulls posts and trend lists in five languages
+    directly into the agent pipeline.
+  pain: 公开材料只给出产品能力描述（免 API 密钥、免 Cookie、仅标准库），未提供任何用户痛点证据：没有说明申请凭证、维护接口版本或抓取失败带来的具体代价、发生频率或后果。
+  pain_en: 'Public materials only describe product capabilities (no API key, no cookies, stdlib only)
+    and contain no user pain evidence: no stated cost, frequency, or consequence of credential application,
+    API version maintenance, or scraping failures.'
+  current_alternative: 公开材料未说明开发者目前如何获取 X 数据，也未说明该工具包实际替代了什么旧做法（如官方 API、第三方数据服务或自建爬虫）。
+  current_alternative_en: Public materials do not show how developers currently obtain X data or what
+    existing approach this toolkit replaces (official API, third-party data services, or self-built scrapers).
+  usage_reason: 公开材料未给出用户反馈或案例，无法说明相较旧做法它减少了哪一步负担；仅凭功能描述推断其可能因免凭证而降低接入摩擦，但缺少用户选择证据。
+  usage_reason_en: Public materials contain no user feedback or cases explaining which step it removes
+    versus the old approach; only a capability-based inference that credential-free access lowers setup
+    friction, with no evidence of user choice.

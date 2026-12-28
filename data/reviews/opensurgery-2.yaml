@@ -40,3 +40,53 @@
   usage_reason_en: 'Inference: browser practice lets trainees repeat steps without physical equipment,
     reducing waiting time for simulators; however, the material does not state whether it provides verifiable
     scoring or feedback, so the reason to choose it remains incomplete.'
+- id: req-full-opensurgery-2-2026-12-28
+  project_slug: opensurgery-2
+  level: full
+  reviewed_at: '2026-12-28T02:38:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手术训练中练习机会有限、依赖实体模拟器的问题：公开页面显示可在浏览器接管模拟腹腔镜胆囊切除术并转动 30° 镜，结构上能还原输入、动作与练习任务；这是工作流推理，非采用数据。
+    evidence_ids:
+    - ev-2294a39dd027991d
+    - ev-6d6dcc0e28be3645
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品页面描述练习步骤与免费账号要求，缺少医学生、培训者或机构的采用反馈与持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-2294a39dd027991d
+    - ev-6566366b7036283f
+  - gate: model
+    status: insufficient
+    reason: 页面要求免费账号但未披露定价或收费方式，买方可能是医学院、医院或学员个人，这是判断而非已验证事实；材料也未说明付费路径。
+    evidence_ids:
+    - ev-d63825bbb23d246c
+    - ev-2294a39dd027991d
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明练习内容是否经医学审核、是否有评分反馈及安全边界，交付确定性不明；浏览器模拟与真实手术训练之间的边界也未见说明。
+    evidence_ids:
+    - ev-2294a39dd027991d
+    - ev-6566366b7036283f
+  next_validation: 收集 OpenSurgery 官方页面或文档中关于练习内容、评分反馈与医学审核的说明。
+  market: ''
+  job: 医学生或外科培训者在没有实体模拟器或带教在场时，通过浏览器接管一例模拟腹腔镜胆囊切除术，反复练习抓持、转动 30° 镜等操作步骤，以熟悉手术流程。
+  job_en: Medical students or surgical trainees, without a physical simulator or instructor present, take
+    over a simulated laparoscopic cholecystectomy in a browser and repeatedly practice grasping and rotating
+    the 30° scope to become familiar with the operative flow.
+  pain: 公开材料显示练习需要免费账号且最好在电脑上进行，说明训练依赖特定设备与时段；结合手术训练场景推断，实体模拟器和带教时间有限，学员难以随时重复关键步骤。
+  pain_en: Public material shows practice requires a free account and is best on a computer, indicating
+    dependence on specific equipment and time slots; combined with the surgical training context, physical
+    simulators and instructor time are limited, so trainees cannot easily repeat key steps at will.
+  current_alternative: 实体腹腔镜模拟器、动物实验、手术室观摩或观看教学视频；公开材料未说明学员目前具体使用哪一种。
+  current_alternative_en: Physical laparoscopic simulators, animal labs, operating-room observation, or
+    instructional videos; the public material does not state which one trainees currently use.
+  usage_reason: 推断：相较排队使用实体模拟器或只能被动观看视频，浏览器模拟器让学员直接接管一例胆囊切除术并转动 30° 镜，把“等待设备”变成“随时上手操作”，因此缺少设备时段的医学生或培训者会选择它；材料未说明评分反馈，选择理由仍不完整。
+  usage_reason_en: 'Inference: compared with queuing for a physical simulator or passively watching videos,
+    the browser simulator lets trainees take over a cholecystectomy and rotate the 30° scope, turning
+    waiting for equipment into hands-on practice at any time; therefore trainees lacking equipment time
+    slots would choose it, though the material does not describe scoring feedback, so the reason remains
+    incomplete.'

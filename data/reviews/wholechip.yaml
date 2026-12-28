@@ -88,3 +88,51 @@
     2.1–2.4x shorter runs, removing the step of hand-writing or tuning Metal kernels; versus cloud GPUs
     it keeps training on local devices. Engineers who already own Apple hardware and care about run time
     would choose it for small-scale local training.'
+- id: req-full-wholechip-2026-12-28
+  project_slug: wholechip
+  level: full
+  reviewed_at: '2026-12-28T02:39:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决苹果芯片上低精度训练支持不足、单次训练耗时较长的问题，旧做法是 MLX 本地训练或租云端 GPU；仓库公开说明给出 FP8 训练与 2.1–2.4× MLX 的速度主张，交付物是可运行的本地训练实现。此为工作流结构推理，尚无用户抱怨或采用数据佐证。
+    evidence_ids:
+    - ev-247106a87293614b
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库自述的 FP8 训练与 M6 探针说明，没有用户反馈、issue 讨论或采用案例，无法判断工程师是否真的把它留在训练流程里；英文生态仅标为早期信号。
+    evidence_ids:
+    - ev-247106a87293614b
+    - ev-aa952925541ed8cb
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或商业条款；可能的付费方是自建本地训练环境的团队或企业，但这只是判断而非已验证事实，公开材料中也没有采购或赞助记录。
+    evidence_ids:
+    - ev-247106a87293614b
+  - gate: truth
+    status: challenged
+    reason: 2.1–2.4 倍速度的基准条件、支持的模型规模与精度、M6 探针的实际含义均未在公开材料中给出，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-247106a87293614b
+  next_validation: 收集该仓库 README 与 issue 中关于 FP8 训练基准条件、支持模型规模及与 MLX 对比方法的公开说明。
+  market: ''
+  job: 在苹果芯片上做模型训练的工程师，手头有训练脚本与 Metal 内核，需要在本地设备上以 FP8 完成训练，并缩短单次训练耗时；技术负责人则用不同框架的训练基准判断苹果设备能否承担小规模模型训练。
+  job_en: Engineers training models on Apple silicon, holding training scripts and Metal kernels, need
+    to complete FP8 training on local devices and shorten each training run; technical leads use cross-framework
+    training benchmarks to judge whether Apple devices can handle small-scale model training.
+  pain: 公开材料只给出“Swift Metal 4.1 FP8 training (2.1–2.4× MLX)”这一句，未披露用户抱怨；痛点来自工作流推理：苹果设备上的训练工具链低精度支持有限，工程师要么接受较慢的本地训练，要么转向云端
+    GPU 并承担租用与数据搬运成本。
+  pain_en: 'Public material offers only the line ''Swift Metal 4.1 FP8 training (2.1–2.4× MLX)'' with
+    no user complaints; the pain is inferred from workflow structure: low-precision support in Apple training
+    toolchains is limited, so engineers either accept slower local training or move to cloud GPUs with
+    rental and data-transfer costs.'
+  current_alternative: 使用 MLX 等现有框架在本地训练，或租用云端 GPU 实例；技术负责人则依赖零散的框架基准自行拼凑判断。
+  current_alternative_en: Training locally with existing frameworks such as MLX, or renting cloud GPU
+    instances; technical leads piece together judgments from scattered framework benchmarks.
+  usage_reason: 推断：相较 MLX，它通过 Swift Metal 4.1 的 FP8 路径声称获得 2.1–2.4 倍训练速度，直接减少单次训练等待时间；相较云端 GPU，它把训练留在已有苹果设备上，省去租用与数据搬运。因此已有苹果设备且在意训练耗时的工程师会试用它。
+  usage_reason_en: 'Inference: versus MLX, it claims 2.1–2.4x training speed via an FP8 path on Swift
+    Metal 4.1, directly cutting wait time per run; versus cloud GPUs, it keeps training on an Apple device
+    already owned, avoiding rental and data transfer. Engineers who own Apple hardware and care about
+    training time would try it.'

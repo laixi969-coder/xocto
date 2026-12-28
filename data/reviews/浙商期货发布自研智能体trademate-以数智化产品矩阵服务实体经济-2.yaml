@@ -41,3 +41,44 @@
   usage_reason_en: 'Inference: if TradeMate reads market data and client materials to draft hedging proposal
     points and replies, account managers can skip manual compilation and drafting and choose it when inquiries
     cluster; actual results lack public evidence.'
+- id: req-full-浙商期货发布自研智能体trademate-以数智化产品矩阵服务实体经济-2-2026-12-28
+  project_slug: 浙商期货发布自研智能体trademate-以数智化产品矩阵服务实体经济-2
+  level: full
+  reviewed_at: '2026-12-28T02:39:53Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅有一则发布报道标题，未披露TradeMate处理哪些材料、执行哪些动作、交付什么结果，也未见客户经理的具体痛点或旧流程描述，需求与痛点尚无法从公开事实还原。
+    evidence_ids:
+    - ev-7e5faf2fb329c518
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集浙商期货官网或官方公众号发布的TradeMate功能说明与客户案例，确认其输入材料、输出交付与人工复核环节。
+  market: ''
+  job: 期货公司客户经理在服务实体企业客户时，处理行情、套期保值方案与客户咨询材料，完成方案沟通与客户服务。
+  job_en: Futures account managers serving real-economy corporate clients handle market data, hedging
+    proposals and client inquiries to complete proposal communication and client service.
+  pain: 公开材料仅有一则发布报道标题，未说明客户经理在整理行情、套保方案与答复咨询时具体卡在哪一步、耗时多少或口径为何不一致；痛点目前只是对岗位的推测，缺少可引用的公开事实。
+  pain_en: The only public material is a release headline; it does not state where account managers actually
+    get stuck when compiling market data, hedging proposals or answering inquiries, so the pain remains
+    a guess about the role rather than a cited fact.
+  current_alternative: 公开材料未描述客户经理当前如何完成套保方案沟通与客户答复，无法确认旧做法是人工整理、电话微信沟通还是其他系统。
+  current_alternative_en: Public material does not describe how account managers currently handle hedging
+    proposal communication and client replies, so the existing alternative cannot be confirmed.
+  usage_reason: 推断：若TradeMate能读取行情与客户材料并生成套保方案要点和答复草稿，客户经理可在咨询集中时省去逐份整理与起草；但产品输入、动作与交付均未公开，选择理由尚无法成立。
+  usage_reason_en: 'Inference: if TradeMate reads market data and client materials to draft hedging proposal
+    points and replies, account managers could skip manual compilation and drafting when inquiries cluster;
+    however, inputs, actions and deliverables are not public, so the reason to choose it cannot yet be
+    established.'

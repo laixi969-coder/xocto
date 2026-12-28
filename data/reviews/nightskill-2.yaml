@@ -87,3 +87,46 @@
     nightskill freezes one run into a tested MCP tool that replays with one command and no model call,
     so developers repeatedly operating API-less systems would choose it in that situation; public material
     has no user feedback confirming this motive.'
+- id: req-full-nightskill-2-2026-12-28
+  project_slug: nightskill-2
+  level: full
+  reviewed_at: '2026-12-28T02:37:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无 API 系统无法被代理操作、每次重跑又慢又贵的痛点，旧做法是人工或手写脚本，结构上成立。
+    evidence_ids:
+    - ev-6ac6ca50712b373a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 86 个星标和 13 个分叉，但无用户评价或采用记录，无法判断持续使用。
+    evidence_ids:
+    - ev-6ac6ca50712b373a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，开源项目如何变现不明。
+    evidence_ids:
+    - ev-6ac6ca50712b373a
+  - gate: truth
+    status: insufficient
+    reason: 未说明工具在目标系统变更后是否仍可复用，交付确定性无法核对。
+    evidence_ids:
+    - ev-6ac6ca50712b373a
+  next_validation: 收集该仓库的 issue 或讨论，确认工具在目标应用更新后的复用与测试情况。
+  market: ''
+  job: 开发者在需要让 AI 编程助手操作没有 API 的内部网页或桌面系统时，把一次人工操作录制成可被代理重复调用的 MCP 工具或技能，以完成跨系统重复任务。
+  job_en: A developer who needs an AI coding assistant to operate an internal web or desktop system without
+    an API records one manual operation into an MCP tool or skill the agent can call repeatedly to complete
+    recurring cross-system tasks.
+  pain: 无 API 的系统只能靠人手工点选，代理无法直接操作；每次让模型从头执行既慢又贵，结果也不稳定。
+  pain_en: Systems without APIs can only be operated by hand, so agents cannot act directly; having the
+    model execute from scratch each time is slow, costly and unstable.
+  current_alternative: 人工重复操作，或为每个系统单独写浏览器自动化脚本，或每次让模型从头执行。
+  current_alternative_en: Repeating the operation manually, writing a separate browser automation script
+    per system, or having the model execute from scratch each time.
+  usage_reason: 推断：相较每次让模型重新执行或手写脚本，nightskill 把一次操作固化为经过测试的工具，之后一条命令即可复用且不再调用模型，因此需要反复操作无 API 系统的开发者会选择它。
+  usage_reason_en: 'Inference: compared with re-running the model or hand-writing scripts, nightskill
+    freezes one run into a tested tool that replays with one command and no model call, so developers
+    repeatedly operating API-less systems would choose it.'

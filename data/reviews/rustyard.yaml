@@ -453,3 +453,54 @@
   usage_reason_en: 'Inference: rustyard consolidates scattered sources into one search-and-acquire action
     via an open registry, REST API, and MCP server, reducing source-by-source searching and manual installation
     for developers acquiring Rust apps at scale or via agents.'
+- id: req-full-rustyard-2026-12-28
+  project_slug: rustyard
+  level: full
+  reviewed_at: '2026-12-28T02:38:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 应用查找、安装和更新缺少统一入口的需求，痛点是来源分散且用户需自行判断来源；官方明确不保证软件安全。这是基于任务结构的推理，尚无用户反馈或采用数据。
+    evidence_ids:
+    - ev-deedf6ed4ecaea0d
+    - ev-450d64527da82fd3
+    - ev-8dcfdb04d923b757
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料显示注册表已有 737 个免费 Rust 应用，说明供给存在；但缺少开发者反馈、采用案例或重复使用证据，无法判断场景共识是否形成。
+    evidence_ids:
+    - ev-8dcfdb04d923b757
+    - ev-deedf6ed4ecaea0d
+  - gate: model
+    status: insufficient
+    reason: 项目定位为免费开源，公开材料未披露付费路径或买方；可能依赖捐赠、赞助或 to VC，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-deedf6ed4ecaea0d
+    - ev-450d64527da82fd3
+  - gate: truth
+    status: challenged
+    reason: 官方明确说明只检查软件来源、不检查软件行为，且开源或 Rust 编写不等于安全；应用审核、安全验证和安装交付边界未公开，交付确定性存疑。
+    evidence_ids:
+    - ev-450d64527da82fd3
+    - ev-deedf6ed4ecaea0d
+  next_validation: 收集 rustyard 官方文档或仓库说明，核验其应用审核、安全验证与安装流程。
+  market: ''
+  job: Rust 开发者或 AI 代理在需要替换现有桌面程序时，处理分散在代码仓库、个人网站和包管理器中的 Rust 应用信息，完成查找、安装和更新 Rust 应用的任务。
+  job_en: Rust developers or AI agents replacing existing desktop programs must handle Rust app information
+    scattered across repositories, personal sites, and package managers to find, install, and update Rust
+    apps.
+  pain: 公开材料显示 Rust 应用分散且缺少统一入口；官方还明确说明仅凭开源或 Rust 编写不能保证安全，用户需要自行判断来源。这是基于任务结构的推断，尚无用户抱怨或采用数据。
+  pain_en: Public materials show Rust apps are scattered without a unified entry point; the official site
+    also states that open source or Rust authorship does not guarantee safety, leaving users to judge
+    provenance. This is inferred from task structure, with no user complaints or adoption data.
+  current_alternative: 从代码仓库、个人网站或通用包管理器分别查找、下载和安装 Rust 应用，并自行核对来源。
+  current_alternative_en: Searching, downloading, and installing Rust apps separately from code repositories,
+    personal sites, or general package managers, while checking provenance manually.
+  usage_reason: 推断：rustyard 通过开放注册表、REST API 和 MCP 服务器把分散的 Rust 应用集中为可检索、可获取的条目，减少逐个来源查找和手工安装这一步；需要批量获取或由代理调用
+    Rust 应用的开发者会在这种场景下选择它。
+  usage_reason_en: 'Inference: rustyard consolidates scattered Rust apps into searchable, retrievable
+    entries via an open registry, REST API, and MCP server, removing source-by-source searching and manual
+    installation; developers needing batch acquisition or agent-callable Rust apps would choose it in
+    that situation.'

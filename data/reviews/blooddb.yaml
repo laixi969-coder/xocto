@@ -131,3 +131,49 @@
     database, letting developers directly compare and merge agent memory versions and reducing manual
     backup and index-rebuild steps, so teams needing to audit and roll back agent state would try it;
     real-scale agent memory tests are still missing.'
+- id: req-full-blooddb-2026-12-28
+  project_slug: blooddb
+  level: full
+  reviewed_at: '2026-12-28T02:35:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理记忆与本地数据难以回滚、对比和合并的痛点，旧做法是手工备份或复制文件；单文件版本库加分支与三方合并的结构可确定交付，属工作流推理。
+    evidence_ids:
+    - ev-bc21636cb89d9cbc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 76 增至 137 只反映关注度，缺少 issue、讨论或用户反馈说明开发者是否真正采用并持续使用。
+    evidence_ids:
+    - ev-bc21636cb89d9cbc
+    - ev-1fb7e9de4b2c352d
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、商业主体或付费路径，买方可能是开发团队或企业，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-bc21636cb89d9cbc
+  - gate: truth
+    status: insufficient
+    reason: 单文件版本化、三方合并与向量检索能否在真实代理记忆规模下确定性交付，缺少文档、实测或 issue 证据。
+    evidence_ids:
+    - ev-bc21636cb89d9cbc
+  next_validation: 收集 BloodDB 仓库的 README、issue 或 discussion，核验分支合并与向量检索在真实代理记忆数据上的可复现实测。
+  market: ''
+  job: 开发者在调试 AI 代理或维护本地数据时，把代理记忆与本地数据存成单文件版本库，需要回滚、对比不同版本并合并并行修改，最终得到可合并、可检索的数据版本。
+  job_en: Developers debugging AI agents or maintaining local data store agent memory and local data as
+    a single-file versioned repository, needing to roll back, compare versions and merge parallel edits
+    to obtain a mergeable, searchable data version.
+  pain: 代理记忆和本地数据被反复改写后难以追溯，回滚与并行修改合并通常靠手工备份或复制文件，容易丢失状态；向量索引与数据版本分离时，回滚后还需重建索引。
+  pain_en: Agent memory and local data are rewritten repeatedly and become hard to trace; rollbacks and
+    merges of parallel edits usually rely on manual backups or file copies that easily lose state, and
+    when vector indexes are separate from data versions, rollback requires rebuilding the index.
+  current_alternative: 手工复制文件、导出数据库快照，或用通用版本控制工具管理二进制数据，再单独维护向量索引。
+  current_alternative_en: Manual file copies, exported database snapshots, or general version control
+    tools managing binary data, with vector indexes maintained separately.
+  usage_reason: 推断：BloodDB 把分支、三方合并与精确向量检索放进同一个单文件版本库，开发者可直接对比、合并或回滚代理记忆版本而无需手工备份和重建索引，因此需要审计与回滚代理状态的开发团队会在调试代理时选择它。
+  usage_reason_en: 'Inference: BloodDB puts branches, three-way merge and exact vector search into one
+    single-file versioned database, so developers can compare, merge or roll back agent memory versions
+    without manual backups or index rebuilds; teams needing to audit and roll back agent state would therefore
+    choose it while debugging agents.'

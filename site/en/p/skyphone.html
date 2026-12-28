@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + commercial validation · 2026-12-27</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Users currently operate phones manually or use command-line tools such as ADB to execute instructions one by one; public materials provide no usage data for these alternatives.</dd></div>
+      <div><dt>What it replaces</dt><dd>Users currently operate phones manually or use command-line tools such as ADB to execute instructions one by one; the public material does not show other adopted alternatives.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that phone operation is beginning to be taken over by realtime computer-use engines. An entry point is Android device testing, remote assistance, or repetitive operations, selling command-line access and realtime screen streaming; pricing and commercial delivery are undisclosed.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: skyphone streams the phone screen to ChatGPT&#39;s Skydive computer-use engine over WebRTC and turns voice or text commands into taps and typing, reducing manual step-by-step operation and the burden of writing ADB commands one by one, so users needing remote assistance or repetitive Android phone operations would choose it in those situations.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual step-by-step tapping or entering ADB commands one by one, skyphone streams the phone screen to Skydive&#39;s realtime computer-use engine and turns voice or text commands into taps and typing, reducing the burden of step-by-step operation and command writing; users needing remote assistance or repetitive Android phone operations would choose it in those situations.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Android users or mobile device test/ops staff who need to remotely or batch-operate phones connect via a CLI and use voice or text commands to let AI view the screen and perform taps, typing, and other actions to complete setup, lookup, or repetitive tasks.</p>
-      <p>Public materials describe product capability rather than user-reported pain; inferred from workflow structure, repetitive phone operations and remote assistance require manual step-by-step tapping and typing, which is laborious and hard to automate, especially in batch scenarios.</p>
-      <strong>Investigate further</strong>
+      <p>Android users who own or are authorized to control a phone use voice or text commands to let an AI view the screen and perform taps and typing when they need to complete setup, look up information, or handle repetitive input remotely.</p>
+      <p>The public repository states that the tool mirrors the screen via ADB and lets the model operate it without confirmation prompts, app allowlists, or rate limits; structurally, this implies that the old workflow requires step-by-step manual tapping and typing or writing ADB commands one by one, creating high step burden for repetitive tasks and remote assistance.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Android users needing remote phone operation use skyphone, which streams the phone screen over WebRTC to ChatGPT&#39;s Skydive realtime computer-use engine, receives voice or text commands, and executes taps, typing, and other actions. Supported action scope and human confirmation boundaries remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: skyphone streams the phone screen to ChatGPT&#39;s Skydive computer-use engine over WebRTC and turns voice or text commands into taps and typing, reducing manual step-by-step operation and the burden of writing ADB commands one by one, so users needing remote assistance or repetitive Android phone operations would choose it in those situations.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual step-by-step tapping or entering ADB commands one by one, skyphone streams the phone screen to Skydive&#39;s realtime computer-use engine and turns voice or text commands into taps and typing, reducing the burden of step-by-step operation and command writing; users needing remote assistance or repetitive Android phone operations would choose it in those situations.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -119,7 +119,7 @@
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Consensus</span>
-            <strong>Supported</strong>
+            <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
@@ -133,7 +133,7 @@
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Truth</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Challenged</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://skyphone.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">skyphone</span>
-        <span class="row-desc">Open-source signal · Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#39;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. | repository stars: 1,281</span>
-        <span class="row-tail">2026-12-21</span>
-      </div></a></li>
       <li><a href="https://www.skyphone.jp/en/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">SkyPhone - Free Calling App with a High Quality Sound and Simple to Use</span>
         <span class="row-desc">User pain · SkyPhone is a simple and free calling app. Just listen and you&#39;ll soon notice the high quality sound. You can start using the app without having to register your personal information.</span>
@@ -196,8 +191,18 @@ Public information is limited; this view will update as more evidence appears.  
       </div></a></li>
       <li><a href="https://github.com/qybaihe/skyphone" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - qybaihe/skyphone: Talk to your Android phone: a single-binary ...</span>
-        <span class="row-desc">User pain · Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&amp;#39;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real tim...</span>
+        <span class="row-desc">User pain · Authorized use only: skyphone adds no confirmation prompts, app allowlists, or rate limits — if ADB can mirror the screen, the model can operate it. Run it only on devices and accounts you own or are authorized to control, and keep Ctrl+C / skyphone stop within reach.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.skyphone.jp/en/download/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Download | SkyPhone - Free calls</span>
+        <span class="row-desc">User pain · What is SkyPhone?</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://skyphone.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">skyphone</span>
+        <span class="row-desc">Open-source signal · Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#39;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. | repository stars: 1,281</span>
+        <span class="row-tail">2026-12-21</span>
       </div></a></li>
       <li><a href="https://www.skyphone.jp/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">skyphone.jp</span>
@@ -242,7 +247,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Productivity">
-        730 in AI + Productivity →
+        737 in AI + Productivity →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +339,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4686 cases · 178 business reads</span>
+    <span>4731 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-28</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

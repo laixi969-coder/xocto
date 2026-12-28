@@ -128,3 +128,51 @@
     chains requirement input, code generation and the build loop into one action, removing the need to
     organize files and manually trigger builds, so developers needing a runnable prototype quickly would
     choose it when validating an idea.'
+- id: req-full-gpt-engineer-2026-12-28
+  project_slug: gpt-engineer
+  level: full
+  reviewed_at: '2026-12-28T02:37:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把自然语言需求变成可运行代码的需求，痛点在于手工搭骨架、逐文件编写与反复构建调试的往返成本；公开说明已给出输入（软件描述）、动作（生成代码并运行构建循环）与交付（代码与构建结果）的闭环，属工作流结构推理，痛点刚性成立但缺用户口述佐证。
+    evidence_ids:
+    - ev-f1d0b11193a930dc
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 277 升至 409 再到 438，说明社区持续关注，但收藏与关注只属规模信号，不能证明目标开发者已把它留在日常工作流；缺少 issue、讨论或使用反馈说明谁在何种场景持续使用。
+    evidence_ids:
+    - ev-f1d0b11193a930dc
+    - ev-b23023c34283e622
+    - ev-d6be902f5fd79ef3
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未给出定价、付费主体或单位经济；钱可能来自开发者自用、企业采购或赞助，属判断而非已验证事实，存在仅靠社区热度而无付费路径的风险。
+    evidence_ids:
+    - ev-f1d0b11193a930dc
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未交代支持语言、测试方式、构建失败处理与人工确认步骤，交付能否稳定发生、生成代码的安全与人工边界均缺可复现证据，需以仓库文档与 issue 核验。
+    evidence_ids:
+    - ev-f1d0b11193a930dc
+    - ev-b23023c34283e622
+  next_validation: 追踪 gpt-engineer 官方仓库的 README、issue 与 discussion，确认实际支持的语言与构建流程、失败处理与人工确认步骤，以及用户报告的真实使用场景与替代的旧流程。
+  market: ''
+  job: 开发者在需要把一段自然语言描述的软件需求快速变成可运行代码时，用 gpt-engineer 输入软件描述并运行构建循环，得到代码与构建结果。
+  job_en: Developers who need runnable code from a natural-language software description use gpt-engineer
+    to enter the description and run the build loop, obtaining code and build results.
+  pain: 公开材料只说明产品定位，未给出用户抱怨；从工作流结构推断，痛点在于从需求描述到可运行代码之间要手工完成脚手架搭建、文件生成与反复构建调试，这段往返耗时且易中断。
+  pain_en: Public materials state only the product positioning, not user complaints; by workflow inference,
+    the pain is the manual scaffolding, file generation and repeated build-debug cycles between a requirement
+    description and runnable code, which is time-consuming and easily interrupted.
+  current_alternative: 公开材料未说明用户当前做法；结构上对应的是开发者手工搭建项目骨架、逐文件编写代码并自行运行构建，或直接用通用聊天式代码助手逐段复制粘贴代码。
+  current_alternative_en: Public materials do not describe current practice; structurally the alternative
+    is developers hand-scaffolding a project, writing files one by one and running builds themselves,
+    or copying code piecemeal from general chat-based coding assistants.
+  usage_reason: 推断：相较手工搭骨架并逐文件写代码，产品把“读需求—生成文件—运行构建”串成一个循环，省去开发者手动创建目录与文件、逐次触发构建的步骤，因此需要快速拿到可运行原型或脚手架的开发者会在起步阶段选择它。
+  usage_reason_en: 'Inference: compared with hand-scaffolding and writing files one by one, the product
+    chains requirement reading, file generation and build execution into one loop, removing manual directory/file
+    creation and repeated build triggering, so developers needing a runnable prototype or scaffold quickly
+    would choose it at project start.'

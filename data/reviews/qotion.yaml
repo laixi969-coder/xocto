@@ -135,3 +135,56 @@
     so AI agents can read or operate on the knowledge base directly, reducing manual export, copying or
     maintaining a separate API bridge; teams that value data ownership and want agents to operate on the
     knowledge base directly would therefore choose it when organizing project documents and'
+- id: req-full-qotion-2026-12-28
+  project_slug: qotion
+  level: full
+  reviewed_at: '2026-12-28T02:38:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是自托管团队在文档与数据库上让 AI 代理直接读写、同时保留实时协作的需求；公开事实仅有仓库自述的自托管、数据库、实时协作与内置 MCP 服务器，痛点与替代方式属工作流结构推理，尚无用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+    - ev-0bfaed68bfd45797
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 147 升至 220 只反映开发者关注度，不能说明目标团队已持续使用；公开材料缺少 issue、discussion 或部署反馈来证明强场景与采用。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+    - ev-0bfaed68bfd45797
+  - gate: model
+    status: insufficient
+    reason: 开源自托管项目，公开材料无定价、托管服务或商业授权信息；钱可能来自企业自建后的支持与托管服务，这是判断而非已验证事实，付费方与单位经济均未核验。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 MCP 代理可执行的具体动作、权限边界与人工确认环节，也未给出部署文档或可复现实测，交付能否稳定发生尚缺证据。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+    - ev-3ee840a4d08cd2b4
+  next_validation: 追踪 qotion 仓库的 README、部署文档与 issue/discussion，确认 MCP 代理可执行动作、权限与人工确认边界，以及是否有团队公开报告自托管部署并替代了原有流程。
+  market: ''
+  job: 需要把项目文档与数据库留在自有服务器上的团队，在多人同时编辑项目文档、维护任务数据库时，希望 AI 代理能直接读取并写入这些内容，从而在不把数据交给第三方 SaaS 的前提下完成文档整理与数据库更新。
+  job_en: Teams that must keep project documents and databases on their own servers want AI agents to
+    read and write that content while people co-edit it, so documentation and database upkeep happens
+    without handing data to a third-party SaaS.
+  pain: 公开材料只给出产品能力（自托管、数据库、实时协作、内置 MCP 服务器），未提供用户抱怨或案例；从工作流结构推断，痛点在于 Notion 类工具把文档与数据库托管在云端，AI 代理只能通过导出、复制粘贴或第三方连接器间接访问，团队在合规或数据主权要求下要么放弃代理自动化，要么手工搬运内容，且代理写入与人工编辑容易互相覆盖。
+  pain_en: Public materials give only product capabilities, not user complaints; by workflow inference,
+    the pain is that Notion-style tools host documents and databases in the cloud, so agents reach them
+    only via export, copy-paste or third-party connectors, and teams under data-sovereignty constraints
+    either forgo agent automation or move content by hand, with agent writes and human edits prone to
+    overwriting each other.
+  current_alternative: 公开材料未描述用户现有做法；结构上可推断的替代是：继续用 Notion 或 Confluence 等云端工具并接受数据外置，或自建 Wiki 加脚本/导出文件喂给
+    AI，或使用带 MCP 连接器的云端知识库但无法自托管。
+  current_alternative_en: Public materials do not describe current practice; structurally the alternatives
+    are staying on cloud Notion/Confluence and accepting data off-premise, self-built wikis plus scripts
+    or exports fed to AI, or cloud knowledge bases with MCP connectors that cannot be self-hosted.
+  usage_reason: 推断：相较导出文件再喂给 AI 的旧做法，qotion 把 MCP 服务器直接建在承载文档与数据库的同一自托管实例上，代理读写与人工实时协作落在同一份数据上，省去导出、同步和回填步骤；有数据不出内网要求、又想让代理参与文档与数据库维护的团队会在这种场景下选择它。
+  usage_reason_en: 'Inference: versus exporting files to feed an AI, qotion puts the MCP server inside
+    the same self-hosted instance that holds the documents and databases, so agent reads/writes and live
+    human co-editing hit one copy of the data, removing export, sync and write-back steps; teams that
+    cannot let data leave their network yet want agents to maintain docs and databases would choose it
+    in that situation.'

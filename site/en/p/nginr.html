@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-27</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state current practice; by structural inference, the common alternative is nginx or Caddy for reverse proxy and load balancing plus a separate AI gateway or hand-written routing/rate-limiting scripts, with ad-hoc configs or container orchestration for local testing.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not state current practice; by structural inference the common alternative is nginx or Caddy for reverse proxy and load balancing plus a separate AI gateway or hand-written forwarding scripts, configured and verified separately.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that the proxy layer is beginning to fold model calls into the same traffic governance; an entry point could be migration tooling, configuration templates, or a hosted service for existing nginx/Caddy users, but it must first show fewer configuration changes than the old approach.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with stitching nginx configuration to a separate AI gateway, nginr puts reverse proxy, load balancing and AI gateway rules in one Rust binary, so users configure routing and rate limiting in one place and get a traffic entry point directly, cutting cross-tool configuration work; operators or developers proxying both web traffic and multiple model endpoints would choose it during deployment or local integration testing.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with split nginx plus separate AI gateway configuration, nginr puts reverse proxy, load balancing and model-endpoint routing in one config and one process, so users maintain one fewer component and skip one cross-system rule alignment; teams needing one entry point for both web and multi-model traffic would pick it when standing up a proxy layer in new or test environments. No public user feedback confirms this motive yet.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Operations engineers or developers deploying web services and routing requests to multiple backends or model endpoints must configure reverse proxy, load balancing and AI gateway rules and deliver a working traffic entry point; in local or test environments they route requests to different backends and verify forwarding and rate-limiting results.</p>
-      <p>Public materials give only the product positioning (a Rust web server, reverse proxy, load balancer and AI gateway) with no user complaints or cases; by workflow inference, the pain is that nginx configuration is verbose, Caddy lacks AI gateway features, and operators must maintain proxy and model-routing/rate-limiting logic separately, where misconfiguration breaks the traffic entry point.</p>
+      <p>Operations engineers or developers deploying web services and calling multiple model endpoints use nginr to configure reverse proxy, load balancing and AI gateway rules, route requests to different backends or model endpoints, and deliver a working traffic entry point.</p>
+      <p>Public materials give only the product positioning (a Rust web server, reverse proxy, load balancer and AI gateway in one) with no user complaints or cases; by workflow inference, the pain is that one entry point must carry both ordinary web traffic and model-endpoint routing, which normally means maintaining nginx configs plus a separate AI gateway, so rules are scattered and hard to verify together.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Operations staff or developers open nginr when deploying services or connecting multiple model endpoints, using it to configure reverse proxy, load balancing, and AI gateway rules that forward requests to different backends and yield a working traffic entry point; the exact configuration flow and deliverables remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with stitching nginx configuration to a separate AI gateway, nginr puts reverse proxy, load balancing and AI gateway rules in one Rust binary, so users configure routing and rate limiting in one place and get a traffic entry point directly, cutting cross-tool configuration work; operators or developers proxying both web traffic and multiple model endpoints would choose it during deployment or local integration testing.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with split nginx plus separate AI gateway configuration, nginr puts reverse proxy, load balancing and model-endpoint routing in one config and one process, so users maintain one fewer component and skip one cross-system rule alignment; teams needing one entry point for both web and multi-model traffic would pick it when standing up a proxy layer in new or test environments. No public user feedback confirms this motive yet.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -115,6 +115,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://svviitzerland.github.io/nginr/" target="_blank" rel="noopener">nginr · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://svviitzerland.github.io/nginr/" target="_blank" rel="noopener">nginr · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -129,6 +135,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://svviitzerland.github.io/nginr/" target="_blank" rel="noopener">nginr · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -136,6 +145,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://svviitzerland.github.io/nginr/" target="_blank" rel="noopener">nginr · 2026-12-20 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +170,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-27</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +239,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        523 in Infrastructure →
+        525 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +331,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4686 cases · 178 business reads</span>
+    <span>4731 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-28</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

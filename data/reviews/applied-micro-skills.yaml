@@ -1605,3 +1605,46 @@
   usage_reason_en: Public materials provide no user feedback or cases explaining which step it removes
     versus current practice; one can only infer researchers might try it for reproducibility auditing
     and table generation, with no adoption evidence.
+- id: req-full-applied-micro-skills-2026-12-28
+  project_slug: applied-micro-skills
+  level: full
+  reviewed_at: '2026-12-28T02:35:47Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“帮经济学研究者从拿数据、做回归到出论文表，并把数字复现出来”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue/discussion 与发布记录，查找可复现的示例输出、WRDS/Stata 部署说明及用户反馈，以核对交付是否稳定发生。
+  market: ''
+  job: 应用微观经济学研究者（博士生、助理教授、研究助理）在拿到 WRDS 或自有面板数据后，用 Stata 跑事件研究或回归、生成论文级表格，并在投稿或复现审查前核对每个数字能否从原始数据重跑出来。
+  job_en: Applied microeconomics researchers (PhD students, assistant professors, RAs) take WRDS or proprietary
+    panel data, run event studies or regressions in Stata, produce publication-grade tables, and verify
+    before submission or replication review that every number reruns from the raw data.
+  pain: 公开材料只给出产品能力描述，未提供用户抱怨或案例；从工作流结构推断，痛点在于数据清洗、回归与制表分散在多个脚本中，表格数字与代码版本容易脱节，复现审查或合作者交接时需手工重跑核对，出错代价是论文被质疑或返工。
+  pain_en: Public materials give only capability descriptions, no user complaints or cases; inferred from
+    workflow structure, the pain is that cleaning, regression and table generation live in separate scripts,
+    table numbers drift from code versions, and replication review or handoff requires manual reruns,
+    with the cost being challenged results or rework.
+  current_alternative: 研究者目前靠自写 Stata do 文件、手工整理输出表格、用版本控制或邮件互传脚本，复现核对靠人工重跑；公开材料未说明这些旧做法的具体使用情况。
+  current_alternative_en: Researchers currently rely on self-written Stata do-files, manually assembled
+    output tables, version control or emailed scripts, and manual reruns for replication checks; public
+    materials do not describe actual use of these alternatives.
+  usage_reason: 推断：相较手工拼脚本与逐表核对，它把取数、回归、制表和复现审计串成可重复执行的技能流程，减少重新拼装脚本和逐格比对数字的步骤，使表格结果可被重跑核对；需要向期刊或合作者交付可复现结果的研究者更可能选择它。
+  usage_reason_en: 'Inference: versus hand-assembled scripts and cell-by-cell checking, it chains data
+    access, regression, table generation and reproducibility auditing into a repeatable skill workflow,
+    cutting script reassembly and manual number comparison so tables can be rerun and checked; researchers
+    who must deliver reproducible results to journals or coauthors are more likely to choose it.'

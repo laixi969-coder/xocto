@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>自行拼接多个库并手写日志与测试脚本，或改用 Python 生态的框架，再单独接入观测工具。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述旧做法；结构推理是开发者自行拼接多个库、手写日志与测试脚本，或改用其他语言的框架。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 Agent 开发从拼装调用转向带评估与追踪的工程化框架。切入可面向已有 TypeScript 团队，把评估与追踪做成上线前的质量门禁，而非再做一个通用框架。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自行拼接，框架把 Agent、工作流、RAG 与评估追踪放在同一 TypeScript 栈内，开发者不必为观测与测试另建链路，且可直接嵌入现有 React/Next.js/Node 项目或独立部署，因此需要快速验证 Agent 效果并上线的 TypeScript 团队会在原型转生产阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 mastra-ai 仓库的官方文档与 issue/discussion，确认评估与追踪的接入方式、部署形态及开发者实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若评估与追踪随框架内置，TypeScript 团队不必再自行搭建观测与测试链路，需要快速验证 Agent 效果的团队会在原型转生产阶段选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 mastra-ai 仓库的部署文档与 issue/discussion，确认评估与追踪的接入方式及实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>TypeScript 开发者在已有 React/Next.js/Node 项目中接入大模型能力时，需要把 Agent、工作流与 RAG 管道组织成可部署的服务，并在上线前评估、追踪每次运行结果以定位失败。</p>
-      <p>公开材料称其目标是让 AI 应用从原型走向生产并保持可靠；结构推理上，Agent 与 RAG 输出不稳定，缺少评估与追踪时失败原因难定位，团队只能靠手写日志和测试脚本兜底，上线风险高。</p>
+      <p>TypeScript 开发者要把 AI Agent、工作流和 RAG 管道从原型推进到生产，需要组织多步调用，并在上线前评估、上线后追踪每次运行的结果。</p>
+      <p>公开材料只说明框架内置评估与追踪，未给出用户抱怨；结构推理是：Agent 与 RAG 输出不稳定，缺少评估和追踪时难以定位失败环节，上线风险高。</p>
       <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 TypeScript 团队把 Agent 与 RAG 从原型推到生产时缺少评估与追踪、失败难定位的需求；公开材料说明其覆盖工作流、评估与追踪并可嵌入现有前后端框架，痛点与交付闭环属结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼接，框架把 Agent、工作流、RAG 与评估追踪放在同一 TypeScript 栈内，开发者不必为观测与测试另建链路，且可直接嵌入现有 React/Next.js/Node 项目或独立部署，因此需要快速验证 Agent 效果并上线的 TypeScript 团队会在原型转生产阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 mastra-ai 仓库的官方文档与 issue/discussion，确认评估与追踪的接入方式、部署形态及开发者实际使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 TypeScript 团队构建 Agent 与 RAG 管道时缺少评估和追踪、难以定位失败的问题；公开材料只给出框架定位，痛点刚性来自工作流结构推理，尚无用户抱怨或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若评估与追踪随框架内置，TypeScript 团队不必再自行搭建观测与测试链路，需要快速验证 Agent 效果的团队会在原型转生产阶段选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 mastra-ai 仓库的部署文档与 issue/discussion，确认评估与追踪的接入方式及实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,8 +114,9 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 TypeScript 团队把 Agent 与 RAG 从原型推到生产时缺少评估与追踪、失败难定位的需求；公开材料说明其覆盖工作流、评估与追踪并可嵌入现有前后端框架，痛点与交付闭环属结构推理，尚无用户反馈佐证。</p>
+          <p>它解决 TypeScript 团队构建 Agent 与 RAG 管道时缺少评估和追踪、难以定位失败的问题；公开材料只给出框架定位，痛点刚性来自工作流结构推理，尚无用户抱怨或采用证据。</p>
           <div class="gate-links" aria-label="需求证据档">
+            <a href="https://l0ud-fox03.github.io/mastra-ai/" target="_blank" rel="noopener">mastra-ai · 2026-12-23 ↗</a>
             <a href="https://github.com/mastra-ai/mastra" target="_blank" rel="noopener">github.com ↗</a>
           </div>
         </article>
@@ -124,8 +125,9 @@
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库描述与 412 星关注度，属于关注度而非采用证据；缺少 issue、讨论或用户评价说明开发者是否真的在项目中持续使用评估与追踪。</p>
+          <p>仅有仓库 435 星与框架描述，属于关注度而非持续采用；没有用户反馈、客户案例或讨论证明团队已把它留在工作流里。</p>
           <div class="gate-links" aria-label="需求证据档">
+            <a href="https://l0ud-fox03.github.io/mastra-ai/" target="_blank" rel="noopener">mastra-ai · 2026-12-23 ↗</a>
             <a href="https://github.com/mastra-ai" target="_blank" rel="noopener">github.com ↗</a>
           </div>
         </article>
@@ -134,14 +136,14 @@
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源框架未披露定价、商业支持或托管服务，钱可能来自企业支持、云托管或 to VC，这是判断而非已验证事实；缺少付费路径的公开记录。</p>
+          <p>开源框架未披露定价、商业支持或托管服务；钱可能来自企业支持、云托管或 to VC，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>评估与追踪能否稳定复现、如何接入现有项目、部署形态均无文档或实测支持；公开材料只给出框架定位，未说明确定性交付与人工边界。</p>
+          <p>评估与追踪能否稳定复现、如何接入现有 TypeScript 项目均无部署文档或 issue 支持，承诺交付尚不可核对。</p>
         </article>
       </div>
     </details>
@@ -164,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -190,11 +192,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://l0ud-fox03.github.io/mastra-ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">mastra-ai</span>
-        <span class="row-desc">开源信息 · 开发者在 TypeScript 项目中打开 mastra-ai，用它搭建 AI Agent、工作流与 RAG 管道，并借助内置评估与追踪查看运行结果；具体接口、部署方式与交付形态，现有材料未说明。</span>
-        <span class="row-tail">2026-12-23</span>
-      </div></a></li>
       <li><a href="https://github.com/mastra-ai/mastra" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
@@ -204,6 +201,11 @@
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://l0ud-fox03.github.io/mastra-ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">mastra-ai</span>
+        <span class="row-desc">开源信息 · 开发者在 TypeScript 项目中打开 mastra-ai，用它搭建 AI Agent、工作流与 RAG 管道，并借助内置评估与追踪查看运行结果；具体接口、部署方式与交付形态，现有材料未说明。</span>
+        <span class="row-tail">2026-12-23</span>
       </div></a></li>
     </ul>
   </section>
@@ -243,7 +245,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -335,7 +337,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

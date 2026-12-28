@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；按结构推断，开发者当前的做法是直接向编码代理写提示词、在会话中口头补充游戏开发约定，或自行查阅引擎文档后手工修正代理生成的代码。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；常见做法是直接向编码代理写提示、在仓库中维护自定义规则文件或查阅游戏开发文档，但这些替代行为未获候选资料支持。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是游戏开发知识被封装成代理可调用的技能包，而非只靠通用编码提示。切入可从特定引擎或游戏类型的开发规范进入，但需确认这些指南是否真正改善生成代码的可运行性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较每次在提示词里重复交代游戏开发约定，该仓库把技能与指南作为可复用上下文交给代理，减少开发者逐轮纠正代理输出的步骤；因此正在用编码代理做游戏、且反复遇到代理不遵循游戏实现约定的开发者会在项目初始化或代理行为跑偏时选用它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 gamedev-craft 仓库的 README、技能文件与 issue/discussion，核验其覆盖的引擎与版本、接入 Claude Code/Codex 的具体方式，以及用户反馈中生成代码是否可运行。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较每次手写提示或临时纠正代理输出，gamedev-craft 把游戏开发技能与指南作为可复用材料交给代理，减少开发者重复描述实现约束的步骤；正在用 AI 代理做游戏、且代理输出常偏离游戏开发惯例的开发者会在这种情况下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 gamedev-craft 仓库的 README、部署文档与 issue/discussion，核验其技能与指南覆盖的引擎、使用方式及用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Claude Code、Codex 等 AI 编码代理制作游戏的开发者，在让代理编写或修改游戏代码时，把游戏开发技能与指南作为上下文交给代理，以约束实现过程并产出可运行的游戏代码。</p>
-      <p>公开材料只说明该仓库提供“来自真实游戏构建与发布经验”的技能与指南，未直接陈述通用编码代理在游戏开发中的具体失败或用户抱怨；按工作流结构推断，通用代理缺少游戏领域约束时，开发者需反复纠正其输出，这是该产品试图消除的负担。</p>
+      <p>游戏开发者在用 Claude Code、Codex 等 AI 编码代理编写或修改游戏代码时，把 gamedev-craft 的游戏开发技能与指南提供给代理，让代理按游戏开发的实际约束完成可运行的游戏代码。</p>
+      <p>公开材料只说明它提供“来自真实游戏构建与发布经验”的技能与指南，未直接描述通用编码代理在游戏开发中的具体失败；结构推理上，通用代理缺少游戏开发领域约束，开发者需反复纠正其输出，这是该产品要缓解的痛点。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是让 AI 编码代理在游戏开发中遵循领域约束并产出可运行代码；痛点是通用代理缺少游戏开发知识导致开发者反复纠正输出，替代方式是手写提示或查文档后手工修正。公开材料仅给出“来自真实游戏构建与发布经验”的定位，未陈述用户抱怨，故此为工作流结构推理而非用户口述证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较每次在提示词里重复交代游戏开发约定，该仓库把技能与指南作为可复用上下文交给代理，减少开发者逐轮纠正代理输出的步骤；因此正在用编码代理做游戏、且反复遇到代理不遵循游戏实现约定的开发者会在项目初始化或代理行为跑偏时选用它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 gamedev-craft 仓库的 README、技能文件与 issue/discussion，核验其覆盖的引擎与版本、接入 Claude Code/Codex 的具体方式，以及用户反馈中生成代码是否可运行。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的需求是让 AI 编码代理按游戏开发约束产出可运行代码，痛点是通用代理缺少游戏开发经验、开发者需反复纠正；公开材料称指南来自真实游戏构建与发布经验，结构推理上交付路径清晰，但指南内容与效果未披露。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较每次手写提示或临时纠正代理输出，gamedev-craft 把游戏开发技能与指南作为可复用材料交给代理，减少开发者重复描述实现约束的步骤；正在用 AI 代理做游戏、且代理输出常偏离游戏开发惯例的开发者会在这种情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 gamedev-craft 仓库的 README、部署文档与 issue/discussion，核验其技能与指南覆盖的引擎、使用方式及用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是让 AI 编码代理在游戏开发中遵循领域约束并产出可运行代码；痛点是通用代理缺少游戏开发知识导致开发者反复纠正输出，替代方式是手写提示或查文档后手工修正。公开材料仅给出“来自真实游戏构建与发布经验”的定位，未陈述用户抱怨，故此为工作流结构推理而非用户口述证据。</p>
+          <p>它解决的需求是让 AI 编码代理按游戏开发约束产出可运行代码，痛点是通用代理缺少游戏开发经验、开发者需反复纠正；公开材料称指南来自真实游戏构建与发布经验，结构推理上交付路径清晰，但指南内容与效果未披露。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://ndragun92.github.io/gamedev-craft/" target="_blank" rel="noopener">gamedev-craft · 2026-12-18 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 296 增至 434 只反映关注度增长，不能证明持续采用；公开材料没有用户反馈、issue 讨论、客户案例或重复使用证据，无法判断开发者是否真正把它留在工作流中。</p>
+          <p>仓库星标从 306 增至 450 只说明关注度上升，未提供用户反馈、采用规模或持续使用证据；英文生态仅标为 emerging，中文生态未发现相关公开资料。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://ndragun92.github.io/gamedev-craft/" target="_blank" rel="noopener">gamedev-craft · 2026-12-18 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源仓库，公开材料未披露定价、赞助、企业支持或任何付费路径，买方可能是个人开发者、游戏团队或企业，但均无证据；这是判断而非已验证事实。</p>
+          <p>作为开源项目未披露定价、付费路径或买方，无法判断收入来自个人开发者、游戏团队还是企业支持；这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明指南覆盖的引擎与版本、与 Claude Code 和 Codex 的具体接入方式、以及生成代码是否可运行，承诺能否确定性交付无法核验。</p>
+          <p>公开材料未说明指南覆盖的引擎、版本、兼容性与人工审核边界，无法核验生成代码是否可运行；仅声明兼容 Claude Code、Codex 等代理。</p>
         </article>
       </div>
     </details>
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -227,7 +233,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +325,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

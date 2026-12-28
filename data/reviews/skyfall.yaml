@@ -173,3 +173,46 @@
     tasks, local reading with confirmation before execution could remove the cloud-upload step; however,
     public materials do not specify concrete tasks, action execution, or outcome verification, so user
     choice cannot be confirmed.'
+- id: req-full-skyfall-2026-12-28
+  project_slug: skyfall
+  level: full
+  reviewed_at: '2026-12-28T02:39:00Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要仅描述本地代理读取屏幕并提出动作的产品能力，未提供用户痛点、现有替代行为或不采用后果的公开证据；所引证据均为同名电影与歌曲，与产品无关，无法支撑需求判断。
+    evidence_ids:
+    - ev-41f550fe1bb605e4
+    - ev-602dd58efea9c802
+    - ev-5719dd82437e93f3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Skyfall 产品官网或开源仓库的 README、issue 与 discussion，确认其支持的具体应用、动作执行方式、结果核对机制及用户实际使用反馈。
+  market: ''
+  job: macOS 用户在处理屏幕上的重复操作时，希望本地代理读取当前界面并提出下一步动作，由用户确认后执行，同时避免屏幕内容上传云端。
+  job_en: macOS users handling repetitive on-screen tasks want a local agent to read the current interface
+    and propose next actions for user confirmation, without uploading screen content to the cloud.
+  pain: 公开材料未提供用户痛点证据；摘要仅描述产品能力，未说明手工重复操作的耗时、出错或隐私顾虑的具体表现。
+  pain_en: No public evidence of user pain is provided; the summary only describes product capabilities
+    and does not document specific time cost, error rates, or privacy concerns from manual repetitive
+    work.
+  current_alternative: 公开材料未说明用户当前如何绕过该问题；摘要未提及人工操作、脚本自动化或云端代理等替代方式。
+  current_alternative_en: Public material does not describe how users currently work around the problem;
+    the summary does not mention manual operation, scripted automation, or cloud agents as alternatives.
+  usage_reason: 推断：若产品能本地读取屏幕并提出动作、由用户确认后执行，可减少上传敏感屏幕内容这一步，注重隐私的 macOS 用户可能选择它；但公开材料未说明支持的应用、动作执行方式或结果核对，选择理由缺少可核对依据。
+  usage_reason_en: 'Inference: if the product reads the screen locally and proposes actions for user confirmation,
+    it could remove the step of uploading sensitive screen content, so privacy-conscious macOS users might
+    choose it; however, public material does not explain supported apps, action execution, or outcome
+    verification, leaving the choice rationale without verifiable basis.'

@@ -338,3 +338,45 @@
     bugs and security leaks, it could reduce the step of filtering irrelevant comments; however, the public
     evidence contains no product description, user feedback, or adoption record, so it cannot show which
     users would choose it.'
+- id: req-full-nitpick-2-2026-12-28
+  project_slug: nitpick-2
+  level: full
+  reviewed_at: '2026-12-28T02:37:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前人工审查耗时且易漏缺陷与安全泄露的问题，旧流程依赖人工逐行检查，痛点刚性且交付可确定；此为工作流结构推理。
+    evidence_ids:
+    - ev-4c8e4572440cc018
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库 61 星关注度，缺少团队实际采用、集成反馈或用户评价的公开证据，无法确认持续使用。
+    evidence_ids:
+    - ev-4c8e4572440cc018
+  - gate: model
+    status: insufficient
+    reason: 工具免费开源，未披露付费路径；可能由团队订阅或企业支持收费，属推断而非已验证事实。
+    evidence_ids:
+    - ev-4c8e4572440cc018
+  - gate: truth
+    status: insufficient
+    reason: 宣称减少无关挑刺，但误报率、安全检测准确性和人工复核边界未公开，承诺能否确定性交付尚缺证据。
+    evidence_ids:
+    - ev-4c8e4572440cc018
+  next_validation: 收集该仓库的 issue 与讨论，核实误报率、安全检测准确性和团队集成反馈。
+  market: ''
+  job: 开发团队在合并拉取请求前，让 Nitpick 扫描代码变更并标出缺陷与安全泄露，由开发者确认后修改再合并。
+  job_en: Development teams reviewing pull requests before merge have Nitpick scan the diff and flag bugs
+    and security leaks, which developers confirm and fix before merging.
+  pain: 人工逐行审查拉取请求耗时且易漏缺陷与安全泄露，同时大量无关挑刺制造噪音、增加沟通摩擦。
+  pain_en: Manual line-by-line pull-request review is slow and easily misses bugs and security leaks,
+    while noisy nitpicks add friction and communication overhead.
+  current_alternative: 人工代码审查、静态分析工具，或通用 AI 助手逐段检查代码。
+  current_alternative_en: Manual code review, static analysis tools, or general AI assistants checking
+    code section by section.
+  usage_reason: 推断：相较人工逐行审查，Nitpick 在合并前自动扫描变更并只标出缺陷与安全泄露，减少开发者筛选无关意见的步骤；团队是否采用取决于误报率与集成成本。
+  usage_reason_en: 'Inference: compared with manual line-by-line review, Nitpick automatically scans changes
+    before merge and flags only bugs and security leaks, reducing the step of filtering irrelevant comments;
+    adoption depends on false-positive rate and integration cost.'

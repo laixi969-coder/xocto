@@ -82,59 +82,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未点名替代对象；按结构推理，旧做法是手写 C/C++ 等系统语言加测试与人工审计，或使用 Coq/Lean 等证明助手做形式化验证但难以产出高性能可执行程序。</dd></div>
+      <div><dt>替代了什么</dt><dd>材料未说明 rattle 替代的旧工具、旧流程或人工做法，也未提及现有语言、验证工具或形式化方法。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势：大厂开源仓库能在两天内聚集近九千星，说明开发者对 Anthropic 的新工具链有强烈关注。切入：先核清 rattle 替代的是哪一步开发或评测旧流程，再判断能否围绕其输出做垂直的测试、审计或交付服务；目前不宜仅凭热度下注。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 Rattle 能让开发者用同一份源码既编译出高性能程序又附带可机器检查的正确性证明，就省去了“先写实现、再另写证明或靠测试兜底”的重复工作，并缩小需人工审计的可信代码范围；因此关注形式化验证且受性能约束的系统程序员会在编写关键模块时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 anthropics/rattle 仓库的 README、文档与示例代码，确认其输入语言、编译产物、正确性保证的具体形式及可复现实测结果。</dd></div>
+      <div><dt>使用理由</dt><dd>缺少输入、动作、交付物与替代对象，无法解释用户为何选择它；仓库星标与分叉只反映关注度，不能作为使用理由。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 anthropics/rattle 仓库的 README、发布说明或文档页，确认其输入、动作、交付物及所替代的旧工作流。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>系统程序员在编写高性能通用程序时，需要把关键模块写成可被形式化验证的代码，并在编译期获得强正确性保证，同时把需要信任的代码库压到很小。</p>
-      <p>公开仓库自述目标是“高性能、通用程序 + 强正确性保证 + 较小可信代码库”，这指向系统编程中性能与可验证正确性难以兼得、可信计算基过大导致审计成本高的痛点；但材料未给出具体用户抱怨或失败案例，痛点强度属结构推理。</p>
-      <strong>值得试用</strong>
+      <p>公开材料仅显示 Anthropic 开源了 rattle 仓库，并称其用于构建高性能、通用且具备强正确性保证、可信代码库较小的程序；但未说明谁在什么工作节点、处理什么输入材料、交付什么产物，具体任务无法还原。</p>
+      <p>材料只给出“强正确性保证、较小可信代码库”这一目标表述，未披露具体痛点、不采用会失去什么，也未说明现有工具为何不足，无法判断需求强度。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决系统程序员在高性能通用程序中同时获得强正确性保证并缩小可信代码库的需求，痛点是性能与可验证正确性难兼得、审计面过大；仓库自述目标明确，但无用户抱怨或案例，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 Rattle 能让开发者用同一份源码既编译出高性能程序又附带可机器检查的正确性证明，就省去了“先写实现、再另写证明或靠测试兜底”的重复工作，并缩小需人工审计的可信代码范围；因此关注形式化验证且受性能约束的系统程序员会在编写关键模块时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 anthropics/rattle 仓库的 README、文档与示例代码，确认其输入语言、编译产物、正确性保证的具体形式及可复现实测结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>候选材料只显示 Anthropic 在 2026-12-17 公开了一个名为 rattle 的开源仓库，并给出星标与分叉数；它接收什么输入、执行什么动作、交付什么结果均未披露，具体工作流和交付仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>缺少输入、动作、交付物与替代对象，无法解释用户为何选择它；仓库星标与分叉只反映关注度，不能作为使用理由。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 anthropics/rattle 仓库的 README、发布说明或文档页，确认其输入、动作、交付物及所替代的旧工作流。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>它解决系统程序员在高性能通用程序中同时获得强正确性保证并缩小可信代码库的需求，痛点是性能与可验证正确性难兼得、审计面过大；仓库自述目标明确，但无用户抱怨或案例，属工作流结构推理。</p>
+          <p>产品主张帮助用户完成：“候选材料只显示 Anthropic 在 2026-12-17 公开了一个名为 rattle 的开源仓库，并给出星标与分叉数；它接收什么输入、执行什么动作、交付什么结果均未披露，具体工作流和交付仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库自述目标可归因到该产品，但公开材料只有星标与分叉等关注度指标，没有 issue、讨论或用户反馈说明开发者卡在感知、场景还是利益哪一环。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价、付费方或商业交付方式；按开源项目常见路径，钱可能来自 to B 支持、to VC 或生态赞助，这是判断而非已验证事实。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库自述承诺强正确性保证与较小可信代码库，但材料未提供文档、示例或可复现实测，无法核对承诺能否确定性交付及人工边界。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -183,11 +183,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">rattle</span>
-        <span class="row-desc">开源信息 · 候选材料只显示 Anthropic 在 2026-12-17 公开了一个名为 rattle 的开源仓库，并给出星标与分叉数；它接收什么输入、执行什么动作、交付什么结果均未披露，具体工作流和交付仍待核验。</span>
-        <span class="row-tail">2026-12-17</span>
-      </div></a></li>
       <li><a href="https://github.com/anthropics/rattle/tree/main" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
@@ -197,6 +192,16 @@
         <span class="row-name">rattle.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">RATTLE中文 (简体)翻译：剑桥词典</span>
+        <span class="row-desc">用户痛点 · rattle verb (SOUND) [ I or T ] to (cause something to) （使）发出尖厉的敲击声;（使）发出嘎嘎声</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">rattle</span>
+        <span class="row-desc">开源信息 · 候选材料只显示 Anthropic 在 2026-12-17 公开了一个名为 rattle 的开源仓库，并给出星标与分叉数；它接收什么输入、执行什么动作、交付什么结果均未披露，具体工作流和交付仍待核验。</span>
+        <span class="row-tail">2026-12-17</span>
       </div></a></li>
       <li><a href="https://www.merriam-webster.com/dictionary/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">merriam-webster.com</span>
@@ -251,7 +256,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1398 个 →
+        AI + 开发 共 1410 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +348,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

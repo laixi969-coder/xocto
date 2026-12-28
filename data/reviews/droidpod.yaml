@@ -573,3 +573,52 @@
   usage_reason_en: 'Inference: instead of a PC, emulator or root, droidpod turns a spare phone into a
     remote MCP server callable by an agent with a single APK, removing the setup step, so developers with
     a spare Android who need real-device actions would choose it.'
+- id: req-full-droidpod-2026-12-28
+  project_slug: droidpod
+  level: full
+  reviewed_at: '2026-12-28T02:36:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作真实手机时需配电脑、模拟器或 root 的痛点，旧做法是 ADB 加电脑或模拟器；一个 APK 把闲置机变成远程 MCP 服务器，交付路径清晰，属工作流结构推理。
+    evidence_ids:
+    - ev-a025022f0e7a7939
+    - ev-6c4264ce601f4eda
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 984 增至 1,066 只说明关注度上升，缺少 issue 讨论、用户反馈或客户案例说明实际采用与持续使用。
+    evidence_ids:
+    - ev-e4425f6c6ea2bf84
+    - ev-a23900fbd073dc66
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或买方，是否有人为设备端代理能力付费属于推断，存在只有关注没有付费的风险。
+    evidence_ids:
+    - ev-6c4264ce601f4eda
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明代理可执行哪些设备动作、连接稳定性与安全边界，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-a025022f0e7a7939
+    - ev-30dc406e91806af3
+  next_validation: 收集 droidpod 仓库的 issue 与 README/部署文档，核对代理可执行的设备动作、连接稳定性及安全边界。
+  market: ''
+  job: 需要让 AI 代理在真实手机上执行任务的开发者，在手上有一台闲置 Android 手机时，把该手机接入代理，让代理在 WhatsApp、KakaoTalk 等真实应用里完成回复、点击、输入和转发提醒等设备端操作。
+  job_en: Developers who need an AI agent to act on a real phone connect a spare Android handset to the
+    agent so it can reply, tap, type and forward alerts inside real apps such as WhatsApp and KakaoTalk.
+  pain: 公开材料显示代理要操作真实手机应用，通常得依赖电脑、模拟器或 root 权限来搭环境；闲置手机本身无法直接成为代理的执行端，而模拟器又拿不到真实应用与真实账号环境。
+  pain_en: Public materials indicate that letting an agent operate real phone apps normally requires a
+    PC, an emulator or root access to set up; a spare handset cannot directly serve as the agent's execution
+    endpoint, and emulators do not reproduce real apps and real accounts.
+  current_alternative: 用电脑连手机加 ADB 或跑模拟器，或对设备 root 后自行搭建远程控制；也可用云手机服务，但需付费且不是自有设备。
+  current_alternative_en: Connecting a phone to a PC with ADB, running emulators, or rooting the device
+    and hand-building remote control; cloud-phone services are another option but are paid and not the
+    user's own device.
+  usage_reason: 推断：相比 ADB 加电脑或模拟器，droidpod 用一个 APK 就把闲置手机变成代理可调用的远程 MCP 服务器，省去配电脑、装驱动和 root 这几步，因此手边有闲置
+    Android、又需要代理在真实应用里动手的开发者会选它。
+  usage_reason_en: 'Inference: instead of ADB plus a PC or an emulator, droidpod turns a spare phone into
+    a remote MCP server callable by an agent with a single APK, removing the PC, driver and root setup
+    steps, so developers with a spare Android who need the agent to act inside real apps would choose
+    it.'

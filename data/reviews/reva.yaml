@@ -125,3 +125,50 @@
     to third-party cloud services while the AI analyst reduces manual disassembly and tool switching,
     researchers analyzing non-shareable samples might choose it; however, no public adoption or feedback
     evidence supports this motive.'
+- id: req-full-reva-2026-12-28
+  project_slug: reva
+  level: full
+  reviewed_at: '2026-12-28T02:38:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全研究人员分析陌生二进制时工具切换繁琐、样本运行有风险的需求；公开仓库说明其以自托管工作台、逐文件沙箱和 MCP 工具链交付分析，属工作流结构推理，痛点刚性与交付确定性有依据。
+    evidence_ids:
+    - ev-ab4991441e3078a1
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 200 个收藏，说明开发者社区已注意到该项目，但收藏只反映关注度，缺少目标用户持续使用、部署或反馈的公开证据。
+    evidence_ids:
+    - ev-ab4991441e3078a1
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；自托管开源项目可能通过企业支持或托管服务变现，但这是推断而非已验证事实，属模式缺口。
+    evidence_ids:
+    - ev-ab4991441e3078a1
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库仅描述产品能力，未见可复现的分析效果、报告格式或人工确认与安全边界的公开文档，交付能否确定发生尚缺证据。
+    evidence_ids:
+    - ev-ab4991441e3078a1
+  next_validation: 追踪 公开代码仓库 仓库 EynaExp/reva 的 issue、discussion 与 README 更新，确认实际部署场景、分析效果反馈及人工确认边界。
+  market: ''
+  job: 安全研究人员在收到来源不明的二进制样本时，将其提交到自托管工作台，由 AI 分析员在逐文件沙箱中辅助检查，并通过 MCP 工具链调用分析工具，最终整理出可用的分析发现。
+  job_en: Security researchers receiving unfamiliar binary samples submit them to a self-hosted workbench,
+    where an AI analyst assists inspection inside a per-file sandbox and invokes analysis tools through
+    an MCP toolchain to organize findings.
+  pain: 公开材料仅说明产品能力，未直接记录用户痛点；从工作流结构推断，陌生二进制分析需要反复切换反汇编、调试与沙箱工具，手工串联步骤繁琐，且样本可能含恶意代码，直接在本机运行有风险。
+  pain_en: Public materials describe product capabilities rather than user-reported pain; inferred from
+    workflow structure, analyzing unfamiliar binaries requires repeatedly switching among disassembly,
+    debugging and sandbox tools, manual orchestration is tedious, and running samples locally carries
+    risk because they may be malicious.
+  current_alternative: 公开材料未说明用户当前做法；从行业常见流程推断，研究人员通常手动组合 IDA/Ghidra、调试器、沙箱与脚本，自行串联分析步骤并整理笔记。
+  current_alternative_en: Public materials do not state current user practice; inferred from common industry
+    workflows, researchers typically combine IDA/Ghidra, debuggers, sandboxes and scripts manually, chaining
+    analysis steps and organizing notes themselves.
+  usage_reason: 推断：相较手动串联工具，产品通过逐文件沙箱隔离样本、由 AI 分析员调用 MCP 工具链执行检查并整理发现，减少研究人员在工具间切换和手工记录发现的负担；需要自托管、关注样本隔离的安全研究人员在分析陌生样本时可能因此选择它。
+  usage_reason_en: 'Inference: compared with manually chaining tools, the product isolates samples in
+    a per-file sandbox and has an AI analyst invoke the MCP toolchain to run checks and organize findings,
+    reducing tool-switching and manual note-taking; security researchers who need self-hosting and sample
+    isolation may choose it when analyzing unfamiliar samples.'

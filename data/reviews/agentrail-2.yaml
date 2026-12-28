@@ -133,3 +133,56 @@
     longer build the agent run and watch screen by screen themselves and get a concrete failing step to
     fix; product teams treating the agent channel as a growth source would choose it before a redesign
     or launch.'
+- id: req-full-agentrail-2-2026-12-28
+  project_slug: agentrail-2
+  level: full
+  reviewed_at: '2026-12-28T02:35:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是产品团队在 AI 代理成为入口后无法确认代理能否发现、选择并完成关键操作的问题；公开说明给出“观察代理在哪一步卡住并修复”的输入—动作—交付闭环，痛点与不采用后果由工作流结构推理得出，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+    - ev-2290a2b3ad5a187d
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从 386 增至 456，说明开发者社区持续关注；但星标只反映关注度，公开材料没有目标团队部署、使用反馈或重复使用的记录，无法判断共识是否形成。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+    - ev-2290a2b3ad5a187d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径；按产品定位推断买方可能是产品与增长团队所在公司，开源仓库也可能走托管服务收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未交代检测方式、报告形态与人工确认环节，无法核对代理卡点定位是否可复现、修复建议是否确定交付，以及自动化操作的安全边界。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+    - ev-e1d52b57b9c1036f
+  next_validation: 追踪 agentrail 公开仓库的 README、issue 与 discussion，确认是否有团队报告实际部署、替代了何种旧流程以及代理卡点定位的可复现结果。
+  market: ''
+  job: 软件产品的产品与增长团队在 AI 代理开始承担发现、比较和操作产品的入口角色时，需要检查代理能否找到产品、选中它并完成注册、试用或关键操作，定位代理卡住的具体页面或步骤，再修改产品页面与操作路径。
+  job_en: Product and growth teams at software companies, when AI agents begin acting as the entry point
+    for discovering, comparing and operating products, need to check whether agents can find the product,
+    choose it and complete signup, trial or key actions, locate the exact page or step where agents get
+    stuck, and then fix the product pages and flows.
+  pain: 公开材料只给出产品定位，未提供用户抱怨或案例；从工作流结构推断，代理的失败发生在页面结构、文案和操作路径上，团队若不知道代理在哪一步卡住，就只能凭猜测改页面，且无法判断修改是否让代理真正完成操作。
+  pain_en: Public materials give only the product positioning, with no user complaints or cases; inferred
+    from workflow structure, agent failures occur in page structure, copy and action paths, so a team
+    that cannot see where an agent gets stuck can only guess at page changes and cannot tell whether a
+    fix lets agents actually complete the action.
+  current_alternative: 公开材料未说明现有替代方式；从任务结构推断，团队目前只能手动用 ChatGPT、Claude 等代理试跑产品页面，或依赖传统网页分析工具与人工走查，这些做法不针对代理的发现与操作路径，也难以复现卡点。
+  current_alternative_en: Public materials do not describe existing alternatives; inferred from the task
+    structure, teams currently have to manually run ChatGPT, Claude or similar agents against their product
+    pages, or rely on traditional web analytics and manual walkthroughs, which are not aimed at agent
+    discovery and action paths and are hard to reproduce.
+  usage_reason: 推断：相较手动用代理试跑，agentrail 把“代理发现、选择、使用产品”的过程变成可观察的记录，直接指出代理卡在哪一步，团队因此不必逐次手工复现就能定位并修改对应页面或路径；关注代理入口的产品与增长团队会在需要排查代理转化失败时选择它。
+  usage_reason_en: 'Inference: compared with manually running agents against the product, agentrail turns
+    the process of agents discovering, choosing and using the product into an observable record that points
+    to the step where agents get stuck, so teams can locate and fix the relevant page or path without
+    reproducing each run by hand; product and growth teams watching the agent entry point would choose
+    it when diagnosing failed agent conversions.'

@@ -170,3 +170,45 @@
   usage_reason_en: 'No causal explanation is possible: all available evidence points to a free IPTV player
     unrelated to short-drama templates or coding-agent workflows, so it cannot be said which users would
     choose it for which concrete action.'
+- id: req-full-opentv-2-2026-12-28
+  project_slug: opentv-2
+  level: full
+  reviewed_at: '2026-12-28T02:38:13Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决短剧团队快速产出可改编剧集的需求，但公开证据全部指向同名 IPTV 播放器，未出现模板、分镜或编码代理的任何事实，无法确认该产品真实存在及其痛点。
+    evidence_ids:
+    - ev-1e4ad381374a16ea
+    - ev-283e9be45ca2d6ef
+    - ev-eb64a81be9bd0e61
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 opentv 短剧模板项目的官方仓库 README、issue 与 discussion，确认其是否真实存在并公开模板输入、人工确认与交付结果。
+  market: ''
+  job: 短剧或动态漫画制作团队在需要快速产出可改编剧集时，处理模板、分镜和生成流程，完成可发布的短剧内容。
+  job_en: Short-drama or motion-comic production teams needing to quickly produce adaptable episodes,
+    handling templates, storyboards, and generation workflows to complete publishable short-drama content.
+  pain: 公开材料未直接描述用户痛点；从短剧制作场景推断，团队需要在有限时间内完成分镜、素材和生成流程，手工制作可能拖慢试播和批量改编。
+  pain_en: Public material does not directly describe user pain; inferred from short-drama production,
+    teams need to complete storyboards, assets, and generation workflows within limited time, and manual
+    production may slow pilots and batch adaptation.
+  current_alternative: 团队可能使用手工分镜、通用视频生成工具或现有短剧制作软件；候选材料未说明 opentv 与这些替代方式的具体差异。
+  current_alternative_en: Teams may use manual storyboarding, general video-generation tools, or existing
+    short-drama production software; the candidate does not explain how opentv differs from these alternatives.
+  usage_reason: 推断：若 opentv 的模板和编码代理能把分镜与生成流程合并为可改编工作流，团队在低成本试播和批量改编时会选择它；但公开材料未给出可核对的质量或交付结果。
+  usage_reason_en: 'Inference: if opentv''s templates and coding agents combine storyboarding and generation
+    into an adaptable workflow, teams would choose it for low-cost pilots and batch adaptation; public
+    material gives no verifiable quality or delivery result.'

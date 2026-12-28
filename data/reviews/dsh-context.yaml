@@ -2033,3 +2033,50 @@
     and command list context composition, compaction/pruning events and evolution, turning reverse-engineering
     from bad output into directly seeing what was dropped at which step, so long-session debuggers reach
     for it when they suspect information loss.'
+- id: req-full-dsh-context-2026-12-28
+  project_slug: dsh-context
+  level: full
+  reviewed_at: '2026-12-28T02:36:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长会话中上下文被静默压缩、剪枝后模型遗忘关键信息却无法定位的问题；公开材料显示同类插件已内置自动压缩与本地上下文仪表盘，说明该工作流真实存在。此为工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。
+    evidence_ids:
+    - ev-8d60ab1ded95b0a8
+  - gate: consensus
+    status: insufficient
+    reason: 公开 npm 仓库星标从 74 增至 132，说明开发者持续关注；但星标只反映关注度，缺少 issue、讨论或使用反馈证明目标用户已把它留在排查工作流中。
+    evidence_ids:
+    - ev-557de1d74cd43246
+    - ev-8d60ab1ded95b0a8
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或赞助记录；按插件形态推断可能由个人开发者免费使用或经宿主生态分发，但这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有功能描述，缺少部署文档、可复现实测或 issue 记录来确认面板能准确反映压缩与剪枝事件，也未说明对敏感上下文的本地处理边界。
+    evidence_ids:
+    - ev-8d60ab1ded95b0a8
+  next_validation: 追踪该插件 npm 页面与仓库的 README、issue 和 discussion，确认是否有用户报告用它定位到具体上下文丢失事件，以及是否披露本地处理与数据边界。
+  market: ''
+  job: 使用 DeepSeek Harness 跑长对话或多轮 agent 任务的开发者，在上下文被自动压缩、剪枝或接近窗口上限时，需要查看当前上下文由哪些消息、工具输出和系统提示组成、哪些内容被丢弃，以便判断模型为何遗忘关键信息并决定是否补回。
+  job_en: Developers running long DeepSeek Harness sessions or multi-turn agent tasks need to inspect
+    what the context currently contains (messages, tool outputs, system prompts) and what was dropped
+    during compaction or pruning, so they can diagnose why the model forgot key facts and decide what
+    to restore.
+  pain: 上下文压缩与剪枝在后台静默发生，用户只能看到模型突然答错或遗忘，却无法定位是哪条信息被裁掉、何时被裁掉，只能靠反复重述或重开会话试错。
+  pain_en: Compaction and pruning happen silently in the background; users only see the model suddenly
+    forget or answer wrongly, with no way to locate which item was cut and when, forcing trial-and-error
+    via restating or restarting sessions.
+  current_alternative: 目前主要靠翻看原始对话记录、手动重述关键信息、重开会话，或依赖宿主自带的压缩日志（若有）；公开材料未显示存在成熟的上下文可视化替代工具。
+  current_alternative_en: Today users scroll raw transcripts, manually restate key facts, restart sessions,
+    or rely on whatever compaction logs the host exposes; public materials show no mature context-visualization
+    alternative.
+  usage_reason: 推断：相较翻原始记录，插件把上下文组成、压缩与剪枝事件直接呈现为面板和命令输出，省去逐条比对对话来推断丢失内容这一步，因此长会话调试或 agent 任务出错的开发者会在排查遗忘问题时选用它。
+  usage_reason_en: 'Inference: versus scrolling raw transcripts, the plugin surfaces context composition
+    and compaction/pruning events directly in a panel and command output, removing the step of diffing
+    the conversation to infer what was lost; developers debugging long sessions or failing agent tasks
+    would pick it when diagnosing forgetting.'

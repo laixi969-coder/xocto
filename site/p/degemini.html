@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-27</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-28</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>手动滚动跳过 AI 摘要、改用其他搜索引擎或直接忍受界面变化；公开材料未显示 Google 提供官方关闭选项。</dd></div>
+      <div><dt>替代了什么</dt><dd>手动滚动跳过 AI 摘要、改用其他搜索引擎或直接忍受界面变化；公开材料未显示平台提供原生关闭开关。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是平台把 AI 摘要嵌入搜索与办公界面后，出现反向需求——用户主动屏蔽 AI 输出；切入可从“界面净化与注意力控制”这一细分需求做起，面向对信息准确性或界面简洁有要求的专业用户，卖点是对抗平台默认插入，而非通用广告拦截。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较每次手动滚动和辨认，扩展在页面层直接移除 Gemini 与 AI Overviews 模块，省去重复的跳过步骤，使搜索结果与文档界面恢复原样；对来源核对敏感或偏好简洁界面的用户会在日常搜索与办公时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>查看该开源仓库的 issue、release 记录与 Chrome/Firefox 商店评价，确认屏蔽功能在 Google 改版后的稳定性、权限范围及用户反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较每次手动滚动和辨认，扩展在页面层直接移除 Gemini 与 AI Overviews 模块，省去重复跳过步骤，使搜索结果与文档界面恢复原样；对信息准确性敏感或偏好简洁界面的用户会在日常搜索与办公时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该开源仓库的 issue、release 与 README 更新，确认屏蔽功能在 Google 改版后的稳定性、扩展权限范围及用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>在 Google 搜索、Gmail、Docs、Sheets、Slides 和 Drive 中工作的用户，在页面被插入 Gemini 与 AI Overviews 模块时，希望屏蔽这些模块，恢复只含原始链接与文档内容的界面，以完成检索和办公任务。</p>
-      <p>公开材料显示 Google 已在搜索与办公套件中嵌入 Gemini 与 AI Overviews；对需要直接查看原始链接、核对来源或保持简洁界面的用户，这些模块占据顶部位置并打断原有流程，且平台未提供关闭开关。这是基于产品说明与工作流的结构推理，尚无用户抱怨或评价直接佐证。</p>
+      <p>在 Google 搜索、Gmail、Docs、Sheets、Slides 和 Drive 中工作的用户，在浏览搜索结果或编辑文档时，希望屏蔽平台插入的 Gemini 与 AI Overviews 模块，让页面回到只显示原始链接与文档内容的界面。</p>
+      <p>公开材料只说明扩展会移除这些模块，未直接记录用户抱怨；从工作流结构推断，AI 摘要占据搜索结果顶部并插入办公界面，会打断用户直接查看原始链接与文档内容的路径，且平台设置中缺少关闭入口。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决用户在 Google 搜索与办公套件中被平台插入的 Gemini 与 AI Overviews 干扰、无法关闭的需求；痛点具体，旧替代是手动滚动或换搜索引擎，扩展可在页面层移除模块。此为工作流结构推理，尚无用户评价佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较每次手动滚动和辨认，扩展在页面层直接移除 Gemini 与 AI Overviews 模块，省去重复的跳过步骤，使搜索结果与文档界面恢复原样；对来源核对敏感或偏好简洁界面的用户会在日常搜索与办公时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>查看该开源仓库的 issue、release 记录与 Chrome/Firefox 商店评价，确认屏蔽功能在 Google 改版后的稳定性、权限范围及用户反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决用户在 Google 搜索与办公套件中被平台插入的 AI 摘要干扰、无法关闭的需求；痛点具体，旧替代是手动滚动或换搜索引擎，扩展在页面层移除模块，交付路径可确定。此为工作流结构推理，公开材料未含用户抱怨原文。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较每次手动滚动和辨认，扩展在页面层直接移除 Gemini 与 AI Overviews 模块，省去重复跳过步骤，使搜索结果与文档界面恢复原样；对信息准确性敏感或偏好简洁界面的用户会在日常搜索与办公时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该开源仓库的 issue、release 与 README 更新，确认屏蔽功能在 Google 改版后的稳定性、扩展权限范围及用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,9 +114,9 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决用户在 Google 搜索与办公套件中被平台插入的 Gemini 与 AI Overviews 干扰、无法关闭的需求；痛点具体，旧替代是手动滚动或换搜索引擎，扩展可在页面层移除模块。此为工作流结构推理，尚无用户评价佐证。</p>
+          <p>它解决用户在 Google 搜索与办公套件中被平台插入的 AI 摘要干扰、无法关闭的需求；痛点具体，旧替代是手动滚动或换搜索引擎，扩展在页面层移除模块，交付路径可确定。此为工作流结构推理，公开材料未含用户抱怨原文。</p>
           <div class="gate-links" aria-label="需求证据档">
-            <a href="https://gemini.google.com/" target="_blank" rel="noopener">gemini.google.com ↗</a>
+            <a href="https://doesthings.github.io/degemini/" target="_blank" rel="noopener">degemini · 2026-12-10 ↗</a>
           </div>
         </article>
         <article class="gate-row">
@@ -124,21 +124,27 @@
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库有约 50 星，说明存在一定关注，但公开材料没有用户评价、issue 讨论或持续使用证据，无法判断屏蔽需求是否形成共识。</p>
+          <p>仓库星标从 49 增至 51，仅反映少量开源关注，不能证明持续采用；公开材料没有用户评价、issue 讨论或客户案例，屏蔽需求是否形成共识仍缺证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://doesthings.github.io/degemini/" target="_blank" rel="noopener">degemini · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品免费开源且无追踪，未披露付费路径；可能的买方是个人用户或企业 IT，这是判断而非已验证事实，公开材料未显示收入或采购记录。</p>
+          <p>产品免费开源且无追踪，未披露定价或付费路径；可能的买方是个人用户或企业 IT，这是判断而非已验证事实，公开材料没有收入或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明屏蔽在 Google 改版后是否稳定、扩展所需权限范围及安全边界，也未提供可复现的兼容性测试结果。</p>
+          <p>材料未说明屏蔽在 Google 改版后是否稳定、扩展所需权限范围及安全边界，也未提供可复现实测或部署文档，承诺能否确定性交付尚缺公开证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://doesthings.github.io/degemini/" target="_blank" rel="noopener">degemini · 2026-12-10 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -161,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-27。未发现仅限该覆盖范围。 · 2026-12-27</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-28。未发现仅限该覆盖范围。 · 2026-12-28</p>
       </div>
     </div>
   </section>
@@ -187,11 +193,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://doesthings.github.io/degemini/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">degemini</span>
-        <span class="row-desc">开源信息 · 在 Google 搜索、Gmail、Docs、Sheets、Slides 和 Drive 中工作的用户安装这款浏览器扩展后，它会移除页面上的 Gemini 与 AI Overviews 模块，让界面回到不含 AI 摘要的状态；具体屏蔽范围与兼容性仍待核验。</span>
-        <span class="row-tail">2026-12-10</span>
-      </div></a></li>
       <li><a href="https://gemini.google.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">gemini.google.com</span>
         <span class="row-desc">市场对照</span>
@@ -201,6 +202,11 @@
         <span class="row-name">cloud.google.com</span>
         <span class="row-desc">市场对照</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://doesthings.github.io/degemini/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">degemini</span>
+        <span class="row-desc">开源信息 · 在 Google 搜索、Gmail、Docs、Sheets、Slides 和 Drive 中工作的用户安装这款浏览器扩展后，它会移除页面上的 Gemini 与 AI Overviews 模块，让界面回到不含 AI 摘要的状态；具体屏蔽范围与兼容性仍待核验。</span>
+        <span class="row-tail">2026-12-10</span>
       </div></a></li>
     </ul>
   </section>
@@ -240,7 +246,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 730 个 →
+        AI + 效率 共 737 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -332,7 +338,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4686 个案例 · 178 份生意判断</span>
+    <span>4731 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-28</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

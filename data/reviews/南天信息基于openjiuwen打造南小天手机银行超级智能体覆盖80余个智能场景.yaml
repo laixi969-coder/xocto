@@ -39,3 +39,46 @@
   usage_reason_en: 'Inference: compared with browsing menus, the agent takes a natural-language request
     and routes to the matching service, cutting entry-finding and human-handoff steps, so older or infrequent
     users would choose it for simple tasks.'
+- id: req-full-南天信息基于openjiuwen打造南小天手机银行超级智能体覆盖80余个智能场景-2026-12-28
+  project_slug: 南天信息基于openjiuwen打造南小天手机银行超级智能体覆盖80余个智能场景
+  level: full
+  reviewed_at: '2026-12-28T02:39:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手机银行用户找不到功能入口、需转人工的痛点，旧替代是逐层翻菜单或打电话；报道仅称覆盖80余个场景，未给出用户痛点与交付细节，故为工作流结构推理。
+    evidence_ids:
+    - ev-3a0bebd59cf596ad
+  - gate: consensus
+    status: insufficient
+    reason: 仅有覆盖80余个智能场景的报道，缺少用户使用量、办理成功率或银行侧采用规模，无法判断用户是否已持续使用。
+    evidence_ids:
+    - ev-3a0bebd59cf596ad
+  - gate: model
+    status: insufficient
+    reason: 买方应为银行，但报道未披露定价、采购方式或按场景收费安排，付费路径属于判断而非已验证事实。
+    evidence_ids:
+    - ev-3a0bebd59cf596ad
+  - gate: truth
+    status: insufficient
+    reason: 金融业务涉及资金操作与合规，报道未说明人工确认边界、失败兜底与安全机制，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-3a0bebd59cf596ad
+  next_validation: 查找南天信息或合作银行发布的南小天官方产品页或客户案例，核验实际办理场景、成功率与人工确认边界。
+  market: ''
+  job: 手机银行用户在办理转账、余额查询、理财咨询等业务时，用自然语言向“南小天”说出需求，由智能体定位对应功能并引导完成操作或给出答复。
+  job_en: Mobile-banking users handling transfers, balance queries or product questions state requests
+    in natural language to Xiaotian, which locates the matching function and guides completion or answers.
+  pain: 公开报道只说明其覆盖80余个智能场景，未直接描述用户痛点；按工作流结构推理，手机银行菜单层级深、功能命名专业，用户常找不到入口或需转人工客服，办理路径被拉长。
+  pain_en: The report only states coverage of 80+ scenarios and does not describe user pain directly;
+    by workflow inference, deep menus and technical feature names make users miss entry points or fall
+    back to human service, lengthening the path.
+  current_alternative: 用户自行在App菜单中逐层查找，或拨打客服电话、前往网点咨询；报道未提供这些替代方式的使用数据。
+  current_alternative_en: Users search App menus layer by layer, or call customer service or visit a branch;
+    the report gives no usage data for these alternatives.
+  usage_reason: 推断：相较逐层翻菜单，智能体直接接收自然语言请求并定位到对应业务，省去用户寻找入口和转人工的步骤，因此不熟悉菜单的低频用户或老年用户会在办理简单业务时选择它；报道未提供用户反馈佐证。
+  usage_reason_en: 'Inference: compared with browsing menus, the agent takes a natural-language request
+    and routes to the matching service, removing entry-finding and human-handoff steps, so infrequent
+    or older users would choose it for simple tasks; the report offers no user feedback to confirm this.'

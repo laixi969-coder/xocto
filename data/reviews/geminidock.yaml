@@ -688,3 +688,59 @@
     removing manual window opening, confirmation, and copy-paste; compared with the API, it reuses the
     local app without adding metered billing. macOS developers coordinating multiple agents who want to
     avoid popup interruptions would choose it for this reason.'
+- id: req-full-geminidock-2026-12-28
+  project_slug: geminidock
+  level: full
+  reviewed_at: '2026-12-28T02:36:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 macOS 开发者在编码代理工作流中调用 Gemini 长上下文子任务的需求，痛点是手动开 GUI 弹窗、人工搬运结果或支付 API 费带来的中断与成本；公开材料给出了后台投递、自动回收
+      result.md 的交付闭环，属于工作流结构推理，痛点刚性成立。
+    evidence_ids:
+    - ev-512b9b9b849c9cf0
+    - ev-4645f826618bd47d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料显示项目为 MIT 开源、有 1.1k 星标并通过自动化安全扫描，说明社区已注意到它；但星标与扫描结果只反映关注度和安全性，缺少目标开发者持续使用、复购或留在工作流中的公开证据。
+    evidence_ids:
+    - ev-0a4ddaa29ce2ff70
+    - ev-512b9b9b849c9cf0
+  - gate: model
+    status: insufficient
+    reason: 项目为 MIT 开源，公开材料未显示定价页、付费主体或收入路径；可能的付费方是希望节省 API 费用的 macOS 开发者或团队，但这只是判断而非已验证事实，缺少采购或付费记录。
+    evidence_ids:
+    - ev-512b9b9b849c9cf0
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称仅通过 macOS 官方辅助功能 API 与复用会话池投递任务、不抓包不反代不提取 Cookie/Token，并自动回收 result.md；但缺少可复现的部署文档、issue
+      或实测记录来确认交付稳定性和人工安全边界。
+    evidence_ids:
+    - ev-512b9b9b849c9cf0
+    - ev-4645f826618bd47d
+  next_validation: 追踪 GeminiDock 的 公开代码仓库 仓库 issue、discussion 与 README 部署文档，确认是否有目标开发者公开报告在 Claude Code/Cursor/Codex
+    中持续使用并替代了手动 GUI 或 API 调用。
+  market: ''
+  job: macOS 开发者在 Claude Code、Cursor 或 Codex 中运行编码代理时，需要把独立编码、写测试、文档与仓内调研等子任务交给 Gemini 的长上下文能力处理，并让结果自动回到当前工作流。
+  job_en: A macOS developer running a coding agent in Claude Code, Cursor, or Codex needs to hand off
+    independent coding, test-writing, documentation, and repo-research subtasks to Gemini's long-context
+    capability and have the results return automatically into the current workflow.
+  pain: 公开材料显示，旧做法要么手动打开 Gemini.app 的 GUI 弹窗、人工复制粘贴结果，要么为 Gemini API 付费；前者打断代理工作流并占用前台，后者增加成本。产品说明还强调全程不抢前台、不盖窗口、不动鼠标键盘与剪贴板，指向的是后台自动化场景中的操作干扰痛点。
+  pain_en: Public materials indicate the old path is either manually opening the Gemini.app GUI, copying
+    results by hand, or paying for the Gemini API; the former interrupts the agent workflow and occupies
+    the foreground, while the latter adds cost. The product description also stresses no foreground stealing,
+    no window covering, and no mouse/keyboard/clipboard interference, pointing to an operational-interference
+    pain in background automation.
+  current_alternative: 当前替代方式是手动打开 Gemini.app 的 GUI 弹窗并人工搬运结果，或直接调用付费 Gemini API；公开材料未显示其他成熟的本地零弹窗桥接方案。
+  current_alternative_en: The current alternative is manually opening the Gemini.app GUI and moving results
+    by hand, or calling the paid Gemini API directly; public materials do not show another mature local
+    zero-popup bridge.
+  usage_reason: 推断：相较手动开 GUI 或付 API 费，GeminiDock 通过 macOS 辅助功能 API 与复用会话池把子任务后台投递给已登录的 Gemini.app，并自动回收
+    result.md，从而省去人工切换窗口、复制粘贴和 API 计费这一步，适合已在 macOS 上登录 Gemini.app 且希望代理工作流不被打断的开发者。
+  usage_reason_en: 'Inference: compared with manually opening the GUI or paying for the API, GeminiDock
+    uses the macOS accessibility API and a reused session pool to dispatch subtasks to the logged-in Gemini.app
+    in the background and automatically collect result.md, removing the manual window-switching, copy-paste,
+    and API billing step; it suits macOS developers already logged into Gemini.app who want an uninterrupted
+    agent workflow.'

@@ -198,3 +198,55 @@
     so an existing coding agent can observe and act on the UI directly, removing manual screenshot pasting
     and script switching; cross-platform developers who value no telemetry and no CUDA requirement are
     more likely to choose it.'
+- id: req-full-deskdive-3-2026-12-28
+  project_slug: deskdive-3
+  level: full
+  reviewed_at: '2026-12-28T02:36:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者调试本地界面时反复截图、复制报错、手工点击并把上下文拼给模型的负担；公开材料给出屏幕捕获、指针键盘接管与 MCP 服务，旧流程与不解决的后果可还原，属工作流结构推理。
+    evidence_ids:
+    - ev-e748764589f54742
+    - ev-7199817ae594dc16
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述与仓库说明，缺少用户反馈、客户案例或持续使用证据，无法确认开发者是否真的把它留在调试工作流中。
+    evidence_ids:
+    - ev-d223890a76f5eb4a
+    - ev-7199817ae594dc16
+  - gate: model
+    status: insufficient
+    reason: 项目为开源免费二进制，未披露定价、付费路径或商业交付方式；钱可能来自 to B 支持服务或 to VC，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e748764589f54742
+    - ev-d5b4307e8f792d11
+  - gate: truth
+    status: insufficient
+    reason: 材料提到光标接管暂停、Escape 急停与本地 Confirm 确认，但未说明权限边界、失败处理与人工确认的完整流程，交付确定性仍缺公开文档支撑。
+    evidence_ids:
+    - ev-d223890a76f5eb4a
+    - ev-1f0a6f33ec48d466
+  next_validation: 追踪 DeskDive 官方文档与 公开代码仓库 仓库 issue/discussion 中关于屏幕接管权限、人工确认与失败处理的说明，以及是否出现用户反馈或客户案例。
+  market: ''
+  job: 开发者在 Linux、macOS 或 Windows 上调试本地应用时，需要让自选模型（DeepSeek、Ollama 等）或现有编码代理读取当前屏幕画面并执行点击、输入，以完成界面检查、复现问题或自动化操作。
+  job_en: Developers debugging a local app on Linux, macOS, or Windows need a chosen model (DeepSeek,
+    Ollama, etc.) or an existing coding agent to read the current screen and perform clicks or input,
+    to complete UI checks, reproduce issues, or automate operations.
+  pain: 公开材料显示旧流程需要人工截图、复制报错、逐步点击，并把上下文拼给模型；跨平台还要分别配置捕获与自动化工具，且 Electron 外壳和 CUDA 依赖会抬高本地部署门槛。
+  pain_en: Public materials show the old flow requires manual screenshots, copying errors, step-by-step
+    clicking, and stitching context for the model; cross-platform setups also need separate capture and
+    automation tooling, while Electron shells and CUDA requirements raise the local deployment bar.
+  current_alternative: 开发者通常用系统截图、浏览器或桌面自动化脚本，再分别接入模型或编码代理；这些方式需要人工拼接上下文与操作步骤，且难以让模型连续接管界面。
+  current_alternative_en: Developers typically use system screenshots, browser or desktop automation scripts,
+    and separately connect models or coding agents; these require manually stitching context and actions
+    and make continuous model takeover of the interface hard.
+  usage_reason: 推断：DeskDive 以单个约 10–14 MB 的原生 Rust 二进制同时提供低延迟屏幕捕获、指针/键盘接管和 MCP stdio 服务，让编码代理直接观察并操作界面，省去截图、粘贴上下文和切换自动化脚本的步骤；重视本地数据不外传、不想装
+    Electron 或 CUDA 的跨平台调试开发者更可能选择它。
+  usage_reason_en: 'Inference: DeskDive ships as a single ~10–14 MB native Rust binary that combines low-latency
+    screen capture, pointer/keyboard takeover, and an MCP stdio server, letting coding agents observe
+    and act on the UI directly and removing screenshot, context-pasting, and script-switching steps; cross-platform
+    debuggers who want local data to stay on-device and avoid Electron or CUDA are more likely to choose
+    it.'

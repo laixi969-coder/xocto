@@ -37,3 +37,46 @@
   usage_reason: 仅有用户规模，无法据此解释用户为何选择 Pickle，也无法判断其是否进入持续工作流。
   usage_reason_en: User scale alone cannot explain why users choose Pickle or whether it enters a recurring
     workflow.
+- id: req-full-korean-startup-weekly-news-150-pickle-passes-1m-users-dalpha-2026-12-28
+  project_slug: korean-startup-weekly-news-150-pickle-passes-1m-users-dalpha
+  level: full
+  reviewed_at: '2026-12-28T02:37:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决潮流服饰与季节性装备全价购买成本高、低频使用闲置的痛点；公开页面显示可约两折租赁或半价以上购买并配送，旧替代为全价购买、转卖或传统租衣，结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-ab24df35c9293503
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有用户数突破百万的规模信号，缺少使用场景、留存或重复使用证据，无法判断用户是否已将其留在工作流中。
+    evidence_ids:
+    - ev-ab24df35c9293503
+  - gate: model
+    status: insufficient
+    reason: 公开页面显示租赁与折扣购买两种交易方式，但未披露定价、佣金或收入结构，付费方与收入路径仍不明确。
+    evidence_ids:
+    - ev-ab24df35c9293503
+  - gate: truth
+    status: insufficient
+    reason: 公开页面承诺当日达或两日达配送，但缺少履约时效、退换与库存真实性的可核对记录，交付确定性尚未验证。
+    evidence_ids:
+    - ev-ab24df35c9293503
+  next_validation: 追踪 Pickle 官网或应用商店的定价与租赁条款页，以及公开用户评价中关于配送时效、退换和复租的记录。
+  market: ''
+  job: 想穿潮流服饰但不想全价购买的用户，在参加活动、度假或日常穿搭时，处理礼服、包袋、滑雪装备等单品，通过租赁或折扣购买完成穿搭需求。
+  job_en: Users who want trending outfits without paying full retail, when attending events, holidays,
+    or daily wear, handle dresses, bags, and ski gear to complete their outfit through rental or discounted
+    purchase.
+  pain: 潮流服饰和季节性装备零售价高、使用频次低，全价购买后闲置成本高；用户需要以更低成本获得短期或低频使用的穿搭。
+  pain_en: Trending apparel and seasonal gear carry high retail prices and low usage frequency, so full-price
+    purchase leaves costly idle items; users need lower-cost access to short-term or low-frequency outfits.
+  current_alternative: 全价购买后闲置、二手转卖、传统租衣店或向朋友借，均存在成本高、选择少或流程繁琐的问题。
+  current_alternative_en: Full-price purchase followed by idle storage, resale, traditional rental shops,
+    or borrowing from friends, each with high cost, limited selection, or cumbersome process.
+  usage_reason: 推断：相较全价购买或传统租衣，Pickle 以约零售价两折租赁、半价以上购买，并提供当日达或全国两日达，减少一次性支出和取还负担，适合有短期穿搭需求的用户。
+  usage_reason_en: 'Inference: versus full-price purchase or traditional rental, Pickle offers rental
+    at about 80% off retail or purchase at over half off, with same-day local delivery or 2-day nationwide
+    shipping, reducing one-off spending and pickup/return burden for users with short-term outfit needs.'

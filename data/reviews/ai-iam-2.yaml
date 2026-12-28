@@ -284,3 +284,53 @@
     auditing under one rule set, security engineers can reduce manual cross-system authorization and after-the-fact
     investigation, so they may choose it when connecting agents to internal APIs; actual results lack
     customer-case support.'
+- id: req-full-ai-iam-2-2026-12-28
+  project_slug: ai-iam-2
+  level: full
+  reviewed_at: '2026-12-28T02:35:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理接入企业 API 时的身份、权限与调用审计问题；公开材料给出 OIDC/JWT、令牌交换、API 密钥与 APISIX、MCP 网关等功能描述，痛点与交付闭环属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-2511f39f2fe6b312
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 807 增至 1,152，说明开发者关注度上升；但收藏只反映关注，材料没有企业部署案例、用户反馈或持续使用记录，不能证明共识已形成。
+    evidence_ids:
+    - ev-2511f39f2fe6b312
+    - ev-61094664ba71ebd7
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过企业支持或托管服务收费，但公开材料未披露定价、买方或商业交付方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-2511f39f2fe6b312
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明令牌交换、密钥管理与网关审计的实际部署方式，也未说明高风险调用的审批与人工边界，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-2511f39f2fe6b312
+  next_validation: 收集 AI-IAM 的官方部署文档或客户案例，核验代理身份、令牌交换、网关审计及人工审批的实际交付方式。
+  market: ''
+  job: 企业平台或安全工程师在把 AI 代理接入内部 API 时，需要为代理配置身份、角色权限与网关访问规则，并审计每次调用，避免代理沿用人类账号或静态密钥。
+  job_en: Enterprise platform or security engineers connecting AI agents to internal APIs need to configure
+    agent identity, role permissions and gateway access rules and audit each call, avoiding agents that
+    reuse human accounts or static keys.
+  pain: 公开材料只给出项目功能描述（OIDC/JWT、令牌交换、API 密钥、APISIX 与 MCP 网关），未提供用户抱怨；结构推理的痛点是代理调用内部 API 时权限范围、令牌交换与调用审计分散在身份提供商、网关和人工审批中，难以统一管理。
+  pain_en: Public materials only give the project's stated functions (OIDC/JWT, token exchange, API keys,
+    APISIX and MCP gateway) with no user complaints; the structurally inferred pain is that when agents
+    call internal APIs, permission scope, token exchange and call auditing are split across identity providers,
+    gateways and manual approvals, making consistent governance hard.
+  current_alternative: 公开材料未说明企业当前的具体做法；结构上可推断的旧做法是用现有身份提供商、API 网关与人工审批分别管理人类账号和代理调用，代理常借用人类账号或静态密钥。
+  current_alternative_en: Public materials do not state what enterprises do today; the structurally inferable
+    old approach is using existing identity providers, API gateways and manual approvals to manage human
+    accounts and agent calls separately, with agents often borrowing human accounts or static keys.
+  usage_reason: 推断：相较在身份提供商、网关与审批流程间分别配置，若该项目把代理身份、角色权限与网关调用审计放进同一套规则，安全工程师可少做跨系统手工授权与事后排查，因此会在代理接入内部
+    API 时选择它；实际效果尚无客户案例支持。
+  usage_reason_en: 'Inference: compared with configuring identity providers, gateways and approval flows
+    separately, if the project places agent identity, role permissions and gateway call auditing under
+    one rule set, security engineers can reduce manual cross-system authorization and after-the-fact investigation,
+    so they would choose it when connecting agents to internal APIs; actual results lack customer-case
+    support.'

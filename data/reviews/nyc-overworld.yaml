@@ -83,3 +83,47 @@
     and reduce switching between flat maps and videos; however, public material does not specify which
     step AI performs or whether the deliverable is a guide or a pure scene, nor show users would abandon
     street-view maps, so the choice rationale does not hold.'
+- id: req-full-nyc-overworld-2026-12-28
+  project_slug: nyc-overworld
+  level: full
+  reviewed_at: '2026-12-28T02:38:00Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决浏览器内 1:1 漫游曼哈顿的需求，但公开材料未提供用户痛点、替代行为或采用证据，也未说明 AI 参与哪一步及交付是导览、路线还是纯场景；街景地图已覆盖连续空间浏览，现有证据不足以证明该产品有刚性价值。
+    evidence_ids:
+    - ev-0f63f7d76128e12d
+    - ev-f2b854eae3c13b81
+    - ev-f6833191011aea4f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 NYC Overworld 官方项目页或仓库 README，确认 1:1 漫游的实际交付形式、AI 作用、部署方式与可复现实测结果。
+  market: ''
+  job: 城市游客或本地居民在出行前或闲暇时，通过浏览器以 1:1 比例自由漫游曼哈顿街区，用于路线预览或虚拟游览。
+  job_en: City visitors or residents roam Manhattan blocks at 1:1 scale in a browser before a trip or
+    in leisure time, to preview routes or take a virtual tour.
+  pain: 公开材料只说明地图和视频是平面浏览方式，未提供用户抱怨、替代行为或采用证据；连续空间感是否构成刚性痛点无法从现有证据确认。
+  pain_en: Public material only notes that maps and videos are flat browsing modes; it provides no user
+    complaints, workaround behavior, or adoption evidence, so whether continuous spatial sense is a rigid
+    pain cannot be confirmed from the available evidence.
+  current_alternative: 街景地图、旅游视频、游戏化城市模型或实地走访；公开材料中的纽约市官网和旅游指南属于城市信息与景点内容，并非漫游替代品。
+  current_alternative_en: Street-view maps, travel videos, game-like city models, or visiting in person;
+    the NYC government site and travel guide in the public material are city information and attraction
+    content, not roaming substitutes.
+  usage_reason: 推断：若 1:1 漫游足够流畅，用户可在浏览器中连续走过街区，减少在平面地图与视频之间切换的负担；但公开材料未说明 AI 作用、导览或路线交付，也未说明相较街景地图的具体优势，因此无法确认用户为何选择它。
+  usage_reason_en: 'Inference: if 1:1 roaming is smooth enough, users could walk continuously through
+    blocks in a browser, reducing switching between flat maps and videos; however, public material does
+    not explain AI''s role, tour or route delivery, or a concrete advantage over street-view maps, so
+    why users would choose it cannot be confirmed.'

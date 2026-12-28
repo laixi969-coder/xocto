@@ -593,3 +593,46 @@
   usage_reason_en: 'Inference: users might try it because unused quota feels wasted, but nothing shows
     overnight batch skeletons are more usable than on-demand daytime generation; without output quality
     or runnability evidence, the reason to choose it is unestablished.'
+- id: req-full-sleepytoken-2026-12-28
+  project_slug: sleepytoken
+  level: full
+  reviewed_at: '2026-12-28T02:39:03Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是“订阅配额月末剩余、笔记想法未落地”的问题，但公开材料只给出产品说明与仓库描述，未说明不采用的具体代价、发生频率或用户已采取的替代行为；配额过期属沉没成本而非刚性痛点，输出质量与可运行性亦未核验，结构上更像自嗨拼凑。
+    evidence_ids:
+    - ev-d227d8a8f6b67f3a
+    - ev-022732f6e22465fa
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，查看是否有用户报告夜间生成项目的实际可运行结果、审查返工比例或持续使用记录。
+  market: ''
+  job: 持有 Claude、Copilot 等 AI 订阅且月末配额未用尽的开发者与独立创作者，在夜间把笔记和会话中积压的想法交给命令行工具，批量生成项目计划与代码骨架，醒来后审查并继续开发。
+  job_en: Developers and indie creators with unused monthly AI subscription quota hand their notes and
+    session ideas to a CLI overnight, generating project plans and code skeletons to review and continue
+    the next morning.
+  pain: 公开材料只说明订阅配额会剩余、想法停留在笔记里；未说明这些想法不落地会造成什么具体损失、发生频率或用户已为此采取的行为。配额过期是沉没成本，不是刚性痛点。
+  pain_en: Public materials only note that subscription quota goes unused and ideas stay in notes; they
+    do not show the concrete cost, frequency, or existing user behavior behind leaving ideas unbuilt.
+    Expiring quota is a sunk cost, not a rigid pain.
+  current_alternative: 公开材料未说明用户当前如何把笔记想法变成项目；可观察的旧做法是白天手动调用 AI 编码代理或自己动手，sleepytoken 只是把同一动作挪到夜间。
+  current_alternative_en: Public materials do not describe how users currently turn note ideas into projects;
+    the observable alternative is manually invoking AI coding agents or coding by hand during the day,
+    and sleepytoken merely shifts that action to nighttime.
+  usage_reason: 推断：用户可能因配额即将过期而尝试，但产品未展示相较白天手动调用代理减少了哪一步负担或改善了哪项可核对结果，且输出质量与可运行性未核验，缺少选择它的因果依据。
+  usage_reason_en: 'Inference: users might try it because quota is about to expire, but the product shows
+    no concrete step saved versus manually invoking agents by day, nor any verifiable outcome improvement,
+    and output quality is unverified, so the reason to choose it is missing.'

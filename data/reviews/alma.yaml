@@ -124,3 +124,46 @@
   usage_reason_en: Public evidence cannot explain why users would choose alma; all available evidence
     points to unrelated same-name Alma mental-health and K-12 student-information products, with no product
     description or user feedback for the alma client connecting to herdr.
+- id: req-full-alma-2026-12-28
+  project_slug: alma
+  level: full
+  reviewed_at: '2026-12-28T02:35:35Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了跨平台管理 AI 代理会话的功能，但所引证据均为同名但无关的 Alma 心理医疗与学校登录页面，未提供 herdr 用户任务、痛点、旧替代或交付闭环的任何公开事实，无法形成价值结构判断。
+    evidence_ids:
+    - ev-4aa712d34b23abf0
+    - ev-18b9d389123b5196
+    - ev-a1e06c2f6d66c96d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: xOcto 下一步应自动收集 alma 代理客户端的官方仓库 README、发布页或部署文档，核验其与 herdr 的连接方式、跨平台会话管理流程、权限边界及可复现的交付结果。
+  market: ''
+  job: 开发者需要在 macOS、Windows、Linux 或移动端之间切换时，通过 alma 客户端连接 herdr，查看和管理 AI 代理会话与运行结果。
+  job_en: Developers switching among macOS, Windows, Linux, or mobile devices use the alma client to connect
+    to herdr and view or manage AI agent sessions and results.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要只描述了产品功能，无法确认开发者是否因多设备切换、会话上下文丢失或状态查看不便而实际受困。
+  pain_en: The public materials provide no user pain evidence; the candidate summary only describes product
+    functionality and does not establish that developers actually suffer from multi-device switching,
+    lost session context, or inconvenient status checks.
+  current_alternative: 公开材料未记录开发者当前如何查看或管理 AI 代理会话，无法确认其替代方式是终端、浏览器标签、平台原生工具还是其他方案。
+  current_alternative_en: The public materials do not record how developers currently view or manage AI
+    agent sessions, so it is unknown whether they use terminals, browser tabs, platform-native tools,
+    or other alternatives.
+  usage_reason: 公开材料未说明 alma 相较现有做法具体减少哪一步负担或改善哪项可核对结果；仅凭跨平台图形客户端的功能描述，无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The public materials do not explain which step alma reduces or which verifiable result
+    it improves relative to current practice; a cross-platform GUI description alone cannot establish
+    which users would choose it and when.

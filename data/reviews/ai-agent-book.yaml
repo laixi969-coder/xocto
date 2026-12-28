@@ -1646,3 +1646,45 @@
   usage_reason: 公开代码仓库有 221 个收藏、21 次复刻，说明开发者注意到它；但缺少用户反馈或案例说明他们为何选择它，持续使用与付费也未核验。
   usage_reason_en: The public repository has 221 stars and 21 forks, showing developer attention; but
     there is no user feedback or case explaining why they choose it, and repeat use and payment are unverified.
+- id: req-full-ai-agent-book-2026-12-28
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-28T02:35:26Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查看读者对实验可复现性的公开反馈及是否出现赞助、培训或配套服务信息。
+  market: ''
+  job: 想动手做 AI Agent 的开发者或工程师，在缺少系统化入门材料时，需要一份讲清设计原理并配可跟做实验的开源教材，把「AI 助手怎么设计和落地」从概念变成能跑起来的实现。
+  job_en: Developers or engineers who want to build AI agents, lacking systematic introductory material,
+    need an open textbook that explains design principles and pairs them with runnable experiments, turning
+    'how to design and ship an AI assistant' from concept into working implementation.
+  pain: 公开材料只给出教材定位与实验配套，未提供用户抱怨或采用数据；从结构推理看，痛点是零散博客与论文难以串成可复现的工程路径，读者在原理与落地之间反复试错。
+  pain_en: Public materials only state the textbook positioning and companion experiments, with no user
+    complaints or adoption data; structurally, the pain is that scattered blog posts and papers do not
+    form a reproducible engineering path, so readers repeatedly trial-and-error between theory and implementation.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作；结构上可推断的旧做法是分散阅读官方文档、博客、论文与零散示例仓库，自行拼接学习路径。
+  current_alternative_en: Public materials do not state how users currently complete this job; the structurally
+    inferable old approach is reading official docs, blogs, papers and scattered example repos separately
+    and stitching a learning path together.
+  usage_reason: 推断：相较自行拼接零散资料，该教材把原理讲解与可跟做实验放在同一份开源材料中，读者可少做「找资料—拼示例—调通环境」的往返，因此缺少系统入门路径的开发者会在自学或团队培训时选择它；尚无用户反馈支持。
+  usage_reason_en: 'Inference: compared with stitching scattered sources together, the textbook places
+    principle explanations and follow-along experiments in one open resource, reducing the find-material,
+    assemble-example, fix-environment loop, so developers lacking a systematic path would choose it for
+    self-study or team training; no user feedback yet supports this.'
