@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFcmJXUTRvNEV1
 summary: 通信设备行业点评报告：AI攻防博弈升级，网络安全价值重估_行业研究_研报 证券之星
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

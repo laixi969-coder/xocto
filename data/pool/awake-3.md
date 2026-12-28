@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/darkc0de/IAMAWAKE
 summary: An experiment in anthropomorphism-driven human manipulation.
 first_seen: '2026-12-28T02:11:00Z'
 last_seen: '2026-12-28T02:11:00Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

@@ -1,0 +1,45 @@
+- id: req-initial-south-koreas-everyones-ai-fixes-answer-errors-expands-featur-2026-12-28
+  project_slug: south-koreas-everyones-ai-fixes-answer-errors-expands-featur
+  level: initial
+  reviewed_at: '2026-12-28T02:11:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决韩国用户查询信息和预订 KTX 的任务，也针对电信通话高峰的容量压力；报道提到修复回答错误，说明答案可靠性是具体痛点。
+    evidence_ids:
+    - ev-35eeb5934b2e0baa
+  - gate: consensus
+    status: insufficient
+    reason: 报道显示运营商在两周内扩容并新增服务，但未给出用户采用、留存或重复使用数据，无法判断是否形成稳定使用习惯。
+    evidence_ids:
+    - ev-35eeb5934b2e0baa
+  - gate: model
+    status: insufficient
+    reason: 材料未说明 Everyone's AI 由谁付费、是否向用户收费或如何与电信运营商分成；买方和收入路径尚不明确。
+    evidence_ids:
+    - ev-35eeb5934b2e0baa
+  - gate: truth
+    status: insufficient
+    reason: 报道提到修复回答错误和新增 KTX 订票，但未说明订票是否真正完成、错误率如何变化，以及人工确认边界。
+    evidence_ids:
+    - ev-35eeb5934b2e0baa
+  next_validation: 收集 Everyone's AI 官方页面或 KT、SK Telecom 公告，核验 KTX 订票是否可实际完成、回答错误修复的说明及收费或合作方式。
+  market: ''
+  job: 韩国用户在需要查询信息或预订 KTX 车票时，通过电话或 Everyone's AI 提交问题，希望得到可用答案或完成订票；电信客服在通话高峰处理咨询。
+  job_en: Korean users submit questions by phone or through Everyone's AI when they need information or
+    a KTX ticket, expecting a usable answer or completed booking; telecom customer service handles inquiries
+    during call peaks.
+  pain: 用户需要在多个入口之间查找信息和订票，运营商在通话高峰面临容量压力；报道提到上线两周后修复回答错误，说明答案可靠性是实际痛点。
+  pain_en: Users must move between multiple entries to find information and book tickets, while operators
+    face capacity pressure during call peaks; the report says answer errors were fixed two weeks after
+    launch, indicating answer reliability is a real pain point.
+  current_alternative: 用户可能使用普通搜索、电信客服电话或 KTX 官方订票渠道；材料未说明这些旧渠道的具体使用比例。
+  current_alternative_en: Users may use ordinary search, telecom customer-service calls, or KTX official
+    booking channels; the material does not specify the usage share of these alternatives.
+  usage_reason: 推断：相较分别搜索和进入订票渠道，Everyone's AI 把查询与 KTX 订票放进同一助手入口，可能减少切换步骤；SK Telecom 扩容通话容量则针对高峰咨询的等待问题。是否形成持续使用仍缺公开数据。
+  usage_reason_en: 'Inference: compared with searching separately and entering a booking channel, Everyone''s
+    AI puts queries and KTX booking in one assistant entry, potentially reducing switching steps; SK Telecom''s
+    call-capacity expansion targets waiting during peak inquiries. Public data on sustained use is still
+    missing.'

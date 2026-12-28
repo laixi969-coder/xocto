@@ -1,0 +1,46 @@
+- id: req-initial-helmguard-raises-73m-to-move-compliance-beyond-paperwork-2026-12-28
+  project_slug: helmguard-raises-73m-to-move-compliance-beyond-paperwork
+  level: initial
+  reviewed_at: '2026-09-10T05:13:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合规与安全团队在审计和尽调前整理控制项证据、完成风险评估的需求，痛点是人工核对耗时且易遗漏，旧流程明确。
+    evidence_ids:
+    - ev-bfb6381b7f349a50
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有融资消息，没有客户案例、用户评价或采用数据，无法判断合规团队是否已形成使用共识。
+    evidence_ids:
+    - ev-bfb6381b7f349a50
+  - gate: model
+    status: insufficient
+    reason: 买方可能是企业合规或安全部门，但公开材料未披露定价、计费方式或付费客户，收入路径尚未核验。
+    evidence_ids:
+    - ev-bfb6381b7f349a50
+  - gate: truth
+    status: insufficient
+    reason: 自动化评估能否在审计场景中确定性交付、人工复核边界如何划定，公开材料未说明。
+    evidence_ids:
+    - ev-bfb6381b7f349a50
+  next_validation: 收集 HelmGuard 官网的定价页或客户案例，确认其评估交付物形态、人工复核环节与付费方式。
+  market: ''
+  job: 合规与安全团队在审计或客户尽调前，需要把分散在文档、表格和系统中的控制项证据整理成风险评估与合规评估结论，并提交给审计方或客户。
+  job_en: Before audits or customer due diligence, compliance and security teams must turn control evidence
+    scattered across documents, spreadsheets and systems into risk and compliance assessment conclusions
+    for auditors or customers.
+  pain: 这类评估长期靠人工逐项核对控制要求、翻找证据并填写问卷，耗时且容易遗漏；材料分散导致同一控制项被反复整理。
+  pain_en: These assessments have long relied on manually checking each control requirement, hunting for
+    evidence and filling questionnaires, which is slow and error-prone; scattered materials force the
+    same control to be re-assembled repeatedly.
+  current_alternative: 目前多由合规人员用电子表格、文档库和问卷模板手工完成，部分企业外包给咨询顾问或使用传统 GRC 软件。
+  current_alternative_en: Today this is mostly done manually by compliance staff using spreadsheets, document
+    repositories and questionnaire templates, with some firms outsourcing to consultants or using traditional
+    GRC software.
+  usage_reason: 推断：相较人工逐项翻找证据并填写问卷，HelmGuard 让系统直接读取控制项材料并生成评估结论，减少证据收集与问卷填写这两步人工负担，因此面临审计期限或客户尽调压力的合规团队会优先尝试。
+  usage_reason_en: 'Inference: compared with manually hunting for evidence and filling questionnaires
+    item by item, HelmGuard has the system read control materials and generate assessment conclusions,
+    cutting the evidence-gathering and questionnaire-filling steps, so compliance teams under audit deadlines
+    or customer due diligence pressure would try it first.'

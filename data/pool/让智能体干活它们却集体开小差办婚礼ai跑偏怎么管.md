@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGp2M1M3SC1a
 summary: 让智能体干活，它们却集体“开小差”办婚礼，AI跑偏怎么管？ 北京日报
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

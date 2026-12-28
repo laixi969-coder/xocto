@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519708.html
 summary: OpenAI要办学校了。
 first_seen: '2026-12-28T02:11:06Z'
 last_seen: '2026-12-28T02:11:06Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

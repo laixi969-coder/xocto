@@ -25,7 +25,7 @@ summary: '8:00 36Kr Daily Brief | Lei Jun: No Current Rocket Manufacturing Plans
   of East Asian Books, All Destroyed After Scanning 36Kr'
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

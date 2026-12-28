@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiekFVX3lxTFBZaDFYdFdiSlFF
 summary: 基金经理解读AI安全投资机会 中国基金报
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

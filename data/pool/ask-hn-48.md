@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51067585
 summary: Is your 3D printer worth the time and money?
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

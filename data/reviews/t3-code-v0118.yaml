@@ -1,0 +1,42 @@
+- id: req-initial-t3-code-v0118-2026-12-28
+  project_slug: t3-code-v0118
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决多编码代理分散调度与改动核对的问题，但材料未说明具体调度方式与交付结果，价值结构尚不清晰。
+    evidence_ids:
+    - ev-97f35455242c2fd0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布信息，无采用或使用反馈，无法判断开发者是否形成使用共识。
+    evidence_ids:
+    - ev-97f35455242c2fd0
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业化或收费路径，买方与付费方式不明。
+    evidence_ids:
+    - ev-97f35455242c2fd0
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的代理、权限控制与人工确认边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-97f35455242c2fd0
+  next_validation: 收集 T3 Code 官方文档或仓库 README，核验其支持的编码代理、权限控制与人工确认流程。
+  market: ''
+  job: 开发者在同时使用多个编码代理处理同一代码库时，在一个应用里调度各代理并查看其改动结果。
+  job_en: Developers using multiple coding agents on the same codebase dispatch each agent and review
+    their changes from one app.
+  pain: 多个编码代理分散在不同终端与工具中，切换与核对改动负担重；但材料未说明该痛点的强度与频率。
+  pain_en: Multiple coding agents are scattered across terminals and tools, making switching and reviewing
+    changes burdensome; the material does not establish pain intensity or frequency.
+  current_alternative: 开发者通常在多个终端或 IDE 中分别运行各编码代理，再手动比对改动。
+  current_alternative_en: Developers typically run each coding agent in separate terminals or IDEs and
+    manually compare changes.
+  usage_reason: 推断：若统一界面能集中调度代理并展示改动，可减少切换与手动比对；但材料仅有产品定位描述，无法确认调度能力与交付效果。
+  usage_reason_en: 'Inference: if a unified interface centralizes agent dispatch and shows changes, it
+    could reduce switching and manual comparison; but the material offers only a positioning statement,
+    so dispatch capability and delivery are unconfirmed.'

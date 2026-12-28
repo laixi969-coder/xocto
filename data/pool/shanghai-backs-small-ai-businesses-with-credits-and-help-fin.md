@@ -3,9 +3,11 @@ slug: shanghai-backs-small-ai-businesses-with-credits-and-help-fin
 name: Shanghai backs small AI businesses with credits and help finding customers
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 上海于2026年12月宣布以算力券等补贴和帮助寻找客户的方式支持小型 AI 企业。该政策降低了小型 AI 企业的算力与获客成本，可能影响本地 AI 应用的采用与竞争格局；材料未给出补贴规模或受益企业数量。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, Shanghai announced support for small AI businesses through credits and help
+  finding customers. The policy lowers compute and customer-acquisition costs for small AI firms and may
+  affect local AI adoption and competition; the material gives no subsidy size or number of beneficiaries.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirAFBVV95cUxPSVFQQnlPQy1a
 summary: Shanghai backs small AI businesses with credits and help finding customers Superpower Daily
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:

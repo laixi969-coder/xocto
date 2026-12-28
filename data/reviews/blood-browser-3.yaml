@@ -1,0 +1,42 @@
+- id: req-initial-blood-browser-3-2026-12-28
+  project_slug: blood-browser-3
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决无头浏览器体积大、依赖重的问题，但材料只有一句体积描述，未说明具体使用场景、输入输出与不采用的后果。
+    evidence_ids:
+    - ev-a3c76dd81116d315
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无任何用户反馈、采用或关注度数据。
+    evidence_ids:
+    - ev-a3c76dd81116d315
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未披露开源许可、维护主体或任何付费路径。
+    evidence_ids:
+    - ev-a3c76dd81116d315
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无实测、兼容性说明或与现有无头浏览器的对比。
+    evidence_ids:
+    - ev-a3c76dd81116d315
+  next_validation: 查找该项目的代码仓库或官方页面，确认是否公开接口文档、兼容性说明与可复现实测结果。
+  market: ''
+  job: 开发者在自动化抓取或测试网页时，需要一个无头浏览器加载页面并取回渲染结果。
+  job_en: Developers automating scraping or web testing need a headless browser to load pages and retrieve
+    rendered output.
+  pain: 现有无头浏览器体积大、依赖多，在受限环境或嵌入自有程序时部署成本高；但材料未说明 Blood Browser 具体缓解了哪一步。
+  pain_en: Existing headless browsers are large and dependency-heavy, costly to deploy in constrained
+    environments or embed in own programs; the material does not state which step Blood Browser specifically
+    relieves.
+  current_alternative: 使用 Chromium 无头模式、Playwright 或 Puppeteer 等成熟方案。
+  current_alternative_en: Using mature options such as headless Chromium, Playwright or Puppeteer.
+  usage_reason: 推断：若 26MB 体积属实，开发者可在资源受限或需要嵌入的场景下用更小的组件替代完整 Chromium，减少分发体积；但材料未给出接口、兼容性与实测结果，无法确认这一优势成立。
+  usage_reason_en: 'Inference: if the 26MB size holds, developers in constrained or embedded scenarios
+    could replace full Chromium with a smaller component to cut distribution size; but the material gives
+    no interfaces, compatibility or test results, so this advantage cannot be confirmed.'

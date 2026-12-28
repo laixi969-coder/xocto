@@ -27,7 +27,7 @@ summary: 'My comment on You Can''t Force People to Fix Things: An Interview with
   a few minutes later. Tags: technical-debt , hacker-news , coding-agents'
 first_seen: '2026-12-28T02:11:06Z'
 last_seen: '2026-12-28T02:11:06Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

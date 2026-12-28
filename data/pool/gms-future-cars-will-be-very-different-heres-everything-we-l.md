@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifEFVX3lxTE5yMVFyZ0ZIT2VV
 summary: GM's Future Cars Will Be Very Different. Here's Everything We Learned InsideEVs
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

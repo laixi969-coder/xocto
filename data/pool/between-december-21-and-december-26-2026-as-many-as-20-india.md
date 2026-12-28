@@ -25,7 +25,7 @@ summary: Between December 21 and December 26, 2026, as many as 20 Indian startup
   Healthcare, EV, Fashion, Personal Care, Cleante Instagram
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

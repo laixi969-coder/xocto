@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xRzB6NGdLTG11
 summary: 立博体育日志信誉于2026年展示AI TOP产品线推动本地AI生态系统-体坛网_体坛+ 体坛
 first_seen: '2026-09-09T09:31:26Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

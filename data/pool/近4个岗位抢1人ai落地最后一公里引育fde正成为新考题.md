@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMic0FVX3lxTE4zd2dCZTBtelFK
 summary: 近4个岗位抢1人！AI落地“最后一公里”，引育FDE正成为新考题 浙江新闻
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

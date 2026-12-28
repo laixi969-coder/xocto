@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLejVMamMwTHh5
 summary: 新一代智能体模型发布：探索「行动能力」驱动的AI应用革新 Baidu AI Cloud
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

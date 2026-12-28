@@ -1,0 +1,41 @@
+- id: req-initial-ambi-robotics-introduces-ambivision-for-ai-vision-in-distrib-2026-12-28
+  project_slug: ambi-robotics-introduces-ambivision-for-ai-vision-in-distrib
+  level: initial
+  reviewed_at: '2026-12-28T02:11:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决配送中心分拣线上包裹识别与人工复核耗时的问题，指向明确的旧工作流。
+    evidence_ids:
+    - ev-509675963a607ff7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未提供客户采用、分拣准确率或持续使用证据。
+    evidence_ids:
+    - ev-509675963a607ff7
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明 AmbiVision 的定价、部署方式或与现有分拣设备的集成成本。
+    evidence_ids:
+    - ev-509675963a607ff7
+  - gate: truth
+    status: insufficient
+    reason: 识别准确率、异常件处理与人工兜底边界未披露，交付确定性仍待核验。
+    evidence_ids:
+    - ev-509675963a607ff7
+  next_validation: 查找 Ambi Robotics 官方产品页或客户案例，核验 AmbiVision 的识别准确率、部署方式与定价。
+  market: ''
+  job: 配送中心运营人员在分拣线上识别包裹并指导机器人抓取，完成包裹分拣任务。
+  job_en: Distribution center operators identify parcels on sorting lines and guide robot picking to complete
+    parcel sorting.
+  pain: 包裹种类多、形状不规则，人工识别和复核耗时，分拣错误会带来返工与延误。
+  pain_en: Parcels vary in type and shape, manual identification and review are time-consuming, and sorting
+    errors cause rework and delays.
+  current_alternative: 目前主要依靠人工分拣、条码扫描和固定规则的分拣设备。
+  current_alternative_en: Currently, manual sorting, barcode scanning and fixed-rule sorting equipment
+    are mainly used.
+  usage_reason: 推断：视觉系统可自动识别包裹并指导机器人抓取，减少人工逐件判断和复核的步骤；但准确率与异常件处理能力尚无公开数据。
+  usage_reason_en: 'Inference: a vision system can automatically identify parcels and guide robot picking,
+    reducing manual per-item judgment and review; accuracy and exception handling lack public data.'

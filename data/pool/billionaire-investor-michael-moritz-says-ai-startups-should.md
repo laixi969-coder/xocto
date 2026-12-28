@@ -22,7 +22,7 @@ summary: Billionaire investor Michael Moritz says AI startups should expect a fu
   Business Insider
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

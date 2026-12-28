@@ -1,0 +1,41 @@
+- id: req-initial-南天信息基于openjiuwen打造南小天手机银行超级智能体覆盖80余个智能场景-2026-12-28
+  project_slug: 南天信息基于openjiuwen打造南小天手机银行超级智能体覆盖80余个智能场景
+  level: initial
+  reviewed_at: '2026-12-28T02:11:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手机银行用户找不到功能入口、需转人工的痛点，旧替代是逐层翻菜单或打电话，结构上成立。
+    evidence_ids:
+    - ev-3a0bebd59cf596ad
+  - gate: consensus
+    status: insufficient
+    reason: 仅有覆盖80余个场景的报道，缺少用户使用量、办理成功率或银行侧采用规模。
+    evidence_ids:
+    - ev-3a0bebd59cf596ad
+  - gate: model
+    status: insufficient
+    reason: 买方应为银行，但报道未披露定价、采购方式或按场景收费安排。
+    evidence_ids:
+    - ev-3a0bebd59cf596ad
+  - gate: truth
+    status: insufficient
+    reason: 金融业务涉及资金操作与合规，报道未说明人工确认边界、失败兜底与安全机制。
+    evidence_ids:
+    - ev-3a0bebd59cf596ad
+  next_validation: 查找南天信息或合作银行发布的南小天官方产品页或客户案例，核验实际办理场景、成功率与人工确认边界。
+  market: ''
+  job: 手机银行用户在办理转账、查询、理财咨询等业务时，用自然语言向智能体提出请求，由它引导完成操作或给出答复。
+  job_en: Mobile-banking users handling transfers, queries or product questions state requests in natural
+    language and are guided to completion or an answer.
+  pain: 手机银行菜单层级多、功能名称专业，用户常找不到入口或需转人工客服，办理路径长。
+  pain_en: Mobile-banking menus are deep and feature names technical, so users often cannot find the entry
+    point or must reach human service, lengthening the path.
+  current_alternative: 用户自行在App菜单中逐层查找，或拨打客服电话、前往网点咨询。
+  current_alternative_en: Users search App menus layer by layer, or call customer service or visit a branch.
+  usage_reason: 推断：相较逐层翻菜单，智能体直接接收自然语言请求并定位到对应业务，减少用户寻找入口和转人工的步骤，因此不熟悉菜单的老年用户或低频用户会在办理简单业务时选择它。
+  usage_reason_en: 'Inference: compared with browsing menus, the agent takes a natural-language request
+    and routes to the matching service, cutting entry-finding and human-handoff steps, so older or infrequent
+    users would choose it for simple tasks.'

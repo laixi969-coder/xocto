@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mNnQxdnVSVnFz
 summary: 智能体赋能实体经济：看AI Agent如何从概念走到工位 中华网
 first_seen: '2026-09-09T09:46:38Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

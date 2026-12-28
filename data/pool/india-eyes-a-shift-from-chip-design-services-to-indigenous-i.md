@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcDZ4YkpvWE0y
 summary: India eyes a shift from chip design services to indigenous IP machinetools.economictimes.indiatimes.com
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

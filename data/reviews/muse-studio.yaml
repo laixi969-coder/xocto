@@ -1,0 +1,42 @@
+- id: req-initial-muse-studio-2026-12-28
+  project_slug: muse-studio
+  level: initial
+  reviewed_at: '2026-12-28T02:10:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行后状态分散、任务下发重复的问题，痛点来自代理数量增长本身，结构上成立。
+    evidence_ids:
+    - ev-1be7ffdff530e803
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，属于关注度信号，未见用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-1be7ffdff530e803
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价或付费路径，买方与收费方式尚不明确。
+    evidence_ids:
+    - ev-1be7ffdff530e803
+  - gate: truth
+    status: insufficient
+    reason: 调度与监控能否稳定交付、代理数量上限是否可复现，公开材料未给出实测结果。
+    evidence_ids:
+    - ev-1be7ffdff530e803
+  next_validation: 收集该仓库的 issue 与讨论，确认多代理调度是否被实际使用及可复现的部署说明。
+  market: ''
+  job: 个人 AI 代理使用者同时运行多个 Meta Muse 代理时，需要在一个面板里查看各自状态、下发任务并协调代理之间的调用。
+  job_en: Individual AI agent users running many Meta Muse agents at once need one panel to view each
+    agent's status, dispatch tasks and coordinate calls between agents.
+  pain: 代理数量到几十个后，逐个打开、逐个下发任务和人工盯状态会变成重复劳动，代理之间的调用也缺少统一入口。
+  pain_en: Once the agent count reaches dozens, opening each one, dispatching tasks one by one and manually
+    watching status becomes repetitive work, and there is no unified entry point for calls between agents.
+  current_alternative: 逐个登录各代理界面手动操作，或用脚本自行拼接调用与状态检查。
+  current_alternative_en: Logging into each agent's interface manually, or writing scripts to stitch together
+    calls and status checks.
+  usage_reason: 推断：相较逐个打开代理界面，它把状态查看、任务下发和代理间调用收进一个本地面板，省去在多个界面间切换和手工拼接脚本的步骤，因此同时管理多个代理的个人开发者会选用它。
+  usage_reason_en: 'Inference: compared with opening each agent interface, it folds status checks, task
+    dispatch and inter-agent calls into one local panel, removing the switching between interfaces and
+    manual scripting, so solo developers managing many agents would choose it.'

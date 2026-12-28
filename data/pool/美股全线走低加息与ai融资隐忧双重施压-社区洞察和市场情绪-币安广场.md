@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiswJBVV95cUxNVjh3a1Vrd3dk
 summary: '#美股全线走低，加息与ai融资隐忧双重施压 社区洞察和市场情绪｜币安广场 Binance'
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

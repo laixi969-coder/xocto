@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWVZSDRtUk5h
 summary: OpenAI Says AI Agents May Make Great Quantum Lab Assistants The Quantum Insider
 first_seen: '2026-09-09T08:34:19Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -30,7 +30,7 @@ summary: 'Changes since langchain-core==1.9.6
   chore(core): bump mypy to 2.5 (#42538)'
 first_seen: '2026-12-27T01:31:09Z'
 last_seen: '2026-12-28T02:10:31Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

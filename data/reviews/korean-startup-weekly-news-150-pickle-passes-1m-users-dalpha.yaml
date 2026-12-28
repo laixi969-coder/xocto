@@ -1,0 +1,39 @@
+- id: req-initial-korean-startup-weekly-news-150-pickle-passes-1m-users-dalpha-2026-12-28
+  project_slug: korean-startup-weekly-news-150-pickle-passes-1m-users-dalpha
+  level: initial
+  reviewed_at: '2026-12-28T02:11:13Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只有用户数，未说明解决什么需求、痛点及交付结果，无法完成价值判断。
+    evidence_ids:
+    - ev-8f496a9ca95ff979
+  - gate: consensus
+    status: insufficient
+    reason: 百万用户是规模信号，但缺少使用场景、留存或重复使用证据。
+    evidence_ids:
+    - ev-8f496a9ca95ff979
+  - gate: model
+    status: insufficient
+    reason: 材料未说明付费方、定价或收入路径。
+    evidence_ids:
+    - ev-8f496a9ca95ff979
+  - gate: truth
+    status: insufficient
+    reason: 无法核对产品承诺、交付确定性及人工边界。
+    evidence_ids:
+    - ev-8f496a9ca95ff979
+  next_validation: 收集 Pickle 官方产品页或应用商店说明，确认其输入、动作、交付与目标用户。
+  market: ''
+  job: 材料未说明 Pickle 用户打开产品时处理什么材料、要完成什么任务。
+  job_en: The material does not state what materials Pickle users handle or what task they complete when
+    opening the product.
+  pain: 材料未说明用户遇到的具体困难或现有替代方式。
+  pain_en: The material does not describe a specific user difficulty or current alternative.
+  current_alternative: 材料未提供用户此前采用的做法。
+  current_alternative_en: The material provides no prior user practice.
+  usage_reason: 仅有用户规模，无法据此解释用户为何选择 Pickle，也无法判断其是否进入持续工作流。
+  usage_reason_en: User scale alone cannot explain why users choose Pickle or whether it enters a recurring
+    workflow.

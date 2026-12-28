@@ -1,0 +1,42 @@
+- id: req-initial-ai-video-library-2-2026-12-28
+  project_slug: ai-video-library-2
+  level: initial
+  reviewed_at: '2026-12-28T02:10:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成画面后缺少字幕、动效和音效的包装需求，旧流程是逐条手工剪辑或套模板，痛点具体。
+    evidence_ids:
+    - ev-82399346bb1947a2
+  - gate: consensus
+    status: insufficient
+    reason: 有开源关注与分叉，但没有创作者使用反馈或成片案例，无法判断是否被实际用于剪辑。
+    evidence_ids:
+    - ev-82399346bb1947a2
+  - gate: model
+    status: insufficient
+    reason: 开源素材库本身没有披露付费路径，谁付钱、按什么计价均未说明。
+    evidence_ids:
+    - ev-82399346bb1947a2
+  - gate: truth
+    status: insufficient
+    reason: 未说明素材如何接入剪辑流程、交付什么文件，成片能否稳定产出尚不清楚。
+    evidence_ids:
+    - ev-82399346bb1947a2
+  next_validation: 查看该仓库的 issue 与讨论，确认创作者实际如何把素材接入剪辑流程以及是否提出批量出片需求。
+  market: ''
+  job: 短视频创作者在用 AI 生成画面后，需要给成片加上字幕、动画、主题背景和音效，完成可发布的剪辑。
+  job_en: Short-video creators who have generated footage with AI need to add captions, animations, themed
+    backgrounds and sound effects to finish a publishable edit.
+  pain: AI 生成的画面本身缺少字幕、动效和音效，逐条手工做包装耗时，且不同视频之间风格难以统一。
+  pain_en: AI-generated footage lacks captions, motion and sound on its own; hand-packaging each video
+    is slow and style is hard to keep consistent across videos.
+  current_alternative: 剪辑软件模板、付费素材站或逐条手工制作。
+  current_alternative_en: Editing-software templates, paid stock asset sites, or hand-building each video.
+  usage_reason: 推断：素材以可直接套用的代码形式提供，创作者不必从零制作字幕样式和动效，能减少逐条手工包装的步骤；但素材库本身不产出成片，是否有人愿意为它付费取决于能否接入批量剪辑流程。
+  usage_reason_en: 'Inference: assets are offered as directly reusable code, so creators avoid building
+    caption styles and motion from scratch and skip manual per-video packaging; however, the library does
+    not produce finished videos, and willingness to pay depends on whether it plugs into a batch editing
+    workflow.'

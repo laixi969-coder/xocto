@@ -1,0 +1,42 @@
+- id: req-initial-opensurgery-2-2026-12-28
+  project_slug: opensurgery-2
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手术训练中练习机会有限、依赖实体模拟器的问题，浏览器重复练习在结构上成立。
+    evidence_ids:
+    - ev-98d8b537474d16e4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论的 19 个赞和 17 条评论，缺少医学生或培训机构的采用反馈。
+    evidence_ids:
+    - ev-98d8b537474d16e4
+  - gate: model
+    status: insufficient
+    reason: 材料未说明买方是医学院、医院还是个人学员，也未披露定价或收费方式。
+    evidence_ids:
+    - ev-98d8b537474d16e4
+  - gate: truth
+    status: insufficient
+    reason: 未说明练习内容是否经过医学审核、是否有评分反馈及安全边界，交付确定性不明。
+    evidence_ids:
+    - ev-98d8b537474d16e4
+  next_validation: 收集 OpenSurgery 官方页面或文档中关于练习内容、评分反馈与医学审核的说明。
+  market: ''
+  job: 医学生或外科培训者在浏览器中反复练习手术步骤，以熟悉操作流程。
+  job_en: Medical students or surgical trainees repeatedly practice surgical steps in a browser to become
+    familiar with procedures.
+  pain: 手术训练依赖实体模拟器和带教时间，练习机会有限且成本高；这是基于训练场景的结构推理。
+  pain_en: Surgical training depends on physical simulators and instructor time, limiting practice opportunities
+    at high cost; this is structural reasoning from the training context.
+  current_alternative: 实体手术模拟器、动物实验、观摩手术或观看教学视频。
+  current_alternative_en: Physical surgical simulators, animal labs, observing surgeries, or watching
+    instructional videos.
+  usage_reason: 推断：浏览器练习可让学员在无实体设备时重复操作步骤，减少排队等待模拟器的时间；但材料未说明其是否提供可核对的评分或反馈，因此选择理由仍不完整。
+  usage_reason_en: 'Inference: browser practice lets trainees repeat steps without physical equipment,
+    reducing waiting time for simulators; however, the material does not state whether it provides verifiable
+    scoring or feedback, so the reason to choose it remains incomplete.'

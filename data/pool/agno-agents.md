@@ -22,7 +22,7 @@ summary: Agno Agents is a multi-agent framework for building and running AI agen
   orchestration, tool and memory management, and a Windows-ready developer CLI.
 first_seen: '2026-12-28T02:10:31Z'
 last_seen: '2026-12-28T02:10:31Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

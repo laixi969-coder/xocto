@@ -21,7 +21,7 @@ canonical_url: https://open-3d-london.maxharrison.me
 summary: An open 3D model of London you can walk, drive and fly around
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

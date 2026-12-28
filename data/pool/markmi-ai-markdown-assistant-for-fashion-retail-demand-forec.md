@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTlRRbTYwa0ZK
 summary: Markmi – AI Markdown Assistant for Fashion Retail, Demand Forecasting & Scenario Analysis Quasa.io
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

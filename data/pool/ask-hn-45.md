@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51073954
 summary: What software is made by humans?
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

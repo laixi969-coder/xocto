@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4amtocjh5REpZ
 summary: 智能家居企业宠物AI技术合作伙伴怎么选：看端侧识别、设备协同与产品落地能力 凤凰网
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

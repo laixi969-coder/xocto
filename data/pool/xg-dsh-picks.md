@@ -22,7 +22,7 @@ summary: 我用 Codex 和 Antigravity 花了三天，把 DeepSeek Harness 插件
   Agent 一起评审部署方案。
 first_seen: '2026-12-28T02:10:31Z'
 last_seen: '2026-12-28T02:10:31Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,43 @@
+- id: req-initial-koubou-video-edit-2026-12-28
+  project_slug: koubou-video-edit
+  level: initial
+  reviewed_at: '2026-12-28T02:10:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决口播视频剪辑重复耗时的痛点，让创作者处理原始素材后拿到可发布的竖屏成片。
+    evidence_ids:
+    - ev-eafc46467744a159
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 198 星和 42 次分叉，说明有开发者关注，但缺少创作者实际使用、成片质量或重复使用的公开证据。
+    evidence_ids:
+    - ev-eafc46467744a159
+  - gate: model
+    status: insufficient
+    reason: 项目开源且未披露定价；推断可能由创作者自用或服务方按条收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-eafc46467744a159
+  - gate: truth
+    status: insufficient
+    reason: 未核验剪辑技能的具体处理步骤、成片质量与人工确认环节，交付确定性尚不明确。
+    evidence_ids:
+    - ev-eafc46467744a159
+  next_validation: 收集 koubou-video-edit 仓库的 README 或 issue 讨论，确认其具体剪辑步骤、输入输出格式与用户反馈。
+  market: ''
+  job: 口播视频创作者在剪辑竖屏视频时，需要处理原始口播素材，完成去停顿、加字幕等剪辑，拿到可直接发布的成片。
+  job_en: Talking-head video creators editing vertical videos need to process raw talking-head footage,
+    cut pauses and add subtitles, and receive a publish-ready final video.
+  pain: 口播视频剪辑重复且耗时，逐段去停顿、加字幕、调整节奏占用创作者大量时间，外包又增加成本。
+  pain_en: Talking-head editing is repetitive and time-consuming; cutting pauses, adding subtitles and
+    adjusting pacing segment by segment takes creators much time, and outsourcing adds cost.
+  current_alternative: 创作者通常用剪映等剪辑软件手动剪辑，或把素材交给剪辑师外包处理。
+  current_alternative_en: Creators typically edit manually in tools such as CapCut or outsource the footage
+    to an editor.
+  usage_reason: 推断：相较在剪辑软件中逐段手动处理或外包，koubou-video-edit 以 AI 剪辑技能直接处理口播素材，减少逐段操作和沟通成本，因此高频更新口播视频的一人公司或博主会在批量剪辑时选择它。
+  usage_reason_en: 'Inference: compared with manual segment-by-segment editing in video software or outsourcing,
+    koubou-video-edit processes talking-head footage directly through an AI editing skill, reducing manual
+    steps and coordination cost, so solo creators or bloggers publishing frequently would choose it for
+    batch editing.'

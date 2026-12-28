@@ -1,0 +1,39 @@
+- id: req-initial-zllm-2026-12-28
+  project_slug: zllm
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选只列出加速原语，未说明解决什么需求、什么痛点，价值关无法判断。
+    evidence_ids:
+    - ev-b6be4dbdb4fcb05c
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，社区讨论量不能证明采用。
+    evidence_ids:
+    - ev-b6be4dbdb4fcb05c
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，开源项目的付费路径未披露。
+    evidence_ids:
+    - ev-b6be4dbdb4fcb05c
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，交付确定性与人工边界未知。
+    evidence_ids:
+    - ev-b6be4dbdb4fcb05c
+  next_validation: zLLM 仓库 README 或 issue 讨论，需写明适用硬件、调用方式与可复现的加速结果。
+  market: ''
+  job: 候选未说明谁会在什么情况下使用 zLLM、处理什么模型或数据、要完成什么任务。
+  job_en: The candidate does not state who would use zLLM, under what circumstances, with what models
+    or data, or to complete what task.
+  pain: 候选未提供用户痛点或旧流程信息，仅列出加速原语。
+  pain_en: The candidate provides no user pain or legacy workflow information, only acceleration primitives.
+  current_alternative: 候选未说明现有替代方案。
+  current_alternative_en: The candidate does not describe current alternatives.
+  usage_reason: 仅有功能描述，无法说明相较旧做法减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: Only a feature description is available, so it cannot explain which step burden is
+    reduced or which verifiable result improves versus legacy practice.

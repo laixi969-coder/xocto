@@ -23,7 +23,7 @@ summary: 'Hyundai Motor accelerates autonomous driving push for next year… Par
   faster” 머니투데이'
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

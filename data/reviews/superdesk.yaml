@@ -1,0 +1,43 @@
+- id: req-initial-superdesk-2026-12-28
+  project_slug: superdesk
+  level: initial
+  reviewed_at: '2026-12-28T02:10:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决新资产行情分散、人工汇总盯盘的问题，但材料未说明具体交付物与不采用的后果，价值结构尚不清晰。
+    evidence_ids:
+    - ev-7730d5935da9fa70
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数，属于关注度而非采用证据，无法判断交易者是否形成使用共识。
+    evidence_ids:
+    - ev-7730d5935da9fa70
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱来自交易者订阅还是其他方。
+    evidence_ids:
+    - ev-7730d5935da9fa70
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据来源、分析准确性及人工确认边界，金融场景下的确定性交付无法核验。
+    evidence_ids:
+    - ev-7730d5935da9fa70
+  next_validation: 收集 superdesk 官方文档或定价页，核验其数据来源、分析交付物与收费方式。
+  market: ''
+  job: 交易员在查看代币化股票、RWA、IPO 与加密资产行情时，把多源数据交给 AI 分析台生成分析结论并接收 Telegram 提醒。
+  job_en: Traders reviewing tokenized stocks, RWA, IPOs and crypto markets feed multi-source data into
+    an AI analytic desk to produce analysis and receive Telegram alerts.
+  pain: 代币化股票与 RWA 等新资产信息分散在多个终端和渠道，人工汇总与盯盘负担重；但候选材料未说明具体痛点强度。
+  pain_en: Information on new assets such as tokenized stocks and RWA is scattered across terminals and
+    channels, making manual aggregation and monitoring burdensome; the candidate material does not establish
+    pain intensity.
+  current_alternative: 交易者通常使用交易所终端、行情软件与人工整理的提醒，材料未给出可核对的替代流程。
+  current_alternative_en: Traders typically use exchange terminals, market data software and manually
+    curated alerts; the material gives no verifiable alternative workflow.
+  usage_reason: 推断：若 AI 分析台能直接读取多源行情并推送结论，可减少人工汇总一步；但材料仅有功能描述与仓库星数，无法确认交付是否可靠，因此暂不判定选择理由成立。
+  usage_reason_en: 'Inference: if the AI desk can read multi-source market data and push conclusions,
+    it could remove a manual aggregation step; but the material offers only feature descriptions and repository
+    stars, so the reason to choose it is not yet established.'

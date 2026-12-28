@@ -22,7 +22,7 @@ summary: 'Sierra CEO Bret Taylor: AI Is Killing Software''s Moats, and Brand Tru
   Finance'
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMibkFVX3lxTFBIb0xlTFdDRnEt
 summary: GPUStack AI Infra生态与技术创新大会圆满落幕，国产算力从“可用”走向“好用” 中华网
 first_seen: '2026-09-09T06:31:07Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

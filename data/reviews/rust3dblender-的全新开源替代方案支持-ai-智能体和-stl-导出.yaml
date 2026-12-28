@@ -1,0 +1,42 @@
+- id: req-initial-rust3dblender-的全新开源替代方案支持-ai-智能体和-stl-导出-2026-12-28
+  project_slug: rust3dblender-的全新开源替代方案支持-ai-智能体和-stl-导出
+  level: initial
+  reviewed_at: '2026-12-28T02:11:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从三维模型到可打印 STL 的建模与导出负担，旧替代是手动使用 Blender 等软件。
+    evidence_ids:
+    - ev-b716760747515a0b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有报道介绍其定位，缺少下载量、社区讨论或用户反馈等采用证据。
+    evidence_ids:
+    - ev-b716760747515a0b
+  - gate: model
+    status: insufficient
+    reason: 开源项目，推断可通过托管服务、打印服务分成或企业支持收费，但未披露任何定价或商业路径。
+    evidence_ids:
+    - ev-b716760747515a0b
+  - gate: truth
+    status: insufficient
+    reason: AI 智能体可执行的动作、生成模型的几何正确性与 STL 导出可靠性均未说明。
+    evidence_ids:
+    - ev-b716760747515a0b
+  next_validation: Rust3D 开源仓库的 README 与 issue 讨论，含 AI 智能体可执行动作、STL 导出实测结果与用户反馈。
+  market: ''
+  job: 需要 3D 打印零件的工程师或创客在完成三维建模后，用 Rust3D 导出 STL，交给切片软件或打印服务完成制作。
+  job_en: Engineers or makers needing 3D-printed parts use Rust3D after modeling to export STL for slicing
+    software or a printing service.
+  pain: 三维建模软件学习成本高，从模型到可打印 STL 的导出与修复步骤繁琐，非专业用户容易卡在格式和几何错误上。
+  pain_en: 3D modeling software is hard to learn, and exporting or repairing a model into a printable
+    STL is tedious, so non-experts get stuck on formats and geometry errors.
+  current_alternative: 用户通常使用 Blender 等开源建模软件手动建模并导出 STL，或把模型交给打印服务商处理。
+  current_alternative_en: Users typically model manually in open-source software such as Blender and export
+    STL, or hand the model to a printing service.
+  usage_reason: 推断：Rust3D 让 AI 智能体直接操作建模并导出 STL，省去用户学习建模界面和手动修复导出格式的步骤，因此不熟悉 Blender 的创客或工程师会尝试它；智能体生成几何是否可靠尚无公开证据。
+  usage_reason_en: 'Inference: Rust3D lets an AI agent operate modeling and export STL directly, removing
+    the need to learn the modeling interface and manually fix export formats, so makers or engineers unfamiliar
+    with Blender would try it; public evidence on geometric reliability is absent.'

@@ -21,7 +21,7 @@ canonical_url: https://apollo.com/wealth/insights-news/insights/daily-spark/us-a
 summary: US AI Compute to More Than Quintuple by 2028
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

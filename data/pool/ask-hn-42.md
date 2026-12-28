@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51063812
 summary: How are you hoping to build a business in the AI era?
 first_seen: '2026-12-27T01:30:38Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

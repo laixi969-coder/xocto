@@ -1,6 +1,6 @@
 ---
 slug: omantel-and-dynaai-sign-strategic-partnership-to-expand-ente
-name: Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman
+name: Omantel
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI 
   Manila Times
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman
+# Omantel
 
 Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman The Manila Times
 

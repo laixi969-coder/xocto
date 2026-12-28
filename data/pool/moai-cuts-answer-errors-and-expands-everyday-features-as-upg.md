@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1McURtQXBTeWJD
 summary: '''MOAI'' Cuts Answer Errors and Expands Everyday Features as Upgrades Accelerate 파이낸셜뉴스'
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

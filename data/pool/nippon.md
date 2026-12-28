@@ -21,7 +21,7 @@ canonical_url: https://nippon.com/en/articles/-/58275
 summary: Japan's word of the year is 'gyurareru', a term for losing your job to AI
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

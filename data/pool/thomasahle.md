@@ -21,7 +21,7 @@ canonical_url: https://thomasahle.com/fast-polynomials
 summary: Compute polynomials twice as fast
 first_seen: '2026-09-09T08:53:58Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

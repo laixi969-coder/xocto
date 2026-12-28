@@ -21,7 +21,7 @@ canonical_url: https://tinyapps.org
 summary: catalog of <1.44MB software for Windows and Mac
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/tower-of-hn
 summary: Walk into Hacker News and hear the comments out loud
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

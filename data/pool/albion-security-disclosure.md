@@ -22,7 +22,7 @@ summary: Security vulnerability reporting guidelines for Albion Online, includin
   technical documentation, AI-assisted research transparency and submission requirements.
 first_seen: '2026-12-28T02:10:31Z'
 last_seen: '2026-12-28T02:10:31Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

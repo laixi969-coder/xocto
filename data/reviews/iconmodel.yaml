@@ -1,0 +1,42 @@
+- id: req-initial-iconmodel-2026-12-28
+  project_slug: iconmodel
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决设计师批量产出风格统一矢量图标的需求，痛点在于逐个手绘或筛选调整耗时且难保持一致。
+    evidence_ids:
+    - ev-b31f8dd7defda2ee
+  - gate: consensus
+    status: insufficient
+    reason: 仅有演示页和少量社区讨论，缺少设计师采用、客户案例或重复使用的公开证据。
+    evidence_ids:
+    - ev-b31f8dd7defda2ee
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价与付费路径；推断可能向设计团队或外包公司按套或按项目收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b31f8dd7defda2ee
+  - gate: truth
+    status: insufficient
+    reason: 未核验生成图标的质量、可编辑性与交付确定性，也未说明人工确认环节。
+    evidence_ids:
+    - ev-b31f8dd7defda2ee
+  next_validation: 收集 IconModel 官方定价页或客户案例，确认其收费方式与交付的矢量图标质量。
+  market: ''
+  job: 设计师在制作界面或品牌物料时，需要批量产出风格统一的矢量图标，并拿到可编辑的矢量文件。
+  job_en: Designers producing interface or brand materials need to batch-produce consistent vector icons
+    and receive editable vector files.
+  pain: 图标需求量大且要求风格统一，逐个手绘或在图标库中筛选、改色、改线宽耗时，且难以保证成套一致。
+  pain_en: Icon demand is high and consistency is required; drawing each by hand or filtering, recoloring
+    and restyling icon libraries is time-consuming and hard to keep consistent across a set.
+  current_alternative: 设计师通常手绘图标，或从图标库中挑选后逐个调整，也有用通用图像生成工具出图再手动转成矢量。
+  current_alternative_en: Designers typically draw icons by hand, pick from icon libraries and adjust
+    each one, or generate images with general tools and manually convert them to vectors.
+  usage_reason: 推断：相较逐个手绘或从图标库筛选调整，IconModel 用概念加操作符直接组合出矢量图标，省去筛选和手动转矢量的步骤，因此需要成套一致图标的设计团队会在批量出图时选择它。
+  usage_reason_en: 'Inference: compared with drawing each icon or filtering and adjusting library icons,
+    IconModel combines concepts and operators directly into vector icons, skipping filtering and manual
+    vector conversion, so design teams needing consistent icon sets would choose it for batch production.'

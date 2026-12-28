@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519778.html
 summary: 神经网络只是通向AGI的「脚手架」吗？
 first_seen: '2026-12-28T02:11:06Z'
 last_seen: '2026-12-28T02:11:06Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

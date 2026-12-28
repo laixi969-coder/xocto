@@ -1,0 +1,44 @@
+- id: req-initial-actionable-raises-10m-to-turn-customer-data-into-behavioural-2026-12-28
+  project_slug: actionable-raises-10m-to-turn-customer-data-into-behavioural
+  level: initial
+  reviewed_at: '2026-09-10T05:13:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决客户运营只能看历史报表、难以判断谁将流失或复购及原因的问题，交付是行为预测与驱动因素。
+    evidence_ids:
+    - ev-215ff30b02bb7d5c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，未见客户案例、采用规模或重复使用证据，无法判断运营团队是否已把它留在工作流里。
+    evidence_ids:
+    - ev-215ff30b02bb7d5c
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、计费方式或买方类型，融资不等于已验证付费路径，这是判断而非事实。
+    evidence_ids:
+    - ev-215ff30b02bb7d5c
+  - gate: truth
+    status: insufficient
+    reason: 未说明预测准确度、数据接入要求与人工复核边界，交付确定性缺可核对结果。
+    evidence_ids:
+    - ev-215ff30b02bb7d5c
+  next_validation: 收集 Actionable 官网的定价页或客户案例，核对计费方式与预测结果的公开效果数据。
+  market: ''
+  job: 零售或电商的增长与客户运营人员面对订单、浏览等客户数据时，用平台预测客户下一步行为并找出驱动因素，据此决定营销或留存动作。
+  job_en: When retail or e-commerce growth and customer operations staff face order and browsing data,
+    they use the platform to predict customers' next behaviour and identify its drivers, then decide marketing
+    or retention actions.
+  pain: 客户行为数据分散在多个系统，团队只能看历史报表，难以判断谁将流失或复购以及原因，营销动作常靠经验猜测。
+  pain_en: Customer behaviour data is scattered across systems and teams only see historical reports,
+    making it hard to judge who will churn or repurchase and why, so marketing actions rely on guesswork.
+  current_alternative: BI 报表、CRM 分群规则，或数据团队自建预测模型。
+  current_alternative_en: BI reports, CRM segmentation rules, or in-house predictive models built by data
+    teams.
+  usage_reason: 推断：相较看历史报表或手写分群规则，它直接输出行为预测与驱动因素，运营人员不必等数据团队建模就能决定对哪些客户做什么动作，因此缺少数据科学团队的零售、电商运营团队会在留存决策时选择它；公开材料未见用户反馈或付费证据。
+  usage_reason_en: 'Inference: compared with reading historical reports or hand-writing segmentation rules,
+    it outputs behaviour predictions and their drivers directly, so operations staff can decide which
+    customers to act on without waiting for a data team to model; retail and e-commerce teams lacking
+    data scientists would choose it at retention decisions. No user feedback or payment evidence is public.'

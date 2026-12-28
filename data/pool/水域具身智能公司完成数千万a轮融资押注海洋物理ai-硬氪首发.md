@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fb0kxRGMyZHl3
 summary: 水域具身智能公司完成数千万A+轮融资，押注海洋物理AI｜硬氪首发 36Kr
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

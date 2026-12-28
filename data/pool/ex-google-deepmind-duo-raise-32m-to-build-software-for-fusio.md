@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/google-deepmind-fusionality-raise
 summary: ''
 first_seen: '2026-09-09T10:19:51Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

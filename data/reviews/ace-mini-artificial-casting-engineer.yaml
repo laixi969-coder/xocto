@@ -1,0 +1,42 @@
+- id: req-initial-ace-mini-artificial-casting-engineer-2026-12-28
+  project_slug: ace-mini-artificial-casting-engineer
+  level: initial
+  reviewed_at: '2026-09-10T05:13:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决铸造接单前判断浇注可行性的需求，痛点是依赖老师傅经验与试模、返工成本高，旧流程清晰。
+    evidence_ids:
+    - ev-940e96cabb8e38a8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量关注，没有铸造厂使用反馈或客户案例，场景是否被行业接受尚不清楚。
+    evidence_ids:
+    - ev-940e96cabb8e38a8
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明谁付费、按什么计价，也未说明预测结果如何交付给铸造厂。
+    evidence_ids:
+    - ev-940e96cabb8e38a8
+  - gate: truth
+    status: insufficient
+    reason: 未披露预测覆盖的缺陷类型与准确度，无法判断结果能否直接用于工艺决策。
+    evidence_ids:
+    - ev-940e96cabb8e38a8
+  next_validation: 收集该页面或仓库中公开的预测输出示例与真实铸件缺陷对照，确认预测覆盖的缺陷类型和准确度。
+  market: ''
+  job: 铸造工程师在接到客户 STEP 三维模型、准备报价或排产时，需要判断该件能否顺利浇注，并决定是否要求客户改设计或调整工艺。
+  job_en: A casting engineer receiving a customer's STEP 3D model before quoting or scheduling must judge
+    whether the part can be poured cleanly and decide whether to ask for a design change or adjust the
+    process.
+  pain: 这类判断长期依赖老师傅经验和试模，返工与废品成本高，接单前缺少快速、可重复的初筛手段。
+  pain_en: This judgment has long relied on veteran experience and trial molds, with high rework and scrap
+    costs and no fast, repeatable pre-order screening.
+  current_alternative: 人工经验评审、铸造模拟软件或直接试模。
+  current_alternative_en: Manual expert review, casting simulation software, or direct trial molding.
+  usage_reason: 推断：若预测能直接从 STEP 几何给出可核对的浇注判断，工程师在报价前就能先筛掉明显不可行的方案，省去一轮试模或完整模拟设置；这要求预测结果经真实铸件验证，目前公开材料未提供。
+  usage_reason_en: 'Inference: if predictions turn STEP geometry directly into a checkable pouring judgment,
+    engineers can screen out clearly infeasible plans before quoting, saving a trial mold or a full simulation
+    setup; this requires validation against real castings, which the public material does not provide.'

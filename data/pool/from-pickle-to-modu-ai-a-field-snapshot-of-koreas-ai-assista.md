@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uN1dvcWtqTzhY
 summary: 'From Pickle to Modu AI: A Field Snapshot of Korea''s AI Assistant Market K-EnterTech Hub'
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

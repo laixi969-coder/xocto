@@ -21,7 +21,7 @@ canonical_url: https://github.com/zhengnanli/round-gauge
 summary: An ESP32 Car Gauge
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

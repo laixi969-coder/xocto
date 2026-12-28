@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/whatthefuck-in
 summary: Everyday things, cut in half. A new chart every day.
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

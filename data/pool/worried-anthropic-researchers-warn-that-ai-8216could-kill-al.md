@@ -24,7 +24,7 @@ summary: A senior Anthropic safety researcher has said there is more than a 10 p
   control. In a post on […]
 first_seen: '2026-09-09T09:56:28Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -32,7 +32,7 @@ summary: 'The team and I have picked our key reads from the 160 we have covered 
   for very different milestones'
 first_seen: '2026-12-28T02:11:06Z'
 last_seen: '2026-12-28T02:11:06Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

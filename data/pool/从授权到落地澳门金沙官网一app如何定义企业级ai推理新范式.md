@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wTWFxWVhmSmlD
 summary: 从授权到落地：澳门金沙官网一APP如何定义企业级AI推理新范式 体坛
 first_seen: '2026-09-09T07:48:13Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

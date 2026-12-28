@@ -1,0 +1,42 @@
+- id: req-initial-kumo-domain-recon-2026-12-28
+  project_slug: kumo-domain-recon
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决授权测试前收集域名暴露面信息的需求，痛点在于工具分散、配置繁琐，旧做法是手工串联开源工具。
+    evidence_ids:
+    - ev-f6710de1528d89c2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有用户反馈或客户案例说明是否被持续使用。
+    evidence_ids:
+    - ev-f6710de1528d89c2
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露付费路径；买方可能是安全服务商或企业安全团队，属推断。
+    evidence_ids:
+    - ev-f6710de1528d89c2
+  - gate: truth
+    status: insufficient
+    reason: 未说明模块是否含 AI 能力、输出是否准确，也未披露误报率与人工复核边界。
+    evidence_ids:
+    - ev-f6710de1528d89c2
+  next_validation: 仓库 README 或 issue 中关于 33 个模块清单、输出样例与用户反馈的公开记录。
+  market: ''
+  job: 安全工程师在获得授权的渗透测试或资产盘点前，对目标域名收集子域、端口和暴露面信息，并整理成可交付的侦察结果。
+  job_en: Before an authorized penetration test or asset inventory, security engineers collect subdomain,
+    port and exposure data on a target domain and compile a deliverable recon result.
+  pain: 侦察步骤多、工具分散，逐个配置 API 密钥和串联模块耗时，容易漏掉暴露面。
+  pain_en: Recon involves many steps and scattered tools; configuring API keys and chaining modules one
+    by one is time-consuming and easily misses exposure.
+  current_alternative: 手工组合子域枚举、端口扫描等开源工具，或使用需要付费 API 密钥的商业侦察平台。
+  current_alternative_en: Manually combining open-source subdomain enumeration and port scanning tools,
+    or using commercial recon platforms that require paid API keys.
+  usage_reason: 推断：相比逐个安装和配置工具，它把 33 个模块打包且免 API 密钥，减少环境搭建与密钥申请这一步，适合预算有限、需要快速完成授权侦察的小型安全团队。
+  usage_reason_en: 'Inference: versus installing and configuring tools one by one, it bundles 33 modules
+    with no API key, removing environment setup and key requests, which suits small security teams with
+    limited budget needing quick authorized recon.'

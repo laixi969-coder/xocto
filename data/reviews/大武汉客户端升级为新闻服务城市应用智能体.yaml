@@ -1,0 +1,41 @@
+- id: req-initial-大武汉客户端升级为新闻服务城市应用智能体-2026-12-28
+  project_slug: 大武汉客户端升级为新闻服务城市应用智能体
+  level: initial
+  reviewed_at: '2026-12-28T02:11:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决市民在分散的政务与生活服务入口间查找困难的问题，旧替代是分别搜索网站或打热线，结构上成立。
+    evidence_ids:
+    - ev-c7d03d6c5320b5b5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有升级为智能体的报道，缺少用户使用量、服务办结率或采用规模。
+    evidence_ids:
+    - ev-c7d03d6c5320b5b5
+  - gate: model
+    status: insufficient
+    reason: 买方可能为地方媒体或政务部门，但报道未披露定价、采购或收费方式。
+    evidence_ids:
+    - ev-c7d03d6c5320b5b5
+  - gate: truth
+    status: insufficient
+    reason: 报道未说明智能体能否真正办结服务、信息准确性如何保障及人工兜底边界。
+    evidence_ids:
+    - ev-c7d03d6c5320b5b5
+  next_validation: 查找大武汉客户端或长江日报官方发布的升级说明，核验智能体可办理的具体服务、办结率与人工兜底机制。
+  market: ''
+  job: 市民在本地客户端查询政务办理、生活服务或本地新闻时，用自然语言提出需求，由智能体给出信息或办理指引。
+  job_en: Citizens seeking government procedures, life services or local news in a local client state
+    needs in natural language and receive information or handling guidance.
+  pain: 本地政务与生活服务分散在多个入口，市民不清楚该找哪个部门或页面，查询成本高。
+  pain_en: Local government and life services are scattered across many entry points, and citizens do
+    not know which department or page to use, raising search cost.
+  current_alternative: 市民分别搜索政务网站、公众号或拨打热线电话咨询。
+  current_alternative_en: Citizens separately search government sites, official accounts or call hotlines.
+  usage_reason: 推断：相较在多个政务入口间切换，智能体在一个对话入口内接收请求并指向对应服务，减少市民判断该找哪个部门的步骤，因此办理低频政务事项的市民会在客户端内选择它。
+  usage_reason_en: 'Inference: compared with switching among government portals, the agent takes a request
+    in one conversational entry and points to the matching service, cutting the step of deciding which
+    department to use, so citizens handling infrequent procedures would choose it.'

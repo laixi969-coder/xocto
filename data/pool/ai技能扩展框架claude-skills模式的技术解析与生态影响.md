@@ -1,11 +1,13 @@
 ---
 slug: ai技能扩展框架claude-skills模式的技术解析与生态影响
-name: AI技能扩展框架：Claude Skills模式的技术解析与生态影响
+name: Claude Skills
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026 年 12 月出现对 Claude Skills 这一技能扩展框架的技术解析与生态影响讨论，材料只给出标题，未提供具体发布、价格或采用事实。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026 a technical analysis and ecosystem discussion of Claude Skills, a skill-extension
+  framework, appeared; the material provides only a title with no specific release, pricing or adoption
+  facts.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFByaklVYUNlZFlL
 summary: AI技能扩展框架：Claude Skills模式的技术解析与生态影响 Baidu AI Cloud
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# AI技能扩展框架：Claude Skills模式的技术解析与生态影响
+# Claude Skills
 
 AI技能扩展框架：Claude Skills模式的技术解析与生态影响 Baidu AI Cloud
 

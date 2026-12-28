@@ -1,6 +1,6 @@
 ---
 slug: rebaba-closes-46m-seed-to-scale-second-life-battery-storage
-name: Rebaba closes $4.6M seed to scale second-life battery storage across Europe
+name: Rebaba
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Swedish energy technology companyRebaba has raised $4.6 million (SEK 44
   seedround to expand its battery energy storage systems using repurposed electricvehicle batterie...
 first_seen: '2026-09-09T07:00:00Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Rebaba closes $4.6M seed to scale second-life battery storage across Europe
+# Rebaba
 
 Swedish energy technology companyRebaba has raised $4.6 million (SEK 44.1 million) in an oversubscribed seedround to expand its battery energy storage systems using repurposed electricvehicle batterie...
 

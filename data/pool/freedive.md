@@ -21,7 +21,7 @@ canonical_url: https://larrywg.github.io/freedive
 summary: An open-source Skydive alternative for Android.
 first_seen: '2026-12-28T02:10:31Z'
 last_seen: '2026-12-28T02:10:31Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

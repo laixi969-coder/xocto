@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/suvadityamuk/3d-representations-gui
 summary: An interactive guide to 3D representations.
 first_seen: '2026-09-09T10:07:12Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

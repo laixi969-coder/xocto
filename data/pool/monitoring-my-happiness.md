@@ -21,7 +21,7 @@ canonical_url: https://vanhunteradams.com/Math/Journal/Journal.html
 summary: I hope you all have very happy new years!
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-28T02:10:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

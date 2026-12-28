@@ -1,0 +1,42 @@
+- id: req-initial-fitcheck-2026-12-28
+  project_slug: fitcheck
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地模型部署前判断 GPU 能否运行的问题，痛点来自显存与算力不匹配导致的试错和采购风险，旧流程是查资料并逐个试跑。
+    evidence_ids:
+    - ev-9d04ba960d786087
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 6 个社区积分和 1 条评论，能说明有人关注，但不足以证明开发者已形成稳定使用习惯。
+    evidence_ids:
+    - ev-9d04ba960d786087
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明收费方式或买方；可能面向个人开发者或硬件采购场景，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-9d04ba960d786087
+  - gate: truth
+    status: insufficient
+    reason: 页面只给出功能概述，未说明估算依据、支持模型范围和准确度，无法核对交付结果是否可靠。
+    evidence_ids:
+    - ev-9d04ba960d786087
+  next_validation: 收集 FitCheck 官方页面或发布说明中关于估算依据、支持模型范围与结果示例的公开材料，以核对其交付是否可复现。
+  market: ''
+  job: 准备在本地运行 AI 模型的开发者，在购买或配置 GPU 前，根据显卡规格判断哪些模型可运行，以减少下载和试错。
+  job_en: Developers preparing to run AI models locally assess which models fit their GPU before buying
+    or configuring hardware, reducing downloads and trial and error.
+  pain: 本地模型的显存、算力和量化要求各不相同，逐个下载试跑成本高，买错硬件或选错模型会造成时间和金钱损失。
+  pain_en: Local models differ in memory, compute, and quantization requirements; downloading and testing
+    each one is costly, and wrong hardware or model choices waste time and money.
+  current_alternative: 开发者通常查阅模型卡、社区帖子或自行试跑，凭经验估算显存占用。
+  current_alternative_en: Developers typically read model cards and community posts or test models themselves,
+    estimating memory use from experience.
+  usage_reason: 推断：FitCheck 把显卡规格与模型运行要求集中到一次估算中，减少逐个下载试跑和查资料这一步；准备采购 GPU 或首次部署本地模型的开发者会因此选择它。
+  usage_reason_en: 'Inference: FitCheck consolidates GPU specifications and model requirements into one
+    estimate, reducing the need to download and test models one by one or search scattered documentation;
+    developers buying a GPU or deploying local models for the first time would choose it for that reason.'

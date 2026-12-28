@@ -21,7 +21,7 @@ canonical_url: https://politico.eu/article/anthropic-openai-researcher-jacob-cox
 summary: 'Gambling with our lives: AI researcher quits Anthropic with warning about safety'
 first_seen: '2026-09-09T08:43:27Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,0 +1,43 @@
+- id: req-initial-kineforge-walker-2026-12-28
+  project_slug: kineforge-walker
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决强化学习与机器人控制教学中概念抽象、难以直观演示的痛点，让学习者实时看到学习过程。
+    evidence_ids:
+    - ev-9d74a53c4670bc70
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页描述，缺少教师采用、课程使用或重复访问的公开证据。
+    evidence_ids:
+    - ev-9d74a53c4670bc70
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价与付费路径；推断可能面向教育机构或内容方收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9d74a53c4670bc70
+  - gate: truth
+    status: insufficient
+    reason: 未核验学习过程是否可调参数、可复现，以及是否提供教学所需的导出或讲解材料。
+    evidence_ids:
+    - ev-9d74a53c4670bc70
+  next_validation: 收集 KineForge Walker 官方页面或文档，确认是否提供可调参数、教学导出或课程使用案例。
+  market: ''
+  job: 教师或学生在讲解强化学习与机器人控制时，需要直观看到机器人从零学习行走的过程，以完成概念演示。
+  job_en: Teachers or students explaining reinforcement learning and robot control need to watch a robot
+    learn to walk from scratch to complete a concept demonstration.
+  pain: 强化学习与机器人控制概念抽象，仅靠公式和静态图难以让学生理解策略如何逐步收敛，搭建本地仿真环境又有门槛。
+  pain_en: Reinforcement learning and robot control concepts are abstract; formulas and static figures
+    make it hard for students to see how a policy converges, and setting up a local simulation environment
+    has a barrier.
+  current_alternative: 教师通常用视频、论文配图或自行搭建仿真环境演示，学生难以实时观察学习过程。
+  current_alternative_en: Teachers typically use videos, paper figures or self-built simulation environments,
+    and students rarely observe the learning process in real time.
+  usage_reason: 推断：相较播放录好的视频或自建仿真环境，KineForge Walker 在浏览器中直接展示机器人实时学习行走，省去环境搭建和剪辑步骤，因此讲授强化学习的教师或科普作者会在课堂演示时选择它。
+  usage_reason_en: 'Inference: compared with playing recorded videos or building a simulation environment,
+    KineForge Walker shows a robot learning to walk live in the browser, skipping setup and editing, so
+    teachers or science writers covering reinforcement learning would choose it for classroom demonstrations.'

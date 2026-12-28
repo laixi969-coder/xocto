@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0UlVvaWJ3SmNK
 summary: 大眼橙AI听记眼镜体验怎么样 值得入手吗 实测分享 驱动之家
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

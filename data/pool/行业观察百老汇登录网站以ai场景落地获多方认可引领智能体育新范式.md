@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iQXZDeVpJVThq
 summary: 行业观察：百老汇登录网站以AI场景落地获多方认可，引领智能体育新范式 体坛
 first_seen: '2026-09-09T07:09:04Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

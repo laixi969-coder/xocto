@@ -1,0 +1,42 @@
+- id: req-initial-learning-loop-lab-2026-12-28
+  project_slug: learning-loop-lab
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决抽象概念讲解缺少动态图示的需求，痛点是手工制作动画耗时且需要技能。
+    evidence_ids:
+    - ev-d3f0db19aedcd262
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句描述，没有用户反馈、使用数据或案例。
+    evidence_ids:
+    - ev-d3f0db19aedcd262
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式；买方可能是教师、学校或自学者，属推断。
+    evidence_ids:
+    - ev-d3f0db19aedcd262
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成图示的准确性、学科覆盖与人工校对边界。
+    evidence_ids:
+    - ev-d3f0db19aedcd262
+  next_validation: 产品页或官网的定价说明与示例输出，以及是否披露学科覆盖范围。
+  market: ''
+  job: 教师或自学者在讲解抽象概念时，用 AI 生成带动态图示的讲解材料，帮助学生理解。
+  job_en: Teachers or self-learners explaining abstract concepts, using AI to generate explanations with
+    moving diagrams to help students understand.
+  pain: 抽象概念用文字讲不清，手工制作动态图解需要动画或绘图技能，耗时且门槛高。
+  pain_en: Abstract concepts are hard to convey in text, and hand-making animated diagrams requires animation
+    or drawing skills, which is slow and high-barrier.
+  current_alternative: 使用静态图片、手绘板书，或借助专业动画软件与视频剪辑工具制作。
+  current_alternative_en: Using static images and hand-drawn board work, or producing them with professional
+    animation software and video editing tools.
+  usage_reason: 推断：相比手工做动画，它让 AI 直接根据讲解内容生成动态图示，省去绘图与动画制作这一步，适合没有动画技能、需要快速备课的教师或自学者。
+  usage_reason_en: 'Inference: versus hand-making animations, it has AI generate moving diagrams directly
+    from the explanation, skipping drawing and animation production, which suits teachers or self-learners
+    without animation skills who need quick lesson prep.'

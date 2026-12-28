@@ -1,0 +1,42 @@
+- id: req-initial-supertree-2026-12-28
+  project_slug: supertree
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决决策树难以向业务方解释的问题，但材料未说明具体交互形式与交付结果，价值结构尚不清晰。
+    evidence_ids:
+    - ev-640e438b141059b8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，无采用或使用反馈，无法判断分析师是否形成使用共识。
+    evidence_ids:
+    - ev-640e438b141059b8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业化或收费路径，买方与付费方式不明。
+    evidence_ids:
+    - ev-640e438b141059b8
+  - gate: truth
+    status: insufficient
+    reason: 未说明交互视图的准确性、导出格式与人工确认边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-640e438b141059b8
+  next_validation: 收集 supertree 仓库 README 或示例页面，核验其交互形式、导出格式与使用反馈。
+  market: ''
+  job: 数据分析师在向业务方汇报模型结果时，把 Scikit-Learn 决策树转成可交互展示，用于解释分类与预测依据。
+  job_en: Data analysts presenting model results to business stakeholders turn Scikit-Learn decision trees
+    into interactive displays to explain classification and prediction rationale.
+  pain: 决策树结构复杂，业务方难以从静态图表中理解预测依据；但材料未说明该痛点的强度与频率。
+  pain_en: Decision trees are complex and stakeholders struggle to understand prediction rationale from
+    static charts; the material does not establish pain intensity or frequency.
+  current_alternative: 分析师通常用 matplotlib 或 plotly 绘制静态决策树图，再在汇报中口头解释。
+  current_alternative_en: Analysts typically draw static decision tree charts with matplotlib or plotly
+    and explain them verbally in presentations.
+  usage_reason: 推断：若交互视图能让业务方自行展开节点查看分支条件，可减少汇报中的口头解释；但材料仅有仓库简介，无法确认交互能力与交付效果。
+  usage_reason_en: 'Inference: if the interactive view lets stakeholders expand nodes to inspect branch
+    conditions, it could reduce verbal explanation in presentations; but the material offers only a repository
+    tagline, so interaction and delivery are unconfirmed.'

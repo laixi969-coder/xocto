@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JdDRlM0FiTGxk
 summary: 澳利平台：以标准能力为基、AI智能化为翼，从开户服务开创者到行业规则定义者 体坛
 first_seen: '2026-09-09T07:45:34Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

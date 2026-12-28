@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HOVplSXViSE93
 summary: “第一反应是让AI搭框架”：当公务员成为了重度AI用户…… 川观新闻
 first_seen: '2026-09-09T10:47:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

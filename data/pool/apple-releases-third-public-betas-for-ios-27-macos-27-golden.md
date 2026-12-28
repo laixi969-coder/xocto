@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMidkFVX3lxTE9RM0VOcGw3UHBa
 summary: Apple Releases Third Public Betas for iOS 27, macOS 27 Golden Gate, and More BigGo Finance
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: ntt-tests-ai-avatar-for-manufacturing-websites
-name: NTT tests AI avatar for manufacturing websites
+name: NTT
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikwFBVV95cUxObUo2Mmp1MVd3
 summary: NTT tests AI avatar for manufacturing websites Telecompaper
 first_seen: '2026-09-09T06:08:55Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# NTT tests AI avatar for manufacturing websites
+# NTT
 
 NTT tests AI avatar for manufacturing websites Telecompaper
 

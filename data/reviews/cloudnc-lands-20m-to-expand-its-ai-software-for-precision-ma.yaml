@@ -1,0 +1,44 @@
+- id: req-initial-cloudnc-lands-20m-to-expand-its-ai-software-for-precision-ma-2026-12-28
+  project_slug: cloudnc-lands-20m-to-expand-its-ai-software-for-precision-ma
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决机加工车间把零件图纸转成可上机数控程序的需求，痛点是手工编程依赖资深经验、耗时长，旧做法是 CAM 手工编程或外包。
+    evidence_ids:
+    - ev-71ae64706ac1e320
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，未见客户案例或车间采用反馈，无法判断编程员是否已把它纳入日常流程。
+    evidence_ids:
+    - ev-71ae64706ac1e320
+    - ev-b01a83e1f638e88d
+  - gate: model
+    status: insufficient
+    reason: 报道未披露定价、按件还是按席位收费，也未说明买方是车间还是设备商，付费路径尚不清晰。
+    evidence_ids:
+    - ev-71ae64706ac1e320
+  - gate: truth
+    status: insufficient
+    reason: 未披露程序生成后的校验方式与人工确认边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-71ae64706ac1e320
+  next_validation: 收集 CloudNC 官网的定价页或客户案例，确认其按件/按席位收费方式及车间实际使用结果。
+  market: ''
+  job: 机加工车间的编程人员在接到客户新零件图纸后，需要把图纸转成数控加工程序并核对刀具路径，才能报价和安排首件生产。
+  job_en: Programmers in machining shops must convert new customer part drawings into CNC programs and
+    verify toolpaths before quoting and scheduling first-article production.
+  pain: 手工编程依赖资深编程员经验，耗时长且质量不稳定，熟练工短缺时报价和交付周期被拉长。
+  pain_en: Manual programming depends on veteran programmers' experience, is slow and inconsistent, and
+    stretches quoting and delivery cycles when skilled staff are scarce.
+  current_alternative: 由资深编程员用 CAM 软件手工编写程序，或把编程外包给外部编程服务商。
+  current_alternative_en: Veteran programmers writing programs by hand in CAM software, or outsourcing
+    programming to external programming service providers.
+  usage_reason: 推断：软件直接接收零件几何与加工要求并生成、校验程序，省去编程员从零编写和逐段核对刀具路径的步骤，因此熟练工短缺、交期紧的车间会在新零件报价和首件阶段选择它。
+  usage_reason_en: 'Inference: the software takes part geometry and machining requirements directly and
+    generates and checks programs, removing the step of writing from scratch and verifying toolpaths segment
+    by segment, so shops short on skilled staff or facing tight deadlines would choose it at the quoting
+    and first-article stage.'

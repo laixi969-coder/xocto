@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE51YXUxbEwtQTND
 summary: 高通孟樸：智能体AI将带来半导体产业系统级重构 通信世界网
 first_seen: '2026-09-09T10:49:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

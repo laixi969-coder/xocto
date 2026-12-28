@@ -21,7 +21,7 @@ canonical_url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-f
 summary: ''
 first_seen: '2026-12-28T02:11:00Z'
 last_seen: '2026-12-28T02:11:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

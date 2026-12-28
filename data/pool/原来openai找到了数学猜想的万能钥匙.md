@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519757.html
 summary: 张量的欧几里得几何
 first_seen: '2026-12-28T02:11:06Z'
 last_seen: '2026-12-28T02:11:06Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

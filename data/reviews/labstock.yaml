@@ -1,0 +1,42 @@
+- id: req-initial-labstock-2026-12-28
+  project_slug: labstock
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决实验室闲置设备处置与二手采购的撮合需求，痛点是信息分散、成色难辨。
+    evidence_ids:
+    - ev-7b32d6ea05a3a90d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有成交、复购或用户评价证据。
+    evidence_ids:
+    - ev-7b32d6ea05a3a90d
+  - gate: model
+    status: insufficient
+    reason: 未披露佣金或收费方式；买方可能是实验室与设备经销商，属推断。
+    evidence_ids:
+    - ev-7b32d6ea05a3a90d
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 的具体作用，也未披露设备检测、合规与纠纷处理的人工边界。
+    evidence_ids:
+    - ev-7b32d6ea05a3a90d
+  next_validation: 官网定价或佣金说明页，以及是否列出设备检测、合规核验流程的公开文档。
+  market: ''
+  job: 实验室管理员或科研采购人员在经费紧张时，处置闲置实验设备或寻找二手货源，完成交易。
+  job_en: Lab managers or research procurement staff, when funding is tight, disposing of idle lab equipment
+    or sourcing used units to complete a transaction.
+  pain: 实验设备单价高、信息分散，闲置设备难找买家，二手货源难辨成色与合规状态。
+  pain_en: Lab equipment is expensive and listings are scattered; idle units struggle to find buyers,
+    and used sources are hard to verify for condition and compliance.
+  current_alternative: 通过熟人介绍、行业群或综合二手平台发布信息，线下议价与验货。
+  current_alternative_en: Posting through personal contacts, industry groups or general second-hand platforms,
+    then negotiating and inspecting offline.
+  usage_reason: 推断：相比综合二手平台，垂直市场把买卖双方限定在实验室设备场景，减少筛选无关信息这一步，适合预算受限、需要快速处置或采购设备的高校与生物医药实验室。
+  usage_reason_en: 'Inference: versus general second-hand platforms, a vertical marketplace confines both
+    sides to lab equipment, removing the step of filtering irrelevant listings, which suits budget-constrained
+    universities and biopharma labs needing quick disposal or purchase.'

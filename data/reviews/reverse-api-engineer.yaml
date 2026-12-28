@@ -1,0 +1,43 @@
+- id: req-initial-reverse-api-engineer-2026-12-28
+  project_slug: reverse-api-engineer
+  level: initial
+  reviewed_at: '2026-12-28T02:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网站无公开 API 时开发者需手写并维护爬虫与类型定义的问题，结构上成立。
+    evidence_ids:
+    - ev-caa40b4ab9dfa14f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页的自述，缺少开发者使用反馈、案例或采用数据。
+    evidence_ids:
+    - ev-caa40b4ab9dfa14f
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、收费方式或买方是个人开发者还是企业团队。
+    evidence_ids:
+    - ev-caa40b4ab9dfa14f
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成代码是否可运行、如何处理登录与反爬，以及网站改版后的维护边界。
+    evidence_ids:
+    - ev-caa40b4ab9dfa14f
+  next_validation: 收集 Reverse API Engineer 官方文档或演示中关于生成代码可运行性与维护方式的说明。
+  market: ''
+  job: 开发者在目标网站没有公开 API 时，将其页面转换为带类型的 API 客户端，以便程序调用数据。
+  job_en: Developers convert a website without a public API into a typed API client so programs can call
+    its data.
+  pain: 手写爬虫需要逐个分析页面结构、处理登录与反爬并维护类型定义，网站改版后容易失效；这是基于开发流程的结构推理。
+  pain_en: Hand-written scrapers require analyzing each page structure, handling login and anti-scraping,
+    and maintaining type definitions, and break easily after site redesigns; this is structural reasoning
+    from the development workflow.
+  current_alternative: 手写爬虫、无代码抓取工具或购买第三方数据接口。
+  current_alternative_en: Hand-written scrapers, no-code scraping tools, or buying third-party data APIs.
+  usage_reason: 推断：工具直接输出带类型的客户端，省去开发者逐页分析结构并手写类型定义的一步；需要稳定调用特定网站数据的团队会在网站无公开 API 时选择它，但生成代码的准确性与维护成本尚未核验。
+  usage_reason_en: 'Inference: the tool outputs a typed client directly, saving developers the step of
+    analyzing each page and hand-writing type definitions; teams needing stable calls to specific sites
+    would choose it when no public API exists, but accuracy and maintenance cost of generated code are
+    unverified.'

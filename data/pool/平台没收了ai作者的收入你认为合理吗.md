@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE5vZHVRZlJqR3dz
 summary: 平台没收了AI作者的收入，你认为合理吗？ 新浪网
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-28T02:11:13Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
