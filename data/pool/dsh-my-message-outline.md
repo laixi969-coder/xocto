@@ -31,16 +31,16 @@ url: https://github.com/stadrape/dsh-my-message-outline
 canonical_url: https://github.com/stadrape/dsh-my-message-outline
 summary: DeepSeek Harness（DSH）社区插件：在右侧栏只列自己发过的消息，带图片缩略图，可展开全文，点击跳回原文。
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/stadrape/dsh-my-message-outline
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 83
+    stars: 92
     forks: 26
     open_issues: 0
   kind: product

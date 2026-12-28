@@ -31,18 +31,18 @@ summary: A link is all you need to connect your LLM to anything you control. Tha
   PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's
   evil) because opening a link is the one thing almost every AI agent can do.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://pcp.cx/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 1094
-    forks: 72
-    open_issues: 4
+    stars: 1197
+    forks: 75
+    open_issues: 5
   kind: product
 ---
 

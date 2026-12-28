@@ -33,17 +33,17 @@ url: https://nycoverworld.volkopat.me
 canonical_url: https://nycoverworld.volkopat.me
 summary: a 1:1 free-roam Manhattan in the browser
 first_seen: '2026-12-27T01:30:38Z'
-last_seen: '2026-12-27T01:30:38Z'
+last_seen: '2026-12-28T02:10:13Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://nycoverworld.volkopat.me
-  seen_at: '2026-12-27T01:30:38Z'
+  seen_at: '2026-12-28T02:10:13Z'
   metrics:
-    points: 12
-    comments: 6
+    points: 23
+    comments: 11
   kind: product
 ---
 

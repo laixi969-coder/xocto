@@ -21,16 +21,16 @@ canonical_url: https://krivera44.github.io/portkey-ai
 summary: Portkey AI provides an open-source gateway for developers routing LLM requests across providers,
   with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://krivera44.github.io/portkey-ai/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 407
+    stars: 435
     forks: 0
     open_issues: 0
   kind: product

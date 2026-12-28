@@ -21,16 +21,16 @@ canonical_url: https://free-short74.github.io/claude-agent-sdk
 summary: Claude Agent SDK; agentic AI development framework for building autonomous coding assistants;
   tool orchestration, session management and streaming responses. Developers building AI agents.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://free-short74.github.io/claude-agent-sdk/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 406
+    stars: 435
     forks: 0
     open_issues: 0
   kind: product

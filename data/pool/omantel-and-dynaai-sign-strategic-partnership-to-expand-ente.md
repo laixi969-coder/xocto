@@ -1,0 +1,42 @@
+---
+slug: omantel-and-dynaai-sign-strategic-partnership-to-expand-ente
+name: Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTN6Q29kbEdlUjhvWGU2d3ppaFRkdWNlWFZGc0FyZmRMZ0doTzZiRDYtMW01QnBQMS1iVXNzeTlKX2JyV0FzTjlONUZmWWRQN1EzMk00ckhJSjRlWHJpSTJ5VmR3SlhvRG4xMkpKMzE2cHFkXzREVEhQQ0I3cjhfX3hTeFlHRWFVSkRDRnRyNHk5eW5ONE8wXzdDeVlrdE93eFQ0ZE1PMWVCejBaZHZGeG04UnVqaWF1RmJzTXdPSVU5WGVudGg3X0pPY0Q5M1Z1LXhQNkMxa1lET2JZazFVX1VSQ0pobkpzZGRLU1AzQVVPZDDSAfgBQVVfeXFMTVUtcTY5VUFZZGdfUmdPZnliaWVDYUFXMjNYYk5KOEwtdzlJUFF2cU94dUFsSDk5YTlybkc2NXo2WVA5QzVENkd6NkpTbzlCX21VWVRla19Zenk2RGRHUDRSQUl3VU0xWkVTaFZLLUNPclFId2V5bHFsdWE1VEdILXhUam4wS2VjZXN0LVFZcDg0ZWNBa0F5Mm9KZWV0cGdWc25CZXlQbmZNUFFmWk9IZzMwZ1RqREoxNkpUSGt1V1ZUNzdxV01PWE1LVm1qekNzZGUwTkdLbG5BaGpxQm00dHZNS0VveUpnN1MxeTNRS1lNQl81YU92QzU?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTN6Q29kbEdlUjhvWGU2d3ppaFRkdWNlWFZGc0FyZmRMZ0doTzZiRDYtMW01QnBQMS1iVXNzeTlKX2JyV0FzTjlONUZmWWRQN1EzMk00ckhJSjRlWHJpSTJ5VmR3SlhvRG4xMkpKMzE2cHFkXzREVEhQQ0I3cjhfX3hTeFlHRWFVSkRDRnRyNHk5eW5ONE8wXzdDeVlrdE93eFQ0ZE1PMWVCejBaZHZGeG04UnVqaWF1RmJzTXdPSVU5WGVudGg3X0pPY0Q5M1Z1LXhQNkMxa1lET2JZazFVX1VSQ0pobkpzZGRLU1AzQVVPZDDSAfgBQVVfeXFMTVUtcTY5VUFZZGdfUmdPZnliaWVDYUFXMjNYYk5KOEwtdzlJUFF2cU94dUFsSDk5YTlybkc2NXo2WVA5QzVENkd6NkpTbzlCX21VWVRla19Zenk2RGRHUDRSQUl3VU0xWkVTaFZLLUNPclFId2V5bHFsdWE1VEdILXhUam4wS2VjZXN0LVFZcDg0ZWNBa0F5Mm9KZWV0cGdWc25CZXlQbmZNUFFmWk9IZzMwZ1RqREoxNkpUSGt1V1ZUNzdxV01PWE1LVm1qekNzZGUwTkdLbG5BaGpxQm00dHZNS0VveUpnN1MxeTNRS1lNQl81YU92QzU?oc=5
+summary: Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman The
+  Manila Times
+first_seen: '2026-12-28T02:11:13Z'
+last_seen: '2026-12-28T02:11:13Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTN6Q29kbEdlUjhvWGU2d3ppaFRkdWNlWFZGc0FyZmRMZ0doTzZiRDYtMW01QnBQMS1iVXNzeTlKX2JyV0FzTjlONUZmWWRQN1EzMk00ckhJSjRlWHJpSTJ5VmR3SlhvRG4xMkpKMzE2cHFkXzREVEhQQ0I3cjhfX3hTeFlHRWFVSkRDRnRyNHk5eW5ONE8wXzdDeVlrdE93eFQ0ZE1PMWVCejBaZHZGeG04UnVqaWF1RmJzTXdPSVU5WGVudGg3X0pPY0Q5M1Z1LXhQNkMxa1lET2JZazFVX1VSQ0pobkpzZGRLU1AzQVVPZDDSAfgBQVVfeXFMTVUtcTY5VUFZZGdfUmdPZnliaWVDYUFXMjNYYk5KOEwtdzlJUFF2cU94dUFsSDk5YTlybkc2NXo2WVA5QzVENkd6NkpTbzlCX21VWVRla19Zenk2RGRHUDRSQUl3VU0xWkVTaFZLLUNPclFId2V5bHFsdWE1VEdILXhUam4wS2VjZXN0LVFZcDg0ZWNBa0F5Mm9KZWV0cGdWc25CZXlQbmZNUFFmWk9IZzMwZ1RqREoxNkpUSGt1V1ZUNzdxV01PWE1LVm1qekNzZGUwTkdLbG5BaGpxQm00dHZNS0VveUpnN1MxeTNRS1lNQl81YU92QzU?oc=5
+  seen_at: '2026-12-28T02:11:13Z'
+  metrics: {}
+  kind: news
+---
+
+# Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman
+
+Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman The Manila Times
+
+## 笔记
+
+

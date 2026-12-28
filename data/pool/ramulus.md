@@ -34,18 +34,18 @@ canonical_url: https://ramulus.dev
 summary: Orchestrate 18+ AI coding agents, including Codex and Claude Code, across desktop, web, and mobile.
   An open-source, local-first workbench for multi-agent workflows.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://ramulus.dev
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 60
-    forks: 6
-    open_issues: 4
+    stars: 80
+    forks: 14
+    open_issues: 16
   kind: product
 ---
 

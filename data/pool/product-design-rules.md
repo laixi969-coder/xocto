@@ -35,17 +35,17 @@ canonical_url: https://sarmad.design/results
 summary: Design rules, references, component kits, and checks for AI agents redesigning products with
   no design taste. Want me to adapt this workflow to your own product? See my work below.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://sarmad.design/results
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 259
-    forks: 13
+    stars: 263
+    forks: 14
     open_issues: 0
   kind: product
 ---

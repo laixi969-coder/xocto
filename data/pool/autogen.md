@@ -33,16 +33,16 @@ canonical_url: https://cli-red.github.io/autogen
 summary: Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation
   frameworks, customizable workflow graphs, and automated code execution.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://cli-red.github.io/autogen/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 408
+    stars: 441
     forks: 0
     open_issues: 0
   kind: product

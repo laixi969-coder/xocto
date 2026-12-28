@@ -28,16 +28,16 @@ canonical_url: https://pallavih1987.github.io/enchanted-llm
 summary: For developers running local LLMs on Windows, Enchanted Llm is the desktop app that connects
   to Ollama and manages chat models in one window.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://pallavih1987.github.io/enchanted-llm/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 409
+    stars: 439
     forks: 0
     open_issues: 0
   kind: product

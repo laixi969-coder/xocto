@@ -24,8 +24,8 @@ url: https://epoch.ai/publications/innovationeval
 canonical_url: https://epoch.ai/publications/innovationeval
 summary: Recent AI models struggled to match a human algorithmic innovation
 first_seen: '2026-10-11T01:01:01Z'
-last_seen: '2026-12-27T01:30:38Z'
-status: market_context
+last_seen: '2026-12-28T02:10:13Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -38,10 +38,17 @@ sightings:
   kind: news
 - source: hackernews
   url: https://epoch.ai/data-insights/laptop-open-models-eci-gap
-  seen_at: '2026-12-27T01:30:38Z'
+  seen_at: '2026-12-28T02:10:13Z'
   metrics:
-    points: 771
-    comments: 323
+    points: 1171
+    comments: 465
+  kind: news
+- source: hackernews
+  url: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+  seen_at: '2026-12-28T02:10:13Z'
+  metrics:
+    points: 355
+    comments: 283
   kind: news
 ---
 

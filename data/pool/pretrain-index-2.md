@@ -37,18 +37,18 @@ canonical_url: https://pretrainindex.org
 summary: 'Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier
   lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://pretrainindex.org
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 1818
-    forks: 473
-    open_issues: 2
+    stars: 1824
+    forks: 475
+    open_issues: 1
   kind: product
 ---
 

@@ -57,8 +57,8 @@ summary: "X 上最近有个非常火的实验，叫做《GPT-6.3 Astra 想办法
   \ \"https://www.xiaohongshu.com/user/profile/5dc5108a0000000001004e96\")\r\n* \U0001F3B5 抖音：Jimmy 彭\r\
   \n\r\n如果你也和我一样喜欢折腾 AI，欢迎关注我，一起交流。"
 first_seen: '2026-12-15T16:02:13Z'
-last_seen: '2026-12-15T16:03:05Z'
-status: rejected
+last_seen: '2026-12-28T02:11:13Z'
+status: pending_filter
 sources:
 - v2ex
 - newssearch
@@ -72,6 +72,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXljOFUyMnljRW9WOTRWd2VLMjh4RG9SbjFhZWRTMFplUF82RTAxY1REQ0U5MFl0NWlYWmRSRl9oWWwtM0U4RmlOVmYyR3JsRnRkZW84aUh1TlRPaU9BcWI3T0JrQWVUV2YzMjdYMFFBcUgyT05yY3BuWkdvSjd2WXNNVUQtZ1duZDR6YmJtVm1qRzVYQjhBY0hJVGZQV00?oc=5
   seen_at: '2026-12-15T16:03:05Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmdaeUFibXRDQ2xhcU8wRUQ4TVRCbVljSndHenViMVlnb3BoSE95d2dub19JSmFCM0VhdHFVUURBNHA0ZFU4U0o3V05Cak1lTEdFWDlxT2I1WXlKWkcxUFF2TVNjYWUzN2hYaG1WeFhRMlZrTl9YQy02OVVqY0pGeNIBlAFBVV95cUxPR0pxMEplU0VXbDVWaUZsczl1VHRyTkkzb2QwdE5fd0E5U0QyVXA3WTV6ekZ0WmdEV0o1UW1uS2hQZkd4ZzZVb0dFNHVJbjNYVXFORGNaZEhmYUNUU1BhR3dWQVE2aktjXzVFeDduM1NXMk1FSFhtckJiSURINTE2WnF0S200Zjh4WEFWMXNadllpY1Zl?oc=5
+  seen_at: '2026-12-28T02:11:13Z'
   metrics: {}
   kind: news
 ---

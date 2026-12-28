@@ -31,16 +31,16 @@ canonical_url: https://kimberly-iyer.github.io/traceloop
 summary: For LLM app developers, Traceloop is the observability platform that traces prompts, tokens,
   and latency across model calls to debug agents in production.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://kimberly-iyer.github.io/traceloop/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 407
+    stars: 436
     forks: 0
     open_issues: 0
   kind: product

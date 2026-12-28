@@ -20,18 +20,18 @@ url: https://fanqiecli.com
 canonical_url: https://fanqiecli.com
 summary: 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://fanqiecli.com
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 971
-    forks: 108
-    open_issues: 0
+    stars: 979
+    forks: 109
+    open_issues: 1
   kind: product
 ---
 

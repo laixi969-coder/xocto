@@ -22,7 +22,7 @@ summary: 'AI porn generator & NSFW AI generator list 2026, ranked by category at
   : uncensored image, video, hentai and chat tools, local open-source stack (ComfyUI, Wan, SillyTavern)
   and hosted platforms (Candy AI, OurDream AI, Joi AI). Adults 18+.'
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
@@ -37,10 +37,10 @@ sightings:
   kind: product
 - source: github
   url: https://aicompanionexplorer.com/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 2110
-    forks: 4
+    stars: 2987
+    forks: 5
     open_issues: 0
   kind: product
 ---

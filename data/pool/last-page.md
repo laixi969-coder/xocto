@@ -20,17 +20,17 @@ url: https://last-page-game.vercel.app
 canonical_url: https://last-page-game.vercel.app
 summary: a stickman game set inside a school notebook
 first_seen: '2026-12-27T01:30:38Z'
-last_seen: '2026-12-27T01:30:38Z'
+last_seen: '2026-12-28T02:10:13Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://last-page-game.vercel.app
-  seen_at: '2026-12-27T01:30:38Z'
+  seen_at: '2026-12-28T02:10:13Z'
   metrics:
-    points: 30
-    comments: 19
+    points: 39
+    comments: 20
   kind: product
 ---
 

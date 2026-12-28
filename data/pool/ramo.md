@@ -31,16 +31,16 @@ summary: Free, open-source mind mapping app built in Rust. Edit .xmind files off
   via MCP. No account required. Available on macOS, Windows and Linux. 免费开源的思维导图软件，采用 Rust 开发，支持离线编辑 .xmind
   文件和 AI 智能体（MCP），无需登录。适用于 macOS、Windows 和 Linux。
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/wang5333/ramo
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 43
+    stars: 45
     forks: 5
     open_issues: 0
   kind: product

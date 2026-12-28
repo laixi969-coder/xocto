@@ -38,17 +38,17 @@ summary: AI voice changer for Windows with real-time voice conversion at ~30 ms 
   from 10 minutes of audio, 250+ free voices, soundboard hotkeys and a virtual microphone for Discord
   and games.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ridgeboltpliers/voxshift
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
     stars: 122
-    forks: 18
+    forks: 17
     open_issues: 8
   kind: product
 ---

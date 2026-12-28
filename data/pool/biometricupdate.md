@@ -23,17 +23,17 @@ url: https://www.biometricupdate.com/202612/us-bill-would-require-identity-check
 canonical_url: https://biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models
 summary: US bill would require identity checks to download certain AI models
 first_seen: '2026-12-27T01:30:38Z'
-last_seen: '2026-12-27T01:30:38Z'
-status: market_context
+last_seen: '2026-12-28T02:10:13Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models
-  seen_at: '2026-12-27T01:30:38Z'
+  seen_at: '2026-12-28T02:10:13Z'
   metrics:
-    points: 52
-    comments: 13
+    points: 136
+    comments: 73
   kind: news
 ---
 

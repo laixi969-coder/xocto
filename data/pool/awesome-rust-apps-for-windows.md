@@ -21,18 +21,18 @@ canonical_url: https://shrink-glitch.github.io/Awesome-Rust-Apps-for-Windows
 summary: 'Searchable list of open-source Rust apps with real Windows builds: terminals, editors, media
   tools, system utilities, AI apps and more.'
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://shrink-glitch.github.io/Awesome-Rust-Apps-for-Windows/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 42
-    forks: 20
-    open_issues: 28
+    stars: 43
+    forks: 21
+    open_issues: 31
   kind: product
 ---
 

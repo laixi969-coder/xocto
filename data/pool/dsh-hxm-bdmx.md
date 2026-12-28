@@ -29,17 +29,17 @@ url: https://bdmx.ai
 canonical_url: https://bdmx.ai
 summary: DeepSeek Harness 本地模型插件：按电脑配置推荐模型，一键下载、启动并接入 DSH
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://bdmx.ai
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 51
-    forks: 13
+    stars: 54
+    forks: 14
     open_issues: 0
   kind: product
 ---

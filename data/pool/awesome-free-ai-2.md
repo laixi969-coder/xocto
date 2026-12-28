@@ -22,18 +22,18 @@ summary: 'Every free AI in one place: free LLM APIs, chat apps, coding agents, i
   generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily.
   JSON API.'
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://awesome-free-ai.yanstd.dev/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 81
-    forks: 24
-    open_issues: 3
+    stars: 85
+    forks: 25
+    open_issues: 2
   kind: product
 ---
 

@@ -38,7 +38,7 @@ canonical_url: https://niubigeo.ai/research
 summary: Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT
   & Perplexity) + 10-platform GEO tool comparison matrix.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
@@ -48,6 +48,14 @@ sightings:
   seen_at: '2026-12-27T01:31:09Z'
   metrics:
     stars: 361
+    forks: 48
+    open_issues: 0
+  kind: product
+- source: github
+  url: https://niubigeo.ai/en/research
+  seen_at: '2026-12-28T02:10:31Z'
+  metrics:
+    stars: 397
     forks: 48
     open_issues: 0
   kind: product

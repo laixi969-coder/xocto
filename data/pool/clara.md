@@ -38,7 +38,7 @@ canonical_url: https://sherwinvishesh.github.io/clara
 summary: Project management for software teams that work with coding agents. The board is Markdown in
   your repo; people use a CLI and a web board, agents use MCP.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: queued
 sources:
 - github
@@ -58,6 +58,14 @@ sightings:
     stars: 826
     forks: 155
     open_issues: 3
+  kind: product
+- source: github
+  url: https://sherwinvishesh.github.io/bungee/
+  seen_at: '2026-12-28T02:10:31Z'
+  metrics:
+    stars: 78
+    forks: 46
+    open_issues: 0
   kind: product
 ---
 

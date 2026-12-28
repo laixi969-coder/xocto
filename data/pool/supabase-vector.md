@@ -31,16 +31,16 @@ canonical_url: https://abhisheklabs6585.github.io/supabase-vector
 summary: Supabase Vector; vector database toolkit for embedding storage and similarity search; pgvector
   indexing, metadata filtering and hybrid queries. AI application developers.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://abhisheklabs6585.github.io/supabase-vector/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 412
+    stars: 437
     forks: 0
     open_issues: 0
   kind: product

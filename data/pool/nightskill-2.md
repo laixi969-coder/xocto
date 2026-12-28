@@ -34,16 +34,16 @@ summary: Your AI does the job once. After that, it's one command, no model, $0. 
   apps, even ones with no API, into tested MCP tools and skills for Claude Code, Codex, OpenClaw or any
   MCP client.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://nightskill.web.app/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 86
+    stars: 87
     forks: 13
     open_issues: 0
   kind: product

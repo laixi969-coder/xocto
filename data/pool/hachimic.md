@@ -34,16 +34,16 @@ url: https://github.com/Hajimi0721owo/HachiMic
 canonical_url: https://github.com/Hajimi0721owo/HachiMic
 summary: 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Hajimi0721owo/HachiMic
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 338
+    stars: 367
     forks: 10
     open_issues: 6
   kind: product

@@ -39,18 +39,18 @@ canonical_url: https://github.com/imagine-art/Imagine-Blender-Plugin
 summary: 'ImagineArt for Blender: generate images, video, materials, skies, cutouts, sound and 3D models
   in Blender, and let any AI app drive it (MCP).'
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/imagine-art/Imagine-Blender-Plugin
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 50
-    forks: 6
-    open_issues: 18
+    stars: 53
+    forks: 7
+    open_issues: 19
   kind: product
 ---
 

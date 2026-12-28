@@ -20,11 +20,12 @@ url: https://static.laszlokorte.de/rotor-reflect/
 canonical_url: https://static.laszlokorte.de/rotor-reflect
 summary: Rotation via Double Reflection
 first_seen: '2026-08-21T17:18:06Z'
-last_seen: '2026-11-18T03:43:37Z'
-status: rejected
+last_seen: '2026-12-28T02:11:06Z'
+status: pending_filter
 sources:
 - hackernews
 - officialfeeds
+- marketfeeds
 sightings:
 - source: hackernews
   url: https://static.laszlokorte.de/rotor-reflect/
@@ -46,6 +47,11 @@ sightings:
 - source: officialfeeds
   url: https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets
   seen_at: '2026-11-18T03:43:37Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://simonwillison.net/2026/Dec/27/git-repos-static/
+  seen_at: '2026-12-28T02:11:06Z'
   metrics: {}
   kind: news
 ---

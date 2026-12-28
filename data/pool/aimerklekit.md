@@ -21,16 +21,16 @@ canonical_url: https://github.com/jamdeoa/AIMerkleKit
 summary: AIMerkleKit enables smart Merkle tree construction with collision-resistant hash functions for
   optimized database integrity.
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/jamdeoa/AIMerkleKit
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 113
+    stars: 114
     forks: 0
     open_issues: 0
   kind: product

@@ -31,17 +31,17 @@ url: https://github.com/RavenscarAI/WholeChip
 canonical_url: https://github.com/RavenscarAI/WholeChip
 summary: Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes
 first_seen: '2026-12-27T01:30:38Z'
-last_seen: '2026-12-27T01:30:38Z'
+last_seen: '2026-12-28T02:10:13Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/RavenscarAI/WholeChip
-  seen_at: '2026-12-27T01:30:38Z'
+  seen_at: '2026-12-28T02:10:13Z'
   metrics:
-    points: 17
-    comments: 4
+    points: 23
+    comments: 5
   kind: product
 ---
 

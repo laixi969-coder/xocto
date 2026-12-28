@@ -29,18 +29,18 @@ canonical_url: https://github.com/0xkernveil/BloodDB
 summary: Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge,
   exact SIMD vector search & WASM, built in Blood.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/0xkernveil/BloodDB
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 97
-    forks: 6
-    open_issues: 0
+    stars: 137
+    forks: 8
+    open_issues: 2
   kind: product
 ---
 

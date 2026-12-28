@@ -35,16 +35,16 @@ canonical_url: https://jennifersoft1.github.io/toolhouse-ai
 summary: Toolhouse AI; LLM agent platform for the Windows desktop; tool calling, workflow automation and
   multi-step task execution. Developers and operations teams.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://jennifersoft1.github.io/toolhouse-ai/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 413
+    stars: 438
     forks: 0
     open_issues: 0
   kind: product

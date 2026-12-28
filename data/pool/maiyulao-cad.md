@@ -39,7 +39,7 @@ summary: Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘�
   for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions, vector PDF,
   diff, GIS tiles | QQ群 450053762
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: queued
 sources:
 - github
@@ -54,11 +54,11 @@ sightings:
   kind: product
 - source: github
   url: https://github.com/daugf2527/maiyulao-cad#readme
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 901
-    forks: 141
-    open_issues: 32
+    stars: 1019
+    forks: 153
+    open_issues: 36
   kind: product
 ---
 

@@ -31,16 +31,16 @@ canonical_url: https://bharinosha.github.io/t3code
 summary: 't3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair,
   take over a running session in 30 seconds.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://bharinosha.github.io/t3code/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 536
+    stars: 535
     forks: 9
     open_issues: 0
   kind: product
@@ -51,6 +51,14 @@ sightings:
     stars: 352
     forks: 8
     open_issues: 0
+  kind: product
+- source: github
+  url: https://bharinosha.github.io/voice-clone/
+  seen_at: '2026-12-28T02:10:31Z'
+  metrics:
+    stars: 157
+    forks: 10
+    open_issues: 2
   kind: product
 ---
 

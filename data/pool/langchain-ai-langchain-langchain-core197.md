@@ -29,16 +29,16 @@ summary: 'Changes since langchain-core==1.9.6
 
   chore(core): bump mypy to 2.5 (#42538)'
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
-status: rejected
+last_seen: '2026-12-28T02:10:31Z'
+status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    reactions: 0
+    reactions: 1
   kind: news
 ---
 

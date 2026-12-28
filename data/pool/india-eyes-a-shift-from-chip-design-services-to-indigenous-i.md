@@ -1,0 +1,41 @@
+---
+slug: india-eyes-a-shift-from-chip-design-services-to-indigenous-i
+name: India eyes a shift from chip design services to indigenous IP
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcDZ4YkpvWE0ybXgzd01IQ01oT2lWY1pmTmx6VlNjNlpGLW5WVVpsYlZxUUR3ckdWbmoyUzB0Vy15MU5QSlNyclZIemFFSDV6S1FGenZjcExzdUNMblZhNHhUTjJka3ZCdnVyU1BlOExLbC1RQUM4d1hSQUxTb0pNTk44dUhhS1NMWTVmUVRIRE1mbmZ6MThiQU00aG5nMGg1ZFhMcXBhQWNRSDNuYlhhVEwwSWxoMlNaNEdiTVBfZ3kyZFhSaDZJTlltRFNuS3h0MnN1Yk1mUdIB3AFBVV95cUxNMFhteHZZNC0yQ1dwQ0xSdWY3M1hKNzk3RmlpdzJseEhlMFZ0YTk1dFlwVG9MVXo3ajBTaTc1Y2dVUmdMdGh4Wk5EUy1ndVJJT0IzaFdXY2tkaS1yaWl4Um9HMFFZTkpEWWo1anZqeU96Ri1WbTQ5ZHhNZ09fdmRyUi1HRmhlTGRUUVlPdkFmcXJlbEl2alBCVGRpc2IyTlFaVlpCUm1uaUNDTmZUc2NuYXRkVkQzSXpQT3padUE3dElhSG5PNmRXdmlfbzlKRk53SFZadzV6dElpb1hJ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcDZ4YkpvWE0ybXgzd01IQ01oT2lWY1pmTmx6VlNjNlpGLW5WVVpsYlZxUUR3ckdWbmoyUzB0Vy15MU5QSlNyclZIemFFSDV6S1FGenZjcExzdUNMblZhNHhUTjJka3ZCdnVyU1BlOExLbC1RQUM4d1hSQUxTb0pNTk44dUhhS1NMWTVmUVRIRE1mbmZ6MThiQU00aG5nMGg1ZFhMcXBhQWNRSDNuYlhhVEwwSWxoMlNaNEdiTVBfZ3kyZFhSaDZJTlltRFNuS3h0MnN1Yk1mUdIB3AFBVV95cUxNMFhteHZZNC0yQ1dwQ0xSdWY3M1hKNzk3RmlpdzJseEhlMFZ0YTk1dFlwVG9MVXo3ajBTaTc1Y2dVUmdMdGh4Wk5EUy1ndVJJT0IzaFdXY2tkaS1yaWl4Um9HMFFZTkpEWWo1anZqeU96Ri1WbTQ5ZHhNZ09fdmRyUi1HRmhlTGRUUVlPdkFmcXJlbEl2alBCVGRpc2IyTlFaVlpCUm1uaUNDTmZUc2NuYXRkVkQzSXpQT3padUE3dElhSG5PNmRXdmlfbzlKRk53SFZadzV6dElpb1hJ?oc=5
+summary: India eyes a shift from chip design services to indigenous IP machinetools.economictimes.indiatimes.com
+first_seen: '2026-12-28T02:11:13Z'
+last_seen: '2026-12-28T02:11:13Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcDZ4YkpvWE0ybXgzd01IQ01oT2lWY1pmTmx6VlNjNlpGLW5WVVpsYlZxUUR3ckdWbmoyUzB0Vy15MU5QSlNyclZIemFFSDV6S1FGenZjcExzdUNMblZhNHhUTjJka3ZCdnVyU1BlOExLbC1RQUM4d1hSQUxTb0pNTk44dUhhS1NMWTVmUVRIRE1mbmZ6MThiQU00aG5nMGg1ZFhMcXBhQWNRSDNuYlhhVEwwSWxoMlNaNEdiTVBfZ3kyZFhSaDZJTlltRFNuS3h0MnN1Yk1mUdIB3AFBVV95cUxNMFhteHZZNC0yQ1dwQ0xSdWY3M1hKNzk3RmlpdzJseEhlMFZ0YTk1dFlwVG9MVXo3ajBTaTc1Y2dVUmdMdGh4Wk5EUy1ndVJJT0IzaFdXY2tkaS1yaWl4Um9HMFFZTkpEWWo1anZqeU96Ri1WbTQ5ZHhNZ09fdmRyUi1HRmhlTGRUUVlPdkFmcXJlbEl2alBCVGRpc2IyTlFaVlpCUm1uaUNDTmZUc2NuYXRkVkQzSXpQT3padUE3dElhSG5PNmRXdmlfbzlKRk53SFZadzV6dElpb1hJ?oc=5
+  seen_at: '2026-12-28T02:11:13Z'
+  metrics: {}
+  kind: news
+---
+
+# India eyes a shift from chip design services to indigenous IP
+
+India eyes a shift from chip design services to indigenous IP machinetools.economictimes.indiatimes.com
+
+## 笔记
+
+

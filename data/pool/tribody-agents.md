@@ -31,16 +31,16 @@ canonical_url: https://youtube.com/watch?v=JwBqrKzmcXE
 summary: Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多
   Agent 监工台，自动同步反重力额度与忙闲。
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.youtube.com/watch?v=JwBqrKzmcXE
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 477
+    stars: 491
     forks: 36
     open_issues: 1
   kind: product

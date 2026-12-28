@@ -28,18 +28,18 @@ canonical_url: https://github.com/minpeter/iosmux
 summary: Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim,
   remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/minpeter/iosmux
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 122
-    forks: 10
-    open_issues: 1
+    stars: 130
+    forks: 12
+    open_issues: 0
   kind: product
 ---
 

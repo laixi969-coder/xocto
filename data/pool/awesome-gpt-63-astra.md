@@ -21,16 +21,16 @@ canonical_url: https://github.com/fengyiqicoder/awesome-gpt-6.3-astra
 summary: 'Awesome GPT-6.3 Astra: 473 live works + 233 video demos people built with OpenAI''s GPT-6.3
   Astra. Games, 3D worlds, web tools and films, every link checked, in 10 languages.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/fengyiqicoder/awesome-gpt-6.3-astra
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 108
+    stars: 112
     forks: 10
     open_issues: 4
   kind: product

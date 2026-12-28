@@ -20,17 +20,17 @@ url: https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood
 canonical_url: https://npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence
 summary: Faith leaders warn AI personhood would harm society
 first_seen: '2026-12-27T01:30:38Z'
-last_seen: '2026-12-27T01:30:38Z'
-status: rejected
+last_seen: '2026-12-28T02:10:13Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence
-  seen_at: '2026-12-27T01:30:38Z'
+  seen_at: '2026-12-28T02:10:13Z'
   metrics:
-    points: 15
-    comments: 2
+    points: 16
+    comments: 3
   kind: news
 ---
 

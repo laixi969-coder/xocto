@@ -21,16 +21,16 @@ canonical_url: https://pixelgood8656.github.io/devika
 summary: For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language
   tasks into steps it plans, writes, and executes on your machine.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://pixelgood8656.github.io/devika/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 416
+    stars: 439
     forks: 0
     open_issues: 0
   kind: product

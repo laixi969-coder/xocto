@@ -30,16 +30,16 @@ canonical_url: https://naled1d07.github.io/metagpt
 summary: MetaGPT builds a multi-agent framework for software development teams, where role-based agents
   turn a one-line requirement into design docs and code, with a Windows workflow guide included.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://naled1d07.github.io/metagpt/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 410
+    stars: 438
     forks: 0
     open_issues: 0
   kind: product

@@ -30,18 +30,18 @@ canonical_url: https://github.com/Audrey-cn/agent-dispatch
 summary: Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini).
   Route coding agents, repair broken tool calls & SSE streams, and inspect every request locally.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Audrey-cn/agent-dispatch
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 393
-    forks: 4
-    open_issues: 4
+    stars: 464
+    forks: 5
+    open_issues: 5
   kind: product
 ---
 

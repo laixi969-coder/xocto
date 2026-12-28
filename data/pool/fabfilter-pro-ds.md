@@ -21,16 +21,16 @@ canonical_url: https://abigaildigital01.github.io/fabfilter-pro-ds
 summary: For mixing and mastering engineers, FabFilter Pro-DS is the Windows plugin that detects and reduces
   sibilance in vocal and full-mix tracks.
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-28T02:10:31Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://abigaildigital01.github.io/fabfilter-pro-ds/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-28T02:10:31Z'
   metrics:
-    stars: 534
+    stars: 627
     forks: 0
     open_issues: 1
   kind: product

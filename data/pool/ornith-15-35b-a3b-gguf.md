@@ -20,7 +20,7 @@ url: https://modelscope.cn/models/ornith-ai/Ornith-1.5-35B-A3B-GGUF
 canonical_url: https://modelscope.cn/models/ornith-ai/Ornith-1.5-35B-A3B-GGUF
 summary: 魔搭紫皮书｜ModelScope Cookbook：面向开发者的开源模型应用实战指南，覆盖模型选型、推理、微调、评测、RAG、Agent 与 AIGC，从跑通第一个模型到构建实际应用。
 first_seen: '2026-08-20T02:08:16Z'
-last_seen: '2026-12-27T01:30:38Z'
+last_seen: '2026-12-28T02:10:12Z'
 status: rejected
 sources:
 - modelscope
@@ -449,10 +449,10 @@ sightings:
   kind: product
 - source: modelscope
   url: https://modelscope.cn/models/inclusionAI/Ling-3.3-flash
-  seen_at: '2026-12-27T01:30:38Z'
+  seen_at: '2026-12-28T02:10:12Z'
   metrics:
-    likes: 151
-    downloads: 146
+    likes: 211
+    downloads: 280
   kind: product
 ---
 
