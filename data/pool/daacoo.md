@@ -34,17 +34,17 @@ canonical_url: https://github.com/deepopen-com/daacoo
 summary: Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets and Edge Functions
   for AI Toys, Companions, and Devices
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/deepopen-com/daacoo
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 207
-    forks: 0
+    stars: 210
+    forks: 1
     open_issues: 0
   kind: product
 ---

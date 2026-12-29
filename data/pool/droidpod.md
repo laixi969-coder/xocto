@@ -31,18 +31,18 @@ canonical_url: https://hyunseob.github.io/droidpod
 summary: Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no
   PC, no root.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://hyunseob.github.io/droidpod/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 1066
-    forks: 161
-    open_issues: 15
+    stars: 1091
+    forks: 165
+    open_issues: 13
   kind: product
 ---
 

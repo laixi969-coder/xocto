@@ -20,8 +20,8 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-28T02:11:13Z'
-status: rejected
+last_seen: '2026-12-29T04:14:37Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -540,6 +540,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclA3d2oxODNFZTJGRDY4MmtmcC1DRFlCSVItVFNxS2pJQUJXQ0lkU1owR01HRVBvWUFyeTN0ekphOTROd1E1Vzh4OE50TzQ3LUJmc3FoMkF3VGNtampjX3U3TjZqcmRVV0NQUGRHbWFiWnJVSnVwVnc5dGtuRnp4dHBBNFFrZXhBUHN0WlNGbFY0TWRZdm5CMnFwWldBdF85YjRqdEladHNFWEJaUHM5WmlBSE1DRDVjRFJzNVdSWFpiZw?oc=5
   seen_at: '2026-12-28T02:11:13Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
+  seen_at: '2026-12-29T04:14:29Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2xkTHRubndiY0NkRmRVbm1DSXdkY0U2UjA5Zjh4UHNJajVHaVpHN2NtRVZyX0lfTjdnQWt5dmdPOUhsbnNZaHRsR2h3VUVCYjBBNGFqYk1IdDJWeWdERVpyOFpiN3RxVU9EYjVQOTBaYmJVdFk5cjdjTi1iMlpTaFJ3QmR1R0V0RllxQi1COWxWVTZ6TlNuY0VabXRqeUQ3RE9jMDFTUHlCUXJPdkltcVdmV1M1UTRLMVE?oc=5
+  seen_at: '2026-12-29T04:14:37Z'
   metrics: {}
   kind: news
 ---

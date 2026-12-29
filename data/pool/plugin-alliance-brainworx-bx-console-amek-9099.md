@@ -21,16 +21,16 @@ canonical_url: https://mikhailfreitas05.github.io/plugin-alliance-brainworx-bx-c
 summary: For mixing engineers, Plugin Alliance Brainworx bx Console Amek 9099 emulates the Amek 9099 analog
   console channel strip for Windows.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://mikhailfreitas05.github.io/plugin-alliance-brainworx-bx-console-amek-9099/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 437
+    stars: 478
     forks: 0
     open_issues: 0
   kind: product

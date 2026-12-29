@@ -20,7 +20,7 @@ url: https://shop.karthikmahadevan.com/flow-calendar
 canonical_url: https://shop.karthikmahadevan.com/flow-calendar
 summary: I designed my ideal wall calendar
 first_seen: '2026-11-14T02:27:33Z'
-last_seen: '2026-12-03T21:34:07Z'
+last_seen: '2026-12-29T04:14:37Z'
 status: pending_filter
 sources:
 - hackernews
@@ -87,6 +87,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGpBOFFjYVJIWUhjVnpVTFZ0Qmx1SGZsQmNLTzV6RG5sdWdjcVBRVUhiM3QtVFUxV3NrY2NNS0t3NTFTanpILW9iVWVrbk1kbzRYSncwUGV6akNrbzVxVDJlYjVkaGthRDFlWWtQUjhCZmNaVUVGTUFZdC15aHVmeHNDalFXSE1HOVpZUDJObi1oWUFyNENUQTVQVXl6M2w3NDlrbVE5TXZuRlUzSVBqbGRNbmNSMEpU?oc=5
   seen_at: '2026-12-03T21:34:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9udW41V2RjR05MRDVsUkJBeFNsUU1KcEVlSGRfNzN2MDZpcDlXdXEzM2xLRWxHZ1lfelJ6MHJ6YjhrZU5ra0tsRVd2a28yS21oUV9CdUtWbEQ0QQ?oc=5
+  seen_at: '2026-12-29T04:14:37Z'
   metrics: {}
   kind: news
 ---

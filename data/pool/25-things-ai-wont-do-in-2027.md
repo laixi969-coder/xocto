@@ -20,17 +20,17 @@ url: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027
 canonical_url: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027
 summary: Things AI won't do in 2027
 first_seen: '2026-12-28T02:10:13Z'
-last_seen: '2026-12-28T02:10:13Z'
-status: rejected
+last_seen: '2026-12-29T04:14:01Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027
-  seen_at: '2026-12-28T02:10:13Z'
+  seen_at: '2026-12-29T04:14:01Z'
   metrics:
-    points: 101
-    comments: 97
+    points: 115
+    comments: 101
   kind: news
 ---
 

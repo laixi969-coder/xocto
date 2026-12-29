@@ -30,16 +30,16 @@ canonical_url: https://l3iborisov07.github.io/goose-ai
 summary: Goose AI provides a local agent for Windows developers, pairing extensible MCP tooling with autonomous
   task execution and a reusable recipe library for repeatable workflows.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://l3iborisov07.github.io/goose-ai/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 429
+    stars: 472
     forks: 0
     open_issues: 0
   kind: product

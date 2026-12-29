@@ -30,16 +30,16 @@ canonical_url: https://akchopra65.github.io/gpt-engineer
 summary: For developers who specify software in plain English, Gpt Engineer turns natural language prompts
   into working code and runs the build loop for you.
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://akchopra65.github.io/gpt-engineer/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 438
+    stars: 475
     forks: 0
     open_issues: 0
   kind: product

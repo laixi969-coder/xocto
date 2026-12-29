@@ -20,8 +20,8 @@ url: https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG5oaUhSZkMxUFJMa29TWX
 canonical_url: https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG5oaUhSZkMxUFJMa29TWXl4S2xJeGNwX1YtYVlKMDU4S0JjRlNWQUR3N20wQ2ZrUC1FQzEwSE92U1hhZGhENnFBcVpfeEhVNENzOEFGRzdmY01jRlZJakxHVUdYS2owT2YzcU9FR2RIa1lFOVJFV19BdTIxbmR5SlFfUldVNlNESkktOWNSU3BWcDAyM3NQdkdQVFlTckpZalEyaEw4ZUxlQjYtTnc?oc=5
 summary: 'Case study: Talcott retail annuity transformation EY'
 first_seen: '2026-11-26T04:11:57Z'
-last_seen: '2026-12-25T02:42:25Z'
-status: rejected
+last_seen: '2026-12-29T04:14:37Z'
+status: pending_filter
 sources:
 - newssearch
 sightings:
@@ -48,6 +48,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPZjZaT09oWkJrdk11YTJPN0ZoMTc4ZWI5bVVrbElKLUZJaWE5S2Q0UElNbHZTblU5YXVmYS0tWFAzQ1hyaFN5eFdXWXVDM2NzN04yYi1xVUtuUmFFdTJTTVQxWjJjcS1ET1ppNUIwejZYTk1sdnhxZ0FtWGJBMjZCNVRPUUdsMDk5V0lMYmRhMVNkaUhNNGF2VFpGbm5HVVNoNnplRWtZcnVuNmxHM2c?oc=5
   seen_at: '2026-12-25T02:42:25Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUJ6WUQtLXVPc3E3cGtXZmppMGxOM1pVaFZjN2V3cjMwV1RROTRtODFidEp5cVRGRmpDbFQ0QjA4RVlvY3BEdW1qUmNNTUhISThmZEQzMWMyNS16LWNNdDVUZkRnQVp1Z0VSdHFZZDhjeTNiWW5fbXZEV3MzV1g2WW5uSzFWZ1RTZnN3YlVEZzJHaFdGYWp5UGkzeWxxY2p2ZGhNZDdXdDJoTFFTWkE?oc=5
+  seen_at: '2026-12-29T04:14:37Z'
   metrics: {}
   kind: news
 ---

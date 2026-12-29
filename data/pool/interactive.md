@@ -20,8 +20,8 @@ url: https://modelmap.cc
 canonical_url: https://modelmap.cc
 summary: animated architecture of any HuggingFace models
 first_seen: '2026-08-18T23:57:36Z'
-last_seen: '2026-12-03T21:34:00Z'
-status: rejected
+last_seen: '2026-12-29T04:14:30Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -82,6 +82,11 @@ sightings:
 - source: officialfeeds
   url: https://machinelearning.apple.com/research/fastframes-video-generation
   seen_at: '2026-12-03T21:34:00Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://latent.space/p/ai-media-2026/
+  seen_at: '2026-12-29T04:14:30Z'
   metrics: {}
   kind: news
 ---

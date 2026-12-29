@@ -29,17 +29,17 @@ canonical_url: https://github.com/huizhi-ai
 summary: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange,
   sk_live Keys, APISIX & MCP Gateway)
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/huizhi-ai
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 1152
-    forks: 45
+    stars: 1189
+    forks: 46
     open_issues: 14
   kind: product
 ---

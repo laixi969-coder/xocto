@@ -1,0 +1,18 @@
+- id: ev-c243f6099d88bf90
+  project_slug: yqy666
+  url: https://www.v2ex.com/t/1268350
+  title: 做了一个给网页“捏脸抽卡”的单文件离线工具 RollUI：拖入 HTML，锁住顺眼的部分，按空格无限换排版和组件（0 Token）
+  published_at: '2026-12-29T00:56:10Z'
+  collected_at: '2026-12-29T04:13:58Z'
+  source_kind: product
+  tier: independent
+  fact: "最近用 Cursor / Claude Code / v0 写前端页面有个很烦的体感：\r\nAI 每次生成的 HTML 结构其实都能用，但审美高度同质化（十次有八次是紫粉渐变 + 同款圆角卡片）。想让它“换几种完全不同的排版和视觉风格看看”，来回改\
+    \ Prompt 不仅慢、烧 Token，还经常把原本写好的表单顺序或已经满意的导航栏一起改崩。\r\n\r\n这两天折腾了一个纯本地的“网页捏脸器” **RollUI**（MIT 开源，整个应用打包完就\
+    \ 1 个独立的 `index.html`，不联网、不调大模型、0 Token）：\r\n\r\n- 国内极速免下载试玩： https://yqy666.online/rollui/\r\n- GitHub\
+    \ Pages 在线版： https://yqy624.github.io/RollUI/\r\n- GitHub 源码（MIT）： https://github.com/yqy624/RollUI\r\
+    \n\r\n![RollUI 实机抽卡演示](https://yqy666.online/rollui/demo.gif)\r\n\r\n核心玩法很简单，就像 RPG 游戏里捏脸摇骰子：\r\n\r\
+    \n1. **拖入任意单文件 HTML**（或者直接点内置的数据看板 / 作品集 / 产品页示例），纯本地 `parse5` + `DOMPurify` 清洗解析，不执行外部脚本，也会静态提取 `tailwind.config`\
+    \ 里的十六进制色板和 100 个常见 Material 图标；\r\n2. **按空格键抽卡**：支持「混合随机 / 布局重组 / 组件替换 / 视觉换肤」。比如常见的双栏登录页，能直接抽出左右镜像换位、上下居中堆叠、分屏撞色、Bento\
+    \ 特性网格，整页大背景也会跟着本轮色板同步切换；\r\n3. **点击锁定（Lock）**：看中了某版导航栏或登录框，点一下锁住，再按空格就只随机剩下的区域；悬停单个按钮 / 卡片 / 输入框，也能单独从内置的\
+    \ **4,624 个 MIT 组件库**（UIverse Galaxy + HyperUI + Meraki UI，用 Declarative Shadow DOM 隔离样式）里挑款式移植；\r\
+    \n4. **几何防崩保护**：每次变换完在本地实时测算横向溢出、兄弟块重叠、纯文本异常挤压和控件裁切，一旦检测到排版崩坏会自动回滚该组并降"

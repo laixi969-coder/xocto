@@ -28,16 +28,16 @@ canonical_url: https://deploynet2003.github.io/agentops
 summary: Agentops; AI agent observability and evaluation platform; trace logging, session replay and regression
   test suites. ML engineers and AI product teams debugging agent runs.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://deploynet2003.github.io/agentops/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 436
+    stars: 474
     forks: 0
     open_issues: 0
   kind: product

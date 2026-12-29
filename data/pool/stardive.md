@@ -31,18 +31,18 @@ canonical_url: https://starixs.github.io/StarDive
 summary: 'Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK,
   Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。'
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://starixs.github.io/StarDive/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 1056
-    forks: 146
-    open_issues: 94
+    stars: 1153
+    forks: 154
+    open_issues: 148
   kind: product
 ---
 

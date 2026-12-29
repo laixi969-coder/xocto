@@ -20,16 +20,16 @@ url: https://krzyzanowskim.com/notosans-markdown/
 canonical_url: https://krzyzanowskim.com/notosans-markdown
 summary: A font that styles Markdown as you type
 first_seen: '2026-12-28T02:10:13Z'
-last_seen: '2026-12-28T02:10:13Z'
+last_seen: '2026-12-29T04:14:01Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://krzyzanowskim.com/notosans-markdown/
-  seen_at: '2026-12-28T02:10:13Z'
+  seen_at: '2026-12-29T04:14:01Z'
   metrics:
-    points: 5
+    points: 7
     comments: 0
   kind: product
 ---

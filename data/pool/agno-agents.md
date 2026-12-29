@@ -21,16 +21,16 @@ canonical_url: https://masonzhou848.github.io/agno-agents
 summary: Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent
   orchestration, tool and memory management, and a Windows-ready developer CLI.
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://masonzhou848.github.io/agno-agents/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 442
+    stars: 481
     forks: 0
     open_issues: 0
   kind: product

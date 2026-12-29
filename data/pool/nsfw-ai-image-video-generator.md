@@ -22,16 +22,16 @@ summary: '2026 reviews and comparisons of AI companions, NSFW chat, and AI image
   platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the
   right service. Full guides: https://aicompaniondesk.com/'
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 2614
+    stars: 2820
     forks: 4
     open_issues: 1
   kind: product

@@ -20,8 +20,8 @@ url: https://game.commoncrawl.org/
 canonical_url: https://game.commoncrawl.org
 summary: Web Crawl Platformer Game
 first_seen: '2026-11-12T02:59:38Z'
-last_seen: '2026-12-22T03:21:00Z'
-status: rejected
+last_seen: '2026-12-29T04:14:30Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -83,6 +83,11 @@ sightings:
 - source: officialfeeds
   url: https://openai.com/index/next-generation-game-development
   seen_at: '2026-12-22T03:21:00Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+  seen_at: '2026-12-29T04:14:30Z'
   metrics: {}
   kind: news
 ---

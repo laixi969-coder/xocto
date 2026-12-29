@@ -20,17 +20,17 @@ url: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/
 canonical_url: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4
 summary: MPEG-1, MPEG-2 and MPEG-4 Visual
 first_seen: '2026-12-28T02:10:13Z'
-last_seen: '2026-12-28T02:10:13Z'
-status: rejected
+last_seen: '2026-12-29T04:14:01Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/
-  seen_at: '2026-12-28T02:10:13Z'
+  seen_at: '2026-12-29T04:14:01Z'
   metrics:
-    points: 53
-    comments: 8
+    points: 101
+    comments: 20
   kind: news
 ---
 

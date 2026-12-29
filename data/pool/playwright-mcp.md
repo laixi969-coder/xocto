@@ -33,16 +33,16 @@ summary: Playwright MCP; browser automation server for AI agents; exposes Playwr
   Context Protocol for web navigation, form filling and screenshot capture. Developers building agent
   workflows.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://banerjee-xin623.github.io/playwright-mcp/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 434
+    stars: 479
     forks: 0
     open_issues: 0
   kind: product

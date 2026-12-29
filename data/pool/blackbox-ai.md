@@ -21,16 +21,16 @@ canonical_url: https://kulkarnigopal406.github.io/blackbox-ai
 summary: Blackbox AI is built for developers who need code search and generation across large repositories,
   available on Windows with multi-file editing and a terminal-aware agent.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://kulkarnigopal406.github.io/blackbox-ai/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 439
+    stars: 478
     forks: 0
     open_issues: 0
   kind: product

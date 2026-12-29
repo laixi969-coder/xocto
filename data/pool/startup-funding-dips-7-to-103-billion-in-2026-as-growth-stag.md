@@ -1,0 +1,42 @@
+---
+slug: startup-funding-dips-7-to-103-billion-in-2026-as-growth-stag
+name: Startup funding dips 7% to $10.3 billion in 2026 as growth-stage deals dip, early AI bets take shape
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxNejU1aXlucTRUOFVLV2szYmZHbUxyT29RMnNEaWozWUdoYldRUmxFRUx5Wnk5bVR5bUlUQTI0QVcydVlMeFpUM0FOcG9FTE8wajRqT2ZyY2JjWWNNZlpHLXlfWFNZMk8tZW5qTkNONUxNZElQaVNaTTRTeU4tcHNIeUszN3FoaGJiOW5weEdKNnBjSEtHLVlyRDVYTUk2R3ZnZFVEMUZURUxxZi1qVlQ0Njk2U0pLMmxhSmpOWVc3TnpXWm5Lbm16eEU4Y3FsNl9BSUlSVEY1UzU0NWJOQ1ZEcXB4RU5saWhqVkZHcUhpX3A0ZjZu0gH6AUFVX3lxTE13NHlRdTFTdktTQXdMNmdmcHpqdnE3RXhRTmNzQ0hMTGVkQlpsVUYyaS1qaDQ3ellqSHNwcUtQZTZuejZSODFrMHAybDUzb2FwQW80bmpHd3Z0MXoxdjNncXQyekpGWnIwR25PTVFXVk9CYzhlTG01c2xYUUFVdWFZVjNvUmlzeXM3VnZvVlR4V2M0UEhlcWJkci1Mb0ZOWUVPVktPLW5JR2g5eGx4dmRaakJBN1VEZWNjbktOV2NjSFZQNzh0NEs3QWp6aC1tMHJmREgtTFRNc0JDd1VxcUNnR3JJenhDX29Oc18zMUFiX1BmSmZGYWs0cHc?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxNejU1aXlucTRUOFVLV2szYmZHbUxyT29RMnNEaWozWUdoYldRUmxFRUx5Wnk5bVR5bUlUQTI0QVcydVlMeFpUM0FOcG9FTE8wajRqT2ZyY2JjWWNNZlpHLXlfWFNZMk8tZW5qTkNONUxNZElQaVNaTTRTeU4tcHNIeUszN3FoaGJiOW5weEdKNnBjSEtHLVlyRDVYTUk2R3ZnZFVEMUZURUxxZi1qVlQ0Njk2U0pLMmxhSmpOWVc3TnpXWm5Lbm16eEU4Y3FsNl9BSUlSVEY1UzU0NWJOQ1ZEcXB4RU5saWhqVkZHcUhpX3A0ZjZu0gH6AUFVX3lxTE13NHlRdTFTdktTQXdMNmdmcHpqdnE3RXhRTmNzQ0hMTGVkQlpsVUYyaS1qaDQ3ellqSHNwcUtQZTZuejZSODFrMHAybDUzb2FwQW80bmpHd3Z0MXoxdjNncXQyekpGWnIwR25PTVFXVk9CYzhlTG01c2xYUUFVdWFZVjNvUmlzeXM3VnZvVlR4V2M0UEhlcWJkci1Mb0ZOWUVPVktPLW5JR2g5eGx4dmRaakJBN1VEZWNjbktOV2NjSFZQNzh0NEs3QWp6aC1tMHJmREgtTFRNc0JDd1VxcUNnR3JJenhDX29Oc18zMUFiX1BmSmZGYWs0cHc?oc=5
+summary: Startup funding dips 7% to $10.3 billion in 2026 as growth-stage deals dip, early AI bets take
+  shape Moneycontrol.com
+first_seen: '2026-12-29T04:14:37Z'
+last_seen: '2026-12-29T04:14:37Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxNejU1aXlucTRUOFVLV2szYmZHbUxyT29RMnNEaWozWUdoYldRUmxFRUx5Wnk5bVR5bUlUQTI0QVcydVlMeFpUM0FOcG9FTE8wajRqT2ZyY2JjWWNNZlpHLXlfWFNZMk8tZW5qTkNONUxNZElQaVNaTTRTeU4tcHNIeUszN3FoaGJiOW5weEdKNnBjSEtHLVlyRDVYTUk2R3ZnZFVEMUZURUxxZi1qVlQ0Njk2U0pLMmxhSmpOWVc3TnpXWm5Lbm16eEU4Y3FsNl9BSUlSVEY1UzU0NWJOQ1ZEcXB4RU5saWhqVkZHcUhpX3A0ZjZu0gH6AUFVX3lxTE13NHlRdTFTdktTQXdMNmdmcHpqdnE3RXhRTmNzQ0hMTGVkQlpsVUYyaS1qaDQ3ellqSHNwcUtQZTZuejZSODFrMHAybDUzb2FwQW80bmpHd3Z0MXoxdjNncXQyekpGWnIwR25PTVFXVk9CYzhlTG01c2xYUUFVdWFZVjNvUmlzeXM3VnZvVlR4V2M0UEhlcWJkci1Mb0ZOWUVPVktPLW5JR2g5eGx4dmRaakJBN1VEZWNjbktOV2NjSFZQNzh0NEs3QWp6aC1tMHJmREgtTFRNc0JDd1VxcUNnR3JJenhDX29Oc18zMUFiX1BmSmZGYWs0cHc?oc=5
+  seen_at: '2026-12-29T04:14:37Z'
+  metrics: {}
+  kind: news
+---
+
+# Startup funding dips 7% to $10.3 billion in 2026 as growth-stage deals dip, early AI bets take shape
+
+Startup funding dips 7% to $10.3 billion in 2026 as growth-stage deals dip, early AI bets take shape Moneycontrol.com
+
+## 笔记
+
+

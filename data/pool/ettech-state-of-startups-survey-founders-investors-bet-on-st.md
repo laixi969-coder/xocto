@@ -1,0 +1,43 @@
+---
+slug: ettech-state-of-startups-survey-founders-investors-bet-on-st
+name: 'ETtech State of Startups Survey: Founders, investors bet on stronger IPO market, homegrown AI in
+  2027'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeVZMbzZCVnBCNmI0RUhxbjB5R240ZUJiQk1KTno4aVVFaWFNdGtqR2RPYk5ZOTlRcDBOc0wtTmJrTkxjUlRYWEFzaU1HODhIMFFqU0NaVld3WVFObVpIZTFKaWJ1Y1dybDFsZzRDRHg2U3JqX0dVT0RYbXVtUFVYR3hhX1ZsaU9wMG9OTTNNMF9SeFVwOXg4ZnNXZ1NHS3YtT2ZjazBmOGlGTDJBUzVfbE4xX3RBQmVQQVJBZVA2NDctc3lSTE9yRmlUS01CTWVRUW00SXlKWGM4ZUtNWlRBSmdxdDNSWTJtWndJcXJ3cW1RV1ZaVUYtRk5R0gH_AUFVX3lxTE1DckQ0RVZiRGVHOWx2VnR2ME5kMTFoNk1aeTBQTzlKeURyOHRfVTdKTHRydkpfaHBiOHZXNnZBNUdVaTRaMlhITmtZSDBTaTRjYVczSldGNlVfMDcwczV0YkJwQThHYzhOOXBXLWxKemtsT1N6bk9jdTJXRjlmdWt1SERBNjlYOFlGRmhKMzlNNDh5dDRSOUZlUzdLSUFaSW0xRXhMTThFVi1xUnktLVZvS0d0RmtCUkVEWWNTNEdfUTVLZ1VKUE00VmZaZUh0eDdBdmYxSTBzVFVpZE9jNnNiYXZtemp4WHl0S2dHZUx1c3BZQXAydWhRVloxT05HYw?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeVZMbzZCVnBCNmI0RUhxbjB5R240ZUJiQk1KTno4aVVFaWFNdGtqR2RPYk5ZOTlRcDBOc0wtTmJrTkxjUlRYWEFzaU1HODhIMFFqU0NaVld3WVFObVpIZTFKaWJ1Y1dybDFsZzRDRHg2U3JqX0dVT0RYbXVtUFVYR3hhX1ZsaU9wMG9OTTNNMF9SeFVwOXg4ZnNXZ1NHS3YtT2ZjazBmOGlGTDJBUzVfbE4xX3RBQmVQQVJBZVA2NDctc3lSTE9yRmlUS01CTWVRUW00SXlKWGM4ZUtNWlRBSmdxdDNSWTJtWndJcXJ3cW1RV1ZaVUYtRk5R0gH_AUFVX3lxTE1DckQ0RVZiRGVHOWx2VnR2ME5kMTFoNk1aeTBQTzlKeURyOHRfVTdKTHRydkpfaHBiOHZXNnZBNUdVaTRaMlhITmtZSDBTaTRjYVczSldGNlVfMDcwczV0YkJwQThHYzhOOXBXLWxKemtsT1N6bk9jdTJXRjlmdWt1SERBNjlYOFlGRmhKMzlNNDh5dDRSOUZlUzdLSUFaSW0xRXhMTThFVi1xUnktLVZvS0d0RmtCUkVEWWNTNEdfUTVLZ1VKUE00VmZaZUh0eDdBdmYxSTBzVFVpZE9jNnNiYXZtemp4WHl0S2dHZUx1c3BZQXAydWhRVloxT05HYw?oc=5
+summary: 'ETtech State of Startups Survey: Founders, investors bet on stronger IPO market, homegrown AI
+  in 2027 The Economic Times'
+first_seen: '2026-12-29T04:14:37Z'
+last_seen: '2026-12-29T04:14:37Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeVZMbzZCVnBCNmI0RUhxbjB5R240ZUJiQk1KTno4aVVFaWFNdGtqR2RPYk5ZOTlRcDBOc0wtTmJrTkxjUlRYWEFzaU1HODhIMFFqU0NaVld3WVFObVpIZTFKaWJ1Y1dybDFsZzRDRHg2U3JqX0dVT0RYbXVtUFVYR3hhX1ZsaU9wMG9OTTNNMF9SeFVwOXg4ZnNXZ1NHS3YtT2ZjazBmOGlGTDJBUzVfbE4xX3RBQmVQQVJBZVA2NDctc3lSTE9yRmlUS01CTWVRUW00SXlKWGM4ZUtNWlRBSmdxdDNSWTJtWndJcXJ3cW1RV1ZaVUYtRk5R0gH_AUFVX3lxTE1DckQ0RVZiRGVHOWx2VnR2ME5kMTFoNk1aeTBQTzlKeURyOHRfVTdKTHRydkpfaHBiOHZXNnZBNUdVaTRaMlhITmtZSDBTaTRjYVczSldGNlVfMDcwczV0YkJwQThHYzhOOXBXLWxKemtsT1N6bk9jdTJXRjlmdWt1SERBNjlYOFlGRmhKMzlNNDh5dDRSOUZlUzdLSUFaSW0xRXhMTThFVi1xUnktLVZvS0d0RmtCUkVEWWNTNEdfUTVLZ1VKUE00VmZaZUh0eDdBdmYxSTBzVFVpZE9jNnNiYXZtemp4WHl0S2dHZUx1c3BZQXAydWhRVloxT05HYw?oc=5
+  seen_at: '2026-12-29T04:14:37Z'
+  metrics: {}
+  kind: news
+---
+
+# ETtech State of Startups Survey: Founders, investors bet on stronger IPO market, homegrown AI in 2027
+
+ETtech State of Startups Survey: Founders, investors bet on stronger IPO market, homegrown AI in 2027 The Economic Times
+
+## 笔记
+
+

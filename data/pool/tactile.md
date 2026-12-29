@@ -33,10 +33,11 @@ url: https://tactile.earth/cloudburst/
 canonical_url: https://tactile.earth/cloudburst
 summary: A relief map you can pour water on
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-18T01:30:15Z'
-status: watching
+last_seen: '2026-12-29T04:14:37Z'
+status: pending_filter
 sources:
 - hackernews
+- newssearch
 sightings:
 - source: hackernews
   url: https://tactile.earth/cloudburst/
@@ -45,6 +46,11 @@ sightings:
     points: 95
     comments: 14
   kind: product
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxQcGIxLUtRU29JaWc3REpGZlRFSUJSX1Z2MjdXVF9yaER1ZF93Qm9PZDh2aGJzaVJ3RV9ESXBIdy1wWVR5MlJ3d2tfeWdjaVo3djhiam1zcTFmd0dCeUlRYzlSWGRod1hsc2Y5VndkNTh2UUNtVk5wb3hSeXdaUnYwbXBlWjhzWDROMzFmTFRROVp2Nm92cUJWTE1pM01mUEVVWTRxc0ZRdXUxZW9BUnc?oc=5
+  seen_at: '2026-12-29T04:14:37Z'
+  metrics: {}
+  kind: news
 ---
 
 # tactile

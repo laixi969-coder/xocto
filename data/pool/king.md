@@ -20,12 +20,13 @@ url: https://kingminusman.com/
 canonical_url: https://kingminusman.com
 summary: Man + Woman = ?
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-12-04T11:04:46Z'
+last_seen: '2026-12-29T04:14:37Z'
 status: pending_filter
 sources:
 - hackernews
 - officialfeeds
 - marketfeeds
+- newssearch
 sightings:
 - source: hackernews
   url: https://kingminusman.com/
@@ -42,6 +43,11 @@ sightings:
 - source: marketfeeds
   url: https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress
   seen_at: '2026-12-04T11:04:46Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iYkZSQjFCVkFGWUFIeDdiOGEybkpQSC0yNmFYQ2pGSkZZMmRDa1BjTDdLT2ZyZnoweVNSdnh2YzFwWDdlQTNSRGVHQ2lhZEdSUThDY3RVSQ?oc=5
+  seen_at: '2026-12-29T04:14:37Z'
   metrics: {}
   kind: news
 ---

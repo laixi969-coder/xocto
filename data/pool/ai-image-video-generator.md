@@ -21,16 +21,16 @@ canonical_url: https://github.com/Networkraclippers/AI-Image-Video-Generator
 summary: AI-powered image generator for creating adult-oriented digital artwork. - https://top-nsfw-ai.pages.dev/
   Customize prompts, explore artistic styles, and bring creative ideas to life.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Networkraclippers/AI-Image-Video-Generator
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 392
+    stars: 393
     forks: 0
     open_issues: 0
   kind: product

@@ -31,16 +31,16 @@ canonical_url: https://github.com/chen-luckymax/ClassMate
 summary: ClassMate 课伴 — local-first AI study companion with a desktop pet, web classroom, grounded video
   notes, review queue and focus tracking.
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/chen-luckymax/ClassMate
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 176
+    stars: 186
     forks: 8
     open_issues: 0
   kind: product

@@ -33,16 +33,16 @@ canonical_url: https://jennifersantoso.github.io/freeplay-ai
 summary: Freeplay AI; prompt evaluation and debugging platform for LLM apps; regression test suites, human
   review workflows and trace-based session analysis. AI product and engineering teams.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://jennifersantoso.github.io/freeplay-ai/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 438
+    stars: 478
     forks: 0
     open_issues: 0
   kind: product

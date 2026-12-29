@@ -25,18 +25,18 @@ summary: 'Unified acceleration for video and streaming audio-visual generation. 
   CrossDistill × FP8, up to 265× on Wan. SparkStreamer: 33B MiniMax-H3 streaming video + stereo audio
   on RTX 5090.'
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: market_context
 sources:
 - github
 sightings:
 - source: github
   url: https://sparkdiffusion.github.io/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 546
+    stars: 567
     forks: 66
-    open_issues: 0
+    open_issues: 1
   kind: product
 ---
 

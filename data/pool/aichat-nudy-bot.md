@@ -34,16 +34,16 @@ canonical_url: https://github.com/redwan-hossen-rhythm/AIChat-Nudy-Bot
 summary: AI Girl Companion is a free AI-powered companion platform that lets users interact with customizable
   virtual characters through text chat, voice messages, and AI-generated photos.
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/redwan-hossen-rhythm/AIChat-Nudy-Bot
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 83
+    stars: 84
     forks: 1
     open_issues: 1
   kind: product

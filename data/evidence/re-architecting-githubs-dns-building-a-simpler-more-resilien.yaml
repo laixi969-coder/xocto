@@ -1,0 +1,18 @@
+- id: ev-cd8a473e35bd4492
+  project_slug: re-architecting-githubs-dns-building-a-simpler-more-resilien
+  url: https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
+  title: 'Re-architecting GitHub’s DNS: Building a simpler, more resilient stack'
+  published_at: '2026-12-28T16:00:00Z'
+  collected_at: '2026-12-29T04:14:29Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward.
+    A problem in the resolver, authoritative DNS server, or record synchronization system could produce
+    similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to
+    be. GitHub's infrastructure has evolved significantly over the years. What began in a small number
+    of bare-metal data centers has expanded into Azure as the platform has grown and its infrastructure
+    needs have become more complex. As our footprint expanded, maintaining a reliable and scalable DNS
+    infrastructure became increasingly important. Our existing DNS architecture, built around multiple
+    independently operated components, introduced operational complexity and dependencies that made failures
+    harder to diagnose and changes more difficult to manage. To address these challenges, the Edge Foundation
+    team set out to simplify GitHub's internal DNS architecture. We rebuilt the stack using P

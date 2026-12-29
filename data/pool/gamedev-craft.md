@@ -31,17 +31,17 @@ canonical_url: https://ndragun92.github.io/gamedev-craft
 summary: Practical game development skills and guidelines for AI coding agents. Lessons from building
   and shipping real games. Compatible with Claude Code, Codex and other AI agents.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://ndragun92.github.io/gamedev-craft/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 450
-    forks: 43
+    stars: 458
+    forks: 44
     open_issues: 0
   kind: product
 ---

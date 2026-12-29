@@ -20,8 +20,8 @@ url: https://apnews.com/article/united-airlines-outage-5a5e5f75bb07f11ffb8750901
 canonical_url: https://apnews.com/article/united-airlines-outage-5a5e5f75bb07f11ffb8750901f0076ff
 summary: United Airlines has a widespread system outage
 first_seen: '2026-11-17T04:29:14Z'
-last_seen: '2026-12-20T00:58:23Z'
-status: rejected
+last_seen: '2026-12-29T04:14:01Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -52,6 +52,13 @@ sightings:
   metrics:
     points: 121
     comments: 64
+  kind: news
+- source: hackernews
+  url: https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1
+  seen_at: '2026-12-29T04:14:01Z'
+  metrics:
+    points: 942
+    comments: 2065
   kind: news
 ---
 

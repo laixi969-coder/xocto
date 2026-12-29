@@ -21,16 +21,16 @@ canonical_url: https://margaretthompson1990.github.io/claude-code-skills
 summary: For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable slash-command
   workflows to the coding agent.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://margaretthompson1990.github.io/claude-code-skills/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 442
+    stars: 484
     forks: 0
     open_issues: 1
   kind: product

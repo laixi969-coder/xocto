@@ -40,8 +40,8 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-25T02:42:25Z'
-status: watching
+last_seen: '2026-12-29T04:14:37Z'
+status: pending_filter
 sources:
 - producthunt
 - marketfeeds
@@ -891,6 +891,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1cxYU1GY1hrRnJZNDFNQzVSeWEyQkdiVGtKZ21WOVVfZDMtNWZFRFo1WHdmeWF5NWtVZXhWLVNzeGNKZ3AtSjdULXpYWkN1Vm1FdmdGRERTdkEzWkk1Qi1nUjV0VFJ1Y1hJbWttU1ZwOGJCRE55d1JjNzRDYXhTQ2ZoUmVmRE5KaWxZOFVPOEFOdUhyTlY5TnNuVjVBVjI0MlNpMEh3?oc=5
   seen_at: '2026-12-25T02:42:25Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMie0FVX3lxTE5aM2ZIeWV0cFNuVzRPMVBZY3ZGQzVyQkRKQ1QwbFA3ZV9TVUdLd3Job0lvMmhIalhBQVBhTVhtSTRwMWdQc0tYWkl3MFBkWnVHbmtvbmZyWW1vdlZJNThma3JJMlBlaXhaMzF5YkpSeFZOaTN4cVE4NFlhNA?oc=5
+  seen_at: '2026-12-29T04:14:37Z'
   metrics: {}
   kind: news
 ---

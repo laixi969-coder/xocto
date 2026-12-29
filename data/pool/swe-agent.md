@@ -30,16 +30,16 @@ canonical_url: https://barbar4-wang1992.github.io/swe-agent
 summary: Swe Agent is a coding agent that takes a GitHub issue and opens a pull request with the fix,
   running tests along the way.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-27T01:31:09Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://barbar4-wang1992.github.io/swe-agent/
-  seen_at: '2026-12-27T01:31:09Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 413
+    stars: 483
     forks: 0
     open_issues: 0
   kind: product

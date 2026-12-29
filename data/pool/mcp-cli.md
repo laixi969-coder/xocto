@@ -30,16 +30,16 @@ canonical_url: https://crngo.github.io/mcp-cli
 summary: Mcp Cli provides a command-line client for interacting with Model Context Protocol servers on
   Windows, featuring a built-in server inspector and JSON config editing.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-29T04:14:06Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://crngo.github.io/mcp-cli/
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-29T04:14:06Z'
   metrics:
-    stars: 438
+    stars: 493
     forks: 0
     open_issues: 0
   kind: product
