@@ -27,7 +27,7 @@ summary: 'Whatever it is we''re trying to achieve with AI, it feels like we''re 
   so much of what happens in AI is itself so po … Read the full story at The Verge.'
 first_seen: '2026-12-29T04:14:30Z'
 last_seen: '2026-12-29T04:14:30Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

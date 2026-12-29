@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjUExJSHZZMXpN
 summary: 陈国汪：中国银行业AI智能体应用取得阶段性进展 中国电子银行网
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

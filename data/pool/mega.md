@@ -2,17 +2,33 @@
 slug: mega
 name: mega
 builder: gregrog
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 开发
+summary_zh: 维护运行多年的遗留应用时，开发者把旧代码库交给 mega 的 harness，多组 AI agent 自动完成文件迁移、依赖替换与测试重写，最终交付一套可运行的重构后代码，人工仍需跑回归测试确认。builder
+  公开示例称一个四年老应用五天重建；定价、客户采用与团队规模在已收集材料中未见。
+inspiration: 多 agent 编排正从单任务补全走向覆盖整条应用生命周期，旧流程里最耗人力的机械迁移环节最先被拆出来独立卖。切入：面向维护遗留代码库的 5 人以下小团队，按一次 rebuild
+  交付收费而非按席位月费，把逐行读旧代码并手动改写的步骤交给 agent；尚未披露具体价格，需核验是否已开放付费。
+summary_en: When maintaining a legacy app that has run for years, a developer hands the old codebase to
+  mega's harness; multiple AI agents handle file migration, dependency replacement, and test rewriting,
+  delivering runnable refactored code that still needs human regression confirmation. The builder's public
+  example claims a four-year-old app was rebuilt in five days. Pricing, customer adoption, and team size
+  are not in the collected materials.
+inspiration_en: 'Multi-agent orchestration is moving from single-task completion to covering the full
+  application lifecycle; the most labor-intensive mechanical migration step in legacy workflows is being
+  carved out as a standalone product. Entry: small teams (fewer than five devs) maintaining legacy codebases,
+  charged per rebuild rather than per-seat monthly. Pricing has not been disclosed; need to verify whether
+  a paid tier already exists.'
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 软件开发
+industries_en:
+- software development
+jobs:
+- 全栈开发者
+- 技术负责人
+jobs_en:
+- full-stack developers
+- tech leads
 regions: []
 regions_en: []
 open_source: false
@@ -21,7 +37,7 @@ canonical_url: https://mega.dev/autonomous-product-development
 summary: I rebuilt a 4-year-old app in 5 days using many agents – here's harness
 first_seen: '2026-09-14T16:55:32Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - newssearch

@@ -24,7 +24,7 @@ summary: Students who use AI to help them study tend to perform worse at school 
   to critically assess how […]
 first_seen: '2026-09-09T12:05:01Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

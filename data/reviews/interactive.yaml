@@ -1,0 +1,41 @@
+- id: req-initial-interactive-2026-12-29
+  project_slug: interactive
+  level: initial
+  reviewed_at: '2026-12-29T04:14:30Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 解决快速理解复杂模型架构的需求，痛点为静态框图和读码耗时；但动画可视化属辅助工具，用户可用读码或论文替代，痛点刚性不足，未达真需求门槛。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关尚未成立。无公开采用数据、社区讨论或客户案例可归因。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关尚未成立。未见定价页或付费路径，商业模式不明。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关尚未成立。无法核验动画是否确定性交付、模型覆盖范围及解析准确度。
+    evidence_ids: []
+  next_validation: modelmap.cc 官方页面是否展示用户已生成的动画截图或示例模型列表，以及是否出现定价入口或 API 调用量说明。
+  market: ''
+  job: ML 工程师或研究生在评估一个刚发布的开源模型时，需要快速理解其模块结构、注意力机制与数据流向，以便判断是否适合自身任务或复现训练。
+  job_en: An ML engineer or graduate student evaluating a newly released open-source model needs to quickly
+    understand its module structure, attention mechanisms, and data flow to decide whether it suits their
+    task or how to reproduce training.
+  pain: 静态架构图（论文中的框图）和源码都难以在几分钟内把握全局数据流向；复杂模型的层数、残差连接和并行分支让阅读源码耗时且容易遗漏关键路径。
+  pain_en: Static architecture diagrams in papers and source code are hard to parse quickly for a full
+    data-flow picture; complex models with many layers, residual connections, and parallel branches make
+    code reading time-consuming and error-prone.
+  current_alternative: 阅读论文中的静态框图、逐行读模型定义代码、或在 PyTorch/TF 中 print 出模块树；部分团队会手写 draw.io 或 Excalidraw 草图。
+  current_alternative_en: Reading static diagrams in papers, walking through model definition code line-by-line,
+    printing module trees in PyTorch/TF, or hand-drawing rough sketches in draw.io or Excalidraw.
+  usage_reason: 推断：相较手写草图或读码，动画图自动高亮数据流向并逐层展开，把理解一个 30 层模型的时间从半小时压缩到几分钟；若该时间节省在密集评估多个候选模型时累积显著，研究者会在选型阶段优先打开它。当前缺少留存或重复使用证据。
+  usage_reason_en: 'Inferred: compared to hand-drawing or code-reading, the animation auto-highlights
+    data flow and expands layer-by-layer, cutting time to understand a 30-layer model from ~30 min to
+    a few minutes; if the saving accumulates when evaluating many candidate models, researchers would
+    open it first during model selection. No retention or repeat-use evidence yet.'

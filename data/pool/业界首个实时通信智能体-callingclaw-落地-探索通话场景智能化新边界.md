@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YdUo4VXdqMWc0
 summary: 业界首个实时通信智能体 CallingClaw 落地 探索通话场景智能化新边界 通信世界网
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

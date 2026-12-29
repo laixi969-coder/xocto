@@ -21,7 +21,7 @@ canonical_url: https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1
 summary: longitudes, and sizes on many projections
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

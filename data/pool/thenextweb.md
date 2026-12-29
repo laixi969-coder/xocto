@@ -21,7 +21,7 @@ canonical_url: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-ope
 summary: Geoffrey Hinton wants open weights banned
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

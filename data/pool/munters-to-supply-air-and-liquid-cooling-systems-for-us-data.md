@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzFlYVI5ZVNj
 summary: Munters to Supply Air and Liquid Cooling Systems for US Data Centers Unite.AI
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

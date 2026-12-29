@@ -22,7 +22,7 @@ summary: The 20 top cybersecurity, government, legal, and regulatory startups fr
   TechCrunch
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

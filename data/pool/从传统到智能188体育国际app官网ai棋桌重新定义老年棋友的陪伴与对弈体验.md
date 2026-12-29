@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ISkRvUFFGbzlD
 summary: 从传统到智能：188体育国际APP官网AI棋桌重新定义老年棋友的陪伴与对弈体验 体坛
 first_seen: '2026-09-09T12:41:01Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTdXT05JRkJu
 summary: Eight Banks, Multiple Cyber Threats Expose India’s Digital Banking Risks varindia
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

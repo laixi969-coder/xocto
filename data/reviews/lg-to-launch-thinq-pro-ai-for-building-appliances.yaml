@@ -1,0 +1,46 @@
+- id: req-initial-lg-to-launch-thinq-pro-ai-for-building-appliances-2026-12-29
+  project_slug: lg-to-launch-thinq-pro-ai-for-building-appliances
+  level: initial
+  reviewed_at: '2026-12-29T04:14:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅含标题，未披露 ThinQ Pro 接收什么传感输入、执行哪些自动动作、交付什么可核对结果，无法还原旧流程与痛点刚性，需求结构未确认
+    evidence_ids:
+    - ev-b80aabcd04b33b7c
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值结构未确认，且无任何用户反馈、社区讨论或采用信号可引用
+    evidence_ids:
+    - ev-b80aabcd04b33b7c
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值结构未确认，无定价页、买方识别或收入模式信息
+    evidence_ids:
+    - ev-b80aabcd04b33b7c
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值结构未确认，无法判断交付确定性、安全边界与人工复核机制
+    evidence_ids:
+    - ev-b80aabcd04b33b7c
+  next_validation: LG 官方产品页或发布通稿中 ThinQ Pro 的具体功能清单、目标楼宇类型、部署文档及定价信息
+  market: ''
+  job: 楼宇设施管理人员在暖通或照明系统出现能耗偏高、参数漂移或设备异常时，需巡检现场、调阅运行日志、手动调整控制参数或联系厂商工单；目前具体工具链和流程未披露
+  job_en: Building facility staff inspect on-site, pull logs, and manually adjust control parameters or
+    open vendor work orders when HVAC or lighting systems show high energy use, parameter drift, or anomalies;
+    the specific current toolchain and workflow are not disclosed
+  pain: 楼宇机电系统参数多、故障模式复杂，人工巡检周期长且高度依赖经验，非专业人员难以快速定位根因；痛点刚性存在但 ThinQ Pro 是否针对此环节及改善幅度待核验
+  pain_en: Building systems have many parameters and complex failure modes; manual inspection cycles are
+    long and experience-dependent, making root-cause identification difficult for non-specialists. The
+    pain is structurally real, but whether ThinQ Pro targets this step and by how much remains unconfirmed
+  current_alternative: 传统 BMS 按预设规则运行，异常依赖人工巡检和厂商工单处理；LG 旧版 ThinQ 提供基础监控告警，但缺乏 AI 诊断与自动参数调节
+  current_alternative_en: Legacy BMS runs on preset rules; anomalies are handled via manual inspection
+    and vendor work orders. LG's earlier ThinQ offered basic monitoring and alerts but lacked AI-based
+    diagnostics and automatic parameter tuning
+  usage_reason: 推断：若 ThinQ Pro 实现自动故障诊断和参数调节，设施团队可减少现场巡检频次和外部工单等待时间；但当前材料未披露能力边界，使用动机仅为结构推理，无用户反馈或客户案例支持
+  usage_reason_en: 'Inferred: if ThinQ Pro delivers automatic fault diagnosis and parameter tuning, facility
+    teams could reduce on-site inspection frequency and external work-order wait times. However, no capability
+    boundaries are disclosed, so usage motivation is structural inference only, with no user feedback
+    or customer cases to confirm.'

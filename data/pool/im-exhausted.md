@@ -23,7 +23,7 @@ summary: I&#x27;ll most likely end this post by blaming everything on AI, but I 
   habits need to ch…
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

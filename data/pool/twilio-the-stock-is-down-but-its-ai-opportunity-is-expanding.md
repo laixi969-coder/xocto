@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimgFBVV95cUxONnlJYUlYY05C
 summary: 'Twilio: The Stock Is Down, But Its AI Opportunity Is Expanding (NYSE:TWLO) Seeking Alpha'
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

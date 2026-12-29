@@ -1,0 +1,44 @@
+- id: req-initial-grind-2026-12-29
+  project_slug: grind
+  level: initial
+  reviewed_at: '2026-12-29T04:14:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决独立音乐人管理 beats/loops 的整理与检索需求，痛点（文件夹膨胀、手动试听低效）结构上成立；但公开材料仅一句功能描述，AI 组件与具体差异化动作未识别，无法确认产品通过什么动作减少哪一步负担。买方未明，推断独立音乐人或小型工作室可能为节省翻找时间付费。
+    evidence_ids:
+    - ev-55067fc786004b36
+  - gate: consensus
+    status: insufficient
+    reason: 发布页未提供票数、评论或使用数据，无法判断市场感知或想象是否已建立。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 公开材料无定价页、收费模式或付费路径。推断可能面向独立音乐人按席位或一次性购买收费，但未验证，这是判断而非已确认事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无法确认产品是否已可下载、loop 管理功能是否稳定交付，以及 AI 组件（若有）能否确定性完成分类或匹配。
+    evidence_ids: []
+  next_validation: Grind 官方产品页或 Mac App Store 页面的完整功能说明与定价信息，以确认 AI 组件、目标用户与交付形式。
+  market: ''
+  job: 独立音乐制作人或 beat 制作者在 macOS 上整理、检索和管理自己的节拍与循环样本库，以便快速调取可用素材投入新曲目。
+  job_en: Solo music producers or beat makers on macOS organize, search, and manage their personal library
+    of beats and loop samples to quickly pull usable material into new tracks.
+  pain: 样本和 loop 文件随项目积累而膨胀，在 DAW 浏览器或文件夹中逐条试听效率低，容易遗漏或重复已有素材。
+  pain_en: Sample and loop files grow with each project; auditioning one-by-one in a DAW browser or sifting
+    through folders is slow, and existing material is easily overlooked or duplicated.
+  current_alternative: 在 DAW（如 Ableton、FL Studio）内置浏览器中按标签和文件夹管理，或用 macOS Finder 配合 Spotlight 检索；目前无专门针对
+    loop 管理的轻量独立工具。
+  current_alternative_en: Managing samples inside a DAW's built-in browser (Ableton, FL Studio) via tags
+    and folders, or using macOS Finder with Spotlight; no dedicated lightweight standalone loop-management
+    tool currently exists.
+  usage_reason: 推断：若 Grind 提供比 DAW 浏览器更轻量的 loop 管理界面（批量整理、视觉对比或 AI 自动分类），独立制作人可在不切换 DAW 的情况下快速定位素材，减少跨项目翻找时间。但
+    AI 组件与具体差异化动作未在公开材料中确认，无法判断哪类用户会在何种场景下选择它。
+  usage_reason_en: 'Inferred: if Grind offers a lighter loop-management interface than a DAW browser (batch
+    reorg, visual comparison, or AI auto-tagging), solo producers could locate material without switching
+    to a DAW, cutting cross-project search time. However, the AI component and specific differentiating
+    action are unconfirmed in public materials, so it is unclear which users would choose it and in what
+    scenario.'

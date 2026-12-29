@@ -1,0 +1,42 @@
+- id: req-initial-kalino-2026-12-29
+  project_slug: kalino
+  level: initial
+  reviewed_at: '2026-12-29T04:14:01Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开资料未说明 Kalino 解决什么用户任务、处理什么输入、交付什么结果，价值结构无法还原。
+    evidence_ids:
+    - ev-6155b84449218594
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论 11 票 2 条评论，规模极小，无法判断是否存在持续采用或重复使用。
+    evidence_ids:
+    - ev-6155b84449218594
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或付费路径，商业模型无法判断。
+    evidence_ids:
+    - ev-6155b84449218594
+  - gate: truth
+    status: insufficient
+    reason: 无法核验 10 MB 体积是否真能完成 Skydive 的完整功能，交付确定性未明。
+    evidence_ids:
+    - ev-6155b84449218594
+  next_validation: 代码仓库的 README 或部署文档中是否说明了具体输入、输出与 Skydive 对应功能的映射关系
+  market: ''
+  job: 无法确认。公开资料仅称其为 Skydive 的 10 MB 替代，未说明谁在什么节点打开它、处理什么材料、要完成什么任务。
+  job_en: Cannot confirm. Public materials only state it is a 10 MB alternative to Skydive; no description
+    of who opens it, at what workflow step, processing what material, to complete what task.
+  pain: 无法确认。未披露 Skydive 现有流程中哪一步昂贵、缓慢或不可离线，因此无法判断 Kalino 替代的具体痛点。
+  pain_en: Cannot confirm. No disclosure of which step in the Skydive workflow is costly, slow, or non-offline,
+    so the specific pain being replaced is unknown.
+  current_alternative: 推断为 OpenAI Skydive 本身（云端调用）。但未确认 Skydive 的实际用户、调用场景与旧行为。
+  current_alternative_en: Inferred to be OpenAI Skydive itself (cloud calls). However, Skydive's actual
+    users, call scenarios, and prior behaviors are unconfirmed.
+  usage_reason: 无法写出有效使用理由。缺少具体旧流程、输入输出与交付描述，仅凭 10 MB 体积无法说明用户为何选择它而非直接调用原服务。
+  usage_reason_en: Cannot write a valid usage reason. Lacking a specific prior workflow, I/O, and deliverable
+    description, the 10 MB size alone does not explain why a user would choose it over calling the original
+    service directly.

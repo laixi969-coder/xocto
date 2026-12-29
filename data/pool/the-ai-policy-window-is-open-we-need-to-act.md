@@ -22,7 +22,7 @@ summary: Chris Lehane argues that stronger AI capabilities require stronger safe
   and durable policy action while the policy window remains open.
 first_seen: '2026-09-09T13:00:00Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

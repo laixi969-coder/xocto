@@ -26,7 +26,7 @@ summary: 'Changes since langchain-core==1.9.7
   fix(core): keep declared message fields when converting message dicts (#42696)'
 first_seen: '2026-12-29T04:14:06Z'
 last_seen: '2026-12-29T04:14:06Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

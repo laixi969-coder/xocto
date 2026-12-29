@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiswFBVV95cUxQa1FJU2poSGF4
 summary: Beta Drugs Secures COFEPRIS Approval For Oncology API Facility Enabling PIC/S Expansion Sahi
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

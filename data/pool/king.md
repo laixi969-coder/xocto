@@ -2,11 +2,13 @@
 slug: king
 name: King
 builder: Gooblebrai
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 生活
+summary_zh: King（kingminusman.com）围绕
+inspiration: 趋势：关系与家庭决策工具化是早期信号。切入：若定位为家庭规划或关系匹配，可从备孕、同住安排等具体生活节点切入，按决策结果收费。
+summary_en: King (kingminusman.com) is built around the tagline
+inspiration_en: 'Trend: tooling relationship and family decisions is an early signal. Entry: if positioned
+  as family planning or matching, target concrete life nodes like conception or cohabitation, billing
+  per decision outcome.'
 priority_review: false
 project_type: new_application
 industries: []
@@ -21,7 +23,7 @@ canonical_url: https://kingminusman.com
 summary: Man + Woman = ?
 first_seen: '2026-11-28T03:55:19Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - officialfeeds

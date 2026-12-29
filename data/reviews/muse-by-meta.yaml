@@ -1272,3 +1272,47 @@
   usage_reason_en: 'Inference: if the connector can read account data and trigger actions directly, it
     would remove app-switching and copy-paste steps; however the public material does not state the action
     scope, permission boundaries or human confirmation, so why users would choose it cannot be established.'
+- id: req-initial-muse-by-meta-2026-12-29
+  project_slug: muse-by-meta
+  level: initial
+  reviewed_at: '2026-12-29T04:14:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多平台任务碎片化是高频刚需，Meta 以专用 Agent 产品而非聊天框切入代办，Coinbase 连接器验证了跨服务执行闭环，痛点真实且交付路径可辨。
+    evidence_ids:
+    - ev-c6d958fd50a0c52e
+    - ev-d9ee27b8e5d2b779
+  - gate: consensus
+    status: insufficient
+    reason: 仅知处于测试阶段并设免费上限，无公开使用量、留存或用户评价数据，持续采用尚未证实。
+    evidence_ids:
+    - ev-d9ee27b8e5d2b779
+  - gate: model
+    status: insufficient
+    reason: 免费上限暗示未来分层收费，但无公开定价页或收入模型；Coinbase 连接器是否涉及交易分成属推断。
+    evidence_ids:
+    - ev-c6d958fd50a0c52e
+    - ev-d9ee27b8e5d2b779
+  - gate: truth
+    status: insufficient
+    reason: 依赖智能眼镜硬件和第三方 API 稳定性，无公开成功率或 SLA 数据，交付确定性待验证。
+    evidence_ids:
+    - ev-d9ee27b8e5d2b779
+  next_validation: Meta 官方 Muse 定价页或公开使用数据（如月活、任务完成率），以及 Coinbase 连接器文档中明确列出的可执行操作清单。
+  market: ''
+  job: 个人用户需要在一天内同时处理支付、通讯、日程、信息检索等多平台事务，完成跨服务的一站式代办
+  job_en: Individual users need to handle payments, communication, scheduling, and information retrieval
+    across multiple platforms in a single day, completing cross-service delegated tasks
+  pain: 日常任务分散在多个 App，手动切换和跨平台信息不互通导致协调成本高；用户需逐一打开、定位功能、手动执行
+  pain_en: Daily tasks are scattered across multiple apps; manual switching and lack of cross-platform
+    data sharing create high coordination costs, requiring users to open each app, locate the function,
+    and execute manually
+  current_alternative: 手动在多 App 间切换；使用 iOS 快捷指令或 Android Tasker 做有限自动化，但跨平台能力受限
+  current_alternative_en: Manually switching between multiple apps; using iOS Shortcuts or Android Tasker
+    for limited automation, but cross-platform capability is constrained
+  usage_reason: 推断：相较手动切换，Muse 接收自然语言指令后直接调用第三方服务完成操作（如读取币基账户数据），省去
+  usage_reason_en: 'Inferred: compared to manual app switching, Muse takes natural-language commands and
+    directly invokes third-party services (e.g., reading Coinbase account data), eliminating the'

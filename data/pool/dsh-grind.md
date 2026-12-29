@@ -21,7 +21,7 @@ canonical_url: https://github.com/SenmuuuuW/dsh-Grind
 summary: DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。
 first_seen: '2026-12-29T04:14:06Z'
 last_seen: '2026-12-29T04:14:06Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

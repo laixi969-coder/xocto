@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51088098
 summary: What's your optimistic take on software engineering going forward?
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

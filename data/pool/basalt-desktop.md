@@ -21,7 +21,7 @@ canonical_url: https://basaltllm.com
 summary: 'Basalt Desktop and Basalt Manager: install, configure and run Basalt from one app'
 first_seen: '2026-12-29T04:14:06Z'
 last_seen: '2026-12-29T04:14:06Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

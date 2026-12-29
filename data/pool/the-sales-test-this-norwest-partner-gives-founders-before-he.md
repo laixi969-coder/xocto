@@ -24,7 +24,7 @@ summary: In an interview with Crunchbase News, Sean Jacobsohn, a partner at vent
   platforms, and why he tests a CEO's sales ability before investing.
 first_seen: '2026-09-09T11:00:58Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

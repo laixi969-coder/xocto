@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKVDNaSXlSQWVx
 summary: 【思必驰2026 年爆款产品多模态AI 声像追踪主机MT200“太抗打了”】PjTime.COM 行业新闻 投影时代
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

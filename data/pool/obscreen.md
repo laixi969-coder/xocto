@@ -21,7 +21,7 @@ canonical_url: https://github.com/obscreen/obscreen
 summary: self-hosted digital signage in a single rust binary
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

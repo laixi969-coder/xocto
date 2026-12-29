@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnRwSEQ3ejct
 summary: 'From AI Models to the Physical World: Highlights from JDDiscovery 2026 JD Corporate Blog'
 first_seen: '2026-09-09T12:28:48Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

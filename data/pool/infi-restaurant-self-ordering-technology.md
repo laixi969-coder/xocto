@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiPEFVX3lxTE11dXhDbHRrZ1B4
 summary: INFI - Restaurant Self-Ordering Technology yespress.io
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

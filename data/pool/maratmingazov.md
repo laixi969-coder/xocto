@@ -21,7 +21,7 @@ canonical_url: https://maratmingazov.github.io/conway-village
 summary: Conway's Game of Life as a small village
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

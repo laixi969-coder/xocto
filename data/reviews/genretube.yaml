@@ -1,0 +1,51 @@
+- id: req-initial-genretube-2026-12-29
+  project_slug: genretube
+  level: initial
+  reviewed_at: '2026-12-29T04:14:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决媒体消费中广告与 AI 灌水泛滥的痛点：用户打开应用即可按 genre 定位已验证创作者内容，SponsorBlock 跳过赞助段，4K 下载供离线使用，交付链路完整可核验。买方为
+      C 端用户，免费模式下付费路径尚未显现，属工作流结构推理。
+    evidence_ids:
+    - ev-3f694151f57f55bb
+    - ev-bd2a9b88f2c704bb
+  - gate: consensus
+    status: insufficient
+    reason: 两周内社区关注度从 41 升至 46，无 fork、无用户评价、无应用商店上架数据，无法确认持续采用或口碑传播。
+    evidence_ids:
+    - ev-3f694151f57f55bb
+    - ev-bd2a9b88f2c704bb
+  - gate: model
+    status: insufficient
+    reason: GPL-3.0 开源、无定价页、无订阅或广告分成入口，付费方不明。判断：若未来加入创作者认证分成或品牌安全赞助位，可走 to C / to B 双轨；当前无已验证收入路径。
+    evidence_ids:
+    - ev-3f694151f57f55bb
+  - gate: truth
+    status: supported
+    reason: 开源代码可验证聚合、过滤、SponsorBlock 集成与下载功能是否如描述实现；无 AI 黑箱，交付边界清晰，安全边界为无账号即无隐私采集。
+    evidence_ids:
+    - ev-3f694151f57f55bb
+    - ev-bd2a9b88f2c704bb
+  next_validation: 观察项目公开仓库的 issue 讨论活跃度与 release 迭代节奏，以及是否出现应用商店上架或公开用户量数据；若 30 天内社区关注度出现陡增则确认采纳拐点。
+  market: ''
+  job: 每天通勤或睡前用 Android 手机刷 YouTube 视频、听播客和音乐的用户，需要在一堆广告、AI 批量生成内容和搬运重复中挑出真正感兴趣的创作者内容。
+  job_en: Android users who browse YouTube videos, podcasts, and music daily during commutes or before
+    bed need to find genuine creator content amid ads, AI-generated spam, and re-uploads.
+  pain: 主流流媒体平台广告占比持续上升，AI 批量生成视频和内容农场账号稀释推荐流，用户花大量时间翻过垃圾内容才能找到想看的创作者；不愿注册账号的用户缺少替代入口。
+  pain_en: Rising ad loads plus AI-generated spam and content-farm accounts dilute recommendation feeds,
+    forcing users to scroll past junk to reach creators they actually follow; privacy-conscious users
+    who refuse account signup lack a clean alternative.
+  current_alternative: 用 YouTube 官方 App 忍受广告和算法灌入的 AI 内容；或手动搜索创作者频道逐个订阅；或用去广告工具（如 ReVanced 类）但仍无创作者质量筛选层。
+  current_alternative_en: Use the official YouTube app and tolerate ads plus AI-sludge in recommendations;
+    or manually search and subscribe to individual creator channels; or use ad-removal tools that still
+    lack a creator-quality filtering layer.
+  usage_reason: 推断：相较官方 YouTube 的算法推荐和广告插入，Genretube 通过已验证创作者分类和 SponsorBlock 跳过赞助段，把翻垃圾找内容这一步压缩为按 genre
+    直接定位，用户在不装广告拦截器、不注册账号的前提下拿到干净播放列表。免费且开源降低试用门槛，但缺少留存或付费证据，无法确认用户已将其留在日常流程。
+  usage_reason_en: 'Inferred: compared to official YouTube''s algorithmic recommendations and ad insertion,
+    Genretube compresses the scroll-past-junk step by organizing content under verified-creator genres
+    and skipping sponsor segments via SponsorBlock, delivering a clean playlist without ad blockers or
+    account signup. Free and open-source lowers trial cost, but no retention or payment evidence confirms
+    users have embedded it in their daily routine.'

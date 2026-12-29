@@ -23,7 +23,7 @@ summary: 'ETtech State of Startups Survey: Founders, investors bet on stronger I
   in 2027 The Economic Times'
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

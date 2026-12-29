@@ -21,7 +21,7 @@ canonical_url: https://windowscentral.com/microsoft/microsoft-ceo-admits-hes-not
 summary: Microsoft CEO admits he's not convinced AI is improving people's lives
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

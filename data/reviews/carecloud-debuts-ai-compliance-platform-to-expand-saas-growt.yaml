@@ -1,0 +1,45 @@
+- id: req-initial-carecloud-debuts-ai-compliance-platform-to-expand-saas-growt-2026-12-29
+  project_slug: carecloud-debuts-ai-compliance-platform-to-expand-saas-growt
+  level: initial
+  reviewed_at: '2026-12-29T04:14:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 临床试验合规审阅是刚性需求：法规要求明确、偏差后果严重（驳回或中止），旧流程（人工逐份审阅）痛苦清晰且频率固定（每次申报）。痛点结构成立，买方为药企合规部门。
+    evidence_ids:
+    - ev-080ab4a13150b13d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条新闻标题，无用户评价、客户案例、公开采用数据或社区讨论可确认市场是否已在感知并讨论此需求。
+    evidence_ids:
+    - ev-080ab4a13150b13d
+  - gate: model
+    status: insufficient
+    reason: 标题提及 SaaS 增长但未披露定价模式（按席位、按项目、按文件数或结果计费）、目标客户规模或收入数据，无法判断付费路径。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-080ab4a13150b13d
+  - gate: truth
+    status: insufficient
+    reason: 无部署文档、客户引用或可量化的偏差检出率对比数据，无法确认 AI 检测的实际准确性与人工边界。
+    evidence_ids:
+    - ev-080ab4a13150b13d
+  next_validation: CareCloud 官方合规平台产品页是否公布按项目或按文件的计费方式，以及首批部署客户名称和偏差检出率与人工基线的对比数据
+  market: ''
+  job: 临床试验运营团队和合规审计员在方案撰写、知情同意书更新、监管申报提交等环节，需逐份人工审阅文件是否符合 FDA、EMA 或 ICH 法规要求，耗时且易遗漏偏差。
+  job_en: Clinical trial operations teams and compliance auditors must manually review protocols, informed
+    consent forms, and regulatory submissions line-by-line for compliance with FDA, EMA, or ICH requirements,
+    a time-consuming process prone to missed deviations.
+  pain: 人工审阅大型申报文档一份可能需要数周；偏差遗漏可导致监管驳回或试验中止，单次代价极高且责任个人化。
+  pain_en: Manual review of a large submission document can take weeks; a missed deviation may trigger
+    regulatory rejection or trial suspension at very high cost with personal liability.
+  current_alternative: 目前主要依赖人工合规团队逐份审阅，辅以检查清单和内部培训；部分大型药企使用文档管理系统但缺乏自动偏差检测能力。
+  current_alternative_en: Currently relies on human compliance teams reviewing documents manually with
+    checklists and internal training; some large pharma companies use document management systems but
+    lack automated deviation detection.
+  usage_reason: 推断：CareCloud 通过 AI 自动扫描合规文件并标记偏差，将人工逐页审阅压缩为对 AI 标记项的确认环节，减少合规审计中重复性阅读时间。申报截止前时间紧张的临床试验运营团队会选择此工具。具体客户采用案例和留存数据尚未公开。
+  usage_reason_en: 'Inference: CareCloud uses AI to auto-scan compliance documents and flag deviations,
+    compressing manual page-by-page review into a confirmation step for AI-flagged items, reducing repetitive
+    reading time in compliance audits. Trial operations teams facing tight submission deadlines would
+    adopt this tool. Specific customer adoption cases and retention data are not yet public.'

@@ -21,7 +21,7 @@ canonical_url: https://onemilliontoken.com
 summary: Turn your Claude Code and Codex logs into a 3D planet, in the browser
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

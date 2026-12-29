@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiP0FVX3lxTE1SdzF5amNYZ3Vz
 summary: 22科技集团站点智能生态合作总监郑冲：AI搭建AI站点，让推荐AI客户到官网下单｜第39届华商创新论坛 rceo.cn
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

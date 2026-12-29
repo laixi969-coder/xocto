@@ -21,7 +21,7 @@ canonical_url: https://github.com/geoxuexi/geo-course
 summary: 7 天 GEO 免费课程的大纲、每日要点和模板
 first_seen: '2026-12-29T04:14:06Z'
 last_seen: '2026-12-29T04:14:06Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

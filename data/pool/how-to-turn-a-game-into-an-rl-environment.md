@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/HuggingEnvs/geoguesser-article
 summary: From an idea to a trained 4B, with the dead ends left in
 first_seen: '2026-09-09T12:56:23Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

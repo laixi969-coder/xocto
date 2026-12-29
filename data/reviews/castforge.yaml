@@ -1,0 +1,43 @@
+- id: req-initial-castforge-2026-12-29
+  project_slug: castforge
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多 AI 编码代理并行使用时的上下文丢失与人工合并是具体可观察痛点，手动切换旧流程可还原
+    evidence_ids:
+    - ev-b4deeee756c48b0a
+  - gate: consensus
+    status: insufficient
+    reason: 仅 5 个社区讨论点赞、0 条评论，无用户反馈、客户案例或持续采用信号
+    evidence_ids:
+    - ev-b4deeee756c48b0a
+  - gate: model
+    status: insufficient
+    reason: 未见定价页，买方是个人开发者还是团队/公司不明，这是判断而非已验证事实
+    evidence_ids:
+    - ev-b4deeee756c48b0a
+  - gate: truth
+    status: insufficient
+    reason: 多代理编排的具体任务分派机制、冲突解决逻辑与合并补丁格式未公开，无法验证交付确定性
+    evidence_ids:
+    - ev-b4deeee756c48b0a
+  next_validation: 查看 castforge.ai 是否上线定价页或客户案例，以及文档中是否描述任务分派、冲突合并的具体机制
+  market: ''
+  job: 全栈或后端开发者在中型项目中同时使用 Claude Code、Codex 和 Gemini 处理不同模块的代码生成与审查，需要避免上下文冲突并保持产出一致性
+  job_en: Full-stack or backend developers working on medium-sized projects who use Claude Code, Codex,
+    and Gemini in parallel for code generation and review across modules, needing to avoid context conflicts
+    and maintain output consistency
+  pain: 手动在多个 AI 编码代理间切换导致上下文丢失、重复生成、代码风格不一致，且缺少统一审查环节
+  pain_en: Manually switching between multiple AI coding agents causes context loss, duplicate generation,
+    inconsistent code style, and lacks a unified review step
+  current_alternative: 开发者逐个打开不同代理的 CLI 或 IDE 插件，手动复制上下文，分别执行后人工合并结果
+  current_alternative_en: Developers open each agent's CLI or IDE plugin one at a time, manually copy
+    context, execute separately, and merge results by hand
+  usage_reason: 推断：相较手动切换，Castforge 将上下文共享和任务分派自动化，减少人工合并步骤；但缺少用户留存或复购证据，无法确认是否已嵌入长期工作流
+  usage_reason_en: 'Inferred: compared to manual switching, Castforge automates context sharing and task
+    dispatch, reducing the manual merge step; however, no user retention or repeat-use evidence confirms
+    it is embedded in a long-term workflow'

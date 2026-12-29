@@ -1,6 +1,6 @@
 ---
 slug: lg-wins-first-ul-3115-certification-for-robot-ai-software
-name: LG wins first UL 3115 certification for robot AI software
+name: LG Robot AI Software
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijwFBVV95cUxQS01hWjR2b3JS
 summary: LG wins first UL 3115 certification for robot AI software IT Brief Australia
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# LG wins first UL 3115 certification for robot AI software
+# LG Robot AI Software
 
 LG wins first UL 3115 certification for robot AI software IT Brief Australia
 

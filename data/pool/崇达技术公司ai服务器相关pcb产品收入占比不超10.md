@@ -1,6 +1,6 @@
 ---
 slug: 崇达技术公司ai服务器相关pcb产品收入占比不超10
-name: 崇达技术：公司AI服务器相关PCB产品收入占比不超10%
+name: 崇达技术
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BaWRrV0tJYW9X
 summary: 崇达技术：公司AI服务器相关PCB产品收入占比不超10% 东方财富
 first_seen: '2026-09-09T12:34:50Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 崇达技术：公司AI服务器相关PCB产品收入占比不超10%
+# 崇达技术
 
 崇达技术：公司AI服务器相关PCB产品收入占比不超10% 东方财富
 

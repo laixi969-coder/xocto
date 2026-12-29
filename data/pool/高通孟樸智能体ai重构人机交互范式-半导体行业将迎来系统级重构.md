@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vMWJiWWI3eWl2
 summary: 高通孟樸：智能体AI重构人机交互范式 半导体行业将迎来系统级重构 C114通信网
 first_seen: '2026-09-09T13:36:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

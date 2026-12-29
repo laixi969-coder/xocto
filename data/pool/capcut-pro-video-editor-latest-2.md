@@ -23,7 +23,7 @@ summary: CapCut Pro Video Editor Latest is an all-in-one, cross-platform video e
   4K export capabilities for producing professional social media and commercial content.
 first_seen: '2026-12-29T04:14:06Z'
 last_seen: '2026-12-29T04:14:06Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

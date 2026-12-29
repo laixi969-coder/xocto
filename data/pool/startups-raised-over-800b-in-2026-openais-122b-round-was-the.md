@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OVS1vX3FwVEpJ
 summary: Startups Raised Over $800B In 2026 | OpenAI's $122B Round Was The Biggest Howl.Link
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: besxar-is-building-an-orbital-semiconductor-factory-one-spac
-name: Besxar is building an orbital semiconductor factory, one SpaceX rocket at a time
+name: Besxar
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Besxar, a startup founded by former OpenAI staffer Ashley Pilipiszyn, w
   for advanced semiconductors by taking advantage of the vacuum of space.
 first_seen: '2026-09-09T12:30:00Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Besxar is building an orbital semiconductor factory, one SpaceX rocket at a time
+# Besxar
 
 Besxar, a startup founded by former OpenAI staffer Ashley Pilipiszyn, wants to make the key precursors for advanced semiconductors by taking advantage of the vacuum of space.
 

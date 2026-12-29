@@ -1,0 +1,42 @@
+- id: req-initial-maxxwell-2026-12-29
+  project_slug: maxxwell
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 官网仅一句标语，无法确认它解决什么具体任务或替代哪一步旧工作；痛点为结构推断。
+    evidence_ids:
+    - ev-3d9ca1c9f3cdaff2
+  - gate: consensus
+    status: insufficient
+    reason: HN 10 分 8 评论，无其他渠道采用、留存或复购数据可归因到该产品。
+    evidence_ids:
+    - ev-3d9ca1c9f3cdaff2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或目标买方，无法判断商业模式。
+    evidence_ids:
+    - ev-3d9ca1c9f3cdaff2
+  - gate: truth
+    status: insufficient
+    reason: 未说明交付形态、确定性边界与安全机制，无法核验承诺是否可兑现。
+    evidence_ids:
+    - ev-3d9ca1c9f3cdaff2
+  next_validation: 官方产品文档或演示视频，说明 IDE 接收什么输入、执行什么 token 优化动作、输出什么可核对结果，以及定价或免费策略。
+  market: ''
+  job: 使用 LLM 的开发者在 IDE 内编写或调试 AI 功能时，需要管理 token 消耗或输出质量。
+  job_en: Developers building LLM-powered features inside an IDE who need to manage token spend or output
+    quality.
+  pain: 推断：token 用量不可控导致成本波动或输出质量不稳定；现有 IDE 缺乏针对性的 token 调优面板。
+  pain_en: 'Inferred: uncontrolled token usage causes cost or quality variance; existing IDEs lack a dedicated
+    token-tuning panel.'
+  current_alternative: 手动调整 prompt、限制上下文长度、或事后查看账单估算用量。
+  current_alternative_en: Manually tuning prompts, capping context length, or reviewing invoices afterward
+    to estimate usage.
+  usage_reason: 推断：若 Maxxwell 能在 IDE 内实时显示并自动优化 token 分配，开发者可省去手动调参和事后对账步骤；因功能细节未公开，选择动机仍为结构推断而非用户反馈。
+  usage_reason_en: 'Inferred: if Maxxwell surfaces and auto-optimizes token allocation in-IDE, developers
+    skip manual tuning and post-hoc billing review; motivation remains structural inference because feature
+    details are undisclosed.'

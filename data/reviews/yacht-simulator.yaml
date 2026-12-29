@@ -1,0 +1,41 @@
+- id: req-initial-yacht-simulator-2026-12-29
+  project_slug: yacht-simulator
+  level: initial
+  reviewed_at: '2026-12-29T04:14:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决帆船操控技能的实操练习需求：传统培训依赖线下师资与真实水域，成本高且受天气地域限制；3D 模拟提供低成本、可重复的操练环境。此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-8dd793a680fe80bd
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有 61 票初始关注，但无持续使用、复访或用户评价证据；无法判断是否形成航海学习者社群的持续采用。
+    evidence_ids:
+    - ev-8dd793a680fe80bd
+  - gate: model
+    status: insufficient
+    reason: 未找到定价页或收费模式；买方是个人学习者、俱乐部还是培训机构无法从现有材料确认，此为判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 3D 模拟能否替代或补充真实海上操练效果未经验证；缺少教练评价、学员实操对比或考核通过率等交付证据。
+    evidence_ids: []
+  next_validation: 核验产品官方页面是否标注定价、是否包含 AI 教学或评估模块，以及是否有帆船学校或俱乐部的机构合作与部署案例。
+  market: ''
+  job: 想学习帆船船员或船长技能的人（航海爱好者、海事考证学员），在无法方便上真实水域练习时，需要操练船舶操控、航线判断与团队配合
+  job_en: Aspiring yacht crew or skippers (sailing enthusiasts, maritime exam candidates) who need to
+    practice vessel handling, route judgment, and team coordination when real-water access is limited
+  pain: 传统帆船实操培训依赖线下教练与真实船舶，单课时费用高、受天气和地理位置制约，练习频次低且无法安全试错
+  pain_en: Traditional sailing instruction depends on in-person coaches and real boats; per-session cost
+    is high, sessions are weather- and geography-limited, and safe trial-and-error practice is scarce
+  current_alternative: 线下帆船学校按课时收费、游艇俱乐部会员制、YouTube 教学视频自学，或等待有船条件后直接海上练习
+  current_alternative_en: In-person sailing schools billed per session, yacht club membership, YouTube
+    tutorial videos, or waiting until boat access is available to practice on open water
+  usage_reason: （推断）相较线下学校按课时收费且受天气制约，3D 模拟让用户在任意时间、任意地点低成本重复操练同一科目，减少约教练、等天气、上船三步摩擦；推断个人学习者或考证学员会因练习频次提升而选择，尚无留存或复购证据支持长期使用
+  usage_reason_en: (Inferred) Compared to in-person schools requiring booking, weather, and boat access,
+    3D simulation lets learners repeat the same drill anytime, anywhere at lower cost, cutting the book-coach,
+    wait-for-weather, get-on-boat friction; inferred that individual learners or exam candidates would
+    choose it for higher practice frequency, but no retention or repeat-use evidence exists yet

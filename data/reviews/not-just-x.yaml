@@ -1,0 +1,42 @@
+- id: req-initial-not-just-x-2026-12-29
+  project_slug: not-just-x
+  level: initial
+  reviewed_at: '2026-12-29T04:14:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决 AI 生成文本发布前去机器味的刚性需求，旧行为是人工逐句改写或二次调模型，痛点明确且高频。
+    evidence_ids:
+    - ev-048b87ddf329f34f
+  - gate: consensus
+    status: insufficient
+    reason: 638 星表明开发者社区有兴趣，但缺乏非开发者内容团队的实际采用或持续使用证据。
+    evidence_ids:
+    - ev-048b87ddf329f34f
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页；推断可能走企业版按席位或按篇计费，但未在公开材料中披露。
+    evidence_ids:
+    - ev-048b87ddf329f34f
+  - gate: truth
+    status: supported
+    reason: 工具直接输出改写后文本，交付确定；本地运行无需大模型，降低延迟与隐私顾虑。
+    evidence_ids:
+    - ev-048b87ddf329f34f
+  next_validation: 仓库 release 页或 README 是否出现企业版定价、客户 logo 或按篇计费说明
+  market: ''
+  job: 内容编辑或社媒运营在 AI 生成初稿后，需逐句改写去除重复句式、过度修饰等机器痕迹，才能将文案发布到自有渠道。
+  job_en: A content editor or social-media manager must rewrite AI drafts sentence by sentence to remove
+    repetitive phrasing and over-ornamentation before publishing to owned channels.
+  pain: 手动改写耗时且标准模糊；现有检测工具只给分数不输出可用文本，创作者仍需逐段编辑，二次调大模型润色则成本高且风格不可控。
+  pain_en: Manual rewriting is slow with fuzzy standards; detectors only score without producing usable
+    text, and a second LLM pass is costly and style-uncontrollable.
+  current_alternative: 人工逐句改写；或用通用 AI 检测工具拿分数后自行修改；部分团队调另一个大模型润色但成本高且输出不稳定。
+  current_alternative_en: Manual editing; or a generic AI detector for a score then self-editing; some
+    teams call another LLM for polishing at high cost with unstable output.
+  usage_reason: 相较人工改写或二次调模型，not-just-x 本地扫描并直接输出改写后文本，省掉检测→手动改两步且无 API 费用。推断：高频产出且预算有限的独立创作者和小团队最受益。
+  usage_reason_en: 'Versus manual editing or a second LLM pass, not-just-x locally scans and outputs rewritten
+    text, eliminating the detect-then-edit loop and API cost. Inference: most beneficial for high-volume
+    solo creators and small teams on tight budgets.'

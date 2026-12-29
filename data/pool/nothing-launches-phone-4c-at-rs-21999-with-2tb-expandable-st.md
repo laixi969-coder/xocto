@@ -23,7 +23,7 @@ summary: 'Nothing launches Phone (4c) at Rs 21,999 with 2TB expandable storage: 
   battery The Economic Times'
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifkFVX3lxTE5XcEtSOS1BWTlE
 summary: Cohere Transcribe 2.0 对比 Voxtral 3.1：开放权重 vs 54 种语言 OrcaRouter
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

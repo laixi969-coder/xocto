@@ -3,45 +3,40 @@ slug: muse-by-meta
 name: Meta Muse
 builder: Meta
 category: 通用助手
-summary_zh: Meta 推出的个人 AI 助手 Muse，用户可在日常事务中让它调用已接入的第三方服务；2026年12月 Coinbase 为其上线连接器，使 Muse 能读取 Coinbase
-  账户信息并执行相关操作。具体可执行动作范围、权限边界与人工确认环节仍待核验。
-inspiration: 趋势：大厂助手开始通过第三方连接器进入金融账户操作，助手竞争从对话转向可执行动作的接入权。切入：金融类助手的机会不在通用对话，而在为券商、支付或记账场景做权限可控、可审计的连接层与确认流程；Meta
-  Muse 本身窗口已由大厂占据，不宜正面复制。
-summary_en: Meta's personal AI assistant Muse lets users invoke connected third-party services during
-  everyday tasks; in December 2026 Coinbase launched a connector enabling Muse to read Coinbase account
-  information and perform related actions. The exact action scope, permission boundaries and human confirmation
-  steps remain to be verified.
-inspiration_en: 'Trend: big-tech assistants are entering financial account actions through third-party
-  connectors, shifting competition from conversation to who controls executable access. Entry: the opportunity
-  is not generic chat but a permission-controlled, auditable connector and confirmation layer for brokerages,
-  payments or bookkeeping; Meta Muse itself is already occupied by a major platform and should not be
-  copied head-on.'
+summary_zh: Meta 在 12 月下旬的智能眼镜上开始测试个人 AI 助手 Muse，设有免费用量上限；同期 Coinbase 推出专用连接器，允许 Muse 在执行日常任务时读取用户币基账户信息。Muse
+  定位为可调用多方服务的个人代办 Agent，具体可执行的操作边界和付费模型仍待官方披露。
+inspiration: 趋势：个人 AI Agent 正从聊天走向代办执行，第三方连接器生态成为真正护城河。切入：不正面与 Meta 拼通用入口，聚焦单一垂直场景（如保险理赔、跨境汇款）做结果交付型 Agent，按完成事项收费。
+summary_en: Meta began testing Muse, its personal AI agent, on smart glasses in late Dec 2026 with a free
+  usage cap. Coinbase shipped a dedicated connector the same month for Muse to read account data. Operation
+  boundaries and pricing are still undisclosed.
+inspiration_en: 'Trend: personal AI agents are shifting from chat to delegated execution, with third-party
+  connector ecosystems as the real moat. Entry: skip head-on competition with Meta''s general entry point;
+  target a single vertical (insurance claims, cross-border remittance) and build a results-billed agent.'
 priority_review: true
 project_type: new_application
 industries:
+- 消费电子
 - 金融服务
-- 加密货币交易
 industries_en:
-- Financial Services
-- Cryptocurrency Trading
+- consumer electronics
+- financial services
 jobs:
-- 个人用户在需要查看或操作 Coinbase 账户时，让 Muse 通过连接器读取账户信息并执行交易相关动作
-- 个人用户在跨应用处理日常事务时，让 Muse 调用已接入的第三方服务完成操作
+- 个人任务协调
+- 跨平台服务操作
 jobs_en:
-- Individual users asking Muse to read Coinbase account information and perform trading-related actions
-  via the connector
-- Individual users having Muse call connected third-party services to complete everyday tasks across apps
+- personal task coordination
+- cross-platform service operations
 regions:
-- 美国
+- 全球
 regions_en:
-- United States
+- Global
 open_source: false
 url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: queued
 sources:
 - producthunt
 - marketfeeds

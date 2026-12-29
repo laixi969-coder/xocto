@@ -1,0 +1,46 @@
+- id: req-initial-conjuro-2026-12-29
+  project_slug: conjuro
+  level: initial
+  reviewed_at: '2026-12-29T04:14:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 服务业务漏计工时是刚性财务损失，现有三套工具不互通的结构痛点明确；产品把通话→任务→发票串成一条链减少人工搬运。买方为机构负责人或项目经理，定价未披露但问题本身是钱没收到，不采用代价可量化。
+    evidence_ids:
+    - ev-98279cda17e7ad52
+  - gate: consensus
+    status: insufficient
+    reason: 仅一条产品标语，无用户评价、客户案例或公开采用数据；无法判断市场是否已感知此痛点并愿意为新工具付费。
+    evidence_ids:
+    - ev-98279cda17e7ad52
+  - gate: model
+    status: insufficient
+    reason: 未披露定价模式（按发票、按月费、按席位均未知）；若按结果收费则商业模式更清晰，目前仍为推断，标注每日优鲜风险：若只有融资叙事而无用户付费路径需重新评估。
+    evidence_ids:
+    - ev-98279cda17e7ad52
+  - gate: truth
+    status: insufficient
+    reason: AI 具体执行哪一步未说明；发票金额准确性与税项合规性无法从现有材料核验，交付确定性未知。
+    evidence_ids:
+    - ev-98279cda17e7ad52
+  next_validation: 官方定价页或客户案例中是否披露按结果收费模式及 AI 在通话转任务环节的具体动作与输出样例。
+  market: ''
+  job: 小型代理或独立顾问负责人在客户通话或邮件沟通后，需要把口头需求拆成可计费任务、排期、开票，确保所有交付都对应一张发票。
+  job_en: Owners of small agencies or independent consultants need to convert verbal client requests from
+    calls or emails into billable tasks, schedule them, and issue invoices so every deliverable maps to
+    a bill.
+  pain: 客户口头提出的额外需求（改稿、加急、小修）未被记录为任务，月末对账时漏计，收入直接损失；跨多套工具手动搬运信息容易遗漏。
+  pain_en: Ad-hoc client requests (revisions, rush jobs, small fixes) go unlogged as tasks; end-of-month
+    reconciliation reveals missed billable hours, directly losing revenue; manually moving data across
+    multiple tools invites omissions.
+  current_alternative: 日历＋电子表格记任务＋独立发票软件（如 FreshBooks、QuickBooks），三者数据不互通，靠人工记得哪个客户哪条需求还没做。
+  current_alternative_en: Calendar + spreadsheet for tasks + a separate invoicing tool (e.g., FreshBooks,
+    QuickBooks); the three do not sync, so the owner must manually remember which client requests remain
+    unfulfilled.
+  usage_reason: （推断）相较三套工具手动搬运，Conjuro 把通话记录直接映射为任务与发票，减少记任务和对发票两步人工操作；漏计风险最高的单人或微型团队在客户沟通量超过手工可追踪上限时会选择它。
+  usage_reason_en: (Inferred) Compared to manually copying data across three tools, Conjuro maps call
+    records directly to tasks and invoices, cutting the two manual steps of task-logging and invoice-reconciliation;
+    solo or micro teams with the highest unbilled-risk would adopt it when client communication volume
+    exceeds what manual tracking can hold.

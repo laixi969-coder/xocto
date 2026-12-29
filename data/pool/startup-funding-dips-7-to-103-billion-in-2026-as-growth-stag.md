@@ -22,7 +22,7 @@ summary: Startup funding dips 7% to $10.3 billion in 2026 as growth-stage deals 
   shape Moneycontrol.com
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

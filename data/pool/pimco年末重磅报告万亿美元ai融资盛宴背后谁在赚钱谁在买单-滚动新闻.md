@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nU1ZHSTNyY1hv
 summary: PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？_滚动新闻 证券之星
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

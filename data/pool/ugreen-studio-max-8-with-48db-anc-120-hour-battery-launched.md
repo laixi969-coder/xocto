@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilgFBVV95cUxQa3A2Yy1icmxT
 summary: Ugreen Studio Max 8 With 48dB ANC, 120-Hour Battery Launched TechnoSports Media Group
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

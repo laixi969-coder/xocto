@@ -1,0 +1,42 @@
+- id: req-initial-chorus-review-2026-12-29
+  project_slug: chorus-review
+  level: initial
+  reviewed_at: '2026-12-29T04:14:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 代码审查瓶颈是刚性痛点，多模态输入直接减少通读时间，交付物（带行号审查意见）可被审查者逐条核验。
+    evidence_ids:
+    - ev-8278c681c15ff0d4
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 6 点 1 评论，无可见的采用团队、用户评价或重复使用证据。
+    evidence_ids:
+    - ev-8278c681c15ff0d4
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方（to B 团队 vs to C 个人）或交付模式，商业模式不明。
+    evidence_ids:
+    - ev-8278c681c15ff0d4
+  - gate: truth
+    status: insufficient
+    reason: 未核验实际审查准确率、是否替代人工终审或存在误报率过高的问题；人工确认边界未说明。
+    evidence_ids:
+    - ev-8278c681c15ff0d4
+  next_validation: 官方文档或部署指南中是否公布支持的仓库类型、审查准确率基准或首批客户部署案例。
+  market: ''
+  job: 软件工程师在合并 PR 前需要通读多文件 diff、对照架构文档和 UI 截图，判断变更是否引入缺陷或破坏现有逻辑，然后给出逐行意见或驳回。
+  job_en: Software engineers must read multi-file diffs, cross-check architecture docs and UI screenshots
+    before merging a PR, flag defects or regressions line by line, then approve or reject.
+  pain: 中大型 PR 审查需 30–60 分钟，审查者要同时理解代码逻辑、视觉一致性和跨文件影响；瓶颈随团队规模线性增长，初级工程师更难独立判断。
+  pain_en: Reviewing a mid-sized PR takes 30–60 min; reviewers must hold code logic, visual consistency,
+    and cross-file impact in mind simultaneously. Bottleneck scales linearly with team size.
+  current_alternative: 人工逐行 Code Review 配合 CI 静态分析（SonarQube、ESLint）；静态工具无法理解架构意图或检查 UI 与设计稿的一致性。
+  current_alternative_en: Manual line-by-line code review plus CI static analysis (SonarQube, ESLint);
+    static tools cannot understand architectural intent or check UI against design mocks.
+  usage_reason: 推断：该工具将 diff、架构图、截图一次性交给模型，输出带行号标注的审查意见，把 30 分钟通读压缩为 5 分钟逐条确认或驳回；审查者在 PR 量大、跨端（前后端 + 设计稿）场景下最可能选择它。
+  usage_reason_en: 'Inference: feeding diff, diagrams, and screenshots to the model at once yields line-annotated
+    review notes, compressing 30 min of reading to 5 min of confirming items; reviewers face it most in
+    high-volume, cross-stack PRs with design mocks.'

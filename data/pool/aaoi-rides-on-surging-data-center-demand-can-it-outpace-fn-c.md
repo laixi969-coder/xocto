@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc3JqdkpTaWJi
 summary: 'AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR? TradingView'
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519945.html
 summary: 巨头集体拉闸
 first_seen: '2026-12-29T04:14:30Z'
 last_seen: '2026-12-29T04:14:30Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

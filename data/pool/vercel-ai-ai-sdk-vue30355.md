@@ -21,7 +21,7 @@ canonical_url: https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.355
 summary: "### Patch Changes\n\n- Updated dependencies [73e67bb]\n  - ai@6.0.355"
 first_seen: '2026-12-29T04:14:06Z'
 last_seen: '2026-12-29T04:14:06Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

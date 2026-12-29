@@ -21,7 +21,7 @@ canonical_url: https://lukasschwab.me/glint
 summary: Glint is faster and more extensible than golangci-lint
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

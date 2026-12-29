@@ -23,7 +23,7 @@ summary: The fourth MSK Innovation Accelerator has opened for applications, the 
   Inte...
 first_seen: '2026-09-09T11:58:25Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

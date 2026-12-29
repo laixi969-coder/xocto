@@ -1,0 +1,46 @@
+- id: req-initial-visiongrep-2026-12-29
+  project_slug: visiongrep
+  level: initial
+  reviewed_at: '2026-12-29T04:14:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决 agent 多模态流程中图像文本检索步骤；旧做法需 OCR 管道或逐图喂 LLM，成本高且慢，痛点刚性。
+    evidence_ids:
+    - ev-52623c5fcbf9a6e5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条产品描述，无用户反馈、部署文档或调用量数据，外部共识信号不足。
+    evidence_ids:
+    - ev-52623c5fcbf9a6e5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费模式；买方为开发者团队，推测按调用或席位计费，属推断。
+    evidence_ids:
+    - ev-52623c5fcbf9a6e5
+  - gate: truth
+    status: insufficient
+    reason: 无部署文档、精度基准或集成案例，交付确定性未核验。
+    evidence_ids:
+    - ev-52623c5fcbf9a6e5
+  next_validation: 官方文档或项目代码中发布的精度基准测试（如在标准图像数据集上的 recall 与 precision）及 API 接入示例。
+  market: ''
+  job: AI 智能体开发者在构建多模态工作流时，需要让 agent 从截图、UI 设计稿或扫描件中定位特定文字，以往要么跑完整 OCR 再搜索，要么让多模态 LLM 逐图读取，成本高且延迟大。
+  job_en: AI agent developers building multimodal workflows need the agent to locate specific text within
+    screenshots, UI mockups, or scanned docs; previously this meant running full OCR then searching, or
+    feeding each image to a multimodal LLM, both costly and slow.
+  pain: 完整 OCR 管道搭建与调参成本高，对模糊或复杂版式图片准确率低；逐图交给 LLM 则 token 消耗大、响应慢。agent 框架缺少一个轻量、即用的图像文本检索步骤。
+  pain_en: Full OCR pipelines are costly to build and tune, and accuracy drops on blurred or complex-layout
+    images; per-image LLM reads burn tokens and add latency. Agent frameworks lack a lightweight, ready-to-use
+    image-text search step.
+  current_alternative: 手动跑 Tesseract 或商业 OCR 服务，再对输出文本做 grep；或将整张图片交给多模态 LLM 逐页读取。
+  current_alternative_en: Manually running Tesseract or a commercial OCR service then grepping the output
+    text, or feeding entire images to a multimodal LLM page by page.
+  usage_reason: （推断）相较手动 OCR 加 grep 的两步旧流程，visiongrep 将图像文本检索压缩为单步调用，减少 OCR 管道搭建与后处理脚本的维护负担；需要批量检索截图或扫描件的
+    agent 开发者在集成搜索能力时会选择它。目前无留存或重复使用证据。
+  usage_reason_en: (Inferred) Compared to the two-step OCR-then-grep workflow, visiongrep compresses image-text
+    retrieval into a single call, cutting OCR pipeline setup and post-processing script maintenance. Agent
+    developers needing batch search over screenshots or scans would adopt it when integrating search.
+    No retention or repeat-use evidence yet.

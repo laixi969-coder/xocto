@@ -1,11 +1,16 @@
 ---
 slug: french-ai-startup-mistral-suffers-security-breach-affecting
-name: French AI startup Mistral suffers security breach affecting its coding workspaces
+name: Mistral AI
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Mistral AI 的编码工作空间确认发生安全入侵，影响企业客户。该事件对 AI 开发工具行业的部署安全形成行业性警示：云端沙箱隔离、凭据生命周期管理和数据驻留正从可选项变为企业
+  AI 采购的硬性合规条款，未经历类似事件的竞品可在安全叙事上获得短期竞争优势。
 inspiration: ''
-summary_en: ''
+summary_en: 'Mistral AI''s coding workspaces confirmed a security breach affecting enterprise customers.
+  The incident serves as an industry-wide alert on deployment security for AI development tools: cloud
+  sandbox isolation, credential lifecycle management, and data residency are shifting from optional to
+  hard compliance requirements in enterprise AI procurement, giving competitors without similar incidents
+  a short-term advantage in security positioning.'
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +27,7 @@ summary: French AI startup Mistral suffers security breach affecting its coding 
   AI
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +38,7 @@ sightings:
   kind: news
 ---
 
-# French AI startup Mistral suffers security breach affecting its coding workspaces
+# Mistral AI
 
 French AI startup Mistral suffers security breach affecting its coding workspaces ET Enterprise AI
 

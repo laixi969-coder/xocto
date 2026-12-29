@@ -1,0 +1,44 @@
+- id: req-initial-loanpro-cuts-customer-call-times-up-to-15-percent-with-ai-na-2026-12-29
+  project_slug: loanpro-cuts-customer-call-times-up-to-15-percent-with-ai-na
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 长周期交易中客户在等待期内重复咨询是刚性需求；15% 通话时长缩短是可核验的交付结果；痛点（排队、异步缺失、坐席答案不一致）结构清晰
+    evidence_ids:
+    - ev-912035a93e1df0a0
+  - gate: consensus
+    status: insufficient
+    reason: 仅一份 Business Wire 公告，无客户采用数量、第三方评价或社区讨论；15% 指标未附样本量或客户分群
+    evidence_ids:
+    - ev-912035a93e1df0a0
+  - gate: model
+    status: insufficient
+    reason: 未披露 AI 界面是独立计费项还是包含在既有席位费中；买方（贷款机构 vs. 借款人）不明；这是判断，不是已验证事实
+    evidence_ids:
+    - ev-912035a93e1df0a0
+  - gate: truth
+    status: supported
+    reason: 15% 通话时长缩短是可量化、可复现的交付指标；LoanPro 是运营中的按揭 SaaS 平台，产品真实存在
+    evidence_ids:
+    - ev-912035a93e1df0a0
+  next_validation: LoanPro 官方定价页或客户案例中 AI 界面的独立计费方式、采用客户数量及通话时长基线数据
+  market: ''
+  job: 按揭贷款客户在 30–60 天放款等待期内，需反复确认贷款状态、材料清单和下一步操作，原有流程依赖拨打平台内嵌客服电话
+  job_en: Mortgage borrowers in the 30–60-day closing window need to repeatedly check loan status, document
+    checklists, and next steps; the old process relied on calling the platform's embedded support line
+  pain: 每次咨询都要排队等人工坐席，同一问题不同坐席给不同答案，平均通话时长长且无法异步获取回复，贷款经纪人替客户转达又增加内部沟通成本
+  pain_en: Each inquiry requires queueing for a human agent; the same question gets different answers
+    from different agents; calls are long with no async reply channel, and brokers relaying answers adds
+    internal coordination cost
+  current_alternative: 拨打 LoanPro 平台客服电话排队、提交邮件工单等 1–3 天回复，或由贷款经纪人代为转达
+  current_alternative_en: Calling LoanPro's platform phone line and queueing, submitting email tickets
+    with 1–3 day response, or having the loan broker relay information
+  usage_reason: 推断：AI 界面在对话中直接读取该笔贷款的实时状态与材料清单，把
+  usage_reason_en: 'Inferred: the AI interface reads the borrower''s live loan status and document checklist
+    in-conversation, compressing ''call → queue → verbal description'' into ''type question → instant
+    loan-data read → next-step instruction,'' cutting per-inquiry wait and re-description cost; retention
+    and repeat-use evidence is absent, so long-term workflow integration remains to be observed'

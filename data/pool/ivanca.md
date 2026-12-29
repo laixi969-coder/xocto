@@ -21,7 +21,7 @@ canonical_url: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-wor
 summary: AI will go down as the worst invention by humankind
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

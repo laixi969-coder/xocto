@@ -24,7 +24,7 @@ summary: "前阵子看了 [Cloudflare 的这篇博客](https://blog.cloudflare.c
   \ llms.txt 呢？\r\n\r\n我的网站确实是 Agent Ready 了，Agent 自己还没 Ready"
 first_seen: '2026-12-29T04:13:58Z'
 last_seen: '2026-12-29T04:13:58Z'
-status: pending_filter
+status: rejected
 sources:
 - v2ex
 sightings:

@@ -24,7 +24,7 @@ canonical_url: https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de
 summary: AI debt insurance cost surges to record level
 first_seen: '2026-12-28T02:10:13Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -23,7 +23,7 @@ summary: 'Same Growth, Different Value: What Separates Revenue Multiples In Ente
   Age Of AI? Legal 500'
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

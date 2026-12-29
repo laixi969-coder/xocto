@@ -21,7 +21,7 @@ canonical_url: https://ologan.com/blog/dory2-4b-blackwell-sleek
 summary: Dory 2-4B 10k tok/s on RTX 5090
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519838.html
 summary: 7款在研，1款上市，搭建肾病新药矩阵
 first_seen: '2026-12-29T04:14:30Z'
 last_seen: '2026-12-29T04:14:30Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

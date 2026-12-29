@@ -34,7 +34,7 @@ summary: When an internal DNS lookup failed at GitHub, identifying the root caus
   post, we'll explore the challenges with our legacy DNS architecture, the design decisions and
 first_seen: '2026-12-29T04:14:29Z'
 last_seen: '2026-12-29T04:14:29Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nelBIdU1iMDNM
 summary: 16GB、24GB、32GB显存，企业部署AI到底需要什么样的显卡？ www.doit.com.cn
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -34,7 +34,7 @@ canonical_url: https://tactile.earth/cloudburst
 summary: A relief map you can pour water on
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - newssearch

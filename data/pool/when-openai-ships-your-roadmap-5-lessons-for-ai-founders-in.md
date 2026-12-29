@@ -22,7 +22,7 @@ summary: As OpenAI and Anthropic expand into new markets, a venture capitalist a
   share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
 first_seen: '2026-12-29T04:14:30Z'
 last_seen: '2026-12-29T04:14:30Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

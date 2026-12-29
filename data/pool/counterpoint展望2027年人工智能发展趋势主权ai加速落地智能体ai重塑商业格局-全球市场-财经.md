@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DaGZUZ0RnaDVM
 summary: Counterpoint展望2027年人工智能发展趋势：主权AI加速落地智能体AI重塑商业格局_全球市场_财经 证券之星
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

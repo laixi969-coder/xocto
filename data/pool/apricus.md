@@ -21,7 +21,7 @@ canonical_url: https://github.com/hey-arofia/apricus-engine
 summary: A new open-source browser engine
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-29T04:14:01Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

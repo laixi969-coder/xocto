@@ -1,0 +1,48 @@
+- id: req-initial-yqy666-2026-12-29
+  project_slug: yqy666
+  level: initial
+  reviewed_at: '2026-12-29T04:13:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 AI 代码生成后视觉迭代的具体痛点：同质化 UI + 破坏性 re-prompt + 手动 CSS 三选一。旧流程可还原（生成→看到紫粉渐变→追加 Prompt→改崩→再改），RollUI
+      的锁定-随机-导出配方机制直接替代了 re-prompt 步骤。这是工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-c243f6099d88bf90
+  - gate: consensus
+    status: insufficient
+    reason: 仅 V2EX 两条评论，未见 公开代码仓库 star 数、下载量或外部团队采用记录。处于极早期，无法判断是否有持续使用或社区扩散。
+    evidence_ids:
+    - ev-c243f6099d88bf90
+  - gate: model
+    status: insufficient
+    reason: MIT 开源、单文件离线运行，无定价页、无付费路径、无客户案例。价值主张是「省 Token + 省 re-prompt 时间」，但未披露任何收费模式。这是判断，不是已验证事实；若后续走组件库订阅或团队版，需另行核验。
+    evidence_ids:
+    - ev-c243f6099d88bf90
+  - gate: truth
+    status: supported
+    reason: 1,150+ 次连续抽卡回归测试覆盖 14 类复杂网页与真实 AI 登录页，几何防崩自动回滚机制有具体工程描述；但作者自述动态 SPA 页面尚不适用（v0.8.0），且「随机≠更优设计」仍成立，交付物是配方参数而非最终设计。
+    evidence_ids:
+    - ev-c243f6099d88bf90
+  next_validation: 查看 公开代码仓库 仓库 yqy624/RollUI 的 star 数、issue / discussion 讨论量与 v0.9 版本更新日志，确认是否有外部开发者报告实际工作流采用或提出组件库扩展需求
+  market: ''
+  job: 使用 Cursor 或 Claude Code 生成前端页面的开发者，拿到 AI 产出的 HTML 后，面对视觉同质化（紫粉渐变、同款圆角卡片），需要在不换掉已满意区域的前提下快速获得多种不同排版与组件方案
+  job_en: A developer using Cursor or Claude Code to generate front-end pages faces visually homogeneous
+    AI output (purple-pink gradients, identical rounded cards) and needs multiple layout and component
+    variations without breaking sections already approved
+  pain: 反复向 AI 工具追加 Prompt 要求换风格既烧 Token 又容易把已写好的表单顺序和导航栏改崩；手动改 CSS 则回到无 AI 辅助的旧流程，两种路径都慢且不可控
+  pain_en: Repeatedly prompting the AI tool to 'try a different layout' burns tokens and frequently breaks
+    already-working form order and navigation; manually editing CSS reverts to a pre-AI workflow; both
+    paths are slow and unpredictable
+  current_alternative: 反复向 Cursor / Claude Code 追加 Prompt 要求「换一种布局、换配色」，或手动在浏览器 DevTools 中逐条改 CSS，耗时且容易误改已锁定区域
+  current_alternative_en: Repeatedly prompting Cursor/Claude Code to 'try a different layout and color
+    scheme,' or manually tweaking CSS in browser DevTools, which is time-consuming and risks altering
+    locked sections
+  usage_reason: 推断：相较反复 Prompt 的破坏性修改，RollUI 在本地一次性随机多组布局并锁定满意区域，导出参数配方后 AI 工具只需按指定值微调而非重新生成整页，减少「改崩已锁定部分」的返工步骤；适合每天用
+    AI 工具出页面、需要快速视觉迭代的独立开发者或小型前端团队
+  usage_reason_en: 'Inferred: compared to destructive re-prompting, RollUI locally randomizes multiple
+    layouts at once, locks approved sections, and exports a parameter recipe so the AI tool refines rather
+    than regenerates the whole page, cutting the ''break locked parts'' rework step; suited to solo developers
+    or small front-end teams doing daily AI page generation'

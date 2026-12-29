@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MRjVyMUNUMFhE
 summary: AI股独撑大局，宏观信号全面转空——下一波行情或将来势汹汹 华尔街见闻
 first_seen: '2026-09-09T12:10:37Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

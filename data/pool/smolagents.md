@@ -22,7 +22,7 @@ summary: Smolagents is a lightweight Python library for building code-writing AI
   code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.
 first_seen: '2026-12-29T04:14:06Z'
 last_seen: '2026-12-29T04:14:06Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

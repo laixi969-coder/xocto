@@ -1,0 +1,44 @@
+- id: req-initial-claymation-2026-12-29
+  project_slug: claymation
+  level: initial
+  reviewed_at: '2026-12-29T04:14:06Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 网页内嵌 3D 动画有真实使用场景，粘土风格把物理门槛降为零，草图到动画的闭环可被用户直接核验。
+    evidence_ids:
+    - ev-7f7926a887729eb0
+  - gate: consensus
+    status: supported
+    reason: 1,154 star 和 58 fork 表明社区有持续兴趣和复访，非一次性曝光。
+    evidence_ids:
+    - ev-7f7926a887729eb0
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价、赞助或商业路径；买方和付费模式不明。
+    evidence_ids:
+    - ev-7f7926a887729eb0
+  - gate: truth
+    status: insufficient
+    reason: 未核验动画分辨率、帧率是否满足商业交付标准，也未见用户报告嵌入生产网站的案例。
+    evidence_ids:
+    - ev-7f7926a887729eb0
+  next_validation: 仓库 issue 或 discussion 中是否出现用户报告将粘土动画嵌入生产课件、游戏关卡或商业网站的案例。
+  market: ''
+  job: 教育课件制作者或独立游戏开发者需要在网页中嵌入简短 3D 动画来解释概念或展示关卡，但不想打开 Blender 或 Unity 完成整套建模-关键帧-导出流程。
+  job_en: Courseware producers or indie game devs need short 3D animations embedded in web pages to explain
+    concepts or show levels, without opening Blender or Unity for the full model-keyframe-export pipeline.
+  pain: 传统 3D 动画工具学习曲线陡、文件体积大、网页集成需导出 glTF 并手写播放器；粘土风格动画更需物理材料和逐帧拍摄，门槛极高。
+  pain_en: Pro 3D tools have steep learning curves, large file sizes, and web integration requires glTF
+    export plus hand-written player logic; claymation style adds physical materials and frame-by-frame
+    shooting, making the bar even higher.
+  current_alternative: 用 Blender/Unity 制作动画后导出 glTF 或视频嵌入网页；纯 CSS/JS 写动画代码；粘土风格则需物理材料和摄影棚。
+  current_alternative_en: Build in Blender/Unity, export glTF or video for web embed; write CSS/JS animation
+    code by hand; clay style requires physical materials and a studio.
+  usage_reason: 推断：在浏览器画草图即得可播放粘土动画，编码代理技能让 AI 助手跳过建模和关键帧设置直接生成代码；课件制作者或关卡设计师在 10 分钟出稿的场景下最可能选择它替代 Blender
+    工作流。
+  usage_reason_en: 'Inference: a browser sketch becomes a playable clay animation; the agent skill skips
+    modeling and keyframing so AI writes the code. Courseware or level designers needing a 10-min draft
+    would pick it over the Blender pipeline.'

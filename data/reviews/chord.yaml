@@ -1,0 +1,42 @@
+- id: req-initial-chord-2026-12-29
+  project_slug: chord
+  level: initial
+  reviewed_at: '2026-12-29T04:14:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多人在同一代码库用 AI 代理时的上下文分裂与合并冲突是刚性痛点，旧流程（分支 + 人工 Review + 会议）可还原
+    evidence_ids:
+    - ev-a8f940e6f7587229
+  - gate: consensus
+    status: insufficient
+    reason: 仅 16 个社区讨论点赞、4 条评论，无客户案例、留存数据或团队采用信号
+    evidence_ids:
+    - ev-a8f940e6f7587229
+  - gate: model
+    status: insufficient
+    reason: 未见定价页，买方是团队订阅还是按项目收费不明，这是判断而非已验证事实
+    evidence_ids:
+    - ev-a8f940e6f7587229
+  - gate: truth
+    status: insufficient
+    reason: '"Multiplayer ADE" 的具体交互形式、代理间冲突解决逻辑与决策记录格式未公开，无法验证交付确定性'
+    evidence_ids:
+    - ev-a8f940e6f7587229
+  next_validation: 查看 chord.xerus.ai 是否提供文档说明多人协作的具体交互流程、代理冲突解决机制，以及是否上线团队定价
+  market: ''
+  job: 5 人以上工程团队在多人用 AI 代理同时修改同一代码库时，需要共享上下文、对齐架构决策并避免冲突合并
+  job_en: Engineering teams of five or more using AI agents to modify the same codebase in parallel, needing
+    shared context, aligned architecture decisions, and conflict-free merges
+  pain: 各成员独立运行 AI 代理导致代码风格分裂、架构假设不一致、合并冲突频发，且缺少团队级决策记录
+  pain_en: Each member running AI agents independently causes code style fragmentation, inconsistent architecture
+    assumptions, frequent merge conflicts, and no team-level decision log
+  current_alternative: 团队用 Git 分支 + Code Review 流程人工协调，AI 代理产出仍由个人管理，架构对齐靠会议
+  current_alternative_en: Teams coordinate via Git branches and code review; AI agent output is managed
+    per individual and architecture alignment relies on meetings
+  usage_reason: 推断：相较分支 + 人工 Review，Chord 将 AI 代理上下文与决策记录集中到共享空间，减少合并冲突与重复讨论；但无用户反馈或客户案例支持此判断
+  usage_reason_en: 'Inferred: compared to branches plus manual review, Chord centralizes AI agent context
+    and decision records in a shared space, reducing merge conflicts and redundant discussions; however,
+    no user feedback or case study supports this claim'

@@ -22,7 +22,7 @@ summary: A London-based proptech startup, backed by the VC and podcasterHarry St
   nearly $4m in funding, has shut down. Ostrich, founded in 2021, was looking to disrupt the propertymark...
 first_seen: '2026-09-09T12:05:00Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

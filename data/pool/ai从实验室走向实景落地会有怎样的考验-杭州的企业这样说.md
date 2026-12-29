@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiggFBVV95cUxQMURDY3IwQXMw
 summary: AI从实验室走向实景落地，会有怎样的考验 杭州的企业这样说 杭州网
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

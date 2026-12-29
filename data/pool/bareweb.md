@@ -22,7 +22,7 @@ summary: A 2.48 MB browser built from scratch in Rust — zero crates.io deps, 1
   privacy/compat profiles, and Flexbox/FreeType rendering.
 first_seen: '2026-12-29T04:14:06Z'
 last_seen: '2026-12-29T04:14:06Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -2,17 +2,29 @@
 slug: interactive
 name: Interactive
 builder: lizhaoliu
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 开发
+summary_zh: 研究者或 ML 工程师在接触新开源模型时，在 modelmap.cc 输入模型名，工具读取模型代码并生成可交互的动画架构图，逐层展示数据流向与模块连接。最终交付为可旋转、可缩放的动态图，免去逐行读源码。具体交互流程与交付形式仍待核验。
+inspiration: 趋势：模型架构日益复杂，静态框图已不够用，动态可视化正成为理解模型的标准工具。切入：面向开源模型社区按调用次数或模型复杂度收费；也可卖给高校 ML 实验室做架构教学，按学期或按学生席位定价。
+summary_en: Researchers type a model name into modelmap.cc; the tool parses model code and renders an
+  animated, interactive architecture diagram showing data flow between modules. Users get a zoomable visual
+  that replaces reading source line-by-line. Exact interaction flow still unverified.
+inspiration_en: 'Trend: model architectures are growing too complex for static diagrams; interactive visualization
+  is becoming standard. Entry: serve the open-source model community, charge per API call or model complexity;
+  or sell to university ML labs for architecture teaching, priced per semester or per seat.'
 priority_review: false
-project_type: ''
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+project_type: new_application
+industries:
+- 机器学习研究
+- 高校教育
+industries_en:
+- ML research
+- Higher education
+jobs:
+- ML 工程师
+- 研究生
+jobs_en:
+- ML engineer
+- Graduate student
 regions: []
 regions_en: []
 open_source: false
@@ -21,7 +33,7 @@ canonical_url: https://modelmap.cc
 summary: animated architecture of any HuggingFace models
 first_seen: '2026-08-18T23:57:36Z'
 last_seen: '2026-12-29T04:14:30Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - marketfeeds

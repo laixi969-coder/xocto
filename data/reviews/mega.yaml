@@ -1,0 +1,50 @@
+- id: req-initial-mega-2026-12-29
+  project_slug: mega
+  level: initial
+  reviewed_at: '2026-12-29T04:14:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 遗留代码重构是刚性需求：旧行为明确（手动逐行迁移），不做的代价是技术债累积与回归风险；builder 示例给出了具体输入（4 年老应用）与输出（5 天完成重建），结构上成立。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-86701600e5e6f32e
+  - gate: consensus
+    status: insufficient
+    reason: 已收集三条证据全部为关键词误匹配（Tesla-SpaceX 合并、Rogo 融资、Mega-Decacorn 播客），与 mega.dev 产品无关；无社区讨论、用户评价或采用数据可引用。
+    evidence_ids:
+    - ev-86701600e5e6f32e
+    - ev-2b2979f8869e8647
+    - ev-5004e8c943250d86
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无付费模型说明、无客户案例；买方推断为个人开发者或 5 人以下小团队，尚未验证是否有人实际付费。此为判断，不是已验证事实。
+    evidence_ids:
+    - ev-86701600e5e6f32e
+  - gate: truth
+    status: insufficient
+    reason: '''5 天重建 4 年应用''仅为 builder 单方示例，无法核验回归测试通过率、后续维护成本与多 agent 输出的代码质量；交付闭环（输入→agent 执行→可运行输出→人工确认）各环节的具体边界尚未公开。'
+    evidence_ids:
+    - ev-86701600e5e6f32e
+  next_validation: 查阅 mega.dev 官方定价页与部署文档，确认是否支持按 rebuild 计价及最低交付门槛；检索其 公开代码仓库 仓库（若有公开 issue 或 discussion）中关于回归测试通过率和多
+    agent 冲突解决的记录，验证'5 天重建'声明的可复现性。
+  market: ''
+  job: 全栈开发者或技术负责人在维护一个运行数年的遗留应用时，面对框架升级、API 变更或架构重构，需要手动迁移数百个文件并逐一调试，排期常以月计。
+  job_en: A full-stack developer or tech lead maintaining a legacy app that has run for years faces framework
+    upgrades, API changes, or architecture refactors requiring manual migration of hundreds of files with
+    per-module debugging, timelines measured in months.
+  pain: 旧代码缺乏完整文档，依赖链复杂，人工逐行迁移极易引入回归 bug；团队同时被新功能需求挤压，重构窗口被一再推迟，技术债持续累积。
+  pain_en: Legacy code lacks complete documentation, dependency chains are complex, and manual line-by-line
+    migration easily introduces regression bugs; teams are squeezed by new-feature demands, refactoring
+    windows keep slipping, and tech debt accumulates.
+  current_alternative: 手动阅读旧代码、编写迁移脚本、逐模块替换并跑完整测试套件；或将重构外包给熟悉旧框架的开发者，成本与时间均高且难以并行。
+  current_alternative_en: Manually reading legacy code, writing migration scripts, replacing modules one
+    by one and running the full test suite; or outsourcing the refactor to a developer familiar with the
+    old framework—both are costly, time-consuming, and hard to parallelize.
+  usage_reason: 推断：mega 的 harness 让开发者把旧代码库作为输入交给多组 agent，由 agent 完成文件级迁移、依赖替换与测试重写，减少人工逐行阅读和手动改写的步骤，因此维护遗留系统的开发者会在重构排期紧迫、团队人力不足时选择它。具体留存、重复使用与交付质量尚无公开证据。
+  usage_reason_en: 'Inferred: mega''s harness lets a developer feed the old codebase to multiple agent
+    groups that handle file-level migration, dependency replacement, and test rewriting, reducing the
+    manual line-by-line reading and hand-editing steps; therefore developers maintaining legacy systems
+    would choose it when refactoring deadlines are tight and team bandwidth is limited. No public evidence
+    yet on retention, repeat usage, or delivery quality.'

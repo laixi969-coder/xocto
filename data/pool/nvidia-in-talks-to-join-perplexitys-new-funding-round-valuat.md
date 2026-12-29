@@ -1,6 +1,6 @@
 ---
 slug: nvidia-in-talks-to-join-perplexitys-new-funding-round-valuat
-name: Nvidia in Talks to Join Perplexity's New Funding Round, Valuation Seen Topping $30 Billion
+name: Perplexity
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Nvidia in Talks to Join Perplexity's New Funding Round, Valuation Seen 
   Finance
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Nvidia in Talks to Join Perplexity's New Funding Round, Valuation Seen Topping $30 Billion
+# Perplexity
 
 Nvidia in Talks to Join Perplexity's New Funding Round, Valuation Seen Topping $30 Billion BigGo Finance
 

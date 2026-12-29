@@ -1,6 +1,6 @@
 ---
 slug: 把高性能塞进24l-胡桃木盒这台小电脑能跑本地ai-也能打满帧-dowetek-蜂鸟二代-六联-ai-工作站-新浪新闻
-name: 把高性能塞进2.4L 胡桃木盒，这台小电脑能跑本地AI 也能打满帧|DOWETEK|蜂鸟二代|六联|AI 工作站_新浪新闻
+name: DOWETEK 蜂鸟二代
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE05VXJVZ1VVblE5
 summary: 把高性能塞进2.4L 胡桃木盒，这台小电脑能跑本地AI 也能打满帧|DOWETEK|蜂鸟二代|六联|AI 工作站_新浪新闻 新浪网
 first_seen: '2026-12-29T04:14:37Z'
 last_seen: '2026-12-29T04:14:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 把高性能塞进2.4L 胡桃木盒，这台小电脑能跑本地AI 也能打满帧|DOWETEK|蜂鸟二代|六联|AI 工作站_新浪新闻
+# DOWETEK 蜂鸟二代
 
 把高性能塞进2.4L 胡桃木盒，这台小电脑能跑本地AI 也能打满帧|DOWETEK|蜂鸟二代|六联|AI 工作站_新浪新闻 新浪网
 
