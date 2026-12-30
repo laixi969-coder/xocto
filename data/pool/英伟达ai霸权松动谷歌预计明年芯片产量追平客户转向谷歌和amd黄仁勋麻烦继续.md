@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zVUN1T3BKV2JS
 summary: 英伟达AI霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和AMD，黄仁勋麻烦继续 全天候科技
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

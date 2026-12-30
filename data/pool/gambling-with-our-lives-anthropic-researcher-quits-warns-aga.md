@@ -22,7 +22,7 @@ summary: Anthropic researcher Jacob Coxon resigned over AI extinction fears, cal
   between labs.
 first_seen: '2026-09-09T15:02:47Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

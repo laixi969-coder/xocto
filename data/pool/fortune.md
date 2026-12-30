@@ -21,7 +21,7 @@ canonical_url: https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-
 summary: Cisco gives engineer unlimited AI tokens to rewrite legacy code
 first_seen: '2026-10-31T01:36:31Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

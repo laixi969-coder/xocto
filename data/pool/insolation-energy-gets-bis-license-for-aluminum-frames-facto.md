@@ -23,7 +23,7 @@ summary: Insolation Energy Gets BIS License For Aluminum Frames Factory, Starts 
   2027 Launch Sahi
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

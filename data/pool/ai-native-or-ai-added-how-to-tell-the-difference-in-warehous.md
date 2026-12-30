@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMizAFBVV95cUxOS1ZSZ2xKdTMx
 summary: AI-Native or AI-Added? How to Tell the Difference in Warehouse Software SupplyChainBrain
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

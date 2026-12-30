@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMic0FVX3lxTE5fZ19TYzl0NnJn
 summary: Google Labs Pushes Gemini-Built Products Like CC Assistant Emergent
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

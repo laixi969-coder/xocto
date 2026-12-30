@@ -1,17 +1,22 @@
 ---
 slug: capstone-nasdaq-caps-launches-tephra-ai-software-subsidiary
-name: 'Capstone (NASDAQ: CAPS) Launches Tephra AI Software Subsidiary, Signs First Customer and Targets
-  20% of Run-Rate EBITDA by Year-End 2027'
+name: Tephra
 builder: ''
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 商业
+summary_zh: 'Capstone（NASDAQ: CAPS）新设AI软件子公司Tephra，已签首个客户，目标2027年底贡献20%运行率EBITDA。具体产品功能、目标行业与替代的旧工作流尚未公开。'
+inspiration: 上市矿企孵化AI子公司的模式值得关注：能源与矿业的数据管道一旦跑通，垂直AI软件可绕开通用模型竞争。切入点在Capstone现有客户群内的自动化报表与运营决策支持环节。
+summary_en: 'Capstone (NASDAQ: CAPS) spun off Tephra as an AI software subsidiary in Dec 2026, signed
+  its first customer, and targets 20% of run-rate EBITDA by end of 2027. Product scope, target industry,
+  and the old workflow it replaces remain undisclosed.'
+inspiration_en: Public resource companies spinning off AI subsidiaries signal a vertical software wave
+  in energy and mining. The entry point is automated reporting and operational decision support within
+  Capstone's existing customer base, bypassing general-purpose model competition.
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
+industries:
+- 能源与矿业
+industries_en:
+- Energy & Mining
 jobs: []
 jobs_en: []
 regions: []
@@ -23,7 +28,7 @@ summary: 'Capstone (NASDAQ: CAPS) Launches Tephra AI Software Subsidiary, Signs 
   20% of Run-Rate EBITDA by Year-End 2027 Business Wire'
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: watching
 sources:
 - newssearch
 sightings:
@@ -34,7 +39,7 @@ sightings:
   kind: news
 ---
 
-# Capstone (NASDAQ: CAPS) Launches Tephra AI Software Subsidiary, Signs First Customer and Targets 20% of Run-Rate EBITDA by Year-End 2027
+# Tephra
 
 Capstone (NASDAQ: CAPS) Launches Tephra AI Software Subsidiary, Signs First Customer and Targets 20% of Run-Rate EBITDA by Year-End 2027 Business Wire
 

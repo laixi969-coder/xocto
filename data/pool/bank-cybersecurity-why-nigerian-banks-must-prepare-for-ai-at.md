@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMingFBVV95cUxNOGNPcXNMUDJa
 summary: 'Bank Cybersecurity: Why Nigerian Banks Must Prepare for AI Attacks Innovation Village'
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

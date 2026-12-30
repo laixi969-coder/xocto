@@ -23,7 +23,7 @@ summary: 'Enterprise AI ROI in 2027: Five Customer Case Studies Reveal Hidden Co
   Challenges InfotechLead'
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

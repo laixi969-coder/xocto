@@ -1,6 +1,6 @@
 ---
 slug: teradyne-robotics-opens-bengaluru-rd-centre-to-accelerate-in
-name: Teradyne Robotics opens Bengaluru R&D centre to accelerate Indian manufacturer automation
+name: Teradyne Robotics
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcEx0NzhzS08w
 summary: Teradyne Robotics opens Bengaluru R&D centre to accelerate Indian manufacturer automation machinetools.economictimes.indiatimes.com
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Teradyne Robotics opens Bengaluru R&D centre to accelerate Indian manufacturer automation
+# Teradyne Robotics
 
 Teradyne Robotics opens Bengaluru R&D centre to accelerate Indian manufacturer automation machinetools.economictimes.indiatimes.com
 

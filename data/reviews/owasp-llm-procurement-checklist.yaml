@@ -1,0 +1,43 @@
+- id: req-initial-owasp-llm-procurement-checklist-2026-12-30
+  project_slug: owasp-llm-procurement-checklist
+  level: initial
+  reviewed_at: '2026-12-30T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 LLM 供应商合规评估的具体任务：将复杂标准逐项映射到供应商能力并输出差距报告；痛点刚性（标准多、更新快、手工易遗漏），当前替代（手工表格或外聘顾问）明确。工作流推理：输入为供应商资料与标准条目，动作是逐项自动比对，交付为结构化差距报告，闭环可核。
+    evidence_ids:
+    - ev-42e118f3c5ea0b41
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 40 分、1 条评论，无客户案例、无采用数据、无持续使用信号；无法确认已有团队将其纳入采购流程。
+    evidence_ids:
+    - ev-42e118f3c5ea0b41
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无商业模式说明；买方可能是内部采购团队（成本中心）或外聘合规顾问转售，但均未在公开材料中验证。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-42e118f3c5ea0b41
+  - gate: truth
+    status: supported
+    reason: 引用的 OWASP LLM v2.0 与 NIST AI 600-1 为真实、现行、权威标准；交付物（合规差距报告）结构确定、可复核，不存在安全或人工边界模糊问题。
+    evidence_ids:
+    - ev-42e118f3c5ea0b41
+  next_validation: AlIGNED Institute 官方仓库是否新增行业预填模板（金融、医疗）或按份收费的托管版本；若有，则确认其从参考工具转向可交付服务并出现首批付费用户。
+  market: ''
+  job: 企业采购经理或合规官在引入 LLM 供应商前，需将供应商能力逐项对照 OWASP LLM v2.0 与 NIST AI 600-1 评估标准，输出合规差距报告供管理层审批。
+  job_en: A procurement manager or compliance officer must map a candidate LLM vendor's capabilities against
+    OWASP LLM v2.0 and NIST AI 600-1 items, producing a compliance-gap report for executive sign-off.
+  pain: 标准条目多且更新快，手工用电子表格逐项比对耗时且易遗漏；缺乏统一工具导致不同部门评估口径不一致。
+  pain_en: Standards have many items that update frequently; manual spreadsheet mapping is slow and error-prone,
+    and inconsistent evaluation across departments is common.
+  current_alternative: 手动维护电子表格对照标准条目，或外聘合规顾问出具评估报告；小型团队则跳过正式评估直接选型。
+  current_alternative_en: Manually maintain a spreadsheet mapping vendor features to standard items, or
+    hire a compliance consultant for an assessment report; smaller teams skip formal evaluation and pick
+    vendors ad hoc.
+  usage_reason: 推断：相较手工表格，该工具将标准条目预填为结构化清单并通过 CLI 自动化比对，减少逐条手工填写的时间负担；因此强监管行业（金融、医疗）的采购团队在每次新供应商引入时会优先调用它生成差距报告。
+  usage_reason_en: 'Inference: compared to manual spreadsheets, this tool pre-fills standard items into
+    a structured checklist and automates comparison via CLI, reducing per-item manual effort; procurement
+    teams in regulated sectors would use it each time a new vendor is onboarded to generate a gap report.'

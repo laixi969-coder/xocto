@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519988.html
 summary: “Agent一天，地上一年”
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

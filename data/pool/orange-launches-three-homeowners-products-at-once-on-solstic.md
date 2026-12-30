@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWVFYlhTd0pW
 summary: Orange launches three homeowners products at once on Solstice platform FinTech Global
 first_seen: '2026-09-09T15:40:05Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

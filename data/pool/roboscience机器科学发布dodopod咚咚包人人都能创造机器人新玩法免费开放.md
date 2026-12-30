@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519999.html
 summary: 教机器人新本领，只需三步
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

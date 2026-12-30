@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGlIbE9JZGFm
 summary: AI Support Rollout Might Change The Case For Investing In Enphase Energy (ENPH) Simply Wall St
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: pb-fintech-invests-5-crore-in-subsidiary-pb-marketing-for-br
-name: PB Fintech Invests ₹5 Crore In Subsidiary PB Marketing For Broking Operations
+name: PB Fintech
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipgFBVV95cUxORnc1SHNMNXI4
 summary: PB Fintech Invests ₹5 Crore In Subsidiary PB Marketing For Broking Operations Sahi
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# PB Fintech Invests ₹5 Crore In Subsidiary PB Marketing For Broking Operations
+# PB Fintech
 
 PB Fintech Invests ₹5 Crore In Subsidiary PB Marketing For Broking Operations Sahi
 

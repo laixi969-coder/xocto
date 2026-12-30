@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wOUtjRlFqNk56
 summary: Uber联合创始人提出AI用户六项权利，批评巨头借安全监管巩固市场地位 凤凰网科技
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://subcode.studio
 summary: an electronic music studio where code and grid are the same
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

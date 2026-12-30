@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5hZjcxSTdfZndM
 summary: Boss Info yespress.io
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,43 @@
+- id: req-initial-invofox-field-provenance-2026-12-30
+  project_slug: invofox-field-provenance
+  level: initial
+  reviewed_at: '2026-12-30T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是发票数据提取后的溯源校验需求：AI 提取字段后，财务人员仍需逐行对照原文件确认每个数值的来源，Invofox 的 Field Provenance 将来源位置直接附加在提取结果上，减少了人工比对步骤。这是工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-f18e326b07b783ae
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料中未见用户评价、客户案例或采用规模数据，无法判断市场感知与共识程度。
+    evidence_ids:
+    - ev-f18e326b07b783ae
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或收费模式说明，无法判断是 to B SaaS 订阅、按发票量计费还是 to VC 融资驱动；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-f18e326b07b783ae
+  - gate: truth
+    status: insufficient
+    reason: 无交付案例、SLA 或可核验的准确率数据，无法确认溯源标注的可靠性及是否达到审计级交付标准。
+    evidence_ids:
+    - ev-f18e326b07b783ae
+  next_validation: 查看 Invofox 官网定价页或客户案例，确认收费模式（按发票量还是席位）、目标客户规模，以及是否有可引用的部署或复购数据。
+  market: ''
+  job: 应付账款专员在处理供应商发票时，将 PDF 或邮件发票交给系统提取金额、税号、供应商等字段，完成入账前的数据校验。
+  job_en: An AP specialist processes supplier invoices by submitting PDFs or emails to a system that extracts
+    amounts, tax IDs, and vendor fields, completing pre-posting data validation.
+  pain: AI 提取字段后无法追溯每个数值的原始位置，专员仍需逐行对照原发票人工核验，一张复杂发票核验耗时 5–15 分钟。
+  pain_en: After AI extraction, each value's original location is opaque; the specialist still cross-checks
+    every line against the source invoice, taking 5–15 minutes per complex document.
+  current_alternative: 手工放大发票截图逐字段比对，或使用无溯源功能的通用 OCR 工具后人工复核。
+  current_alternative_en: Manually zooming into invoice screenshots to compare fields one by one, or using
+    generic OCR tools without provenance and then manually re-verifying.
+  usage_reason: 推断：Invofox 在提取结果旁直接标注每个字段的来源区域，减少「提取→人工比对→确认」中的比对环节；对审计要求高的财务团队可显著缩短单张发票核验时间。缺少客户案例或留存数据，尚未验证是否真正进入日常流程。
+  usage_reason_en: 'Inference: Invofox annotates each extracted field with its source location, cutting
+    the manual cross-check step in the extract-verify-confirm loop; for audit-sensitive finance teams
+    this shortens per-invoice verification. Lacks customer cases or retention data, so daily workflow
+    adoption is unverified.'

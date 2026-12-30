@@ -1,0 +1,46 @@
+- id: req-initial-tencents-personal-ai-assistant-xiaoyuan-has-been-listed-on-a-2026-12-30
+  project_slug: tencents-personal-ai-assistant-xiaoyuan-has-been-listed-on-a
+  level: initial
+  reviewed_at: '2026-12-30T02:42:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 用户任务是跨小程序完成日常操作，痛点是碎片化切换，小源通过意图路由直接交付任务完成结果，结构上成立；买方为微信生态 C 端用户，具体付费模式未披露。
+    evidence_ids:
+    - ev-91139dfc49e009a2
+  - gate: consensus
+    status: insufficient
+    reason: 邀请码灰度阶段，公开用户评价、使用频次、留存数据均未披露，无法判断大众是否已将其纳入日常工作流。
+    evidence_ids:
+    - ev-91139dfc49e009a2
+  - gate: model
+    status: insufficient
+    reason: 无公开定价页；推断 C 端免费、通过微信生态流量或小程序开发者 API 调用间接变现，但未获官方确认。
+    evidence_ids:
+    - ev-91139dfc49e009a2
+  - gate: truth
+    status: insufficient
+    reason: 产品声称可调用全部微信小程序，但任务完成率、多步操作边界、失败回退机制等交付确定性指标未公开。
+    evidence_ids:
+    - ev-91139dfc49e009a2
+  next_validation: 邀请码解除后 1–2 周，查看应用商店公开评分与评论中是否出现具体任务完成/失败案例；同时检索微信小程序开发者文档确认小源可调用的 API 范围与限流策略。
+  market: ''
+  job: 微信重度用户每天需要在外卖、打车、挂号、缴费等数十个小程序之间切换完成任务，用自然语言对小源说出需求后，由 AI 代为路由并触发对应小程序的操作，省去逐个搜索和手动点击的步骤。
+  job_en: Heavy WeChat users who switch among dozens of mini-programs daily (food delivery, ride-hailing,
+    clinic booking, bill payment) describe their need in natural language to Xiaoyuan, which routes and
+    triggers the corresponding mini-program operation, eliminating the search-and-tap step for each one.
+  pain: 微信小程序生态有数千个应用但缺少统一的任务执行层；用户必须手动搜索、打开、逐项操作每个小程序，多任务场景下切换成本高且容易遗漏。
+  pain_en: The WeChat mini-program ecosystem contains thousands of apps but lacks a unified task-execution
+    layer; users must manually search, open, and operate each mini-program, making multi-task scenarios
+    costly and error-prone.
+  current_alternative: 手动在微信搜索栏逐个搜索小程序、打开后在界面内点击操作；或依赖好友推荐、收藏夹记忆；复杂需求靠人工拆解分步完成。
+  current_alternative_en: Manually searching the WeChat search bar for each mini-program, opening it and
+    tapping through the UI; relying on friend recommendations or saved shortcuts; breaking complex requests
+    into manual sub-steps.
+  usage_reason: （推断）相较手动搜索-打开-点击的三步旧流程，小源将意图解析和小程序路由压缩为一次对话，用户跳过「找哪个小程序」和「在界面里点哪里」两步；高频本地生活用户（每天 3 次以上跨小程序操作）会因省时而留用，但目前缺少留存和复购公开数据，持续使用仍待核验。
+  usage_reason_en: (Inferred) Compared to the manual search-open-tap flow, Xiaoyuan compresses intent
+    parsing and mini-program routing into one conversational turn, skipping the 'which app' and 'where
+    to tap' steps; high-frequency local-service users (3+ cross-app operations daily) would retain it
+    for time saved, but public retention and repeat-usage data remain unverified.

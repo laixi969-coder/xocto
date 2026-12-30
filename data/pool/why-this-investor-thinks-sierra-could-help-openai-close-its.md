@@ -22,7 +22,7 @@ summary: Why This Investor Thinks Sierra Could Help OpenAI Close Its Enterprise 
   TradingView
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

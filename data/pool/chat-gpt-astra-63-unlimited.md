@@ -24,7 +24,7 @@ summary: Chat GPT Astra 6.3 Unlimited is a desktop and web interface wrapper des
   sessions.
 first_seen: '2026-12-30T02:42:29Z'
 last_seen: '2026-12-30T02:42:29Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

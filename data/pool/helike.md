@@ -21,7 +21,7 @@ canonical_url: https://helike.io
 summary: A free evolution game in the browser, the game I loved and I wanted
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

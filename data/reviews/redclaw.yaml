@@ -1,0 +1,42 @@
+- id: req-initial-redclaw-2026-12-30
+  project_slug: redclaw
+  level: initial
+  reviewed_at: '2026-12-30T02:42:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 安全测试是刚性需求，旧流程是手动编写用例，痛点明确且重复发生。
+    evidence_ids:
+    - ev-51eb7b51d1e7989d
+  - gate: consensus
+    status: insufficient
+    reason: 46 星、4 fork，早期阶段，社区讨论量有限，持续采用信号不足。
+    evidence_ids:
+    - ev-51eb7b51d1e7989d
+  - gate: model
+    status: insufficient
+    reason: 开源 AGPL-3.0，未披露商业定价或 SaaS 订阅模式，买方路径不清。
+    evidence_ids:
+    - ev-51eb7b51d1e7989d
+  - gate: truth
+    status: insufficient
+    reason: 无实际部署案例或客户反馈，交付结果待核验。
+    evidence_ids:
+    - ev-51eb7b51d1e7989d
+  next_validation: 查看 公开代码仓库 仓库的 issue 与 discussion，确认是否有用户报告实际部署结果与漏洞发现案例。
+  market: ''
+  job: 安全工程师或开发团队在上线前，需针对目标系统手动编写攻击场景与测试用例，验证漏洞并输出红队报告。
+  job_en: Security engineers or dev teams must manually write attack scenarios and test cases against
+    a target system pre-launch to verify vulnerabilities and produce a red-team report.
+  pain: 手动编写用例覆盖不全，攻击路径依赖个人经验，周期长且易遗漏。
+  pain_en: Manually written cases have incomplete coverage; attack paths depend on individual experience,
+    cycles are long, and gaps are common.
+  current_alternative: 使用 Burp Suite、OWASP ZAP 等工具手动配置扫描，再人工分析结果。
+  current_alternative_en: Using Burp Suite, OWASP ZAP, or similar tools for manual scan configuration,
+    then human analysis of results.
+  usage_reason: 推断：相较手动配置扫描工具，RedClaw 通过 AI 自动生成攻击路径与用例，减少用例编写与分析的时间负担，因此无专职红队人员的开发团队会选择它。当前缺少实际部署反馈。
+  usage_reason_en: 'Inferred: compared to manual scan configuration, RedClaw auto-generates attack paths
+    and cases via AI, reducing case-writing and analysis time; dev teams without dedicated red-team staff
+    would choose it. No deployment feedback yet.'

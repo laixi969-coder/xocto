@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ud3FnYkZvVVVh
 summary: AI魔法对轰：企业用AI折磨消费者，人类客服被用户AI逼疯 凤凰网科技
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNTdTMjFpUi1R
 summary: How To Make Your Website Clone-resistant Without Sacrificing SEO Or AI Visibility Legal 500
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

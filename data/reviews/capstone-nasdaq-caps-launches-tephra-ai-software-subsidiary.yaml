@@ -1,0 +1,40 @@
+- id: req-initial-capstone-nasdaq-caps-launches-tephra-ai-software-subsidiary-2026-12-30
+  project_slug: capstone-nasdaq-caps-launches-tephra-ai-software-subsidiary
+  level: initial
+  reviewed_at: '2026-12-30T02:42:56Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 无法从现有公开材料确定Tephra解决什么具体用户需求或痛点，'AI软件'描述过于宽泛，不满足价值关最低门槛
+    evidence_ids:
+    - ev-48d848e49e3dceb9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一个客户签署记录，无公开用户规模、增长曲线或社区讨论
+    evidence_ids:
+    - ev-48d848e49e3dceb9
+  - gate: model
+    status: insufficient
+    reason: 定价、收费模式与买方角色均未披露；20% EBITDA目标是财务指标而非商业模式说明
+    evidence_ids:
+    - ev-48d848e49e3dceb9
+  - gate: truth
+    status: challenged
+    reason: 未进入：价值关不成立，无法判断交付是否确定
+    evidence_ids:
+    - ev-48d848e49e3dceb9
+  next_validation: 检索Capstone 2026年10-Q或年报中Tephra分部收入披露，以及Tephra独立官网或首个客户案例页
+  market: ''
+  job: 推断：Tephra可能面向能源/矿业企业的自动化分析与决策支持场景，具体使用者、处理材料与任务尚未公开
+  job_en: 'Inferred: Tephra may serve energy/mining enterprises for automated analytics and decision support;
+    specific users, materials, and tasks are not yet public'
+  pain: 尚未公开具体痛点；推断为Capstone现有业务中人工整理数据、生成报表与辅助运营决策的环节
+  pain_en: No specific pain point disclosed yet; inferred to be manual data compilation, report generation,
+    and operational decision support in Capstone's existing operations
+  current_alternative: 推断：Capstone现有内部工具或人工流程
+  current_alternative_en: 'Inferred: Capstone''s existing internal tools or manual processes'
+  usage_reason: 证据不足：仅有签署首个客户的事实，无法推断该客户选择Tephra而非现有工具的具体原因，也缺少留存或重复使用信号
+  usage_reason_en: 'Insufficient evidence: only a signed first customer; the specific reason the customer
+    chose Tephra over existing tools is undocumented, and no retention or repeat-use signal is available'

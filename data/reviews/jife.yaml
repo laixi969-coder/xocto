@@ -1,0 +1,44 @@
+- id: req-initial-jife-2026-12-30
+  project_slug: jife
+  level: initial
+  reviewed_at: '2026-12-30T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决海外观众看日剧时无实时英文字幕的具体痛点，旧流程（找字幕文件、等官方翻译）明确存在且体验断裂。
+    evidence_ids:
+    - ev-90d5361cd0d6a0b8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条产品发布信息，无用户评价、下载量、社区持续讨论或环比增长证据。
+    evidence_ids:
+    - ev-90d5361cd0d6a0b8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费方，观众、频道方或 Google TV 平台谁买单不清楚，此为判断非已验证事实。
+    evidence_ids:
+    - ev-90d5361cd0d6a0b8
+  - gate: truth
+    status: insufficient
+    reason: 未披露字幕延迟、准确率或语言覆盖范围，实时交付确定性无法核验。
+    evidence_ids:
+    - ev-90d5361cd0d6a0b8
+  next_validation: 核验 Jife 官方页面或 Google TV 应用商店是否已上线、是否提供定价或免费试用入口，以及是否有公开的用户评价或观看时长数据。
+  market: ''
+  job: 海外观众（主要在北美）在 Google TV 上看日剧或日本综艺节目时，面对无英文字幕的日语原始音频，需要实时可读的英文翻译来跟上剧情。
+  job_en: Overseas viewers (mainly in North America) watching Japanese dramas or variety shows on Google
+    TV face raw Japanese audio without English subtitles and need real-time readable translation to follow
+    the plot.
+  pain: 现有替代是手动下载并加载粉丝字幕组上传的 SRT 文件、等待官方翻译上线（通常延迟数天到数周），且 Google TV 缺乏原生多字幕切换，体验断裂。
+  pain_en: Current alternatives are manually loading fan-sub SRT files or waiting days to weeks for official
+    translations, and Google TV lacks native multi-subtitle switching, creating a broken experience.
+  current_alternative: 手动下载并加载粉丝字幕文件；等待官方翻译或配音上线；用另一块设备对照读日语字幕。
+  current_alternative_en: Manually downloading and loading fan subtitle files; waiting for official dubs
+    or subs to release; using a second device to read Japanese subtitles.
+  usage_reason: 推断：相较手动找字幕文件并加载对齐，Jife 在观看时自动在画面上叠加英文字幕，消除了找文件、加载、对齐时间轴三步，观众坐下即可看。缺少留存与复购证据，无法确认已留在日常观影流程中。
+  usage_reason_en: 'Inferred: compared to manually finding, loading, and time-aligning subtitle files,
+    Jife auto-generates English subtitles overlaid on screen during playback, eliminating three steps
+    so viewers can sit and watch. No retention or repeat-use evidence confirms adoption into daily viewing
+    routines.'

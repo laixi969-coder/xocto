@@ -1,0 +1,44 @@
+- id: req-initial-coforge-connects-nexa-and-nuuron-to-advance-insurance-automa-2026-12-30
+  project_slug: coforge-connects-nexa-and-nuuron-to-advance-insurance-automa
+  level: initial
+  reviewed_at: '2026-12-30T02:42:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 具体要解决的保险运营任务、对应痛点和现有替代行为均未在报道中披露，无法判断价值结构是否成立
+    evidence_ids:
+    - ev-eef8cf6df82cea38
+  - gate: consensus
+    status: insufficient
+    reason: 报道仅为主标题级信息，无用户评价、客户案例或采用数据
+    evidence_ids:
+    - ev-eef8cf6df82cea38
+  - gate: model
+    status: insufficient
+    reason: 未披露定价模式、买方类型（to B / to C / to G）或收费结构
+    evidence_ids:
+    - ev-eef8cf6df82cea38
+  - gate: truth
+    status: insufficient
+    reason: 无法核验 NEXA 与 Nuuron 各自功能边界、保险代理的交付确定性或合规安全边界
+    evidence_ids:
+    - ev-eef8cf6df82cea38
+  next_validation: 检索 Coforge 官网或 NEXA/Nuuron 产品文档，确认保险代理的具体输入（保单条款、理赔材料）、执行动作（自动分类、条款匹配、风险评分）和交付物（核保结论、理赔建议），以及是否已有公开客户部署案例。
+  market: ''
+  job: 保险运营团队（理赔、核保或合规岗位）在案件处理高峰期需完成分类、信息提取和初步判定，具体场景与材料类型在现有报道中未披露。
+  job_en: Insurance operations teams (claims, underwriting, or compliance) need to classify, extract information,
+    and make preliminary judgments during case surges; specific scenarios and material types are not disclosed
+    in available reporting.
+  pain: 具体痛点未在材料中描述；推断保险运营仍依赖人工逐案处理，但无法确认哪一步耗时最长或错误率最高。
+  pain_en: 'Specific pain points are not described in the material; inference: insurance operations still
+    rely on manual case-by-case processing, but which step is most time-consuming or error-prone cannot
+    be confirmed.'
+  current_alternative: 现有替代方式未披露；通常为人工逐案审查或既有保险核心系统的规则引擎，具体流程待核验。
+  current_alternative_en: Current alternatives are not disclosed; typically manual case-by-case review
+    or rule engines in existing insurance core systems, specific workflow to be verified.
+  usage_reason: 无法从现有材料建立因果链：Coforge 通过 NEXA + Nuuron 整合具体减少哪一步负担、改善哪项可核对结果均未说明，用户选择动机待核验。
+  usage_reason_en: 'Cannot establish a causal chain from available material: which specific step Coforge
+    reduces via NEXA + Nuuron integration, or which verifiable outcome it improves, is not stated. User
+    adoption motivation remains to be verified.'

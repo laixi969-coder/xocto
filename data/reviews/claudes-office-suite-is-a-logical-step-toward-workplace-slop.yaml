@@ -1,0 +1,42 @@
+- id: req-initial-claudes-office-suite-is-a-logical-step-toward-workplace-slop-2026-12-30
+  project_slug: claudes-office-suite-is-a-logical-step-toward-workplace-slop
+  level: initial
+  reviewed_at: '2026-12-30T02:42:49Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决知识工作者从AI对话到可交付办公文档的断裂环节，产出文档、表格、幻灯片是每日高频刚性任务
+    evidence_ids:
+    - ev-33dc751981481858
+  - gate: consensus
+    status: supported
+    reason: Claude已是大规模使用的通用AI助手，办公套件功能上线即获The Verge等媒体评测，用户基础已建立
+    evidence_ids:
+    - ev-33dc751981481858
+  - gate: model
+    status: supported
+    reason: Anthropic通过Claude订阅与API收费，办公套件作为功能增强提升粘性；推断不单独收费，判断非已验证事实
+    evidence_ids:
+    - ev-33dc751981481858
+  - gate: truth
+    status: supported
+    reason: 文档、表格、幻灯片为确定性交付物，用户可立即验证输出质量，无需额外数据管道或人工复核环节
+    evidence_ids:
+    - ev-33dc751981481858
+  next_validation: 跟踪Claude办公套件上线后的官方更新日志或社区讨论，确认是否独立计费或仍含在现有订阅内
+  market: ''
+  job: 知识工作者在Claude对话中需要产出可分享的文档、表格或幻灯片时，直接在对话流内完成创建与编辑，交付Office格式文件
+  job_en: Knowledge workers who need shareable docs, sheets, or slides while in Claude's conversation
+    complete creation and editing in-conversation, delivering Office-format files
+  pain: 此前需在聊天工具与Office或Google Docs之间来回切换，复制粘贴内容，重新排版，丢失对话上下文
+  pain_en: Previously users had to switch between a chat tool and Office/Google Docs, copy-paste content,
+    reformat, and lose conversational context
+  current_alternative: 手动在Microsoft Office或Google Workspace中创建文档，或用其他AI生成文本后粘贴进PPT再手动排版
+  current_alternative_en: Manually creating documents in Microsoft Office or Google Workspace, or generating
+    text in another AI and pasting it into slides for manual layout
+  usage_reason: 相较旧做法，Claude将生成内容与排版交付合并在同一对话流内，减少切换与复制步骤；推断已深度使用Claude进行日常工作的团队会自然转向此功能，但缺乏客户案例或留存数据证明长期采用
+  usage_reason_en: Compared to the old workflow, Claude merges content generation and layout delivery
+    in one conversation, reducing switching and copy-paste steps; inferred that teams already using Claude
+    daily will naturally adopt this, but no customer case or retention data confirms long-term adoption

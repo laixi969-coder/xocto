@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/stint
 summary: A headless browser in Rust for scripts, crawlers and agents
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

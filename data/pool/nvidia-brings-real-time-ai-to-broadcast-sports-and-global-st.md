@@ -24,7 +24,7 @@ summary: At the IBC conference, running Sept. 11-14 in Amsterdam, the creative, 
   exhibitions in 14+ halls and outdoor spaces, with over 600 speakers […]
 first_seen: '2026-09-09T16:00:42Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

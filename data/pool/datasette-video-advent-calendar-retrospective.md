@@ -32,7 +32,7 @@ summary: 'From December 1st to 25th I published a short daily video illustrating
   myself to make one per day'
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

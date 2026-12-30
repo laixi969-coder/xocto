@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQczV5WVF0RmFq
 summary: 'AI startup valuations cool in the US and India''s VCs are watching: Stellaris’ Alok Goyal Livemint'
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

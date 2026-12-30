@@ -1,0 +1,41 @@
+- id: req-initial-dined-2026-12-30
+  project_slug: dined
+  level: initial
+  reviewed_at: '2026-12-30T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 就餐记忆整理是高频轻度痛点，照片即输入、结构化记录即交付，任务闭环清晰；痛点刚性中等（非必须但改善体验）。
+    evidence_ids:
+    - ev-fed31fb21c106f16
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 5 个点赞、3 条评论，无用户留存或重复记录证据。
+    evidence_ids:
+    - ev-fed31fb21c106f16
+  - gate: model
+    status: insufficient
+    reason: 产品页未见定价或订阅方案，付费路径未明。
+    evidence_ids:
+    - ev-fed31fb21c106f16
+  - gate: truth
+    status: insufficient
+    reason: AI 识别菜品与场景的准确率、结构化输出的完整度均未披露，交付确定性不明。
+    evidence_ids:
+    - ev-fed31fb21c106f16
+  next_validation: 官方产品页是否公布 AI 识别菜品与场景的具体准确率，以及用户留存或重复记录数据
+  market: ''
+  job: 美食爱好者探店后希望记录菜品、环境与评分，但手动填写繁琐，照片散落相册无法快速检索。
+  job_en: Food enthusiasts want to log dishes, ambience, and ratings after dining out, but manual entry
+    is tedious and photos are scattered across albums with no quick retrieval.
+  pain: 照片积累后难以回忆具体餐厅与菜品细节；手动记录耗时，多数人拍完即忘。
+  pain_en: After photos accumulate, recalling specific restaurant and dish details is difficult; manual
+    logging is time-consuming and most people forget after snapping.
+  current_alternative: 手机相册随意翻找；在 UGC 平台手动发帖记录；纸质美食手帐。
+  current_alternative_en: Scrolling phone photo albums; manually posting on UGC platforms; paper food
+    journals.
+  usage_reason: 推断：相较手动发帖或翻相册，拍完照即自动生成结构化记录，省去回忆与填写步骤；适合高频探店但懒得写长文的用户。
+  usage_reason_en: 'Inference: versus manual posting or album scrolling, a photo auto-generates a structured
+    record, eliminating recall and entry steps; suited for frequent diners who skip writing long posts.'

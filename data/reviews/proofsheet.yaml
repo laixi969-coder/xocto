@@ -1,0 +1,42 @@
+- id: req-initial-proofsheet-2026-12-30
+  project_slug: proofsheet
+  level: initial
+  reviewed_at: '2026-12-30T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决视频剪辑中手动操作重复、耗时的痛点，旧流程是手动时间线操作，痛点刚性。
+    evidence_ids:
+    - ev-cb07ccb9b749b709
+  - gate: consensus
+    status: insufficient
+    reason: 7 个 HN 投票、0 评论，社区讨论量极低，无法判断是否被广泛感知。
+    evidence_ids:
+    - ev-cb07ccb9b749b709
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，无法判断谁付钱及如何收费。
+    evidence_ids:
+    - ev-cb07ccb9b749b709
+  - gate: truth
+    status: insufficient
+    reason: 开源项目，具体操作边界与交付物仍待核验，无实际部署案例。
+    evidence_ids:
+    - ev-cb07ccb9b749b709
+  next_validation: 查看 公开代码仓库 仓库的 issue 与 discussion，确认是否有用户报告用它完成完整剪辑项目并分享交付结果。
+  market: ''
+  job: 视频剪辑师或独立创作者在剪辑项目中，面对多轨时间线，需手动完成剪切、转场、字幕标注等操作，最终交付可播放的成片片段。
+  job_en: Video editors or solo creators working on multi-track timelines must manually perform cuts,
+    transitions, and subtitle annotation to deliver a playable clip.
+  pain: 手动逐帧操作耗时且重复，标注与粗剪环节占项目周期的大部分时间。
+  pain_en: Manual frame-by-frame operations are time-consuming and repetitive; annotation and rough-cut
+    stages consume most of the project cycle.
+  current_alternative: 使用 Premiere、DaVinci Resolve 等工具手动操作时间线，配合外部笔记做标注。
+  current_alternative_en: Using Premiere, DaVinci Resolve, or similar tools to manually manipulate timelines,
+    with external notes for annotation.
+  usage_reason: 推断：相较手动操作时间线，Proofsheet 通过自然语言指令直接执行编辑动作，减少逐帧手动调整的时间负担，因此追求快速出粗剪的独立创作者会选择它。当前缺少留存或复购证据。
+  usage_reason_en: 'Inferred: compared to manual timeline manipulation, Proofsheet executes edit actions
+    via natural-language commands, reducing frame-by-frame adjustment time; solo creators seeking quick
+    rough cuts would choose it. No retention or repeat-use evidence yet.'

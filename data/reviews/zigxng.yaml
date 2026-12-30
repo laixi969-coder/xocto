@@ -1,0 +1,42 @@
+- id: req-initial-zigxng-2026-12-30
+  project_slug: zigxng
+  level: initial
+  reviewed_at: '2026-12-30T02:42:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多引擎搜索聚合在 agent 工具层是结构性需求：单一引擎有偏差与覆盖盲区，现有替代（手写多 API 脚本）维护成本高且格式不统一，痛点明确且频率随 agent 搜索调用量线性增长。
+    evidence_ids:
+    - ev-e9ec83af54da1708
+    - ev-fc8481d77d035802
+  - gate: consensus
+    status: insufficient
+    reason: 仅 44 星标、6 个 fork，无用户评价、客户案例或公开部署报告；无法确认是否有人在 agent 搜索栈中持续使用，关注度不足以构成共识信号。
+    evidence_ids:
+    - ev-fc8481d77d035802
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收入模式披露。买方可能是 agent 基础设施团队或独立开发者，这是判断而非已验证事实；未明确 to C 还是 to B 付费路径。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 排名合并质量、各引擎实际覆盖、延迟与可用性缺乏独立基准测试或用户报告，交付确定性未验证。
+    evidence_ids: []
+  next_validation: 检查该开源代码仓库的 issue 与 discussion 中是否出现用户报告实际部署场景、引擎覆盖范围或排名质量反馈，以判断是否已有 agent 搜索栈将其纳入生产工作流。
+  market: ''
+  job: AI agent 开发者在构建搜索增强型 agent 时，需要让 agent 在本地终端同时查询多个搜索引擎并获取统一排名结果，以替代单一引擎的偏差。
+  job_en: AI agent developers building search-augmented agents need a local terminal tool that queries
+    multiple search engines simultaneously and returns a unified ranking, replacing single-engine bias.
+  pain: 现有做法是分别调用各搜索引擎 API、自行处理返回格式差异并手动合并排名，胶水代码维护成本高且各引擎结果覆盖不同。
+  pain_en: Current approach requires calling each search engine API separately, handling differing response
+    formats, and manually merging rankings, leading to high glue-code maintenance and uneven engine coverage.
+  current_alternative: 开发者自行编写脚本分别调用 Bing、DuckDuckGo 等搜索 API，手动解析不同返回格式并合并结果。
+  current_alternative_en: Developers write custom scripts to call individual search APIs (Bing, DuckDuckGo,
+    etc.), parse differing response formats, and merge results manually.
+  usage_reason: （推断）相较手写多引擎调用脚本，该工具将多引擎调用与排名合并封装为一条命令，减少 agent 开发者搭建搜索层时约七成的胶水代码维护量，因此 agent 基础设施团队在需要多源搜索时会选择它。
+  usage_reason_en: (Inference) Compared to hand-written multi-engine scripts, the tool encapsulates multi-engine
+    calls and ranking merge into one command, cutting roughly 70 percent of glue-code maintenance when
+    building a search layer for agents, so agent infrastructure teams needing multi-source search would
+    choose it.

@@ -24,7 +24,7 @@ summary: '### Patch Changes
   - ai@6.0.356'
 first_seen: '2026-12-30T02:42:29Z'
 last_seen: '2026-12-30T02:42:29Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

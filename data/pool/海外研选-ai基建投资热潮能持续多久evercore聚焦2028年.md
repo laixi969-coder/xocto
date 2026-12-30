@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiRkFVX3lxTFBMOHJ1NkxVTWgy
 summary: 海外研选 | AI基建投资热潮能持续多久？Evercore聚焦2028年 财联社电报
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: xpeng-ceo-says-humanoid-robots-could-become-more-profitable
-name: XPeng CEO says humanoid robots could become more profitable than its cars
+name: XPeng Humanoid Robotics
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the c
   business to generate more profit than its automotive business within three to four years.
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# XPeng CEO says humanoid robots could become more profitable than its cars
+# XPeng Humanoid Robotics
 
 XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
 

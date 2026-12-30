@@ -1,6 +1,6 @@
 ---
 slug: vessla-raises-33m-arcticstartup
-name: Vessla Raises $3.3M - ArcticStartup
+name: Vessla
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zZ3c1VklQQmdl
 summary: Vessla Raises $3.3M - ArcticStartup ArcticStartup
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Vessla Raises $3.3M - ArcticStartup
+# Vessla
 
 Vessla Raises $3.3M - ArcticStartup ArcticStartup
 

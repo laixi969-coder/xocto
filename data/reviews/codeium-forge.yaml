@@ -1,0 +1,42 @@
+- id: req-initial-codeium-forge-2026-12-30
+  project_slug: codeium-forge
+  level: initial
+  reviewed_at: '2026-12-30T02:42:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 产品描述'从提示规格生成编码代理'未能清晰界定具体痛点、旧工作流与交付标准。Windows 专属构建的理由不明，无法还原一个刚性的不采用代价。
+    evidence_ids:
+    - ev-2102f1794b565e43
+  - gate: consensus
+    status: insufficient
+    reason: 500 关注但 0 分支、0 未关闭议题，关注度与参与度严重不匹配，无客户案例或团队采用信号。
+    evidence_ids:
+    - ev-2102f1794b565e43
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页或商业化路径。Windows 构建限制进一步收窄潜在买方，付费主体不明。
+    evidence_ids:
+    - ev-2102f1794b565e43
+  - gate: truth
+    status: challenged
+    reason: '''生成、测试并部署''是强承诺，但生成机制、测试标准与部署目标在公开材料中未说明，交付确定性无法验证。'
+    evidence_ids:
+    - ev-2102f1794b565e43
+  next_validation: 检查 codeium-forge 开源仓库 README 与 issue 区是否出现具体使用案例、部署文档或扩展到非 Windows 平台的路线图。
+  market: ''
+  job: 开发团队需要从自然语言规格文件批量生成、测试并部署定制化编码代理，替代手工编写代理行为配置。
+  job_en: Dev teams that need to batch-generate, test, and deploy customized coding agents from natural-language
+    spec files instead of hand-writing agent behavior configs.
+  pain: 手工编写编码代理逻辑冗长且难以维护，但具体痛点强度、频率与不解决的后果在公开材料中未见描述。
+  pain_en: Hand-writing coding agent logic is verbose and hard to maintain, but specific pain intensity,
+    frequency, and consequences of inaction are not described in public materials.
+  current_alternative: 使用现有代理框架手工配置代理行为，或在 Windows 环境外手动部署代理。
+  current_alternative_en: Using existing agent frameworks to manually configure agent behavior, or deploying
+    agents outside Windows manually.
+  usage_reason: 推断：若团队确实需要从规格文件批量生成代理，该产品可省去手工编写步骤。但 500 关注与 0 分支、0 议题的组合表明社区实际采用极低，尚不能判断用户是否真正选择并保留该产品。
+  usage_reason_en: 'Inferred: if teams genuinely need to batch-generate agents from spec files, this product
+    could save manual authoring. But 500 stars with 0 forks and 0 issues indicates very low real community
+    adoption; cannot yet determine whether users actually choose and retain this product.'

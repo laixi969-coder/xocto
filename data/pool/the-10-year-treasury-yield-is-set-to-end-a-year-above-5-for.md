@@ -22,7 +22,7 @@ summary: The 10-year Treasury yield is set to end a year above 5% for the first 
   Fortune
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

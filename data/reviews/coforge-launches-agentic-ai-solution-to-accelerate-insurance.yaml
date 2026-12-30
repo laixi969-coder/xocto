@@ -1,0 +1,42 @@
+- id: req-initial-coforge-launches-agentic-ai-solution-to-accelerate-insurance-2026-12-30
+  project_slug: coforge-launches-agentic-ai-solution-to-accelerate-insurance
+  level: initial
+  reviewed_at: '2026-12-30T02:42:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 跨国保险多市场上线需逐国合规与参数配置，是刚性行业流程；Coforge 声称以 agentic AI 加速该环节，需求结构成立。具体交付形态与自动化边界未披露，价值判断基于行业结构推理。
+    evidence_ids:
+    - ev-104d0a4de5f97500
+  - gate: consensus
+    status: insufficient
+    reason: 无客户案例、用户反馈或公开采用数据可核验，无法判断市场感知与共识程度。
+    evidence_ids:
+    - ev-104d0a4de5f97500
+  - gate: model
+    status: insufficient
+    reason: 无定价页与买方信息。推断 to B（保险集团产品与 IT 团队），但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-104d0a4de5f97500
+  - gate: truth
+    status: insufficient
+    reason: 无交付结果、部署案例或留存证据，无法验证 agentic AI 是否确定性完成跨市场配置。
+    evidence_ids:
+    - ev-104d0a4de5f97500
+  next_validation: Coforge 官网产品页或首个保险集团部署文档中披露的 agentic AI 具体执行步骤、人工审核节点与客户名称。
+  market: ''
+  job: 跨国保险集团产品运营团队在将新产品推向新市场时，需逐国完成合规文档适配、精算参数配置与渠道上线
+  job_en: Multinational insurer product-ops teams launching new products into new markets, requiring per-country
+    compliance doc adaptation, actuarial parameter setup, and channel go-live
+  pain: 人工逐国配置合规与产品参数周期长（推断 4 至 12 周每市场），各国监管差异大，出错代价高
+  pain_en: Manual per-country compliance and parameter setup is slow (inferred 4-12 weeks per market)
+    with high error cost due to regulatory differences
+  current_alternative: 精算师与合规团队手工操作各市场保单管理系统，逐条核对当地监管要求
+  current_alternative_en: Actuaries and compliance staff manually operate per-market policy systems, checking
+    local regulatory requirements item by item
+  usage_reason: 推断：若 Coforge 的 agentic AI 能自动完成合规映射与参数配置，可将单市场上线准备从数周压缩至数天，保险集团在新增市场扩张时优先选择自动化方案。当前无用户反馈支持，仅为结构推理。
+  usage_reason_en: 'Inferred: if Coforge''s agentic AI automates compliance mapping and parameter setup,
+    per-market launch prep drops from weeks to days; insurers expanding would prefer the automated path.
+    No user feedback yet; structural inference only.'

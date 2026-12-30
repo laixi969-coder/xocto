@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAybG9kYmVQbnc2
 summary: ATVANTAGE - Enterprise IT consulting yespress.io
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

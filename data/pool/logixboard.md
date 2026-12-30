@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiREFVX3lxTE1RWXl1VTVXUG81
 summary: Logixboard yespress.io
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

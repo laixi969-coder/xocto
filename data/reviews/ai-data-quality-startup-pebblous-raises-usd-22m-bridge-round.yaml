@@ -1,0 +1,45 @@
+- id: req-initial-ai-data-quality-startup-pebblous-raises-usd-22m-bridge-round-2026-12-30
+  project_slug: ai-data-quality-startup-pebblous-raises-usd-22m-bridge-round
+  level: initial
+  reviewed_at: '2026-12-30T02:42:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 工作流推理：数据质量是 ML 管线的刚性前置条件，不解决则模型效果不可控；现有替代（临时脚本、通用 BI）确实存在且效率低。具体产品机制未公开，判断基于问题结构而非产品证据。
+    evidence_ids:
+    - ev-6c0b5b728c6ee931
+  - gate: consensus
+    status: insufficient
+    reason: 无公开用户评价、采用数据或社区讨论。220 万美元桥轮说明早期投资人看到信号，但桥轮本身不等同于用户共识。
+    evidence_ids:
+    - ev-6c0b5b728c6ee931
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价模式、买方角色或营收结构。桥轮融资暗示 to B SaaS 或按量计费的可能，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-6c0b5b728c6ee931
+  - gate: truth
+    status: insufficient
+    reason: 无客户案例、交付质量数据或公开部署文档。无法确认产品是否已确定性交付可核对的结果。
+    evidence_ids:
+    - ev-6c0b5b728c6ee931
+  next_validation: 查找 Pebblous 官网产品文档或 demo，确认其数据校验的具体输入源、自动规则/模型检测动作、交付物（报告或自动修复）以及是否已有公开客户案例。
+  market: ''
+  job: 数据工程师或 ML 工程师在模型训练前或上线后，需要校验数据集中的标签错误、分布漂移与格式不一致，确保输入管线的数据质量达到模型可接受阈值。
+  job_en: Data or ML engineers must validate datasets for label errors, distribution drift, and schema
+    inconsistencies before model training or in production, ensuring input quality meets model-acceptable
+    thresholds.
+  pain: 人工抽检覆盖率低、临时脚本不可复用、企业 BI 工具未针对 ML 数据特征设计；数据问题往往在模型效果异常时才被发现，定位与修复周期长。
+  pain_en: Manual spot-checks have low coverage, ad-hoc scripts are not reusable, and enterprise BI tools
+    are not designed for ML data patterns. Data issues often surface only after model performance degrades,
+    making diagnosis and fix cycles long.
+  current_alternative: 人工 SQL 查询抽检、团队内部临时 Python 校验脚本、通用数据治理平台（如 Collibra、Alation）以及模型效果回退后的事后排查。
+  current_alternative_en: Manual SQL spot-checks, in-house ad-hoc Python validation scripts, general data-governance
+    platforms (Collibra, Alation), and post-hoc debugging after model performance regressions.
+  usage_reason: 推断：相较临时脚本与通用 BI 工具，若 Pebblous 提供针对 ML 数据特征的自动校验规则与漂移告警，工程师可将日常抽检从数小时手工操作缩短为持续自动监控，减少模型上线后因数据问题导致的回滚。具体产品机制与交付物尚未在公开材料中确认。
+  usage_reason_en: 'Inferred: compared to ad-hoc scripts and general BI tools, if Pebblous offers ML-specific
+    automated validation rules and drift alerts, engineers can reduce daily spot-checks from hours of
+    manual work to continuous automated monitoring, cutting rollback incidents caused by data issues.
+    Its specific mechanism and deliverables remain unconfirmed in public materials.'

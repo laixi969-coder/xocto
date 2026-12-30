@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3UnVHbUtMaWFq
 summary: 上海精智魏杰：“工厂原生”开启工业AI智能体新时代 东方财富
 first_seen: '2026-09-09T14:59:45Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,44 @@
+- id: req-initial-claudus-2026-12-30
+  project_slug: claudus
+  level: initial
+  reviewed_at: '2026-12-30T02:42:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 终端编码代理的变更审阅是高频痛点：多 agent 并行时肉眼逐行 diff 易漏、会话切换打断心流。Claudus 把变更可视化并支持并行展示，结构上替代了终端手动审阅步骤。（工作流结构推理，非用户口述）
+    evidence_ids:
+    - ev-189b682a6acd084a
+  - gate: consensus
+    status: insufficient
+    reason: 开源社区活跃度指标 309，尚无公开用户评价、复购或持续使用数据；无法确认已有多人将其留在日常编码工作流中。
+    evidence_ids:
+    - ev-189b682a6acd084a
+  - gate: model
+    status: insufficient
+    reason: 项目为免费开源，未披露付费路径或商业模式；买方可能是使用 Claude Code 的开发团队，但具体谁付钱、按什么计价尚不清楚。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-189b682a6acd084a
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺'看到每一步、检查每处变更'，但具体交付粒度（行级 diff、文件级摘要、还是可运行预览）与人工确认边界在公开材料中未展开；安全边界（自动提交 vs 人工审批）待核验。
+    evidence_ids:
+    - ev-189b682a6acd084a
+  next_validation: Claudus 官方仓库中发布的首个客户案例或使用数据公告，或独立开发者在技术社区发布的实际多 agent 并行审阅体验记录。
+  market: ''
+  job: 后端或全栈开发者在本地终端运行 Claude Code 代理完成重构或新功能，需逐行审阅代理产出的代码变更并管理多个并行 agent 会话
+  job_en: Backend or full-stack developers running Claude Code agents locally for refactoring or new features,
+    needing to review each agent's code changes line-by-line while managing multiple parallel sessions
+  pain: 纯终端下 diff 审查靠肉眼逐行对比，多 agent 并行时会话切换频繁、易漏看改动，人工确认成本高且难以追踪哪个 agent 改了什么
+  pain_en: In pure terminal, diff review relies on manual line-by-line comparison; parallel agents cause
+    frequent session switching and missed changes, making human confirmation costly and hard to trace
+    per agent
+  current_alternative: 在终端用 git diff 逐行阅读，手动切换 agent 窗口，在 IDE 中人工确认每处改动后提交
+  current_alternative_en: Reading git diff line-by-line in terminal, manually switching agent windows,
+    confirming each change in an IDE before committing
+  usage_reason: （推断）相较终端逐行读 diff，Claudus 把每步变更以图形面板呈现并支持多代理并行展示，减少会话切换与遗漏审查的负担；需同时跑多个编码代理的开发者在审阅阶段会优先选择可视化面板。缺少用户留存或付费数据，持续采用未核验。
+  usage_reason_en: (Inferred) vs. reading diffs line-by-line in terminal, Claudus presents each change
+    in a visual panel with parallel multi-agent display, reducing session-switching and missed-review
+    burden; developers running multiple agents would favor a visual review stage. No retention or payment
+    data; sustained adoption unverified.

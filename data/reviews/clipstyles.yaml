@@ -1,0 +1,43 @@
+- id: req-initial-clipstyles-2026-12-30
+  project_slug: clipstyles
+  level: initial
+  reviewed_at: '2026-12-30T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 短视频创作者手动剪辑时间轴、转场、字幕是高频且耗时操作，意图驱动出片结构上替代了手动剪辑环节。（工作流结构推理；产品描述仅一行，交付细节未展开）
+    evidence_ids:
+    - ev-98a9c90e610c103f
+  - gate: consensus
+    status: insufficient
+    reason: 产品刚上线，无公开用户评价、使用数据或客户案例；无法判断是否已有人将其用于日常出片流程。
+    evidence_ids:
+    - ev-98a9c90e610c103f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或目标买方；若按条片收费则买方为营销团队或创作者本人，若按席位则偏向社媒运营公司。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-98a9c90e610c103f
+  - gate: truth
+    status: insufficient
+    reason: '''输出成品 reel''的具体交付粒度（分辨率、时长上限、可否人工微调、平台适配范围）在公开材料中未说明；若输出仍需大幅人工修改则价值折扣显著。'
+    evidence_ids:
+    - ev-98a9c90e610c103f
+  next_validation: ClipStyles 官方发布的定价页或首个客户案例，展示输入素材类型、输出 reel 规格与人工修改环节，以核验交付闭环是否成立。
+  market: ''
+  job: 短视频创作者或社媒运营在收到一批原始素材后，需手动剪辑时间轴、加转场和字幕，产出符合平台规格的成品 reel
+  job_en: Short-video creators or social media operators receiving raw footage need to manually edit the
+    timeline, add transitions and captions, and produce a platform-compliant finished reel
+  pain: 手动剪辑一条 30 秒 reel 需反复拖动时间轴、对齐节拍、逐帧调转场，单条耗时 1-3 小时；批量出片时重复劳动极重
+  pain_en: Manually editing a 30-second reel requires repeated timeline dragging, beat alignment, and
+    frame-by-frame transition tuning, taking 1-3 hours per clip; batch output is highly repetitive
+  current_alternative: 在 CapCut、Premiere 或 DaVinci Resolve 中手动拖拽时间轴、逐帧调转场与字幕，导出后手动适配各平台规格
+  current_alternative_en: Dragging the timeline manually in CapCut, Premiere, or DaVinci Resolve, frame-by-frame
+    transition and subtitle tuning, then exporting and manually adapting to each platform spec
+  usage_reason: （推断）相较在剪辑软件中手动拖时间轴，ClipStyles 通过接收剪辑意图直接输出成品 reel，减少时间轴拖拽、转场对齐与字幕逐帧调整三步操作；需批量出片或不懂剪辑的营销人员会优先选择。具体交付质量与人工修改空间待核验，缺少用户留存或复购数据。
+  usage_reason_en: '(Inferred) vs. manual timeline dragging in editing software, ClipStyles takes editing
+    intent and outputs a finished reel directly, reducing three steps: timeline dragging, transition alignment,
+    and frame-by-frame subtitle tuning; marketers needing batch output or lacking editing skills would
+    prefer it. Delivery quality and manual-adjustment scope unverified; no retention or repurchase data.'

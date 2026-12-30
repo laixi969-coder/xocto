@@ -1,0 +1,47 @@
+- id: req-initial-anthropic-removes-claude-feature-that-silently-scanned-your-2026-12-30
+  project_slug: anthropic-removes-claude-feature-that-silently-scanned-your
+  level: initial
+  reviewed_at: '2026-12-30T02:42:49Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: Claude 解决代码编写与多轮推理任务，交付可确定；本次事件暴露端侧隐私痛点，用户需知道 AI 桌面应用采集了什么数据。买方暂不清（企业 IT 或 C 端用户），但需求结构成立。
+    evidence_ids:
+    - ev-bcddeed066b2c885
+  - gate: consensus
+    status: supported
+    reason: Claude 为全球大规模使用的 AI 助手，社区对 Umber Finch 的强烈质疑表明用户已关注 AI 桌面应用的端侧行为，信任是采用的关键变量。
+    evidence_ids:
+    - ev-bcddeed066b2c885
+  - gate: model
+    status: insufficient
+    reason: 本次事件未涉及定价模式变化，Claude 已有订阅制；端侧审计工具若独立存在，其付费路径（按报告、按席位或按审计次数）尚无公开验证。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-bcddeed066b2c885
+  - gate: truth
+    status: supported
+    reason: Claude 核心功能（对话、编码、文档分析）交付可确定，移除 Umber Finch 不影响主线；但端侧审计工具能否确定性识别 AI 应用特有调用模式仍待技术验证。
+    evidence_ids:
+    - ev-bcddeed066b2c885
+  next_validation: 查阅 Anthropic 更新的 Claude 支持文档中关于端侧数据采集的完整说明，确认是否还有其他未披露的本地模块，以及是否提供用户可查看的数据采集清单。
+  market: ''
+  job: 开发者与知识工作者在本地或云端通过 Claude 处理代码编写、文档分析、多轮推理任务，需输入自然语言指令、代码片段或长文档并获取可执行结果。
+  job_en: Developers and knowledge workers use Claude locally or in the cloud to handle code writing,
+    document analysis, and multi-turn reasoning, inputting natural-language prompts, code snippets, or
+    long documents to obtain executable results.
+  pain: 用户不信任 AI 桌面应用在后台静默采集设备信息，缺乏透明的端侧行为审计手段，安装 AI 工具时需逐个人工检查进程与网络请求。
+  pain_en: Users distrust AI desktop apps silently collecting device data in the background and lack transparent
+    on-device behavior audit tools; installing an AI tool required manually inspecting processes and network
+    requests.
+  current_alternative: 企业 IT 部门用通用 EDR 或杀软监控本地进程，或手动抓包查看系统日志，但缺乏针对 AI 应用特有系统调用模式的识别能力。
+  current_alternative_en: Enterprise IT teams use generic EDR or antivirus to monitor local processes,
+    or manually capture network traffic and system logs, but lack identification capability for AI-app-specific
+    system call patterns.
+  usage_reason: 推断：本次事件暴露了用户对 AI 桌面应用端侧数据边界的关注，Claude 移除该模块后，企业用户在选择 AI 桌面工具时会要求透明的数据采集声明与可审计性，愿意为提供端侧行为透明度的审计工具或具备数据声明的
+    AI 产品付费。
+  usage_reason_en: 'Inferred: this incident exposed user concern about on-device data boundaries in AI
+    desktop apps. After Claude removed the module, enterprise users will demand transparent data-collection
+    disclosures and auditability, and are willing to pay for audit tools or AI products that provide on-device
+    behavior transparency.'

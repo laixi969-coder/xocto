@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdzY5bTIzR0J3
 summary: 'StarProfits AI Review: I Tried Looking at Its Real Business Potential!! The Arab Tribune'
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

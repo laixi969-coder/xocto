@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JSEU2UU9GTmlp
 summary: AI冲击软件资产估值，高盛CEO劝华尔街私募巨头“别抱怨了，赶紧卖” 凤凰网科技
 first_seen: '2026-12-28T02:11:13Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

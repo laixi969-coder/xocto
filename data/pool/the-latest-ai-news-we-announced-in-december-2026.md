@@ -21,7 +21,7 @@ canonical_url: https://blog.google/innovation-and-ai/technology/ai/google-ai-upd
 summary: Here are Google’s latest AI updates from December 2026
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

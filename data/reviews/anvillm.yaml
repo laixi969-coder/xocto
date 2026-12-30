@@ -1,0 +1,43 @@
+- id: req-initial-anvillm-2026-12-30
+  project_slug: anvillm
+  level: initial
+  reviewed_at: '2026-12-30T02:42:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决了在消费级低显存 PC 上离线运行中大规模开源模型以保护数据隐私的刚性需求。
+    evidence_ids:
+    - ev-f8df77b74edaf86d
+    - ev-495cd0bf10601edf
+  - gate: consensus
+    status: insufficient
+    reason: 代码仓库获得初步关注且收藏数增长，但缺乏实际用户长期留存或高频使用证据。
+    evidence_ids:
+    - ev-495cd0bf10601edf
+  - gate: model
+    status: insufficient
+    reason: 纯开源免费桌面工具，未展示商业化付费方案或企业商业落地路径。
+    evidence_ids:
+    - ev-f8df77b74edaf86d
+  - gate: truth
+    status: supported
+    reason: 基于 Rust 编译的原生客户端，在指定硬件参数下实现免服务器离线推理，技术路径明确。
+    evidence_ids:
+    - ev-495cd0bf10601edf
+  next_validation: 官方代码仓库后续发布的真实推理速度测试报告、资源占用反馈及独立安装包发布记录。
+  market: ''
+  job: Windows PC 用户在没有云端 API 预算、受限离线网络或严格隐私要求的情况下，在本地桌面运行中等规模的大语言模型完成对话与文本处理。
+  job_en: Windows PC users running mid-sized LLMs locally for chat and text processing under constrained
+    offline networks, zero cloud API budgets, or strict data privacy constraints.
+  pain: 传统云端 API 存在隐私泄露风险和持续订阅费用，而主流本地运行方案对硬件显存要求极高，低显存入门硬件常面临显存溢出或卡顿难以运行。
+  pain_en: Cloud APIs pose privacy leakage risks and recurring costs, while mainstream local deployment
+    tools require heavy VRAM, causing out-of-memory crashes on entry-level GPUs.
+  current_alternative: 使用 Ollama、LM Studio 等通用本地运行工具，或依赖云端商业 API 服务。
+  current_alternative_en: Using general local inference runners like Ollama or LM Studio, or relying on
+    commercial cloud APIs.
+  usage_reason: 推断：用户选择该产品是因为它采用 Rust 编写，针对 Windows 和消费级硬件做了优化，使仅有 6GB 显存与 16GB 内存的普通 PC 也能本地跑动 35B 级别的混合专家模型，无需复杂配置与外部云服务器。
+  usage_reason_en: 'Inferred: Users choose it because its Rust implementation is optimized for consumer
+    Windows hardware, enabling 35B-class MoE models on budget 6GB GPUs without complex setup or cloud
+    dependencies.'

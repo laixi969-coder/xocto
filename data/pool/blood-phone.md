@@ -22,7 +22,7 @@ summary: Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary,
   deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.
 first_seen: '2026-12-30T02:42:29Z'
 last_seen: '2026-12-30T02:42:29Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

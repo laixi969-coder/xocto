@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVdPMTdwX1ZX
 summary: Can UnitedHealth's AI Strategy Strengthen Optum Insight's Growth? TradingView
 first_seen: '2026-09-09T15:30:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

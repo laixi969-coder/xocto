@@ -23,7 +23,7 @@ summary: Cursor Pro Unlocker 2026 – Free Trial Reset for Windows 10/11 — Cur
   Download the 2026 setup. Page updated 30 December 2026.
 first_seen: '2026-12-30T02:42:29Z'
 last_seen: '2026-12-30T02:42:29Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/cloudy-7
 summary: Only 567 KB – Cloudflare Workers in your Mac menu bar
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

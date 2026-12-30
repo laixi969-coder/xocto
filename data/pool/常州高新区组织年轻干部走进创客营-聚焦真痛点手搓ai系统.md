@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUFWZ3U3MVJT
 summary: 常州高新区组织年轻干部走进创客营 聚焦真痛点，“手搓”AI系统 江苏先锋
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

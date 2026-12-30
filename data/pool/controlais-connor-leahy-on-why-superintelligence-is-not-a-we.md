@@ -25,7 +25,7 @@ summary: AI companies have been talking about superintelligent AI like it’s 
   an AI researcher, entrepreneur, and now the U.S. Executive Director of […]
 first_seen: '2026-09-09T15:50:13Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

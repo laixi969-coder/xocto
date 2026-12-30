@@ -22,7 +22,7 @@ summary: Over the last few years, Nvidia has used its ballooning fortunes to inv
   startups. Here are the semiconductor giant's largest investments.
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

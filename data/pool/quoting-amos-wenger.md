@@ -25,7 +25,7 @@ summary: 'I did enjoy writing code by hand, just like I enjoyed arguing over the
   . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai'
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

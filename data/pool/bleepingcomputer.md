@@ -3,13 +3,12 @@ slug: bleepingcomputer
 name: Mistral AI
 builder: pluc
 category: ''
-summary_zh: Mistral AI 于 2026 年 12 月 28 日披露其沙箱编码工作空间发生安全漏洞，要求用户轮换凭据。该事件表明 AI 编码平台的会话隔离与凭据管理已上升为企业采购的硬性安全门槛，对依赖
-  AI IDE 和云端开发沙箱的团队构成短期信任冲击，竞品在安全合规叙事上获得窗口期。
+summary_zh: Mistral AI 于 2026 年 12 月 28 日披露 Vibe Sandbox 安全漏洞并要求用户轮换凭证。对已部署 European AI 基础设施的企业，信任成本短期上升、迁移评估周期可能拉长（推断）；但未见行业性替代方案转移或监管介入。
 inspiration: ''
-summary_en: Mistral AI disclosed a security breach in its sandboxed coding workspaces on Dec 28, 2026,
-  urging users to rotate credentials. The incident elevates session isolation and credential management
-  to a hard security requirement in enterprise AI tool procurement, creating a short-term trust gap that
-  competing AI IDEs can exploit in their security positioning.
+summary_en: Mistral AI disclosed a Vibe Sandbox security breach on 2026-12-28 and asked users to rotate
+  credentials. For enterprises already deployed on European AI infrastructure, trust costs rise short-term
+  and migration evaluation cycles may lengthen (inference); no industry-wide pivot or regulatory intervention
+  observed.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -25,7 +24,7 @@ canonical_url: https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-
 summary: Mistral AI discloses breach, asks users to rotate credentials
 first_seen: '2026-12-29T04:14:01Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:

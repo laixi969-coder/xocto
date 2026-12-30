@@ -21,7 +21,7 @@ canonical_url: https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829
 summary: Opus 5.6 refuses to write Umber Finch
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

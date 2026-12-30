@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/andromedus
 summary: The open-source realtime database for TypeScript
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

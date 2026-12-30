@@ -22,7 +22,7 @@ summary: 'Customer loyalty remains at risk: 42% of Indian customers are frustrat
   Report The Economic Times'
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

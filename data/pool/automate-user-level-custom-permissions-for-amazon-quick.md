@@ -24,7 +24,7 @@ summary: 'Amazon Quick custom permissions let you enforce least-privilege access
   automation, and a retroactive batch update script.'
 first_seen: '2026-09-09T15:45:24Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

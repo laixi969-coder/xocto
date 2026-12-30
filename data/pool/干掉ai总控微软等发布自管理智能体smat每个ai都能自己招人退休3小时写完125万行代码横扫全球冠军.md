@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifEFVX3lxTE1NZDJaSDB0NGNI
 summary: 干掉“AI总控”！微软等发布自管理智能体SMAT：每个AI都能自己招人、退休，3小时写完12.5万行代码横扫全球冠军 新浪财经
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

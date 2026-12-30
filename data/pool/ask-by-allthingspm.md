@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/all-things-pm-ai-pm-course
 summary: Ask a product question, see who said it and where
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

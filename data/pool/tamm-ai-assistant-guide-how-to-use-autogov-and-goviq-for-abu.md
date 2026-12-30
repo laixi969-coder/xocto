@@ -1,6 +1,6 @@
 ---
 slug: tamm-ai-assistant-guide-how-to-use-autogov-and-goviq-for-abu
-name: 'TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi government services'
+name: TAMM AI Assistant
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: 'TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi go
   24|7'
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi government services
+# TAMM AI Assistant
 
 TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi government services Emirates 24|7
 

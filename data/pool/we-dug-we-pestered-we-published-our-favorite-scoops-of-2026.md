@@ -22,7 +22,7 @@ summary: Below is a list of some of our favorites that covered cybersecurity and
   autonomous vehicles, venture capital, and climate tech.
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

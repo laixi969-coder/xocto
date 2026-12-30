@@ -21,7 +21,7 @@ canonical_url: https://meta.com/blog/meta-quest-3-3s-starter-kit-holiday-2026
 summary: ''
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

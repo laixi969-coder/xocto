@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUZYR2xEUnlh
 summary: 'India''s Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments BW Disrupt'
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

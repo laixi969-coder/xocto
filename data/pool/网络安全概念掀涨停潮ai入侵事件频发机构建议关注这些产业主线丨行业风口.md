@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTI4X0pITkk5
 summary: 网络安全概念掀涨停潮！AI入侵事件频发，机构建议关注这些产业主线丨行业风口 21财经
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

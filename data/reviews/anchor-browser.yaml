@@ -1,0 +1,48 @@
+- id: req-initial-anchor-browser-2026-12-30
+  project_slug: anchor-browser
+  level: initial
+  reviewed_at: '2026-12-30T02:42:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 agent 并行浏览时浏览器资源线性膨胀、会话管理与反检测重复劳动的痛点；当前替代（自建容器或云 SaaS）成本与耦合度均可量化，需求刚性成立。
+    evidence_ids:
+    - ev-bd924539ad7a544a
+  - gate: consensus
+    status: insufficient
+    reason: 开源社区 508 星标说明有一定开发者兴趣，但未见客户案例、部署文档或第三方评测，无法确认是否进入实际生产工作流。
+    evidence_ids:
+    - ev-bd924539ad7a544a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料中无定价页、企业版或托管服务收费说明，买方路径（按任务量、按席位或按实例）尚未明确。
+    evidence_ids:
+    - ev-bd924539ad7a544a
+  - gate: truth
+    status: supported
+    reason: 浏览器渲染与页面结构化是确定性交付，agent 拿到的是结构化数据而非概率输出，安全边界（权限控制、沙箱隔离）在架构上可实现。
+    evidence_ids:
+    - ev-bd924539ad7a544a
+  next_validation: 项目文档或 README 中是否出现定价方案、企业客户部署案例、支持的操作类型列表及权限沙箱说明
+  market: ''
+  job: AI 应用开发者在构建需要访问网页内容的智能体时，要为每个 agent 实例部署并维护一套浏览器运行环境（安装 Chromium、处理反爬、管理会话），再写胶水代码将页面解析结果传回 agent
+    推理循环。
+  job_en: AI developers building agents that must access web pages deploy and maintain a browser runtime
+    per agent instance (install Chromium, handle anti-bot, manage sessions), then write glue code to feed
+    parsed results back into the reasoning loop.
+  pain: 本地浏览器沙箱随 agent 数量线性膨胀，运维成本高；现有云浏览器 SaaS 按会话计费且与特定框架耦合，换 agent 框架就要重写集成层。
+  pain_en: Local browser sandboxes scale linearly with agent count, driving up ops cost; existing cloud-browser
+    SaaS charges per session and couples to specific frameworks, forcing integration rewrites when switching
+    agent stacks.
+  current_alternative: 自建 Playwright/Puppeteer 容器加反爬代理池，或调用 Browserless、Steel 等云浏览器 SaaS；两者都需要开发者自行处理会话管理、反检测与页面结构化输出。
+  current_alternative_en: Self-hosted Playwright/Puppeteer containers plus anti-bot proxy pools, or calling
+    cloud-browser SaaS such as Browserless or Steel; both require the developer to handle session management,
+    anti-detection, and structured page output manually.
+  usage_reason: 推断：anchor-browser 将浏览器渲染、页面结构化与 agent 调用封装为单一 API，省去逐实例部署浏览器和手写解析胶水代码这两步，因此需要多 agent 并行浏览但运维人力有限的团队会在搭建
+    agent 流水线时选择它；尚无用户反馈或客户案例证实持续采用。
+  usage_reason_en: 'Inferred: anchor-browser bundles rendering, page structuring, and agent invocation
+    into one API, eliminating per-instance browser deployment and hand-written parsing glue code; teams
+    running multiple parallel agents with limited ops staff would adopt it when building agent pipelines.
+    No user feedback or customer cases yet confirm sustained adoption.'

@@ -29,7 +29,7 @@ summary: 'Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech 
   the full story at The Verge.'
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

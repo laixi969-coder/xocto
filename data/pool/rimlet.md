@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/rimlet
 summary: Control your Mac from the edges of its trackpad
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

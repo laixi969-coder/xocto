@@ -1,0 +1,42 @@
+- id: req-initial-beandex-2026-12-30
+  project_slug: beandex
+  level: initial
+  reviewed_at: '2026-12-30T02:42:25Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 研磨度试错痛点真实存在，但产品 AI 推荐机制未确认，无法判断交付是否可确定
+    evidence_ids:
+    - ev-81f75fe188dde6c6
+  - gate: consensus
+    status: insufficient
+    reason: HN 5 票 2 评论，无其他采用信号或社区规模数据
+    evidence_ids:
+    - ev-81f75fe188dde6c6
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无商业模式描述，收费方式未知
+    evidence_ids:
+    - ev-81f75fe188dde6c6
+  - gate: truth
+    status: insufficient
+    reason: 无用户反馈、留存或复购数据，无法验证推荐是否确实改善了冲煮结果
+    evidence_ids:
+    - ev-81f75fe188dde6c6
+  next_validation: 核验 beandex.net 的研磨度推荐是否由 AI 模型生成还是纯社区投票，以及页面是否披露注册量或推荐准确率数据
+  market: ''
+  job: 家庭手冲咖啡爱好者在每次冲煮前需确定研磨度，目前靠反复试错或固定配方表找参数
+  job_en: Home pour-over coffee enthusiasts determine grind size before each brew, currently relying on
+    repeated trial-and-error or static recipe charts
+  pain: 不同豆子最佳研磨度差异大，手动记录参数并逐次微调耗时且主观，缺乏基于个人历史的数据支撑
+  pain_en: Optimal grind varies by bean; manual parameter logging and incremental adjustments are time-consuming
+    and subjective, lacking data support from personal history
+  current_alternative: 手动记录冲煮参数并逐次微调研磨度，或依赖固定配方表与社区帖子
+  current_alternative_en: Manually log brew parameters and adjust grind incrementally, or rely on fixed
+    recipe charts and community posts
+  usage_reason: 推断：若产品基于个人冲煮历史自动推荐研磨度，可减少 3-5 次试错冲煮，对每周 5 次以上手冲用户有明显时间节省；但当前缺乏付费或留存证据，AI 推荐机制未确认
+  usage_reason_en: 'Inferred: if the product auto-recommends grind size from personal brew history, it
+    could cut 3-5 trial brews for users who pour-over 5+ times weekly; however, no pricing or retention
+    evidence exists and the AI mechanism is unconfirmed'

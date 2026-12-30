@@ -23,7 +23,7 @@ summary: AI investors and founders predict cheaper intelligence, infrastructure 
   their next bets.
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

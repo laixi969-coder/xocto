@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiQEFVX3lxTE9icFUzYzhLT2p6
 summary: Oneleet - Security-first compliance platform yespress.io
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

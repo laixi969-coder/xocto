@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TcHFOdll3OGRU
 summary: 红杉前掌门人预判：明年AI融资“寒冬”将席卷硅谷，一大批企业面临倒闭潮 ThePaper.cn
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

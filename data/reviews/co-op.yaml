@@ -1,0 +1,46 @@
+- id: req-initial-co-op-2026-12-30
+  project_slug: co-op
+  level: initial
+  reviewed_at: '2026-12-30T02:42:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的是具体且刚性的痛点：并发编码代理在共享仓库中必然产生合并冲突，不解决就阻塞提交。产品交付确定性高——中继拦截发生在写入前，结果可立即验证。
+    evidence_ids:
+    - ev-1bc08e8f8a516aa1
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库 574 关注、4 分支、15 个未关闭议题，显示早期社区兴趣但无客户案例、团队部署反馈或留存数据，无法确认持续采用。
+    evidence_ids:
+    - ev-1bc08e8f8a516aa1
+  - gate: model
+    status: insufficient
+    reason: 开源项目，团队自部署中继模式，未见定价页或商业化路径。买方可能是已使用编码代理的工程团队，但付费意愿与付费路径尚未公开验证。
+    evidence_ids:
+    - ev-1bc08e8f8a516aa1
+  - gate: truth
+    status: supported
+    reason: 产品承诺具体可测：在代理写入前拦截冲突。中继架构清晰，交付物是拦截结果而非模糊的'辅助'。是否真正减少冲突处理时间可通过实际部署复现验证。
+    evidence_ids:
+    - ev-1bc08e8f8a516aa1
+  next_validation: 检查 co-op 开源仓库的 issue 区与 discussion 中是否出现团队实际部署反馈或冲突拦截成功率数据，以及是否出现托管版或企业版定价页面。
+  market: ''
+  job: 工程团队在多人协作仓库中同时运行多个编码代理（如 Claude Code、Codex），代理并行修改不同文件后产生合并冲突，开发者需要在提交前手动解决冲突并重新验证。
+  job_en: Engineering teams running multiple coding agents in parallel on a shared repo; agents modify
+    different files concurrently, producing merge conflicts that developers must resolve and re-verify
+    before committing.
+  pain: 冲突在代理写入后才暴露，开发者需反复回滚、重新运行代理并手动合并，单次冲突处理耗时远超原始编辑本身。
+  pain_en: Conflicts surface only after the agent writes, forcing developers to roll back, re-run agents,
+    and merge manually; resolving one conflict takes far longer than the original edit.
+  current_alternative: 手动检查 git diff、在代理完成后用 IDE 解决冲突，或在 CI 中跑粗粒度合并检查；部分团队靠约定文件分工降低冲突概率。
+  current_alternative_en: Manually reviewing git diffs, resolving conflicts in an IDE after the agent
+    finishes, or running coarse CI merge checks; some teams reduce conflict probability by assigning file
+    ownership.
+  usage_reason: 推断：co-op 在代理写入前即拦截冲突，将写后调试变为写前拦截，省去回滚和重跑代理的步骤。团队自部署模式也解决了代理输出不能外发代码的安全顾虑。因此已有编码代理工作流且冲突频发的团队会引入此插件。缺少留存与复购证据，无法确认已长期留在工作流中。
+  usage_reason_en: 'Inferred: co-op intercepts conflicts before the agent writes, converting post-write
+    debugging into pre-write interception and eliminating rollback and agent re-runs. The self-hosted
+    relay also addresses security concerns about agent output leaving the team. Teams already using coding
+    agents would adopt it when conflicts become frequent. No retention or repeat-use evidence yet; cannot
+    confirm it has been retained in the workflow long-term.'

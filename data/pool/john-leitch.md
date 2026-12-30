@@ -21,7 +21,7 @@ canonical_url: https://john-leitch.github.io/win31.html
 summary: Windows 3.1 ported to WebAssembly, no emulator or VM
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/the-most-active-acquirers-of-european-
 summary: ''
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

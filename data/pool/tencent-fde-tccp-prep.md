@@ -22,7 +22,7 @@ summary: 腾讯云人工智能前沿部署工程师（FDE / TCCP）开源刷题�
   一键部署 | Tencent Cloud FDE TCCP Exam Prep
 first_seen: '2026-12-30T02:42:29Z'
 last_seen: '2026-12-30T02:42:29Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

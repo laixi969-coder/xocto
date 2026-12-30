@@ -1,18 +1,26 @@
 ---
 slug: coforge-launches-agentic-ai-solution-to-accelerate-insurance
-name: Coforge launches agentic AI solution to accelerate insurance product, market rollouts
+name: Coforge
 builder: ''
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 商业
+summary_zh: 保险公司产品团队在将新产品推向多个市场时，需逐一完成精算、合规、定价与渠道文档配置；Coforge 用 agentic AI 自动执行跨市场产品配置与合规适配，交付各市场可执行的产品方案，缩短定稿到上线周期。自动化边界与人工审核节点仍待核验。
+inspiration: 保险多市场上线长期靠人工逐国协调合规与配置。切入：面向跨国保险集团产品运营团队，按新增市场上线周期缩短收费；也可从标准化险种（车险、健康险）的区域文档适配切入。
+summary_en: Insurance product teams use Coforge's agentic AI to automate cross-market configuration and
+  compliance adaptation, delivering executable product plans per market and shortening spec-to-launch
+  cycles. Automation boundaries and human review checkpoints remain unverified.
+inspiration_en: 'Cross-market insurance launches rely on manual country-by-country compliance work. Entry:
+  sell cycle-time reduction to multinational insurer product-ops teams; or start with standardized lines
+  such as auto and health insurance regional doc adaptation.'
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 保险
+industries_en:
+- Insurance
+jobs:
+- 保险产品跨市场上线与合规配置
+jobs_en:
+- Cross-market insurance product launch and compliance configuration
 regions: []
 regions_en: []
 open_source: false
@@ -22,7 +30,7 @@ summary: Coforge launches agentic AI solution to accelerate insurance product, m
   AI
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: watching
 sources:
 - newssearch
 sightings:
@@ -33,7 +41,7 @@ sightings:
   kind: news
 ---
 
-# Coforge launches agentic AI solution to accelerate insurance product, market rollouts
+# Coforge
 
 Coforge launches agentic AI solution to accelerate insurance product, market rollouts ET Enterprise AI
 

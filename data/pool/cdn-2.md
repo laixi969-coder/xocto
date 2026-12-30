@@ -1,20 +1,38 @@
 ---
 slug: cdn-2
-name: Cdn
+name: Snippai
 builder: airka
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 效率
+summary_zh: 知识工作者截图后需提取文字、表格、翻译或转公式时，Snippai 截完图自动识别内容类型并路由到对应处理器，直接输出可复制或可编辑的结果，省去在截图、OCR、翻译、公式编辑器之间反复切换。跨平台，当前免费。
+inspiration: 截图即处理的思路说明桌面 AI 正从聊天框走向嵌入系统手势。切入点：高频截图场景（票据、公式、外文文档）中按提取结果收费而非按席位，先锁定研发与留学人群，用原生跨平台做数据隐私差异。
+summary_en: 'Snippai is a cross-platform AI screenshot tool: capture an image, it auto-detects content
+  (receipt, formula, foreign text, chat) and returns editable output in one step, eliminating multi-tool
+  switching. Free, v1.0 released Dec 2026.'
+inspiration_en: 'Screenshot-as-gesture signals desktop AI shifting from chat boxes to OS-level actions.
+  Entry: charge per extracted deliverable (not per seat) in high-frequency niches—receipts, formulas,
+  foreign docs—targeting devs and students first; native cross-platform as privacy moat.'
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+industries:
+- 知识管理
+- 软件开发
+- 教育
+industries_en:
+- Knowledge Management
+- Software Development
+- Education
+jobs:
+- 开发者
+- 学生
+- 办公室知识工作者
+jobs_en:
+- Developers
+- Students
+- Office Knowledge Workers
+regions:
+- 全球
+regions_en:
+- Global
 open_source: false
 url: https://cdn.nodeimage.com/i/xHRw4hvO1NMNhgtD3OHjxJmX8WpDqQPy.webp
 canonical_url: https://cdn.nodeimage.com/i/xHRw4hvO1NMNhgtD3OHjxJmX8WpDqQPy.webp
@@ -36,7 +54,7 @@ summary: "![Snippai](https://cdn.nodeimage.com/i/xHRw4hvO1NMNhgtD3OHjxJmX8WpDqQP
   \n\r\n序号、箭头、荧光笔、聚光灯、放大镜都支持。长截图还可以剪掉中间不需要的部分，上下自动拼接。"
 first_seen: '2026-12-30T02:42:23Z'
 last_seen: '2026-12-30T02:42:23Z'
-status: pending_filter
+status: watching
 sources:
 - v2ex
 sightings:
@@ -48,7 +66,7 @@ sightings:
   kind: product
 ---
 
-# Cdn
+# Snippai
 
 ![Snippai](https://cdn.nodeimage.com/i/xHRw4hvO1NMNhgtD3OHjxJmX8WpDqQPy.webp)
 

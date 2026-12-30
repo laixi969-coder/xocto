@@ -1,0 +1,42 @@
+- id: req-initial-ascertain-raises-24m-to-scale-agentic-ai-for-healthcare-2026-12-30
+  project_slug: ascertain-raises-24m-to-scale-agentic-ai-for-healthcare
+  level: initial
+  reviewed_at: '2026-12-30T02:42:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 跨系统医疗文档搬运是刚性且高频痛点，Agent 结构化输出对应明确旧流程；此为工作流结构推理，未见用户反馈或客户案例直接佐证。
+    evidence_ids:
+    - ev-4727a2049c434cb9
+  - gate: consensus
+    status: insufficient
+    reason: 2400 万美元融资表明投资者认可方向，但公开材料未披露用户数、活跃医疗机构或留存数据，无法确认持续采用。
+    evidence_ids:
+    - ev-4727a2049c434cb9
+  - gate: model
+    status: insufficient
+    reason: '''to scale''暗示 SaaS 或按量计费，但未见定价页、客户案例或按结果收费的具体描述；买方可能是医疗集团 IT 部门或运营 VP，未确认。'
+    evidence_ids:
+    - ev-4727a2049c434cb9
+  - gate: truth
+    status: insufficient
+    reason: 医疗场景对准确性与安全边界要求高，未见产品文档说明人工确认机制、幻觉控制或合规认证；交付可靠性未公开验证。
+    evidence_ids:
+    - ev-4727a2049c434cb9
+  next_validation: Ascertain 官方产品页或客户案例中是否披露具体 Agent 工作流（输入系统、输出文档类型、人工确认节点）及按份/按月定价模式。
+  market: ''
+  job: 医疗运营人员在处理患者理赔、术前检查清单或跨系统病历归档时，需要 Agent 自动完成多步骤数据搬运与文档生成
+  job_en: Medical operations staff handling patient claims, pre-op checklists, or cross-system chart filing
+    need an agent to auto-complete multi-step data transfer and document generation
+  pain: 跨电子病历、保险与行政系统的手工数据搬运耗时长、易出错，且高峰期积压严重，不解决将导致理赔延迟与合规风险
+  pain_en: Manual data transfer across EHR, insurance, and admin systems is time-consuming, error-prone,
+    and backlogs during peak periods; unresolved delays cause claim delays and compliance risk
+  current_alternative: 人工在多个系统间逐条复制数据、手动编写摘要或填写理赔表单，高峰期依赖外包团队加人处理
+  current_alternative_en: Staff manually copy data between systems, write summaries or fill claim forms
+    by hand; peak periods rely on outsourcing teams for extra capacity
+  usage_reason: 相较人工逐条搬运，Ascertain 的 Agent 一次调用即跨系统读取并输出结构化文档，将原本 2-4 小时的多系统切换压缩为分钟级交付；推断中大型医疗集团在理赔量或归档量突增时优先采用以控制人力成本
+  usage_reason_en: Compared to manual copy-paste, Ascertain's agent reads across systems in one call and
+    outputs structured docs, compressing 2-4 hours of multi-system switching to minutes; inferred that
+    large health systems adopt it first when claim or filing volume spikes to control labor cost

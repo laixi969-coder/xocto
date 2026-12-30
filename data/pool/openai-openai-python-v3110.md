@@ -1,6 +1,6 @@
 ---
 slug: openai-openai-python-v3110
-name: 'openai/openai-python: v3.11.0'
+name: OpenAI API
 builder: openai
 category: ''
 summary_zh: ''
@@ -29,7 +29,7 @@ summary: '## [3.11.0](https://github.com/openai/openai-python/compare/v3.10.0...
   ([f348ec8](https://github.com/openai/openai-python/commit/f348ec87b934c98889102668913e0a3ae7fc303d))'
 first_seen: '2026-09-09T15:31:33Z'
 last_seen: '2026-09-10T05:13:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:
@@ -41,7 +41,7 @@ sightings:
   kind: news
 ---
 
-# openai/openai-python: v3.11.0
+# OpenAI API
 
 ## [3.11.0](https://github.com/openai/openai-python/compare/v3.10.0...v3.11.0) (2026-09-09)
 

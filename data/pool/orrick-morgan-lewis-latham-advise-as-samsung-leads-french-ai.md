@@ -1,11 +1,15 @@
 ---
 slug: orrick-morgan-lewis-latham-advise-as-samsung-leads-french-ai
-name: Orrick, Morgan Lewis, Latham Advise as Samsung Leads French AI Startup’s $3.5B Funding Round
+name: Samsung-led French AI Startup $3.5B Funding Round
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 三星牵头一家未具名法国 AI 创业公司完成 35 亿美元融资轮，Orrick、Morgan Lewis 及 Latham 三家律所担任法律顾问。该交易是欧洲 AI 领域罕见的超大规模融资，意味着法国
+  AI 赛道正在吸引韩国/亚洲科技巨头的大额资本，对 AI 应用层的算力获取、人才竞争及欧洲合规部署格局产生直接影响。
 inspiration: ''
-summary_en: ''
+summary_en: Samsung led a $3.5B funding round for an unnamed French AI startup, with Orrick, Morgan Lewis,
+  and Latham serving as legal counsel. The deal is one of the largest AI financing events in Europe, signalling
+  that Korean/Asian tech giants are deploying heavy capital into the French AI ecosystem, with implications
+  for compute access, talent competition, and EU regulatory deployment of AI applications.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +26,7 @@ summary: Orrick, Morgan Lewis, Latham Advise as Samsung Leads French AI Startup�
   Law.com
 first_seen: '2026-09-09T15:47:32Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +37,7 @@ sightings:
   kind: news
 ---
 
-# Orrick, Morgan Lewis, Latham Advise as Samsung Leads French AI Startup’s $3.5B Funding Round
+# Samsung-led French AI Startup $3.5B Funding Round
 
 Orrick, Morgan Lewis, Latham Advise as Samsung Leads French AI Startup’s $3.5B Funding Round Law.com
 

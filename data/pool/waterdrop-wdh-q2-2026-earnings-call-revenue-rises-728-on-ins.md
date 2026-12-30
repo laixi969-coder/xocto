@@ -1,6 +1,6 @@
 ---
 slug: waterdrop-wdh-q2-2026-earnings-call-revenue-rises-728-on-ins
-name: 'Waterdrop (WDH) Q2 2026 Earnings Call: Revenue Rises 72.8% on Insurance Growth'
+name: Waterdrop
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMickFVX3lxTE1Hekt4dXdFcDFz
 summary: 'Waterdrop (WDH) Q2 2026 Earnings Call: Revenue Rises 72.8% on Insurance Growth TradingKey'
 first_seen: '2026-09-09T14:32:33Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Waterdrop (WDH) Q2 2026 Earnings Call: Revenue Rises 72.8% on Insurance Growth
+# Waterdrop
 
 Waterdrop (WDH) Q2 2026 Earnings Call: Revenue Rises 72.8% on Insurance Growth TradingKey
 

@@ -22,7 +22,7 @@ canonical_url: https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-s
 summary: If you think anything is private anymore, ask Alexandr Wang how his day is going.
 first_seen: '2026-12-30T02:42:49Z'
 last_seen: '2026-12-30T02:42:49Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

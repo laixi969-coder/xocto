@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51108165
 summary: What is the end game of AI?
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-30T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

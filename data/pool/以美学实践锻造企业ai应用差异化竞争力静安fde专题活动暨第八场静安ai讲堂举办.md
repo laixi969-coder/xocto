@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3Faa05jR0Rt
 summary: 以美学实践锻造企业AI应用差异化竞争力，静安FDE专题活动暨第八场“静安AI讲堂”举办 上海市人民政府
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-30T02:42:56Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

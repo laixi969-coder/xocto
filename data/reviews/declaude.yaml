@@ -149,3 +149,46 @@
   usage_reason: 它承诺用更直接的方式完成这项任务：课程开发者、科研人员；具体采用动机与持续使用情况尚未核验。
   usage_reason_en: 'It promises a simpler way to complete this job: Course Developers, Researchers The
     exact adoption motive and repeat use are not yet verified.'
+- id: req-initial-declaude-2026-12-30
+  project_slug: declaude
+  level: initial
+  reviewed_at: '2026-12-30T02:42:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 痛点具体且刚性：Claude 腔与学科文体冲突导致逐句改写耗时耗 token，已有明确旧替代行为（手动改写、提示词追加约束）。买方为课程开发团队或独立科研人员，付费方暂不清晰但不影响需求成立。
+    evidence_ids:
+    - ev-469c44642ed2fe31
+    - ev-d627a38e7033b0e9
+  - gate: consensus
+    status: insufficient
+    reason: HN 仅 7 票 2 评论，无用户基数、无定价页、无复购数据。#deClaude 运动表明情绪存在，但未转化为 Declaude 的具体采用。
+    evidence_ids:
+    - ev-e017e324f351ba90
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无商业模式描述、无客户案例。推断可能路径：按篇收费的 B2B 服务（卖给教育平台或内容团队），但此为推断非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无改写前后对比示例、无 SLA、无'是否真正匹配目标学科文体'的可核验结果。交付确定性未证实。
+    evidence_ids: []
+  next_validation: '检索 Declaude 官方页面是否新增定价页、批量处理说明或客户案例；同时观察 #deClaude 相关社区讨论中是否出现对 Declaude 的独立部署或推荐。'
+  market: ''
+  job: 课程开发者或科研人员用 Claude 生成量子化学、物理等专业课程内容后，需将带有 AI 腔的文字逐句改写为符合学科行文规范，再交给学生或同行审阅。
+  job_en: Course developers or researchers generate domain-specific course content with Claude, then must
+    manually rewrite the AI-flavored text to match disciplinary conventions before sharing with students
+    or peers.
+  pain: Claude 输出带有固定修辞习惯（冗长句式、讨好语气、套路化连接词），与学术或技术文体冲突；逐句改写耗时且消耗 token，团队反复与模型拉扯措辞。
+  pain_en: Claude's output carries fixed rhetorical habits (verbose syntax, sycophantic tone, formulaic
+    transitions) that clash with academic or technical register; line-by-line rewriting is time-consuming
+    and token-expensive, forcing teams to repeatedly wrestle the model on phrasing.
+  current_alternative: 手动逐句改写 Claude 输出，或在提示词中反复追加风格约束（如'写成期刊论文风格'），效果不稳定且增加 token 成本。
+  current_alternative_en: Manually rewrite Claude's output line by line, or repeatedly append style constraints
+    to the prompt—unstable results and extra token cost.
+  usage_reason: （推断）相较逐句手动改写，Declaude 自动执行整篇风格适配，把去 AI 腔这一步从人工编辑压缩为一次调用；对需要多章节课程内容的团队，省下的逐句审阅时间是主要收益。缺少留存或复购证据。
+  usage_reason_en: (Inferred) Vs. manual line-by-line rewriting, Declaude automates whole-document register
+    adaptation, compressing the de-AI-voice step from human editing to a single call. For multi-chapter
+    course content teams, saved per-line review time is the main gain. No retention or repeat-use evidence.

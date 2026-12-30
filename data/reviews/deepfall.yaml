@@ -1,0 +1,42 @@
+- id: req-initial-deepfall-2026-12-30
+  project_slug: deepfall
+  level: initial
+  reviewed_at: '2026-12-30T02:42:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 跨应用信息搬运是办公人员高频痛点，旧替代（手动切换、RPA 脚本）流程冗长；产品以自然语言指令替代逐步编排，工作流结构上成立。
+    evidence_ids:
+    - ev-7f4e98b58988f8e8
+  - gate: consensus
+    status: insufficient
+    reason: 开源活跃度仅 47 星、7 fork，社区讨论量极低，尚无用户反馈或采用信号。
+    evidence_ids:
+    - ev-7f4e98b58988f8e8
+  - gate: model
+    status: insufficient
+    reason: 开源项目无公开定价或收入模式，买方与付费路径未明。
+    evidence_ids:
+    - ev-7f4e98b58988f8e8
+  - gate: truth
+    status: insufficient
+    reason: 4 个 open issue，无部署文档或交付质量说明，跨应用操作的实际成功率与人工边界未披露。
+    evidence_ids:
+    - ev-7f4e98b58988f8e8
+  next_validation: 官方文档或发布说明中是否出现定价方案、团队客户案例或跨应用操作成功率数据
+  market: ''
+  job: 办公人员在多软件协作场景（网页取数填表、文档间搬运信息）中，需要完成跨应用的信息搬运与操作。
+  job_en: Office workers in multi-app workflows (pulling data from a webpage into a spreadsheet, moving
+    info between documents) need to complete cross-app data transfer and operations.
+  pain: 手动在多个应用间切换、复制粘贴、调整格式，耗时且易出错；现有 RPA 工具配置复杂且不支持自然语言。
+  pain_en: Manually switching between apps, copy-pasting, and reformatting is time-consuming and error-prone;
+    existing RPA tools require complex setup and lack natural-language input.
+  current_alternative: 手动切换应用复制粘贴；或配置 RPA 脚本，需逐步骤编排，非技术用户门槛高。
+  current_alternative_en: Manual app-switching and copy-paste; or configuring RPA scripts step-by-step,
+    which carry a high barrier for non-technical users.
+  usage_reason: 推断：相较手动切换或 RPA 脚本，用户只需说一句自然语言指令，AI 自动读取屏幕并跨应用执行，省去逐步编排脚本的时间；适合非技术办公人员处理日常跨软件搬运任务。
+  usage_reason_en: 'Inference: versus manual switching or RPA scripts, users state a natural-language
+    command and the AI reads the screen and executes across apps, eliminating step-by-step script authoring;
+    suited for non-technical office workers handling routine cross-software tasks.'

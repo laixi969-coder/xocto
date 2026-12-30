@@ -22,7 +22,7 @@ summary: Track live game feeds, explore detailed stats, and get custom fantasy r
   in Search this season.
 first_seen: '2026-09-09T16:00:00Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
