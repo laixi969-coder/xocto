@@ -33,17 +33,17 @@ canonical_url: https://video.byap.dev
 summary: Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized
   SFX, and AI instrumental music built for AI video workflows.
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://video.byap.dev/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 129
-    forks: 39
+    stars: 139
+    forks: 41
     open_issues: 0
   kind: product
 ---

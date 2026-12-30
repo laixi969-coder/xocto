@@ -33,18 +33,18 @@ canonical_url: https://github.com/Mars-CRM-Agent/OpenSkydive
 summary: Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent,
   not affiliated with OpenAI.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Mars-CRM-Agent/OpenSkydive
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 395
-    forks: 51
-    open_issues: 45
+    stars: 398
+    forks: 55
+    open_issues: 47
   kind: product
 ---
 

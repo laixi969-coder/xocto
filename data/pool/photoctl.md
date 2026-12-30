@@ -21,18 +21,18 @@ canonical_url: https://github.com/viticci/photoctl
 summary: 'Apple Photos from Terminal and AI apps on macOS: browse, search, preview, and copy out originals.
   Read-only by design.'
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/viticci/photoctl
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 42
+    stars: 46
     forks: 4
-    open_issues: 3
+    open_issues: 4
   kind: product
 ---
 

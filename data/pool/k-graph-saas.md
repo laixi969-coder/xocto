@@ -37,18 +37,18 @@ summary: GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽�
   multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with
   source citations. Includes an MCP server.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/KrisWuli006/k-graph-saas
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 1931
-    forks: 88
-    open_issues: 2
+    stars: 1943
+    forks: 96
+    open_issues: 3
   kind: product
 ---
 

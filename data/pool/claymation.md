@@ -37,18 +37,18 @@ canonical_url: https://fournarin.github.io/claymation
 summary: Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill
   for your coding agent.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://fournarin.github.io/claymation/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 1154
-    forks: 58
-    open_issues: 12
+    stars: 1898
+    forks: 118
+    open_issues: 16
   kind: product
 ---
 

@@ -1,0 +1,42 @@
+---
+slug: customer-loyalty-remains-at-risk-42-of-indian-customers-are
+name: 'Customer loyalty remains at risk: 42% of Indian customers are frustrated by slow resolution: Report'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMigAJBVV95cUxPYlRQOUpZcWhqUVhWTzIzYk1rQnNHRVZhSnRudEF3c043cTNKWXIzcUhGbzd4RHVQSzVobE1jQjN1YlZrcXJkSFZsZXU4dmhnNzBuT0ZiLW0tejZ6M0dxMm9FQ0ZJdm9jXzRjR2RsbExnUVVjMmk3Tmt0OEdtTnZlakZ2WFgxTVVXbFFIeTg2SmlGZG5LQ0RUTlN0ZzdYQkR5dTBuRkNudm5hYWliaWJ5cTFsQ05hTHgtYlNvbE91aXdpb1prQVl0aGM5T2xZUGswUm1fQ292WWdBVkRBYlJPdjQydHc1NXdHUVFmX3VuLXFoRXZ0cllFeHJrVlVfTmRy0gGGAkFVX3lxTE43UjlYZ20yaUNUT1gxZXBOSnF4MHlOWjdZTUxMZzR2dGNCLXY4ZGxsMHNfdzBZRk0wbVZRLWlCN2QxVFZ0ZG5SNHdOUkZEZFV0d3BjREYzZjBEekQ2UW5YTUtrYndVU2c4V3BwQ1JLRnRZTHYzNnhPeWE5TmRObm44UlB6clBUdXFsOXRtUjVxVGplOWNic2psZWxVeGx4MS1VVW1FN29rRl96RHNocV91YUtuZ1hmMlVLUXdkR19qVUNHYkxNN2hVQlBZSVFTQ1huR09MZzhDSjFjREx2Q3A4dndxNjQ0elFOdnZwN052bGtKNUZpY0JsMGpubko5OXl0LWRLMVE?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMigAJBVV95cUxPYlRQOUpZcWhqUVhWTzIzYk1rQnNHRVZhSnRudEF3c043cTNKWXIzcUhGbzd4RHVQSzVobE1jQjN1YlZrcXJkSFZsZXU4dmhnNzBuT0ZiLW0tejZ6M0dxMm9FQ0ZJdm9jXzRjR2RsbExnUVVjMmk3Tmt0OEdtTnZlakZ2WFgxTVVXbFFIeTg2SmlGZG5LQ0RUTlN0ZzdYQkR5dTBuRkNudm5hYWliaWJ5cTFsQ05hTHgtYlNvbE91aXdpb1prQVl0aGM5T2xZUGswUm1fQ292WWdBVkRBYlJPdjQydHc1NXdHUVFmX3VuLXFoRXZ0cllFeHJrVlVfTmRy0gGGAkFVX3lxTE43UjlYZ20yaUNUT1gxZXBOSnF4MHlOWjdZTUxMZzR2dGNCLXY4ZGxsMHNfdzBZRk0wbVZRLWlCN2QxVFZ0ZG5SNHdOUkZEZFV0d3BjREYzZjBEekQ2UW5YTUtrYndVU2c4V3BwQ1JLRnRZTHYzNnhPeWE5TmRObm44UlB6clBUdXFsOXRtUjVxVGplOWNic2psZWxVeGx4MS1VVW1FN29rRl96RHNocV91YUtuZ1hmMlVLUXdkR19qVUNHYkxNN2hVQlBZSVFTQ1huR09MZzhDSjFjREx2Q3A4dndxNjQ0elFOdnZwN052bGtKNUZpY0JsMGpubko5OXl0LWRLMVE?oc=5
+summary: 'Customer loyalty remains at risk: 42% of Indian customers are frustrated by slow resolution:
+  Report The Economic Times'
+first_seen: '2026-12-30T02:42:56Z'
+last_seen: '2026-12-30T02:42:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMigAJBVV95cUxPYlRQOUpZcWhqUVhWTzIzYk1rQnNHRVZhSnRudEF3c043cTNKWXIzcUhGbzd4RHVQSzVobE1jQjN1YlZrcXJkSFZsZXU4dmhnNzBuT0ZiLW0tejZ6M0dxMm9FQ0ZJdm9jXzRjR2RsbExnUVVjMmk3Tmt0OEdtTnZlakZ2WFgxTVVXbFFIeTg2SmlGZG5LQ0RUTlN0ZzdYQkR5dTBuRkNudm5hYWliaWJ5cTFsQ05hTHgtYlNvbE91aXdpb1prQVl0aGM5T2xZUGswUm1fQ292WWdBVkRBYlJPdjQydHc1NXdHUVFmX3VuLXFoRXZ0cllFeHJrVlVfTmRy0gGGAkFVX3lxTE43UjlYZ20yaUNUT1gxZXBOSnF4MHlOWjdZTUxMZzR2dGNCLXY4ZGxsMHNfdzBZRk0wbVZRLWlCN2QxVFZ0ZG5SNHdOUkZEZFV0d3BjREYzZjBEekQ2UW5YTUtrYndVU2c4V3BwQ1JLRnRZTHYzNnhPeWE5TmRObm44UlB6clBUdXFsOXRtUjVxVGplOWNic2psZWxVeGx4MS1VVW1FN29rRl96RHNocV91YUtuZ1hmMlVLUXdkR19qVUNHYkxNN2hVQlBZSVFTQ1huR09MZzhDSjFjREx2Q3A4dndxNjQ0elFOdnZwN052bGtKNUZpY0JsMGpubko5OXl0LWRLMVE?oc=5
+  seen_at: '2026-12-30T02:42:56Z'
+  metrics: {}
+  kind: news
+---
+
+# Customer loyalty remains at risk: 42% of Indian customers are frustrated by slow resolution: Report
+
+Customer loyalty remains at risk: 42% of Indian customers are frustrated by slow resolution: Report The Economic Times
+
+## 笔记
+
+

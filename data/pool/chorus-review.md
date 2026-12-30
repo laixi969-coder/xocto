@@ -31,16 +31,16 @@ url: https://buildwithchorus.com/review
 canonical_url: https://buildwithchorus.com/review
 summary: multimodal review to solve the code review bottleneck
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
+last_seen: '2026-12-30T02:42:25Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://buildwithchorus.com/review
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 6
+    points: 55
     comments: 1
   kind: product
 ---

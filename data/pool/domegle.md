@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=51095001
 canonical_url: https://news.ycombinator.com/item?id=51095001
 summary: A decentralized, open-source Omegle alternative
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
+last_seen: '2026-12-30T02:42:25Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=51095001
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 11
-    comments: 11
+    points: 12
+    comments: 12
   kind: product
 ---
 

@@ -33,16 +33,16 @@ canonical_url: https://jillclimb.openai.chatgpt.site
 summary: Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports
   versioned state snapshots.
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://jillclimb.openai.chatgpt.site/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 938
+    stars: 944
     forks: 70
     open_issues: 21
   kind: product

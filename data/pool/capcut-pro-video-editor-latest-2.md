@@ -22,17 +22,17 @@ summary: CapCut Pro Video Editor Latest is an all-in-one, cross-platform video e
   creators with AI-powered tools, automated captions, background removal, premium effects, and high-resolution
   4K export capabilities for producing professional social media and commercial content.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/creaturegeckobreak/capcut-pro-video-editor-latest
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 118
-    forks: 26
+    stars: 135
+    forks: 43
     open_issues: 0
   kind: product
 ---

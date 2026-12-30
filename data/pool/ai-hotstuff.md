@@ -21,16 +21,16 @@ canonical_url: https://github.com/BraDeep-AI/AI-HotStuff
 summary: Your go-to AI generator for hot photos, realistic videos, and unrestricted creativity. Used by
   millions who want content that actually feels real. Claim your free credits and try it now - https://tinyurl.com/ai-gen-videos-photos
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/BraDeep-AI/AI-HotStuff
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 376
+    stars: 374
     forks: 0
     open_issues: 0
   kind: product

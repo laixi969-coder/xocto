@@ -30,16 +30,16 @@ url: https://github.com/anycua/kalino
 canonical_url: https://github.com/anycua/kalino
 summary: A 10 MB open-source alternative to OpenAI Skydive
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
+last_seen: '2026-12-30T02:42:25Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/anycua/kalino
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 11
+    points: 22
     comments: 2
   kind: product
 ---

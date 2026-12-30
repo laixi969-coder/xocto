@@ -35,16 +35,16 @@ canonical_url: https://github.com/burnerous/ai-image-studio
 summary: Antigravity native MCP App plugin for visual AI image generation workflows (ComfyUI, Colab tunnel
   & manual prompt studio)
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/burnerous/ai-image-studio
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 103
+    stars: 105
     forks: 7
     open_issues: 0
   kind: product

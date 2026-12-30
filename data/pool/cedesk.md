@@ -33,17 +33,17 @@ url: https://github.com/Cevanos/CeDesk
 canonical_url: https://github.com/Cevanos/CeDesk
 summary: MIT-licensed, self-hosted alternative to Zendesk and Intercom
 first_seen: '2026-12-24T02:39:24Z'
-last_seen: '2026-12-24T02:39:24Z'
+last_seen: '2026-12-30T02:42:25Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/Cevanos/CeDesk
-  seen_at: '2026-12-24T02:39:24Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 19
-    comments: 24
+    points: 13
+    comments: 25
   kind: product
 ---
 

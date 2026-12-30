@@ -20,17 +20,17 @@ url: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-
 canonical_url: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
 summary: Geoffrey Hinton wants open weights banned
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
-status: rejected
+last_seen: '2026-12-30T02:42:25Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 286
-    comments: 361
+    points: 327
+    comments: 398
   kind: news
 ---
 

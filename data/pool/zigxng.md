@@ -21,17 +21,17 @@ canonical_url: https://iiinno.github.io/zigxng
 summary: Metasearch command for people and AI agents. One ranking from many search engines, written in
   Zig.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://iiinno.github.io/zigxng/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 42
-    forks: 5
+    stars: 44
+    forks: 6
     open_issues: 2
   kind: product
 ---

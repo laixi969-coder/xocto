@@ -26,17 +26,17 @@ url: https://github.com/facebookresearch/stem-fission
 canonical_url: https://github.com/facebookresearch/stem-fission
 summary: a new music source separation model
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
+last_seen: '2026-12-30T02:42:25Z'
 status: market_context
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/facebookresearch/stem-fission
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 81
-    comments: 27
+    points: 153
+    comments: 46
   kind: product
 ---
 

@@ -35,17 +35,17 @@ canonical_url: https://aidesk.trade
 summary: 'A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers,
   skills, desk prompts and risk checklists.'
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://aidesk.trade
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 161
-    forks: 41
+    stars: 178
+    forks: 45
     open_issues: 2
   kind: product
 ---

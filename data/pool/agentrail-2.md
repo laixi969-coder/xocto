@@ -34,18 +34,18 @@ canonical_url: https://agentrail.co
 summary: Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your
   product and fix where they get stuck.
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.agentrail.co
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 506
-    forks: 54
-    open_issues: 46
+    stars: 514
+    forks: 56
+    open_issues: 49
   kind: product
 ---
 

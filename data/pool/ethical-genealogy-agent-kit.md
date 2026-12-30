@@ -23,16 +23,16 @@ summary: 'Plugin for Claude Code and Grok Bot, and open-source kit for ethical A
   checks for family tree files and outside skills, handwriting review, a multi-agent coordinator, privacy
   for living people, and family charts and maps'
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://starl3xx.fun/genealogy
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 53
+    stars: 81
     forks: 5
     open_issues: 0
   kind: product

@@ -22,16 +22,16 @@ summary: Over the last week the HN frontpage has been absolutely full to the bri
   mourning the perceived loss of their careers, people giving up on the things that have brought them
   happiness and satisfact…
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
-status: rejected
+last_seen: '2026-12-30T02:42:25Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=51089986
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 62
+    points: 66
     comments: 43
   kind: news
 ---

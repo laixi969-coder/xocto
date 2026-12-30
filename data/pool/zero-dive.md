@@ -29,18 +29,18 @@ url: https://github.com/ZeroTheGOAT/zero-dive
 canonical_url: https://github.com/ZeroTheGOAT/zero-dive
 summary: Control a Windows PC by voice, with any AI model
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ZeroTheGOAT/zero-dive
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 181
+    stars: 192
     forks: 13
-    open_issues: 4
+    open_issues: 3
   kind: product
 ---
 

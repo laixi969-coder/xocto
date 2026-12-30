@@ -32,17 +32,17 @@ url: https://yacht-simulator.up.railway.app
 canonical_url: https://yacht-simulator.up.railway.app
 summary: Learn to crew and skipper a yacht - theory and 3D simulated exercises
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
+last_seen: '2026-12-30T02:42:25Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://yacht-simulator.up.railway.app
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 61
-    comments: 12
+    points: 78
+    comments: 21
   kind: product
 ---
 

@@ -37,18 +37,18 @@ canonical_url: https://github.com/farrashaykar/not-just-x
 summary: Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects
   machine-made habits, keeps facts and voice. No frontier model required.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/farrashaykar/not-just-x
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 638
-    forks: 1
-    open_issues: 0
+    stars: 662
+    forks: 57
+    open_issues: 2
   kind: product
 ---
 

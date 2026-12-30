@@ -33,16 +33,16 @@ canonical_url: https://github.com/hekaixin66-sketch/muse-studio
 summary: Local lightweight control plane, 60fps monochrome ACG office dashboard, AI orchestrator & MCP
   server for managing 50+ Meta Muse (muse.ai) personal AI agents.
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/hekaixin66-sketch/muse-studio
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 116
+    stars: 122
     forks: 27
     open_issues: 0
   kind: product

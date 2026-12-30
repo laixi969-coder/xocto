@@ -20,17 +20,17 @@ url: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 canonical_url: https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 summary: The Mind of a DeepSeek Engineer
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
-status: rejected
+last_seen: '2026-12-30T02:42:25Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 365
-    comments: 198
+    points: 873
+    comments: 414
   kind: news
 ---
 

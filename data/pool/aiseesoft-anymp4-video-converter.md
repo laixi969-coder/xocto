@@ -21,16 +21,16 @@ canonical_url: https://korkmazphilip3.github.io/aiseesoft-anymp4-video-converter
 summary: Converts video and audio between formats with trimming, cropping and device presets in Aiseesoft
   Anymp4 Video Converter.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://korkmazphilip3.github.io/aiseesoft-anymp4-video-converter/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 445
+    stars: 472
     forks: 0
     open_issues: 0
   kind: product

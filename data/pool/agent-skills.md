@@ -26,16 +26,16 @@ canonical_url: https://github.com/googlecreativelab/agent-skills
 summary: A collection of reusable AI agent skills, workflows, and creative tooling developed by Google
   Creative Lab.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/googlecreativelab/agent-skills
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 335
+    stars: 338
     forks: 17
     open_issues: 0
   kind: product

@@ -21,18 +21,18 @@ canonical_url: https://github.com/chetanchet/bareweb
 summary: A 2.48 MB browser built from scratch in Rust — zero crates.io deps, 18-tool MCP server, dual
   privacy/compat profiles, and Flexbox/FreeType rendering.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/chetanchet/bareweb
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 157
-    forks: 3
-    open_issues: 1
+    stars: 159
+    forks: 4
+    open_issues: 3
   kind: product
 ---
 

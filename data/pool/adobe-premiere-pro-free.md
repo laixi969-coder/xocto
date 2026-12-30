@@ -22,17 +22,17 @@ summary: Adobe Premiere Pro Free is an industry-standard non-linear video editin
   that equips filmmakers, content creators, and editors with AI-powered timeline tools, multi-track editing,
   advanced color grading, and professional audio mastering workflows.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/SlowSwanAppreciate/adobe-premiere-pro-free
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 43
-    forks: 0
+    stars: 50
+    forks: 4
     open_issues: 0
   kind: product
 ---

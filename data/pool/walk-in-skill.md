@@ -35,17 +35,17 @@ canonical_url: https://motionsites.ai
 summary: 'Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code,
   Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.'
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://motionsites.ai
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 276
-    forks: 28
+    stars: 367
+    forks: 51
     open_issues: 2
   kind: product
 ---

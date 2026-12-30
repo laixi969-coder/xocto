@@ -36,17 +36,17 @@ canonical_url: https://fonoster.com
 summary: Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before
   the call.
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://fonoster.com
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 51
-    forks: 3
+    stars: 54
+    forks: 4
     open_issues: 11
   kind: product
 ---

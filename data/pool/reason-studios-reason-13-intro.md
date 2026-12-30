@@ -21,16 +21,16 @@ canonical_url: https://santoshs2000.github.io/reason-studios-reason-13-intro
 summary: Reason 13 Intro is a music production suite that combines a modular rack, sequencer, and mixer
   for composing and recording tracks.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://santoshs2000.github.io/reason-studios-reason-13-intro/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 434
+    stars: 462
     forks: 0
     open_issues: 0
   kind: product

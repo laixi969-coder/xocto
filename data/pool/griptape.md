@@ -28,16 +28,16 @@ canonical_url: https://martha-dev-2745.github.io/griptape
 summary: Griptape gives developers a Python framework for building AI agents and workflows, with a modular
   architecture and support for running local models on Windows.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://martha-dev-2745.github.io/griptape/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 483
+    stars: 512
     forks: 0
     open_issues: 0
   kind: product

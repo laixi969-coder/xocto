@@ -30,17 +30,17 @@ canonical_url: https://github.com/howtomakeaname/dsh-cua-turbo
 summary: DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in
   an authorized window.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/howtomakeaname/dsh-cua-turbo
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 171
-    forks: 7
+    stars: 170
+    forks: 8
     open_issues: 5
   kind: product
 ---

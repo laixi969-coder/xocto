@@ -33,18 +33,18 @@ summary: We deleted the operating system and the phone still runs an LLM. 🔥 N
   a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on
   your computer.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/quanliew28/baremetal.llm
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 315
-    forks: 42
-    open_issues: 1
+    stars: 355
+    forks: 50
+    open_issues: 4
   kind: product
 ---
 

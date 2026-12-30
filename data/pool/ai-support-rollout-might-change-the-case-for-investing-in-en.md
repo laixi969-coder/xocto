@@ -1,0 +1,41 @@
+---
+slug: ai-support-rollout-might-change-the-case-for-investing-in-en
+name: AI Support Rollout Might Change The Case For Investing In Enphase Energy (ENPH)
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGlIbE9JZGFmbkxSQ1ltbUlvTmVacVE4QTRkc245ZGdUX1IwYXFvNVNDbHRYS2tic1ZOOXlLN1NiWDEwUzRSQjl1ZFNCX2ZzSzhkRldwT2ducnpqUVVCeWhzb3V1UUh1OElNd1RyWUFlR3AxQ2pZUUVNQXlSZmt1eUNKU2tacVVoNFhqM3ZPdngzRGZFZ0pXclREcEh4RUp4ODRMTG5NNDdVbDBxTXZNSHoyOXBtMm1HODZNVXZjREh2WGN6YlBXdkxBcGRtd200QmFmcVZ30gHbAUFVX3lxTFA1cUkwSE5qQWlnZkQ2OEdIeE9DRk9YeWhxM3JmN1ljTVh6YmY2LUJsV0JaWTFoUzNmSkRVdjRkVXNwa04wcXh3aUVxWGpXaDRLbU1adUlrNldNN0Z6YWx5NzRkc1kyVWFDTDFvUWh3Sjl5NkU1NV9hRW14cFFfUW1oUVhxeVdQVl9zOG5IVkJsMzEzelNwZVFEWlAzOGVZcGhjM3hWY3kyWEw3dENScUhVcjQ0ckRlVW5ndmpGaHU2N04wWENHRGo2UURhR2ducU5TWFIyU1dFSnhOSQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGlIbE9JZGFmbkxSQ1ltbUlvTmVacVE4QTRkc245ZGdUX1IwYXFvNVNDbHRYS2tic1ZOOXlLN1NiWDEwUzRSQjl1ZFNCX2ZzSzhkRldwT2ducnpqUVVCeWhzb3V1UUh1OElNd1RyWUFlR3AxQ2pZUUVNQXlSZmt1eUNKU2tacVVoNFhqM3ZPdngzRGZFZ0pXclREcEh4RUp4ODRMTG5NNDdVbDBxTXZNSHoyOXBtMm1HODZNVXZjREh2WGN6YlBXdkxBcGRtd200QmFmcVZ30gHbAUFVX3lxTFA1cUkwSE5qQWlnZkQ2OEdIeE9DRk9YeWhxM3JmN1ljTVh6YmY2LUJsV0JaWTFoUzNmSkRVdjRkVXNwa04wcXh3aUVxWGpXaDRLbU1adUlrNldNN0Z6YWx5NzRkc1kyVWFDTDFvUWh3Sjl5NkU1NV9hRW14cFFfUW1oUVhxeVdQVl9zOG5IVkJsMzEzelNwZVFEWlAzOGVZcGhjM3hWY3kyWEw3dENScUhVcjQ0ckRlVW5ndmpGaHU2N04wWENHRGo2UURhR2ducU5TWFIyU1dFSnhOSQ?oc=5
+summary: AI Support Rollout Might Change The Case For Investing In Enphase Energy (ENPH) Simply Wall St
+first_seen: '2026-12-30T02:42:56Z'
+last_seen: '2026-12-30T02:42:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGlIbE9JZGFmbkxSQ1ltbUlvTmVacVE4QTRkc245ZGdUX1IwYXFvNVNDbHRYS2tic1ZOOXlLN1NiWDEwUzRSQjl1ZFNCX2ZzSzhkRldwT2ducnpqUVVCeWhzb3V1UUh1OElNd1RyWUFlR3AxQ2pZUUVNQXlSZmt1eUNKU2tacVVoNFhqM3ZPdngzRGZFZ0pXclREcEh4RUp4ODRMTG5NNDdVbDBxTXZNSHoyOXBtMm1HODZNVXZjREh2WGN6YlBXdkxBcGRtd200QmFmcVZ30gHbAUFVX3lxTFA1cUkwSE5qQWlnZkQ2OEdIeE9DRk9YeWhxM3JmN1ljTVh6YmY2LUJsV0JaWTFoUzNmSkRVdjRkVXNwa04wcXh3aUVxWGpXaDRLbU1adUlrNldNN0Z6YWx5NzRkc1kyVWFDTDFvUWh3Sjl5NkU1NV9hRW14cFFfUW1oUVhxeVdQVl9zOG5IVkJsMzEzelNwZVFEWlAzOGVZcGhjM3hWY3kyWEw3dENScUhVcjQ0ckRlVW5ndmpGaHU2N04wWENHRGo2UURhR2ducU5TWFIyU1dFSnhOSQ?oc=5
+  seen_at: '2026-12-30T02:42:56Z'
+  metrics: {}
+  kind: news
+---
+
+# AI Support Rollout Might Change The Case For Investing In Enphase Energy (ENPH)
+
+AI Support Rollout Might Change The Case For Investing In Enphase Energy (ENPH) Simply Wall St
+
+## 笔记
+
+

@@ -37,10 +37,11 @@ summary: I had to develop a course related to quantum chemistry and unfortunatel
   it in its own very annoying claude-speak. It actually cost our team a lot of time and tokens to wrestle
   it to just speak …
 first_seen: '2026-08-26T02:04:04Z'
-last_seen: '2026-08-27T03:18:34Z'
-status: watching
+last_seen: '2026-12-30T02:42:49Z'
+status: pending_filter
 sources:
 - hackernews
+- marketfeeds
 sightings:
 - source: hackernews
   url: https://speak-english.tenken.co/
@@ -48,6 +49,12 @@ sightings:
   metrics:
     points: 7
     comments: 2
+  kind: product
+- source: marketfeeds
+  url: https://latent.space/p/ainews-declaude/
+  seen_at: '2026-12-30T02:42:49Z'
+  metrics: {}
+  kind: news
 ---
 
 # Declaude

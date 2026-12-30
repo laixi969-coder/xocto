@@ -21,18 +21,18 @@ canonical_url: https://github.com/cyrilxbt/awesome-free-ai-stack
 summary: 'Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings,
   search, free GPUs and local runtimes.'
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-28T02:10:31Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/cyrilxbt/awesome-free-ai-stack
-  seen_at: '2026-12-28T02:10:31Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 41
-    forks: 8
-    open_issues: 4
+    stars: 43
+    forks: 11
+    open_issues: 7
   kind: product
 ---
 

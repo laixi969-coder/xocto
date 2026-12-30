@@ -34,18 +34,18 @@ url: https://github.com/GatCode/OpenSnout
 canonical_url: https://github.com/GatCode/OpenSnout
 summary: 🐽 Open-source Bluetooth Low Energy sniffer, built for collaboration, extensibility and AI
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/GatCode/OpenSnout
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 51
-    forks: 6
-    open_issues: 0
+    stars: 54
+    forks: 7
+    open_issues: 2
   kind: product
 ---
 

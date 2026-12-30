@@ -21,16 +21,16 @@ canonical_url: https://ilhamyildiz62.github.io/make-mcp
 summary: Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport
   and resource routing. Developers building Model Context Protocol integrations.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://ilhamyildiz62.github.io/make-mcp/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 471
+    stars: 500
     forks: 0
     open_issues: 0
   kind: product

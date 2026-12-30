@@ -1,0 +1,41 @@
+---
+slug: coforge-connects-nexa-and-nuuron-to-advance-insurance-automa
+name: Coforge connects NEXA and Nuuron to advance insurance automation
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenB3ZmRKRGJEeVBjd0Z4Qi1lWGlxYV9LZDBOVzNXV2RBT0ZqelVEQThKMXRKT215VlZ2VkhSRW1hbmpNS094R1d3cU9GMV9STXZvTGh0UENhTVdzN3ZibjczQ2RhYXJZNm1UV2xibjBjWER0cjZiWHU3Vko5aU1QbFFQSTFmaDB1bWZrejcxVXc2QlZEakdrai13dWFmb19WWVI0R0ZRYmxkUTY1dXJNVXJTUlNvU29mUW1F0gG7AUFVX3lxTFB6cHdmZEpEYkR5UGN3RnhCLWVYaXFhX0tkME5XM1dXZEFPRmp6VURBOEoxdEpPbXlWVnZWSFJFbWFuak1LT3hHV3dxT0YxX1JNdm9MaHRQQ2FNV3M3dmJuNzNDZGFhclk2bVRXbGJuMGNYRHRyNmJYdTdWSjlpTVBsUVBJMWZoMHVtZmt6NzFVdzZCVkRqR2tqLXd1YWZvX1ZZUjRHRlFibGRRNjV1ck1VclNSU29Tb2ZRbUU?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenB3ZmRKRGJEeVBjd0Z4Qi1lWGlxYV9LZDBOVzNXV2RBT0ZqelVEQThKMXRKT215VlZ2VkhSRW1hbmpNS094R1d3cU9GMV9STXZvTGh0UENhTVdzN3ZibjczQ2RhYXJZNm1UV2xibjBjWER0cjZiWHU3Vko5aU1QbFFQSTFmaDB1bWZrejcxVXc2QlZEakdrai13dWFmb19WWVI0R0ZRYmxkUTY1dXJNVXJTUlNvU29mUW1F0gG7AUFVX3lxTFB6cHdmZEpEYkR5UGN3RnhCLWVYaXFhX0tkME5XM1dXZEFPRmp6VURBOEoxdEpPbXlWVnZWSFJFbWFuak1LT3hHV3dxT0YxX1JNdm9MaHRQQ2FNV3M3dmJuNzNDZGFhclk2bVRXbGJuMGNYRHRyNmJYdTdWSjlpTVBsUVBJMWZoMHVtZmt6NzFVdzZCVkRqR2tqLXd1YWZvX1ZZUjRHRlFibGRRNjV1ck1VclNSU29Tb2ZRbUU?oc=5
+summary: Coforge connects NEXA and Nuuron to advance insurance automation DQ
+first_seen: '2026-12-30T02:42:56Z'
+last_seen: '2026-12-30T02:42:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenB3ZmRKRGJEeVBjd0Z4Qi1lWGlxYV9LZDBOVzNXV2RBT0ZqelVEQThKMXRKT215VlZ2VkhSRW1hbmpNS094R1d3cU9GMV9STXZvTGh0UENhTVdzN3ZibjczQ2RhYXJZNm1UV2xibjBjWER0cjZiWHU3Vko5aU1QbFFQSTFmaDB1bWZrejcxVXc2QlZEakdrai13dWFmb19WWVI0R0ZRYmxkUTY1dXJNVXJTUlNvU29mUW1F0gG7AUFVX3lxTFB6cHdmZEpEYkR5UGN3RnhCLWVYaXFhX0tkME5XM1dXZEFPRmp6VURBOEoxdEpPbXlWVnZWSFJFbWFuak1LT3hHV3dxT0YxX1JNdm9MaHRQQ2FNV3M3dmJuNzNDZGFhclk2bVRXbGJuMGNYRHRyNmJYdTdWSjlpTVBsUVBJMWZoMHVtZmt6NzFVdzZCVkRqR2tqLXd1YWZvX1ZZUjRHRlFibGRRNjV1ck1VclNSU29Tb2ZRbUU?oc=5
+  seen_at: '2026-12-30T02:42:56Z'
+  metrics: {}
+  kind: news
+---
+
+# Coforge connects NEXA and Nuuron to advance insurance automation
+
+Coforge connects NEXA and Nuuron to advance insurance automation DQ
+
+## 笔记
+
+

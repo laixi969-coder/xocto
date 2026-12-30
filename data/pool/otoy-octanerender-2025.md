@@ -21,16 +21,16 @@ canonical_url: https://bestfree06.github.io/otoy-octanerender-2025
 summary: Renders physically based GPU and hybrid path-traced scenes with AI denoising and OctaneMaterial
   workflows in the Windows build of Otoy Octanerender 2025.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://bestfree06.github.io/otoy-octanerender-2025/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 437
+    stars: 467
     forks: 0
     open_issues: 0
   kind: product

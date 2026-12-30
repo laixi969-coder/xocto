@@ -24,17 +24,17 @@ url: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbo
 canonical_url: https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach
 summary: Mistral AI discloses breach, asks users to rotate credentials
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-29T04:14:01Z'
-status: market_context
+last_seen: '2026-12-30T02:42:25Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
-  seen_at: '2026-12-29T04:14:01Z'
+  seen_at: '2026-12-30T02:42:25Z'
   metrics:
-    points: 153
-    comments: 24
+    points: 168
+    comments: 27
   kind: news
 ---
 

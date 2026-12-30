@@ -22,17 +22,17 @@ summary: Adobe Photoshop Latest Pro Version is an industry-standard raster graph
   imaging suite that empowers designers, photographers, and artists with AI-driven generative tools, non-destructive
   layer editing, and advanced color grading workflows.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ControllerFluctuate/adobe-photoshop-latest-pro-version
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 141
-    forks: 27
+    stars: 159
+    forks: 45
     open_issues: 0
   kind: product
 ---

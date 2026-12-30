@@ -1,0 +1,42 @@
+---
+slug: tamm-ai-assistant-guide-how-to-use-autogov-and-goviq-for-abu
+name: 'TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi government services'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmlhSUxudHNucFIzX0JnT282cGtVNzUtbnVCbndRMnR1Z05xSTZLM3lqU1VFQm90VEl3NmN0cHhTMG5POUgyVzF3U3ZQNzhLb19MTHdDbkVKdTFqZ1Vxc05KNjUzcXdSR1pmdld3dWlRT1ExNFNWTjJjbWV6dWExX2FLSDdic2M3eE1kak12UE5mSmFQZU1QR2VOTm9Ccy1IMjBvdDVzM2FKUERCRmR5Yzk1Vnl6d1h2SmQ0N2FtS19uelRPT1h3U9IB4wFBVV95cUxQc2VzU3Ftb25BM244WVpnNFBIUlVUV0NyUktxWjk4SDdaVTVoV3RzWnk1MWd5X0V3T1RqSkdzZVNFYkM0RXozOWFpVnMzZEdSME5lMm51bmNpakhweDYzc3Zhc1JaUFhvVzJwTHEyY2I5VGFYYThUOGw0dTJfZTdhVk1GWFhsbDdKNlV5UWU3WmZFSktNWHFqNTZYTjNYVjBudkpLSHJkTWY1VXc2TDBSRTk1XzUxU0dtdzFGQlByWjN2U3hRekRsNnhpZmFZTURvUWxDcjc3MzhqRGhfclpwU0N0SQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmlhSUxudHNucFIzX0JnT282cGtVNzUtbnVCbndRMnR1Z05xSTZLM3lqU1VFQm90VEl3NmN0cHhTMG5POUgyVzF3U3ZQNzhLb19MTHdDbkVKdTFqZ1Vxc05KNjUzcXdSR1pmdld3dWlRT1ExNFNWTjJjbWV6dWExX2FLSDdic2M3eE1kak12UE5mSmFQZU1QR2VOTm9Ccy1IMjBvdDVzM2FKUERCRmR5Yzk1Vnl6d1h2SmQ0N2FtS19uelRPT1h3U9IB4wFBVV95cUxQc2VzU3Ftb25BM244WVpnNFBIUlVUV0NyUktxWjk4SDdaVTVoV3RzWnk1MWd5X0V3T1RqSkdzZVNFYkM0RXozOWFpVnMzZEdSME5lMm51bmNpakhweDYzc3Zhc1JaUFhvVzJwTHEyY2I5VGFYYThUOGw0dTJfZTdhVk1GWFhsbDdKNlV5UWU3WmZFSktNWHFqNTZYTjNYVjBudkpLSHJkTWY1VXc2TDBSRTk1XzUxU0dtdzFGQlByWjN2U3hRekRsNnhpZmFZTURvUWxDcjc3MzhqRGhfclpwU0N0SQ?oc=5
+summary: 'TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi government services Emirates
+  24|7'
+first_seen: '2026-12-30T02:42:56Z'
+last_seen: '2026-12-30T02:42:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmlhSUxudHNucFIzX0JnT282cGtVNzUtbnVCbndRMnR1Z05xSTZLM3lqU1VFQm90VEl3NmN0cHhTMG5POUgyVzF3U3ZQNzhLb19MTHdDbkVKdTFqZ1Vxc05KNjUzcXdSR1pmdld3dWlRT1ExNFNWTjJjbWV6dWExX2FLSDdic2M3eE1kak12UE5mSmFQZU1QR2VOTm9Ccy1IMjBvdDVzM2FKUERCRmR5Yzk1Vnl6d1h2SmQ0N2FtS19uelRPT1h3U9IB4wFBVV95cUxQc2VzU3Ftb25BM244WVpnNFBIUlVUV0NyUktxWjk4SDdaVTVoV3RzWnk1MWd5X0V3T1RqSkdzZVNFYkM0RXozOWFpVnMzZEdSME5lMm51bmNpakhweDYzc3Zhc1JaUFhvVzJwTHEyY2I5VGFYYThUOGw0dTJfZTdhVk1GWFhsbDdKNlV5UWU3WmZFSktNWHFqNTZYTjNYVjBudkpLSHJkTWY1VXc2TDBSRTk1XzUxU0dtdzFGQlByWjN2U3hRekRsNnhpZmFZTURvUWxDcjc3MzhqRGhfclpwU0N0SQ?oc=5
+  seen_at: '2026-12-30T02:42:56Z'
+  metrics: {}
+  kind: news
+---
+
+# TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi government services
+
+TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi government services Emirates 24|7
+
+## 笔记
+
+

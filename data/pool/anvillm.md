@@ -21,18 +21,18 @@ canonical_url: https://github.com/r00tw00t/AnviLLM
 summary: Local AI chat app for Windows, written in Rust. Runs Qwen4 35B-A3B on a 6 GB GPU with 16 GB RAM,
   no server needed.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-30T02:42:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/r00tw00t/AnviLLM
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-30T02:42:29Z'
   metrics:
-    stars: 71
-    forks: 0
-    open_issues: 5
+    stars: 176
+    forks: 7
+    open_issues: 7
   kind: product
 ---
 
