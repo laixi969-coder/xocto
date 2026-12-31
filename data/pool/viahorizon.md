@@ -20,17 +20,17 @@ url: https://viahorizon.com/?lang=en&mtm_source=hackernews&mtm_medium=showhn&mtm
 canonical_url: https://viahorizon.com?lang=en
 summary: A lakeside plot in Poland, rendered in the browser from open Lidar
 first_seen: '2026-12-30T02:42:25Z'
-last_seen: '2026-12-30T02:42:25Z'
+last_seen: '2026-12-31T02:42:54Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://viahorizon.com/?lang=en&mtm_source=hackernews&mtm_medium=showhn&mtm_campaign=launch2026
-  seen_at: '2026-12-30T02:42:25Z'
+  seen_at: '2026-12-31T02:42:54Z'
   metrics:
     points: 5
-    comments: 1
+    comments: 2
   kind: product
 ---
 

@@ -21,16 +21,16 @@ canonical_url: https://pathguided.github.io/modulator
 summary: Event-driven runtime rules, completion gates, and isolated review for coding agents (Pi, DeepSeek
   Harness, OpenCode)
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://pathguided.github.io/modulator/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 467
+    stars: 469
     forks: 26
     open_issues: 0
   kind: product

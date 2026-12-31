@@ -20,14 +20,19 @@ url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2pUY0ZQcnVOaUtEeTk1WH
 canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2pUY0ZQcnVOaUtEeTk1WHBuOGVETkxmOWdac2NjUF81ZnlWMFkwVnBhMHZHTDlEU2VMbTVnU3dEOEdNUnhLREswaUJkRmxmdk9KUEN0eGNwbmp2OW9TM09mTnEyMlFJWlBfSDE2eVM1THB6YkM1TmdyRlBuVFRUcjJrZEttVDJ4bi1aMA?oc=5
 summary: 吴晓波年终秀谈AI交付 前沿部署工程师为何成为新岗位丨新经济观察 搜狐网
 first_seen: '2026-12-30T02:42:56Z'
-last_seen: '2026-12-30T02:42:56Z'
-status: rejected
+last_seen: '2026-12-31T02:44:55Z'
+status: pending_filter
 sources:
 - newssearch
 sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2pUY0ZQcnVOaUtEeTk1WHBuOGVETkxmOWdac2NjUF81ZnlWMFkwVnBhMHZHTDlEU2VMbTVnU3dEOEdNUnhLREswaUJkRmxmdk9KUEN0eGNwbmp2OW9TM09mTnEyMlFJWlBfSDE2eVM1THB6YkM1TmdyRlBuVFRUcjJrZEttVDJ4bi1aMA?oc=5
   seen_at: '2026-12-30T02:42:56Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zY0dfbGRjbmNmNE15LXkzeS1FeWZ3UXFYOHF5SVhTeWFFS183cW91b25BOWtid01oVjdKakdKZ2x4U3RXYVBQOVE5STdnRzk4QWE2ZzJR?oc=5
+  seen_at: '2026-12-31T02:44:55Z'
   metrics: {}
   kind: news
 ---

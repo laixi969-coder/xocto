@@ -22,17 +22,17 @@ url: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents
 canonical_url: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong
 summary: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong
 first_seen: '2026-12-30T02:42:25Z'
-last_seen: '2026-12-30T02:42:49Z'
-status: market_context
+last_seen: '2026-12-31T02:42:54Z'
+status: pending_filter
 sources:
 - hackernews
 - officialfeeds
 sightings:
 - source: hackernews
   url: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
-  seen_at: '2026-12-30T02:42:25Z'
+  seen_at: '2026-12-31T02:42:54Z'
   metrics:
-    points: 42
+    points: 45
     comments: 0
   kind: news
 - source: officialfeeds

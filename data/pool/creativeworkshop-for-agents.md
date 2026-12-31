@@ -33,26 +33,26 @@ canonical_url: https://imagine-art.github.io/CreativeWorkshop-for-Agents
 summary: Every graphics & creative tool on Earth in one free, offline AI toolbox for Claude, designers
   & developers. Photo, video, audio, 3D, SVG, PDF & fonts.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://imagine-art.github.io/CreativeWorkshop-for-Agents/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 147
-    forks: 78
-    open_issues: 185
+    stars: 154
+    forks: 88
+    open_issues: 245
   kind: product
 - source: github
   url: https://imagine-art.github.io/OpenHeyGen/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 43
-    forks: 27
-    open_issues: 31
+    stars: 45
+    forks: 29
+    open_issues: 60
   kind: product
 ---
 

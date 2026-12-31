@@ -30,17 +30,17 @@ canonical_url: https://github.com/xzx34/PaperDraw
 summary: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents
   such as Claude Code and Codex
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/xzx34/PaperDraw
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 1318
-    forks: 72
+    stars: 1334
+    forks: 73
     open_issues: 1
   kind: product
 ---

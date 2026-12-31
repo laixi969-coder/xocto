@@ -31,18 +31,18 @@ summary: 'A Cosmos SDK layer 1 where AI agents can spend from an owner''s accoun
   limits: a per-payment cap, a daily cap that resets at 00:00 UTC, a recipient allowlist and an expiry,
   enforced by a custom x/spendlimit module. Local prototype.'
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/proofofian/spendgate
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
     stars: 66
-    forks: 1
-    open_issues: 0
+    forks: 2
+    open_issues: 2
   kind: product
 ---
 

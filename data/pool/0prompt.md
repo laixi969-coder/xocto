@@ -20,16 +20,16 @@ url: https://0prompt.netlify.app/
 canonical_url: https://0prompt.netlify.app
 summary: Adaptive red-team testing and security benchmarking CLI for LLM endpoints.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://0prompt.netlify.app/
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 40
+    stars: 41
     forks: 9
     open_issues: 0
   kind: product

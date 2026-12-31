@@ -1,7 +1,7 @@
 ---
 slug: claude-is-refusing-to-do-a-ton-of-math-now
 name: Claude Opus 5.6
-builder: ''
+builder: ki4jgt
 category: ''
 summary_zh: Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 的同时，限制模型协助预训练新模型，并在生物、数学等风险领域加设防护，报道称部分数学任务因此被拒绝。这是模型厂商的能力与安全策略变化，不是独立产品；对应用的影响是：依赖模型做数学或密码学相关计算的团队可能遇到拒答，需要评估替代模型或人工复核环节，此为推断。
 inspiration: ''
@@ -31,15 +31,23 @@ summary: On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, tw
   to Anthropic, which fears its models could be used to break the encryption that helps keep the internet
   secure. "This renders Opus 5.6 useless for m … Read the full story at The Verge.
 first_seen: '2026-12-24T02:40:04Z'
-last_seen: '2026-12-24T02:40:04Z'
-status: market_context
+last_seen: '2026-12-31T02:42:54Z'
+status: pending_filter
 sources:
 - marketfeeds
+- hackernews
 sightings:
 - source: marketfeeds
   url: https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
   seen_at: '2026-12-24T02:40:04Z'
   metrics: {}
+  kind: news
+- source: hackernews
+  url: https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+  seen_at: '2026-12-31T02:42:54Z'
+  metrics:
+    points: 88
+    comments: 34
   kind: news
 ---
 

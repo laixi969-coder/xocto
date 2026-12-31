@@ -20,17 +20,17 @@ url: https://tencent.github.io/Admuse/
 canonical_url: https://tencent.github.io/Admuse
 summary: Prompt in. Ad out. Make high-performing ad with your agent.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://tencent.github.io/Admuse/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 44
-    forks: 14
+    stars: 88
+    forks: 32
     open_issues: 6
   kind: product
 ---

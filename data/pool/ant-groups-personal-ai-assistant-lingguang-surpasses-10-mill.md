@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMGNFRHgtRzRL
 summary: Ant Group’s Personal AI Assistant Lingguang Surpasses 10 Million Delegated Tasks in 60 Days Business
   Wire
 first_seen: '2026-12-30T02:42:56Z'
-last_seen: '2026-12-30T02:42:56Z'
+last_seen: '2026-12-31T02:44:55Z'
 status: pending_filter
 sources:
 - newssearch
@@ -34,6 +34,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTmdwel9LdzczZFBPZE5UUG1QMUZJQ3N3Um83N29GVHNzOHBWNG1BS2V6V0MwWDJWb1oyZHBpa011ZDAtN19hWG5IX3JKUjBBRlEtVXVVLTNiYWtpYzFQaXd4enNHRlpXNk91SWVyOXNCSklneHhZQnJPdHphNlRkRjFoeGl3bGEwX2d3TGpkcUdyYnBIalVVQWhDWHRfd3h1dDBRWUZCa081OW1UTVdFSk1oWlBwVDg1ZUFMdGJQY29qQ2p5ZHA4cnFJOTgzYXdTUDB1ZQ?oc=5
   seen_at: '2026-12-30T02:42:56Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT2t0cW1IMGdsMDM2a1c4RmJ4OWtKZVF6aEo0T0ZvS1I4ZE9jcDRxcTRMRmtGZnJlcFBYb3Njb3lVQkdKQmc1c1VRbG9EYjc4Ui1SRGdMX21sT0Z2bjJmWkwzQldWTnkyVzhhWEJ0aC1GYzRrNmZ5eFpET3lHR3BJaEptenhvelM3aG11ekFnOUozc0FROXJDWmlSLURKVGx5aXB5Vkc0bVd0d1Y4a3JwZ2ZPY20yMEtkd3BOMWFxQUVseFpkR2tvNTJpR20xLTFLeUdXZXpRUGRGUks5YWxSTjNfYVJ0RUdQMXhqaGl2dHY?oc=5
+  seen_at: '2026-12-31T02:44:55Z'
   metrics: {}
   kind: news
 ---

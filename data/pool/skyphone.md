@@ -38,17 +38,17 @@ canonical_url: https://skyphone.dev
 summary: 'Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT''s
   Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://skyphone.dev
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 1355
-    forks: 200
+    stars: 1378
+    forks: 203
     open_issues: 7
   kind: product
 ---

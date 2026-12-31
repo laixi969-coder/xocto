@@ -21,16 +21,16 @@ canonical_url: https://github.com/ohmiler/awesome-frontend-prompts
 summary: A curated collection of high-quality frontend prompts for AI coding agents. Build stunning websites,
   creative interfaces, interactive experiences, and modern web applications.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ohmiler/awesome-frontend-prompts
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 72
+    stars: 73
     forks: 13
     open_issues: 0
   kind: product

@@ -32,16 +32,16 @@ canonical_url: https://github.com/Intelfy-Co/rbx-headless
 summary: Run Roblox Luau tests without opening Studio. Parallel workers, simulated clients, DataStore
   fault injection and a local MCP server, built in Rust.
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Intelfy-Co/rbx-headless
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 108
+    stars: 112
     forks: 15
     open_issues: 0
   kind: product

@@ -1,0 +1,46 @@
+---
+slug: awesome-free-ai-3
+name: awesome-free-ai
+builder: yanstd888
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: open_source
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: true
+url: https://awesome.freeaiapi.cloud/
+canonical_url: https://awesome.freeaiapi.cloud
+summary: 'Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio
+  generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily.
+  JSON API.'
+first_seen: '2026-12-31T02:42:59Z'
+last_seen: '2026-12-31T02:42:59Z'
+status: pending_filter
+sources:
+- github
+sightings:
+- source: github
+  url: https://awesome.freeaiapi.cloud/
+  seen_at: '2026-12-31T02:42:59Z'
+  metrics:
+    stars: 85
+    forks: 33
+    open_issues: 5
+  kind: product
+---
+
+# awesome-free-ai
+
+Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.
+
+## 笔记
+
+

@@ -20,16 +20,16 @@ url: https://promptresearch.online
 canonical_url: https://promptresearch.online
 summary: PromptResearch — Discover what people ask AI and how AI searches
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://promptresearch.online
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 64
+    stars: 77
     forks: 11
     open_issues: 0
   kind: product

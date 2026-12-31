@@ -21,18 +21,18 @@ canonical_url: https://github.com/YuyanYYt/AirCue
 summary: Real-time voice & vision agent for macOS 14+ (Swift/Rust) & Android 11–16 preview (Kotlin/Compose)
   | 跨平台实时语音视觉助手（macOS 正式版 + Android 预览版）
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/YuyanYYt/AirCue
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 53
-    forks: 9
-    open_issues: 1
+    stars: 55
+    forks: 10
+    open_issues: 3
   kind: product
 ---
 

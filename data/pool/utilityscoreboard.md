@@ -20,17 +20,17 @@ url: https://utilityscoreboard.com/
 canonical_url: https://utilityscoreboard.com
 summary: Live California utility outage scoreboard and 24h storm replay
 first_seen: '2026-12-30T02:42:25Z'
-last_seen: '2026-12-30T02:42:25Z'
+last_seen: '2026-12-31T02:42:54Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://utilityscoreboard.com/
-  seen_at: '2026-12-30T02:42:25Z'
+  seen_at: '2026-12-31T02:42:54Z'
   metrics:
-    points: 8
-    comments: 0
+    points: 11
+    comments: 3
   kind: product
 ---
 

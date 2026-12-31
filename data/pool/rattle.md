@@ -25,17 +25,17 @@ url: https://github.com/anthropics/rattle
 canonical_url: https://github.com/anthropics/rattle
 summary: ''
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/anthropics/rattle
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 34376
-    forks: 2967
+    stars: 34601
+    forks: 3000
     open_issues: 745
   kind: product
 ---

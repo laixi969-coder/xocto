@@ -20,17 +20,17 @@ url: https://osano.ai/words/anthropic-is-evil
 canonical_url: https://osano.ai/words/anthropic-is-evil
 summary: Why Anthropic is a bad company
 first_seen: '2026-12-30T02:42:25Z'
-last_seen: '2026-12-30T02:42:25Z'
-status: rejected
+last_seen: '2026-12-31T02:42:54Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://osano.ai/words/anthropic-is-evil
-  seen_at: '2026-12-30T02:42:25Z'
+  seen_at: '2026-12-31T02:42:54Z'
   metrics:
-    points: 641
-    comments: 286
+    points: 778
+    comments: 362
   kind: news
 ---
 

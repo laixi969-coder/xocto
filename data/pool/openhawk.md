@@ -20,18 +20,18 @@ url: https://github.com/every-app/openhawk
 canonical_url: https://github.com/every-app/openhawk
 summary: The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/every-app/openhawk
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 505
-    forks: 26
-    open_issues: 5
+    stars: 626
+    forks: 42
+    open_issues: 7
   kind: product
 ---
 

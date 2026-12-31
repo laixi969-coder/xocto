@@ -35,17 +35,17 @@ summary: High-performance, Windows-native tools for AI coding agents. Accelerate
   search and edit verification with reliable argument handling, reusable command output and encoding-aware
   search. Built in Rust, with a native CLI and read-only MCP server.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Fanglei-Liu/Sash
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 223
-    forks: 31
+    stars: 290
+    forks: 41
     open_issues: 0
   kind: product
 ---

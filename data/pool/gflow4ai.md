@@ -21,18 +21,18 @@ canonical_url: https://gflow4ai.andrewbabo.com
 summary: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or
   any MCP/REST agent create images and videos with your own Google Flow accounts.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://gflow4ai.andrewbabo.com
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 2084
-    forks: 46
-    open_issues: 0
+    stars: 2126
+    forks: 61
+    open_issues: 1
   kind: product
 ---
 

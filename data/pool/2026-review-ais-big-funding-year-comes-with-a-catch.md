@@ -1,0 +1,41 @@
+---
+slug: 2026-review-ais-big-funding-year-comes-with-a-catch
+name: '2026 Review: AI''s big funding year comes with a catch'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEdYa0VFcDJCNEYxSnFtdnZsdW1BRVE0a3NyYjJNeFUxWlBBbG1BSkdRQnJaYTRyajZDZGZJMnMzRTVha3ZwT2lXLUlGby1CeFk1MzRvc3hNWGI3MnFKblVMa29HQWgtSDd3UUZVd1JiRExKNkItYXkzSnNuLUFmVUZHMHNKVnRzVzRqLUFjOVZjMTZvV3B1M0pUX2dfWmkxZmpGeG9wYWZSSlliRUV1TXdFSWYydFVvRVFILVZOZEFQU1VjOXfSAcsBQVVfeXFMTmswd21FRzlFYnYzZW9CX3ppOUZ6cTVldjJGYUtoZWd2ek4zRVV4QnFkV0I2WW4wMFdxVTlWel9lbHlNdUt4TGMtdXdFdkVSXy1JTDl5aXBkc0N2azk3bnM3a1BwQVNqNXozQ3JGOVpuWjFUV1Z0cUw3QUxUWkVkWmtMTG9WT3hIMGV2QXdGUXM1MmtsVzFDRm1QdGpGY0VzM01NOUh0aUdaelpRclVOUmI1R29zamlvaC1Ud3RONGdWNi1CeF9zdzhLYXc?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEdYa0VFcDJCNEYxSnFtdnZsdW1BRVE0a3NyYjJNeFUxWlBBbG1BSkdRQnJaYTRyajZDZGZJMnMzRTVha3ZwT2lXLUlGby1CeFk1MzRvc3hNWGI3MnFKblVMa29HQWgtSDd3UUZVd1JiRExKNkItYXkzSnNuLUFmVUZHMHNKVnRzVzRqLUFjOVZjMTZvV3B1M0pUX2dfWmkxZmpGeG9wYWZSSlliRUV1TXdFSWYydFVvRVFILVZOZEFQU1VjOXfSAcsBQVVfeXFMTmswd21FRzlFYnYzZW9CX3ppOUZ6cTVldjJGYUtoZWd2ek4zRVV4QnFkV0I2WW4wMFdxVTlWel9lbHlNdUt4TGMtdXdFdkVSXy1JTDl5aXBkc0N2azk3bnM3a1BwQVNqNXozQ3JGOVpuWjFUV1Z0cUw3QUxUWkVkWmtMTG9WT3hIMGV2QXdGUXM1MmtsVzFDRm1QdGpGY0VzM01NOUh0aUdaelpRclVOUmI1R29zamlvaC1Ud3RONGdWNi1CeF9zdzhLYXc?oc=5
+summary: '2026 Review: AI''s big funding year comes with a catch ET Entrepreneur'
+first_seen: '2026-12-31T02:44:55Z'
+last_seen: '2026-12-31T02:44:55Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEdYa0VFcDJCNEYxSnFtdnZsdW1BRVE0a3NyYjJNeFUxWlBBbG1BSkdRQnJaYTRyajZDZGZJMnMzRTVha3ZwT2lXLUlGby1CeFk1MzRvc3hNWGI3MnFKblVMa29HQWgtSDd3UUZVd1JiRExKNkItYXkzSnNuLUFmVUZHMHNKVnRzVzRqLUFjOVZjMTZvV3B1M0pUX2dfWmkxZmpGeG9wYWZSSlliRUV1TXdFSWYydFVvRVFILVZOZEFQU1VjOXfSAcsBQVVfeXFMTmswd21FRzlFYnYzZW9CX3ppOUZ6cTVldjJGYUtoZWd2ek4zRVV4QnFkV0I2WW4wMFdxVTlWel9lbHlNdUt4TGMtdXdFdkVSXy1JTDl5aXBkc0N2azk3bnM3a1BwQVNqNXozQ3JGOVpuWjFUV1Z0cUw3QUxUWkVkWmtMTG9WT3hIMGV2QXdGUXM1MmtsVzFDRm1QdGpGY0VzM01NOUh0aUdaelpRclVOUmI1R29zamlvaC1Ud3RONGdWNi1CeF9zdzhLYXc?oc=5
+  seen_at: '2026-12-31T02:44:55Z'
+  metrics: {}
+  kind: news
+---
+
+# 2026 Review: AI's big funding year comes with a catch
+
+2026 Review: AI's big funding year comes with a catch ET Entrepreneur
+
+## 笔记
+
+

@@ -21,17 +21,17 @@ canonical_url: https://github.com/AlbionDevTeam/albion-security-disclosure
 summary: Security vulnerability reporting guidelines for Albion Online, including responsible disclosure,
   technical documentation, AI-assisted research transparency and submission requirements.
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/AlbionDevTeam/albion-security-disclosure
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
     stars: 338
-    forks: 239
+    forks: 238
     open_issues: 0
   kind: product
 ---

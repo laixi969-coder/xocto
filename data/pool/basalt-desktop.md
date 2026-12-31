@@ -20,18 +20,18 @@ url: https://basaltllm.com
 canonical_url: https://basaltllm.com
 summary: 'Basalt Desktop and Basalt Manager: install, configure and run Basalt from one app'
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://basaltllm.com
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 52
-    forks: 13
-    open_issues: 46
+    stars: 61
+    forks: 16
+    open_issues: 55
   kind: product
 ---
 

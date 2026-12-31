@@ -30,17 +30,17 @@ canonical_url: https://savrion.app
 summary: Run Claude Code, Codex, OpenCode and more AI coding agents side by side in one calm desktop app.
   Free and open source. Windows beta, Mac and Linux preview.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://savrion.app
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 41
-    forks: 6
+    stars: 42
+    forks: 5
     open_issues: 7
   kind: product
 ---

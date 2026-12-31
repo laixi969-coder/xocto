@@ -30,16 +30,16 @@ canonical_url: https://github.com/Shuai-Lin2006/RecallForge
 summary: Turn course notes into source-linked lessons, practice, mock exams and Anki cards with your own
   AI agent. 自带 Agent 的大学复习工具。
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Shuai-Lin2006/RecallForge
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 74
+    stars: 75
     forks: 3
     open_issues: 0
   kind: product

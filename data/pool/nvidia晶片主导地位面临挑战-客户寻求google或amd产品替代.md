@@ -1,0 +1,41 @@
+---
+slug: nvidia晶片主导地位面临挑战-客户寻求google或amd产品替代
+name: Nvidia晶片主导地位面临挑战 客户寻求Google或AMD产品替代
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi5gJBVV95cUxPQTlNY2JpMlAtc2RxcDRTR3VHeTVrSkVzTGlHTG5nTnVDRDlhNWUySjRYVENnTkwzTU1hOGxiaVBnZHBkU2JpUW5OaTY3ZGszN3diMjM3X2ZlbU9PcnN2ekVOOHRTVUVlWlI0V2JSMXZIR215YUoyRUVMMG9BZjZkNGgtTFB5ZVFsdENiSklPVHVHdFRCUF9kYlRlQlVWYnE0OXBSbmRLUWlzSnpqNFo0SGhpMFEwSUhnZVBWaGlRdWJFNzBhckMzYlpkSWRtcm1PdnVCeExWYWJoU0k4ZHU2ZEFhMXZyODZ5bmVldVZYSTFzVTNZMUJKTzJzZ1cxOExIWDBLakRjUXRKTlA4X3M5UjNueUZsS19jVXpUM05VRmlwY1E4R3lmYUN6T2xYd2hGTXl6MW5nYXIyZFpoUjlENlY1ZnFnWTJXQTBqUWdSQXJwZUtjWDBFZzVIbXd5YWd0RmpKTnZR?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi5gJBVV95cUxPQTlNY2JpMlAtc2RxcDRTR3VHeTVrSkVzTGlHTG5nTnVDRDlhNWUySjRYVENnTkwzTU1hOGxiaVBnZHBkU2JpUW5OaTY3ZGszN3diMjM3X2ZlbU9PcnN2ekVOOHRTVUVlWlI0V2JSMXZIR215YUoyRUVMMG9BZjZkNGgtTFB5ZVFsdENiSklPVHVHdFRCUF9kYlRlQlVWYnE0OXBSbmRLUWlzSnpqNFo0SGhpMFEwSUhnZVBWaGlRdWJFNzBhckMzYlpkSWRtcm1PdnVCeExWYWJoU0k4ZHU2ZEFhMXZyODZ5bmVldVZYSTFzVTNZMUJKTzJzZ1cxOExIWDBLakRjUXRKTlA4X3M5UjNueUZsS19jVXpUM05VRmlwY1E4R3lmYUN6T2xYd2hGTXl6MW5nYXIyZFpoUjlENlY1ZnFnWTJXQTBqUWdSQXJwZUtjWDBFZzVIbXd5YWd0RmpKTnZR?oc=5
+summary: Nvidia晶片主导地位面临挑战 客户寻求Google或AMD产品替代 星島頭條
+first_seen: '2026-12-31T02:44:55Z'
+last_seen: '2026-12-31T02:44:55Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi5gJBVV95cUxPQTlNY2JpMlAtc2RxcDRTR3VHeTVrSkVzTGlHTG5nTnVDRDlhNWUySjRYVENnTkwzTU1hOGxiaVBnZHBkU2JpUW5OaTY3ZGszN3diMjM3X2ZlbU9PcnN2ekVOOHRTVUVlWlI0V2JSMXZIR215YUoyRUVMMG9BZjZkNGgtTFB5ZVFsdENiSklPVHVHdFRCUF9kYlRlQlVWYnE0OXBSbmRLUWlzSnpqNFo0SGhpMFEwSUhnZVBWaGlRdWJFNzBhckMzYlpkSWRtcm1PdnVCeExWYWJoU0k4ZHU2ZEFhMXZyODZ5bmVldVZYSTFzVTNZMUJKTzJzZ1cxOExIWDBLakRjUXRKTlA4X3M5UjNueUZsS19jVXpUM05VRmlwY1E4R3lmYUN6T2xYd2hGTXl6MW5nYXIyZFpoUjlENlY1ZnFnWTJXQTBqUWdSQXJwZUtjWDBFZzVIbXd5YWd0RmpKTnZR?oc=5
+  seen_at: '2026-12-31T02:44:55Z'
+  metrics: {}
+  kind: news
+---
+
+# Nvidia晶片主导地位面临挑战 客户寻求Google或AMD产品替代
+
+Nvidia晶片主导地位面临挑战 客户寻求Google或AMD产品替代 星島頭條
+
+## 笔记
+
+

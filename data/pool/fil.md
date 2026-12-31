@@ -21,18 +21,18 @@ canonical_url: https://github.com/MengTo/fil
 summary: A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with
   your own API keys. https://fil.design
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/MengTo/fil
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 231
-    forks: 35
-    open_issues: 4
+    stars: 340
+    forks: 49
+    open_issues: 6
   kind: product
 ---
 

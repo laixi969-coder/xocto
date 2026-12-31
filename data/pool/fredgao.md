@@ -20,8 +20,8 @@ url: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 canonical_url: https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 summary: The Mind of a DeepSeek Engineer
 first_seen: '2026-12-29T04:14:01Z'
-last_seen: '2026-12-30T02:42:25Z'
-status: rejected
+last_seen: '2026-12-31T02:42:54Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -31,6 +31,13 @@ sightings:
   metrics:
     points: 873
     comments: 414
+  kind: news
+- source: hackernews
+  url: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote
+  seen_at: '2026-12-31T02:42:54Z'
+  metrics:
+    points: 50
+    comments: 49
   kind: news
 ---
 

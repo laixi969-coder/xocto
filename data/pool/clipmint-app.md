@@ -36,18 +36,18 @@ canonical_url: https://bennettc1213.github.io/clipmint-app
 summary: Free, open-source AI video clipper (OpusClip alternative). Long video in, captioned vertical
   clips out. Runs in your browser — web, Windows, macOS, Linux, ChromeOS, Android, iOS.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://bennettc1213.github.io/clipmint-app/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 152
-    forks: 31
-    open_issues: 4
+    stars: 159
+    forks: 33
+    open_issues: 5
   kind: product
 ---
 

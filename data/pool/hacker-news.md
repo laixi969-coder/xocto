@@ -20,8 +20,8 @@ url: https://www.unslop.news/
 canonical_url: https://unslop.news
 summary: Without AI
 first_seen: '2026-09-11T16:08:50Z'
-last_seen: '2026-12-30T02:42:25Z'
-status: rejected
+last_seen: '2026-12-31T02:42:54Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -41,10 +41,10 @@ sightings:
   kind: product
 - source: hackernews
   url: https://news.ycombinator.com/item?id=51109643
-  seen_at: '2026-12-30T02:42:25Z'
+  seen_at: '2026-12-31T02:42:54Z'
   metrics:
-    points: 55
-    comments: 36
+    points: 62
+    comments: 38
   kind: news
 ---
 

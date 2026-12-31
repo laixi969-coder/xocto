@@ -30,8 +30,8 @@ url: https://carbon.ms/self-hosted
 canonical_url: https://carbon.ms/self-hosted
 summary: An open-source manufacturing ERP/MES/QMS
 first_seen: '2026-09-24T00:45:17Z'
-last_seen: '2026-12-26T02:21:38Z'
-status: watching
+last_seen: '2026-12-31T02:43:24Z'
+status: pending_filter
 sources:
 - hackernews
 - officialfeeds
@@ -110,6 +110,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMihwFBVV95cUxOa01jRHpWckt0VzdES1cyZFRsOGRDRVllR1lPeWJaVGF0LTY5QkVBZXNTcWRMbm5Pc1ZEUlp6UXJOTXZKMW5WcGhwbktRZ1dGQ3VxTTBKcVgwSENEZHRNNFBjMTJ6Q05LWUZDN1IxZ2ZmXzJEejFGM1pWQmRRaHZlclJ4UGpEUEU?oc=5
   seen_at: '2026-12-26T02:21:38Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: http://www.geekpark.net/news/376122
+  seen_at: '2026-12-31T02:43:24Z'
   metrics: {}
   kind: news
 ---

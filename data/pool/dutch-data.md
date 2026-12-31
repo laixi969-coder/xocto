@@ -37,16 +37,16 @@ canonical_url: https://github.com/j3lte/dutch-data
 summary: 'Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl)
   for LLM agents: MCP server, CLI and Claude skills'
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/j3lte/dutch-data
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 144
+    stars: 146
     forks: 6
     open_issues: 3
   kind: product

@@ -30,16 +30,16 @@ canonical_url: https://cuongb79.github.io/plandex
 summary: Plandex is a terminal-based coding agent for planning and executing multi-step development tasks,
   with sandboxed execution and diff review built in for Windows workflows.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://cuongb79.github.io/plandex/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 506
+    stars: 573
     forks: 0
     open_issues: 0
   kind: product

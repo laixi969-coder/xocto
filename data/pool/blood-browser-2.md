@@ -34,18 +34,18 @@ canonical_url: https://bloodbrowser.context.dev
 summary: 'A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer,
   Selenium and MCP in one file'
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://bloodbrowser.context.dev
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 4993
-    forks: 374
-    open_issues: 468
+    stars: 5558
+    forks: 436
+    open_issues: 440
   kind: product
 ---
 

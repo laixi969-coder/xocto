@@ -31,17 +31,17 @@ url: https://zarockfat.github.io/zhanggungun-ai-course/
 canonical_url: https://zarockfat.github.io/zhanggungun-ai-course
 summary: 张滚滚开源的 AI 教学视频《张滚滚的 AI 技能树》｜107 集免费中文动画课，8 个学习阶段，附讲稿、字幕、练习和源码。从零基础学 AI、提示词、知识库、自动化、智能体和编程。
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://zarockfat.github.io/zhanggungun-ai-course/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 358
-    forks: 53
+    stars: 372
+    forks: 54
     open_issues: 0
   kind: product
 ---

@@ -21,16 +21,16 @@ canonical_url: https://freeworkswolf.github.io/plugin-alliance-brainworx-bx-cons
 summary: Mixes and routes audio through modeled Focusrite console channel strips in the Windows plugin
   Brainworx bx Console Focusrite SC.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://freeworkswolf.github.io/plugin-alliance-brainworx-bx-console-focusrite-sc/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 509
+    stars: 579
     forks: 0
     open_issues: 0
   kind: product

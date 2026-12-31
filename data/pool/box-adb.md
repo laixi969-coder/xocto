@@ -37,18 +37,18 @@ summary: 'ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured U
   fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your
   existing ADB server.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/bizbox-asia/box-adb
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 103
-    forks: 32
-    open_issues: 19
+    stars: 113
+    forks: 41
+    open_issues: 2
   kind: product
 ---
 

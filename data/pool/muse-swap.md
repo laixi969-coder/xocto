@@ -33,16 +33,16 @@ canonical_url: https://x.com/SUOHA_AI
 summary: Video recasting handoffs for Muse · Codex, Claude Code, Antigravity & compatible agents · 中英双语换角
   Skill · @SUOHA_AI
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2026-12-31T02:42:59Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://x.com/SUOHA_AI
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2026-12-31T02:42:59Z'
   metrics:
-    stars: 222
+    stars: 228
     forks: 20
     open_issues: 0
   kind: product
