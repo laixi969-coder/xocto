@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1520" media="(prefers-color-scheme: dark)">
+<title>Flova Koda · x-octo</title>
+<meta name="description" content="内容团队做片头动效或广告视觉合成时，原先在 AE 和 Blender 中逐帧手工搭建；Flova Koda 是桌面端工作台，调用 GPT-6.3 Astra 与 Opus 5.6 编写 Python 动画脚本、操控三维建模并渲染 20 秒广告片段，输出可导出项目文件或渲染视频，关键帧仍需人工确认。">
+<link rel="canonical" href="https://xocto.vercel.app/p/opus-56-和-gpt-63-发布后为什么剪辑师也有了危机感.html"><link rel="alternate" hreflang="zh-Hans" href="https://xocto.vercel.app/p/opus-56-和-gpt-63-发布后为什么剪辑师也有了危机感.html">
+<link rel="alternate" hreflang="en" href="https://xocto.vercel.app/en/p/opus-56-和-gpt-63-发布后为什么剪辑师也有了危机感.html">
+<link rel="alternate" hreflang="x-default" href="https://xocto.vercel.app/p/opus-56-和-gpt-63-发布后为什么剪辑师也有了危机感.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="x-octo">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="Flova Koda · x-octo">
+<meta property="og:description" content="内容团队做片头动效或广告视觉合成时，原先在 AE 和 Blender 中逐帧手工搭建；Flova Koda 是桌面端工作台，调用 GPT-6.3 Astra 与 Opus 5.6 编写 Python 动画脚本、操控三维建模并渲染 20 秒广告片段，输出可导出项目文件或渲染视频，关键帧仍需人工确认。">
+<meta property="og:url" content="https://xocto.vercel.app/p/opus-56-和-gpt-63-发布后为什么剪辑师也有了危机感.html"><meta property="og:image" content="https://xocto.vercel.app/logo/logo-on-light.png">
+<meta property="og:image:alt" content="x-octo · AI 应用的生意判断">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/png" href="../logo/mark-on-light.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/opus-56-\u548c-gpt-63-\u53d1\u5e03\u540e\u4e3a\u4ec0\u4e48\u526a\u8f91\u5e08\u4e5f\u6709\u4e86\u5371\u673a\u611f.html#webpage", "@type": "WebPage", "description": "\u5185\u5bb9\u56e2\u961f\u505a\u7247\u5934\u52a8\u6548\u6216\u5e7f\u544a\u89c6\u89c9\u5408\u6210\u65f6\uff0c\u539f\u5148\u5728 AE \u548c Blender \u4e2d\u9010\u5e27\u624b\u5de5\u642d\u5efa\uff1bFlova Koda \u662f\u684c\u9762\u7aef\u5de5\u4f5c\u53f0\uff0c\u8c03\u7528 GPT-6.3 Astra \u4e0e Opus 5.6 \u7f16\u5199 Python \u52a8\u753b\u811a\u672c\u3001\u64cd\u63a7\u4e09\u7ef4\u5efa\u6a21\u5e76\u6e32\u67d3 20 \u79d2\u5e7f\u544a\u7247\u6bb5\uff0c\u8f93\u51fa\u53ef\u5bfc\u51fa\u9879\u76ee\u6587\u4ef6\u6216\u6e32\u67d3\u89c6\u9891\uff0c\u5173\u952e\u5e27\u4ecd\u9700\u4eba\u5de5\u786e\u8ba4\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "Flova Koda", "url": "https://xocto.vercel.app/p/opus-56-\u548c-gpt-63-\u53d1\u5e03\u540e\u4e3a\u4ec0\u4e48\u526a\u8f91\u5e08\u4e5f\u6709\u4e86\u5371\u673a\u611f.html"}, {"@id": "https://xocto.vercel.app/p/opus-56-\u548c-gpt-63-\u53d1\u5e03\u540e\u4e3a\u4ec0\u4e48\u526a\u8f91\u5e08\u4e5f\u6709\u4e86\u5371\u673a\u611f.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + \u521b\u4f5c", "dateModified": "2026-12-31", "datePublished": "2026-12-31", "description": "\u5185\u5bb9\u56e2\u961f\u505a\u7247\u5934\u52a8\u6548\u6216\u5e7f\u544a\u89c6\u89c9\u5408\u6210\u65f6\uff0c\u539f\u5148\u5728 AE \u548c Blender \u4e2d\u9010\u5e27\u624b\u5de5\u642d\u5efa\uff1bFlova Koda \u662f\u684c\u9762\u7aef\u5de5\u4f5c\u53f0\uff0c\u8c03\u7528 GPT-6.3 Astra \u4e0e Opus 5.6 \u7f16\u5199 Python \u52a8\u753b\u811a\u672c\u3001\u64cd\u63a7\u4e09\u7ef4\u5efa\u6a21\u5e76\u6e32\u67d3 20 \u79d2\u5e7f\u544a\u7247\u6bb5\uff0c\u8f93\u51fa\u53ef\u5bfc\u51fa\u9879\u76ee\u6587\u4ef6\u6216\u6e32\u67d3\u89c6\u9891\uff0c\u5173\u952e\u5e27\u4ecd\u9700\u4eba\u5de5\u786e\u8ba4\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/opus-56-\u548c-gpt-63-\u53d1\u5e03\u540e\u4e3a\u4ec0\u4e48\u526a\u8f91\u5e08\u4e5f\u6709\u4e86\u5371\u673a\u611f.html#webpage"}, "name": "Flova Koda", "url": "https://xocto.vercel.app/p/opus-56-\u548c-gpt-63-\u53d1\u5e03\u540e\u4e3a\u4ec0\u4e48\u526a\u8f91\u5e08\u4e5f\u6709\u4e86\u5371\u673a\u611f.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/opus-56-\u548c-gpt-63-\u53d1\u5e03\u540e\u4e3a\u4ec0\u4e48\u526a\u8f91\u5e08\u4e5f\u6709\u4e86\u5371\u673a\u611f.html", "name": "Flova Koda", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
+<link rel="stylesheet" href="../funding.css?v=5474137fbb55">
+<script>
+  (function () {
+    var saved = localStorage.getItem('xocto-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="top">
+  <div class="top-inner">
+    <div class="brand-block">
+      <a class="brand" href="../index.html" aria-label="x-octo 首页"><span>x-octo 首页</span></a>
+      <span class="brand-tag">AI 应用的生意判断</span>
+    </div>
+    <nav class="nav">
+      <a href="../index.html" class=""><svg class="ico" data-ico="home" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 11 L12 3 L21 11"/><path d="M5 10 L5 21 L10 21 L10 14 L14 14 L14 21 L19 21 L19 10"/></svg><span>今日机会</span></a>
+      <a href="../products.html" class="on" aria-current="page"><svg class="ico" data-ico="grid" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 3 L10 3 L10 10 L3 10 Z"/><path d="M14 3 L21 3 L21 10 L14 10 Z"/><path d="M3 14 L10 14 L10 21 L3 21 Z"/><path d="M14 14 L21 14 L21 21 L14 21 Z"/></svg><span>机会库</span></a>
+      <a href="../funding.html" class=""><svg class="ico" data-ico="trend" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 17 L9 11 L13 15 L21 5"/><path d="M15 5 L21 5 L21 11"/></svg><span>AI 融资</span></a>
+      <a href="../takeaways.html" class=""><svg class="ico" data-ico="bookmark" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3 L18 3 L18 21 L12 16 L6 21 Z"/></svg><span>打法库</span></a>
+    </nav>
+    <div class="top-tools">
+      <a class="lang-btn" href="../en/p/opus-56-和-gpt-63-发布后为什么剪辑师也有了危机感.html" lang="en"
+         hreflang="en" aria-label="Switch to English"><svg class="ico" data-ico="globe" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12 L21 12"/><path d="M12 3 C15 6 16.5 9 16.5 12 C16.5 15 15 18 12 21 C9 18 7.5 15 7.5 12 C7.5 9 9 6 12 3 Z"/></svg><span>EN</span></a>
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="深色模式">
+        <span class="theme-ico theme-ico-sun" aria-hidden="true"><svg class="ico" data-ico="sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2 L12 4"/><path d="M12 20 L12 22"/><path d="M4.93 4.93 L6.34 6.34"/><path d="M17.66 17.66 L19.07 19.07"/><path d="M2 12 L4 12"/><path d="M20 12 L22 12"/><path d="M4.93 19.07 L6.34 17.66"/><path d="M17.66 6.34 L19.07 4.93"/></svg></span>
+        <span class="theme-ico theme-ico-moon" aria-hidden="true"><svg class="ico" data-ico="moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 15 A8.5 8.5 0 1 1 9 4 A7 7 0 0 0 20 15 Z"/></svg></span>
+        <span>明 / 暗</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<div class="wrap product-desk">
+
+  <header class="lede-bar desk-command product-command">
+    <div class="lede-main">
+      <a class="backlink" href="../products.html">← 机会库</a>
+      <div class="product-title-row">
+        <h1>Flova Koda</h1>
+      </div>
+      <p class="product-lede">内容团队做片头动效或广告视觉合成时，原先在 AE 和 Blender 中逐帧手工搭建；Flova Koda 是桌面端工作台，调用 GPT-6.3 Astra 与 Opus 5.6 编写 Python 动画脚本、操控三维建模并渲染 20 秒广告片段，输出可导出项目文件或渲染视频，关键帧仍需人工确认。</p>
+      <div class="meta product-meta">
+<span class="tag sig">收费待核实</span>        <span class="tag">早期</span>
+<span class="tag">新应用 / 服务</span><span class="tag">AI + 创作</span>      </div>
+    </div>
+    <dl class="product-kv desk-stats">
+      <div><dt>本站首次收录</dt><dd class="num">2026-12-31</dd></div>
+      <div><dt>本站最近更新</dt><dd class="num">2026-12-31</dd></div>
+    </dl>
+  </header>
+
+  <section class="band desk-band product-story">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>它为什么会被需要</h2>
+        <p class="note">从用户的一天开始 · 公开事实 + 工作流推理 · 2026-12-31</p>
+      </div>
+    </div>
+    <dl class="decision-list">
+      <div><dt>替代了什么</dt><dd>手动在 AE 中逐帧关键帧动画，配合 Blender 做三维、Python 脚本批量导出；或用素材模板库降低门槛但牺牲定制性与品牌一致性。</dd></div>
+      <div><dt>商业模式</dt><dd>收费待核实</dd></div>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+        <p>趋势：大模型从生成视频转向操控专业软件，影视后期第一次出现可被代码驱动的工作台。切入：不必做通用剪辑，从广告公司或 MCN 的片头包装动画这一窄口按条收费，而非按月订阅。</p></dd></div>
+      <div><dt>使用理由</dt><dd>（推断）设计师输入自然语言或参考素材后，Koda 调用旗舰模型直接生成可运行的 Python 动画脚本和 Blender 场景，省去从构思到手动搭关键帧再调试表达式的重复劳动，将 20 秒广告制作从天级压缩到小时级；因此赶工期的中小广告团队或 MCN 更可能选用，大型工作室仍需人工审核品牌规范。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>检索 Flova Koda 官方定价页或首批客户案例，确认付费模式（订阅/按条/按项目）、目标团队规模及首批部署行业。</dd></div>
+    </dl>
+    <details class="use-case">
+      <summary>如果你正在做这项工作</summary>
+      <p>广告公司或 MCN 的动效设计师接到片头动画、栏目包装或产品广告制作需求时，需要在 AE 和 Blender 中手工搭建关键帧、编写表达式并渲染输出。</p>
+      <p>AE 学习曲线极陡，Adobe 官方估算中级认证门槛高；从零制作 20 秒广告动画可能需数小时且须同时掌握 Python、Blender 和 AE 表达式，赶工期时人力紧张。</p>
+      <strong>值得试用</strong>
+    </details>
+
+    <details class="product-evidence" open>
+      <summary>我们凭什么这样判断</summary>
+      <div class="product-evidence-grid">
+        <div><span class="field-k">公开事实</span><p>解决的是动效设计师从构思到渲染的具体旧工作流：AE 学习曲线高、手工关键帧耗时、多软件协作（Python/Blender/AE）增加出错率。产品输入为自然语言或参考素材，动作为模型直接生成可执行脚本与三维场景，交付为可导出项目文件。此为工作流结构推理，尚无用户口述验证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>（推断）设计师输入自然语言或参考素材后，Koda 调用旗舰模型直接生成可运行的 Python 动画脚本和 Blender 场景，省去从构思到手动搭关键帧再调试表达式的重复劳动，将 20 秒广告制作从天级压缩到小时级；因此赶工期的中小广告团队或 MCN 更可能选用，大型工作室仍需人工审核品牌规范。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>检索 Flova Koda 官方定价页或首批客户案例，确认付费模式（订阅/按条/按项目）、目标团队规模及首批部署行业。</p></div>
+      </div>
+      <div class="gate-audit">
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">价值</span>
+            <strong>已有支持</strong>
+          </div>
+          <p>解决的是动效设计师从构思到渲染的具体旧工作流：AE 学习曲线高、手工关键帧耗时、多软件协作（Python/Blender/AE）增加出错率。产品输入为自然语言或参考素材，动作为模型直接生成可执行脚本与三维场景，交付为可导出项目文件。此为工作流结构推理，尚无用户口述验证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="http://www.geekpark.net/news/376029" target="_blank" rel="noopener">Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？ · 2026-12-28 ↗</a>
+          </div>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">共识</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>目前仅一篇科技媒体实测报道，未见公开社区讨论量、用户评价、下载量或采用数据；无法判断是否已有内容团队将其纳入日常流程。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="http://www.geekpark.net/news/376029" target="_blank" rel="noopener">Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？ · 2026-12-28 ↗</a>
+          </div>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">模式</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>报道未提及定价页、付费模式或目标客户规模。桌面端工作台可能面向 B 端订阅或按项目收费，但属判断而非已验证事实；未见按条交付或结果收费的公开说明。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="http://www.geekpark.net/news/376029" target="_blank" rel="noopener">Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？ · 2026-12-28 ↗</a>
+          </div>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">求真</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>媒体评测称&#39;可替代 AE&#39;但为单一来源主观判断，缺少独立基准测试、客户前后对比数据或交付质量抽检；品牌规范与合规审核的人工边界尚未在材料中说明。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="http://www.geekpark.net/news/376029" target="_blank" rel="noopener">Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？ · 2026-12-28 ↗</a>
+          </div>
+        </article>
+      </div>
+    </details>
+  </section>
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>中英文生态与跨国机会</h2>
+        <p class="note">市场对照</p>
+      </div>
+    </div>
+    <div class="meta">        <span class="tag">影视后期</span><span class="tag">广告制作</span><span class="tag">MCN 内容生产</span><span class="tag">动效设计师</span><span class="tag">视频剪辑师</span><span class="tag">视觉合成师</span>    </div>
+    <div class="product-markets">
+      <div class="field">
+        <span class="field-k">英文生态 · English-language market</span>
+        <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
+        <p class="note">英文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-31。未发现仅限该覆盖范围。 · 2026-12-31</p>
+      </div>
+      <div class="field">
+        <span class="field-k">中文生态 · CN</span>
+        <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-31。未发现仅限该覆盖范围。 · 2026-12-31</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band desk-band">
+    <div class="noanalysis">
+      <p class="noanalysis-lead">完整分析尚未完成，可先阅读上方的方向判断。</p>
+      <p class="noanalysis-sub">
+目前公开信息有限，判断会随新证据更新。        它刚被收录，尚缺可验证的使用数据。
+      </p>
+      <p class="noanalysis-sub">
+        同类产品的完整分析：
+        <a href="../p/shuohao-skills.html">shuohao-skills</a>、        <a href="../p/open-ai-canvas.html">open-ai-canvas</a>      </p>
+    </div>
+  </section>
+
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>可核验公开证据</h2>
+        <p class="note">证据链</p>
+      </div>
+    </div>
+    <ul class="rows desk-list">
+      <li><a href="https://www.flova.ai/en/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">flova.ai</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.flova.ai/en/skill/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">flova.ai</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://koda.flova.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">koda.flova.ai</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="http://www.geekpark.net/news/376029" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？</span>
+        <span class="row-desc">market_signal · 作者｜Moonshot 编辑｜郑玄 今年 12 月，OpenAI 和 Anthropic 在发布新一代大语言模型时，不约而同地用视频制作展示了 AI 的编程能力。 OpenAI 让 GPT-6.3 Astra 参与制作了自己的发布视频。界面动画用 Python 编写，三维模型在 Blender 里搭建，几乎整支视频都在同一个 Codex 对话里完成。Anthropic 则让 Claude Opus 5.6 从零编写了一套流体模拟器和光照渲染器，用来制作一支 20 秒的商业广告。 过去两年，从 Sora 到 Seedance，AI 视频行业的技术竞争主要围绕视频生成模型展开。如今，大语言模型既能看懂视频，又能写代码、操作专业软件，已经可以直接参与影视后期制作。 最近，Flova 推出了一款面向内容团队的桌面端专业 AI 剪辑工作台 Flova Koda，接入了刚刚发布的两大旗舰模型 6.3 Astra 和 Opus 5.6。这款产品我们测试下来，真的可以取代 AE 了。 诞生于 1993 年的 Adobe After Effects（以下简称 AE），是影视后期行业制作动效和视觉合成的标准工具之一。从影视剧的片头、电视栏目的视觉包装，到商业广告里的产品动画，都能看到 AE 的身影。 这款软件的学习门槛也相当高。据 Adobe 官方估算，仅达到 AE 中级专业认证所要求的熟练程度，通常就需要约 150 小时的学习和实操。 如今，Flova Koda 可以让一个从未接触过 AE 的人，也能用自然语言完成专业的剪辑和后期动效制作。 如果大模型的编程能力可以让创作者绕过专业软件的学习门槛，视频后期行业几十年来积累的技术壁垒，还剩下多少？ 01 大模型学会写代码， 为什么会冲击 AE？ Flova 是一个集成了 Seedance、可灵、Nano Banana 等主流图像和视频生成模型的 AI 视频创作平台。这次推出的 Flova Koda，又为 Flova 补上了专业剪辑和后期制作的能力。 创作者可以把原片、脚本或者参考视频交给 Flova Koda，用自然语言提出制作需求。Agent 会根据素材内容制定剪辑方案，调用不同的模型和专业工具，在一条可编辑的多轨时间线上完成剪辑和包装。 自动生成字幕、抠像、降噪、变声，大家平时用得比较多的 AI 剪辑功能，Flova Koda 基本</span>
+        <span class="row-tail">2026-12-28</span>
+      </div></a></li>
+    </ul>
+  </section>
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>从产品名直接追到一手材料</h2>
+        <p class="note">产品官网缺失或当前链接只是线索时，从这些检索入口继续核验。</p>
+      </div>
+    </div>
+    <ul class="rows desk-list">
+      <li><a href="https://www.google.com/search?q=%22Flova+Koda%22+official+documentation" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">官网与文档</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22Flova+Koda%22+pricing+plans" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">定价与套餐</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22Flova+Koda%22+customer+reviews+complaints" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">用户评价与抱怨</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22Flova+Koda%22+customer+case+study+results" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">客户案例与结果</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22Flova+Koda%22+alternatives+comparison" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">替代品与对比</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+    </ul>
+  </section>
+
+  <nav class="onward product-onward" aria-label="继续浏览">
+    <div class="sec-head desk-sec">
+      <div><h2>同类产品</h2></div>
+      <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
+        AI + 创作 共 580 个 →
+      </a>
+    </div>
+    <ul class="rows desk-list">
+      <li>
+        <a href="../p/shuohao-skills.html">
+          <div class="row-head desk-row">
+            <span class="row-name">shuohao-skills</span>
+            <span class="row-desc">把一本小说拆成能直接开拍的短剧包：人物设定、形象、音色、分集大纲。</span>
+            <span class="row-tail">
+<span class="tag sig">开始收费</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/open-ai-canvas.html">
+          <div class="row-head desk-row">
+            <span class="row-name">open-ai-canvas</span>
+            <span class="row-desc">把小说里的角色钉成可复用资产，分镜、图、视频、配音在同一张画布上排成片。</span>
+            <span class="row-tail">
+<span class="tag sig">收费待核实</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/douyin-tiktok-story-skill-agent.html">
+          <div class="row-head desk-row">
+            <span class="row-name">douyin-tiktok-story-skill-agent</span>
+            <span class="row-desc">短视频编剧按剧情标签搜本地脚本库，马上找到对口参考，不用再刷平台记笔记</span>
+            <span class="row-tail">
+<span class="tag sig">收费待核实</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/moonlit-stories.html">
+          <div class="row-head desk-row">
+            <span class="row-name">moonlit-stories</span>
+            <span class="row-desc">家长在自己电脑上做英文绘本，十二页画风统一，还能用爸妈的声音念。</span>
+            <span class="row-tail">
+<span class="tag sig">收费待核实</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+    </ul>
+
+    <div class="pager">
+      <a class="pager-item pager-prev" href="../p/opposable.html">
+        <span class="pager-k">上一个</span>
+        <span class="pager-n">Opposable</span>
+      </a>
+
+      <a class="pager-item pager-next" href="../p/opyt.html">
+        <span class="pager-k">下一个</span>
+        <span class="pager-n">Opyt</span>
+      </a>
+    </div>
+  </nav>
+
+</div>
+
+<script>
+  (function () {
+    var prev = document.querySelector('.pager-prev');
+    var next = document.querySelector('.pager-next');
+    document.addEventListener('keydown', function (e) {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      var tag = (e.target.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea') return;
+      if (e.key === 'ArrowLeft' && prev) location.href = prev.href;
+      if (e.key === 'ArrowRight' && next) location.href = next.href;
+    });
+  })();
+</script>
+</main>
+
+<aside class="analytics-consent" id="analytics-consent" hidden aria-label="帮助我们改进 x-octo">
+  <p><strong>帮助我们改进 x-octo</strong> 允许后，我们会用匿名汇总数据了解哪些页面有用、读者从哪里来以及停留多久。</p>
+  <div class="analytics-consent-actions">
+    <button class="linkish" id="analytics-decline" type="button">暂不允许</button>
+    <button class="consent-allow" id="analytics-allow" type="button">允许统计</button>
+  </div>
+</aside>
+
+<button class="totop" id="totop" type="button" aria-label="回到顶部">
+  <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M3 8l5-5 5 5"/></svg>
+</button>
+
+<div class="wrap">
+  <footer>
+    <span>x-octo · AI 应用的生意判断</span>
+    <span>·</span>
+    <span>4821 个案例 · 178 份生意判断</span>
+    <span class="gen">数据截至 2026-12-31</span>
+    <span>·</span>
+    <a href="../reports.html">判断档案</a>
+    <span>·</span>
+    <a href="../methodology.html">方法与口径</a>
+    <span>·</span>
+    <a href="../privacy.html">隐私与统计</a>
+  </footer>
+</div>
+
+<script>
+  // 回到顶部：列表页很长，滚下去之后没有回头的路
+  (function () {
+    var btn = document.getElementById('totop');
+    var ticking = false;
+    function update() {
+      btn.classList.toggle('show', window.scrollY > window.innerHeight);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    btn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+
+  // 主题切换：aria-pressed 要在初始就说对当前状态，
+  // 不然读屏用户听到的是"未按下"而实际正在暗色模式
+  (function () {
+    var btn = document.getElementById('theme-btn');
+    var el = document.documentElement;
+    function current() {
+      return el.getAttribute('data-theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    }
+    function sync() { btn.setAttribute('aria-pressed', current() === 'dark' ? 'true' : 'false'); }
+    sync();
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      el.setAttribute('data-theme', next);
+      localStorage.setItem('xocto-theme', next);
+      sync();
+    });
+    // 没手动选过的时候跟随系统，系统变了状态也要跟着变
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+      if (!el.getAttribute('data-theme')) sync();
+    });
+  })();
+
+  // 访问统计默认关闭。用户明确同意后才加载第三方脚本，拒绝也会被记住。
+  (function () {
+    var choiceKey = 'xocto-analytics-consent';
+    var measurementId = 'G-T8XFHL174W';
+    var clarityProjectId = 'y1spwygzjf';
+    var banner = document.getElementById('analytics-consent');
+    var choice = localStorage.getItem(choiceKey);
+    var enabled = false;
+
+    window.xoctoTrack = function (name, params) {
+      if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+    };
+
+    function loadScript(src) {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = src;
+      document.head.appendChild(script);
+    }
+
+    function enable() {
+      if (enabled) return;
+      enabled = true;
+      loadScript('/_vercel/insights/script.js');
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', measurementId);
+      loadScript('https://www.googletagmanager.com/gtag/js?id=' + measurementId);
+      (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, 'clarity', 'script', clarityProjectId);
+      bindEvents();
+    }
+
+    function bindEvents() {
+      document.addEventListener('click', function (event) {
+        var product = event.target.closest('a.card, .pick-id, .name a, .card-list a');
+        if (product) {
+          window.xoctoTrack('select_content', { content_type: 'product', item_id: product.getAttribute('href') });
+          return;
+        }
+        var report = event.target.closest('.obs-item, .pick-cta, .report-list a');
+        if (report) window.xoctoTrack('select_content', { content_type: 'daily_observation', item_id: report.getAttribute('href') });
+      });
+    }
+
+    if (choice === 'granted') enable();
+    else if (!choice) banner.hidden = false;
+
+    document.getElementById('analytics-allow').addEventListener('click', function () {
+      localStorage.setItem(choiceKey, 'granted');
+      banner.hidden = true;
+      enable();
+    });
+    document.getElementById('analytics-decline').addEventListener('click', function () {
+      localStorage.setItem(choiceKey, 'denied');
+      banner.hidden = true;
+    });
+  })();
+</script>
+
+</body>
+</html>

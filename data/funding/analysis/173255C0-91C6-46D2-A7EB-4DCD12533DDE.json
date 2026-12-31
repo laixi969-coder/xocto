@@ -1,53 +1,53 @@
 {
   "company_id": "173255C0-91C6-46D2-A7EB-4DCD12533DDE",
   "zh": {
-    "summary": "EUCLYD 以可编程 ASIC 算力芯片（Craftwerk）与超低功耗 Exascale AI 工厂（CWS 32）为核心，试图用处理器-内存协同设计与系统级优化突破 AI 推理的内存墙与能效瓶颈。",
-    "judgment": "公司押注可编程 ASIC 加内存协同架构能在推理侧替代 GPU 集群，但首批芯片刚完成功能验证（2026-12），FMC 合作指向 2029 年商用产品，定价、客户与收入模式均未经市场验证，商业可行性仍高度依赖硅片良率与软件生态能否在 2–3 年内成型。",
-    "replaces": "大规模 AI 推理场景中依赖 NVIDIA GPU / AMD MI 系列构建的推理集群，尤其是能效和内存带宽成为主要成本与扩展瓶颈的数据中心部署。",
-    "segment": "面向 Exascale 级 AI 推理的可编程 ASIC 算力基础设施，附带欧洲主权 AI 与铁电内存（FMC）安全合作方向。",
-    "product": "公司披露（company-reported）其平台由两层组成：Craftwerk 被定位为",
-    "customer": "目标使用者是需要在 Exascale 规模运行大模型推理的云与数据中心运营商，付费方可能为拥有 GPU 集群但受能效和内存带宽约束的大型推理工作负载方；痛点频率取决于其推理吞吐与 TCO 是否真正高于 GPU 方案，但目前无客户案例或部署数据可验证。",
-    "workflow": "输入为模型推理请求；公司称其芯片是",
-    "business_model": "官网未披露任何定价、订阅或授权模式，也未说明 CWS 32 工厂是出售、租赁还是按推理量计费；FMC 合作目标是 2029 年商用产品，在此之前无收入来源证据。单位经济（每 token 推理成本对比 GPU）属于公司核心叙事，但尚未公开。",
-    "traction": "已知证据：首批可编程芯片于 2026 年 12 月完成运行与表征（company-reported）；与 FMC 签署战略合作，目标 2029 年商用产品；Peter Wennink（前 ASML CEO）加入董事会。缺失证据：无客户名称、无部署规模、无推理性能对比数据、无收入或合同公告，无法判断实际采用。",
-    "moat": "相对通用 GPU：公司主张可编程 ASIC 在能效和内存带宽上结构性优于通用加速器，但",
-    "funding_read": "Series A 阶段说明公司已完成首轮硅片验证，进入从",
-    "risks": "1) 硅片从实验室表征到量产良率爬坡失败，或功耗/性能未达公司宣称的",
-    "takeaway": "将处理器-内存协同设计放在 Exascale 推理这一明确场景，而非做",
-    "watch_next": "可验证指标：(1) CWS 32 工厂首批推理集群是否上线及对标 GPU 的每瓦/每 token 成本；(2) FMC 铁电内存集成芯片是否进入流片；(3) 是否出现首个具名推理客户或云合作伙伴；(4) 编译器与 runtime 是否开放 API 或文档。",
+    "summary": "EUCLYD 以可编程 ASIC 芯片与处理器-存储协同设计构建 AI 推理基础设施，目标是以更低功耗和成本替代 GPU 承载大规模推理工作负载。",
+    "judgment": "核心赌注是：推理阶段的算力瓶颈本质上是架构问题而非制程问题，若能在 2029 年前将 craftwerk 芯片从实验室表征推进到可量产的商用 ASIC，并绑定欧洲主权 AI 采购窗口，则有机会在 GPU 垄断格局中切出利基；但若第二颗芯片良率或性能未达预期，硬件周期将吞噬整个 Series A 资金。",
+    "replaces": "以可编程 ASIC 替代 NVIDIA/AMD GPU 在数据中心的推理部署，用处理器-存储协同设计替代通用 HBM 堆叠方案，用 CWS 32 系统替代依赖进口 GPU 集群的超算 AI 工厂。",
+    "segment": "面向数据中心运营者、主权 AI 项目和云提供商的 AI 推理专用硅片与超低功耗 exascale 工厂。",
+    "product": "公司官网披露两条产品主线：craftwerk（公司称为'全球首款 agentic AI 硅片'）和 CWS 32（'全球最低功耗 exascale AI 工厂'）。技术栈包含可编程 ASIC 计算单元、处理器-存储协同设计（processor-memory co-design）以及系统级优化三层，目标是同时突破内存墙和能效墙。2026 年 12 月 1 日公司宣布首颗完全可编程芯片完成运行与表征，定位为'替代昂贵、高功耗 GPU'的突破型集成电路。但官网未提供芯片规格表、benchmark 数据、SDK 或编程模型文档，也未说明 craftwerk 是否已流片到量产级 PPA 指标。",
+    "customer": "目标付费者为数据中心运营商、国家/区域主权 AI 项目方以及云基础设施提供商。痛点频率为持续性：每次模型推理调用都产生 GPU 电费与折旧，且当前 GPU 集群的功耗密度已逼近数据中心散热与电力上限。公司 9 月 15 日与 FMC（铁电存储公司）宣布合作开发'安全、主权 AI 基础设施'，目标 2029 年出商用产品，暗示首批客户可能来自欧洲政府或防务采购。官网未列出任何现有客户、设计导入（design-win）或 LOI。",
+    "workflow": "输入为待部署的 AI 推理模型（含 agentic 多步调用场景）；中间环节为将模型映射到 craftwerk 可编程 ASIC 的逻辑门级综合，同时通过处理器-存储协同设计减少数据搬运延迟，再由 CWS 32 系统层完成机架级功耗与散热调度；交付物为运行在 EUCLYD 硬件上的推理服务，宣称功耗与成本显著低于等效 GPU 集群。公司目前处于'首颗芯片表征完成'阶段，编译器、固件和运行时软件仍在招聘中，尚未有公开文档说明端到端部署流程或兼容哪些模型框架。",
+    "business_model": "官网未披露任何定价、licensing 或系统销售模式。根据产品形态推断（非公司确认），可能包含芯片 IP 授权、ASIC 芯片销售、CWS 32 整柜系统销售以及主权 AI 项目的定制交付。与 FMC 的合作指向 2029 年联合商用产品，届时可能以系统级 BOM 报价出售。单位经济（每 token 推理成本 vs GPU 方案）尚无公开数据可验证。",
+    "traction": "截至官网可抓取信息：首颗可编程芯片于 2026 年 12 月完成运行与表征（公司披露，非第三方审计）；与 FMC 签署战略合作，目标 2029 年出商用产品；Peter Wennink（前 ASML CEO）加入董事会；团队正在招聘覆盖硅架构、设计验证、物理实现、系统、固件、编译器及运行时的全栈工程师。缺少：任何客户名称、部署案例、设计导入、量产计划时间表、良率数据或收入确认。",
+    "moat": "与通用 GPU 相比，EUCLYD 的差异化在于：(1) 推理专用 ASIC 的能效比在理论功耗上可高于通用 GPU；(2) 处理器-存储协同设计减少内存瓶颈；(3) '可编程'特性试图保留 ASIC 的灵活性以降低单一代际沉没成本。与旧流程（采购 NVIDIA 集群）相比，切换壁垒在于 CUDA 生态、现有运维工具链和供应商锁定。公司壁垒条件包括：Samsung 作为共同领投方可能暗示代工或封装合作；imec.xpand 提供欧洲芯片设计生态支持；但若无长期代工产能锁定和编译器生态积累，'可编程'优势在 NVIDIA 下一代 GPU 迭代后可能被压缩。",
+    "funding_read": "Series A 超 €2 亿（2026 年 9 月 15 日签署）对硅片公司而言属正常量级——流片、验证、封装和产线准备均需大额资本。共同领投方 Samsung（代工/存储）、Somerset Capital Partners、Scaleup Europe Fund（EQT 管理）和 Innovation Industries 的组合暗示资金用途可能覆盖下一代工艺节点设计、FMC 存储集成以及 CWS 32 原型系统搭建。Peter Wennink 出任董事长强化了半导体行业公信力。资金用途未被公司公告明确披露；下一可验证里程碑为第二颗芯片的 tape-out 或首个主权 AI 部署合同。",
+    "risks": "(1) 时间窗风险：商用产品目标 2029 年，意味着至少 2-3 年无收入，期间 NVIDIA 可能发布更低功耗的下一代推理 GPU，压缩 EUCLYD 的能效优势。(2) 良率与可靠性风险：首颗芯片仅完成'表征'，从实验室表征到量产级良率和 5 年 MTBF 之间存在巨大不确定性，一次关键良率失败可能耗竭整轮资金。(3) 主权 AI 采购落地风险：欧洲政府项目审批周期长、预算不确定，若 2029 年前未形成足够采购量，CWS 32 的 exascale 定位将缺乏需求支撑。",
+    "takeaway": "EUCLYD 的做法值得硬件创业者借鉴的是：在芯片公司尚未有量产产品时，通过'首颗芯片表征'这一具体工程里程碑 + 与下游存储公司（FMC）的绑定合作 + 主权 AI 政策窗口三者叠加，在 Series A 阶段就建立了'即将成为 GPU 替代方案'的叙事，从而获得远超纯软件公司的估值锚定。",
+    "watch_next": "2027 年：第二颗芯片（或 craftwerk 修订版）的 tape-out 时间与工艺节点；Samsung 是否被正式确认为代工伙伴；FMC 铁电存储与 craftwerk 的集成原型是否进入系统级验证；是否出现首个政府或企业 LOI/采购合同；CWS 32 原型机的实测功耗与 token 吞吐数据是否公开。",
     "citations": [
       {
-        "label": "EUCLYD 官网产品与新闻摘要",
+        "label": "EUCLYD 官网（产品、新闻与招聘）",
         "url": "https://www.euclyd.ai/"
       },
       {
-        "label": "EUCLYD Series A 融资记录",
+        "label": "Funding 记录（融资轮次与投资方）",
         "url": "https://funding.tech.eu/deals/0CE2BAFE-45FB-4B87-B95D-C5AA8A051CB9"
       }
     ]
   },
   "en": {
-    "summary": "EUCLYD is building programmable ASIC AI compute (Craftwerk chip) and an ultra-low-power exascale AI factory (CWS 32) to break the memory wall and energy ceiling that constrain GPU-based inference at scale.",
-    "judgment": "The core commercial bet is that a programmable ASIC with co-designed processor-memory architecture can displace GPU clusters for large-scale inference; however, the first silicon was only characterized in December 2026 and the FMC collaboration targets 2029 for commercial products, so pricing, customer base, and revenue model remain entirely unvalidated.",
-    "replaces": "GPU-based AI inference clusters (NVIDIA H100 / AMD MI-series deployments) in datacenters where energy cost and memory bandwidth are the binding constraints on throughput and TCO.",
-    "segment": "Programmable ASIC compute infrastructure for exascale-scale AI inference, with a European sovereign-AI and ferroelectric-memory (FMC) security angle.",
-    "product": "Company-reported (company_claim): the platform comprises two layers—Craftwerk, described as 'the world's first agentic AI silicon,' and CWS 32, billed as 'the world's lowest-power exascale AI factory.' The architecture combines a programmable ASIC, processor-memory co-design, and system-level optimization. As of December 2026 the first fully programmable chip has been operated and characterized, but no public specification sheet, benchmark data, or developer documentation is available; the research gap in product detail remains wide.",
-    "customer": "Intended users are cloud and datacenter operators running large-model inference at exascale; the payer would be organizations whose GPU clusters are energy- or memory-bandwidth-constrained. Pain-point frequency (how often they hit the ceiling) is implied but not quantified. No customer name, deployment case, or SLA is disclosed on the site, so actual adoption evidence is missing.",
-    "workflow": "Input: a model inference request routed into a CWS 32 rack. Company-reported flow: the programmable ASIC handles compute while the co-designed memory subsystem (potentially ferroelectric, per the FMC collaboration) addresses bandwidth; system-level firmware, compilers, and runtime software (all under active hiring) manage scheduling. Output: inference tokens delivered at lower per-token energy cost than a comparable GPU rack. No public API, SDK, or performance benchmark is available to verify end-to-end latency or throughput.",
-    "business_model": "No pricing, licensing, or per-inference billing model is disclosed on the website. It is unclear whether CWS 32 is sold as hardware, leased as a service, or priced per inference token. The FMC collaboration targets commercial products from 2029; until then no revenue source is evidenced. Unit economics (cost per inference token vs. GPU) are the company's central narrative but remain unpublished.",
-    "traction": "Known: first programmable chip characterized December 2026 (company-reported); strategic collaboration with FMC announced September 2026 targeting 2029 commercial products; Peter Wennink (former ASML President & CEO) joined as Chairman. Missing: no customer names, no deployment scale, no comparative benchmark against GPU inference, no revenue or contract announcements. Adoption cannot be confirmed from available evidence.",
-    "moat": "Versus general-purpose GPUs: the company claims structural advantages in energy efficiency and memory bandwidth through ASIC-specific design and processor-memory co-design. Conditional moat factors include: (a) silicon yield and time-to-volume; (b) a mature compiler/runtime stack that makes the programmable ASIC developer-friendly; (c) the FMC ferroelectric-memory integration, which if shipped in 2029 could create a unique memory-bandwidth advantage. Without these, the moat collapses into 'another custom ASIC' competing against the GPU ecosystem's software gravity.",
-    "funding_read": "A Series A at this stage indicates the company has de-risked its first silicon and is entering the 'ship the factory' phase—scaling from lab characterization to system-level CWS 32 deployment. The next verifiable milestones are: CWS 32 rack-level power/throughput data, first inference customer or cloud partner, and the FMC-integrated chip entering tape-out. Use of funds is not disclosed; the hiring page suggests spend across the full compute stack from silicon to compilers.",
-    "risks": "(1) Silicon-to-volume risk: lab characterization (Dec 2026) to production yield may not meet the claimed 'lowest-power exascale' threshold, delaying CWS 32 deployment indefinitely. (2) Ecosystem lock-in risk: even if the chip is superior on paper, inference workloads are deeply tied to CUDA/ROCm and GPU-accelerated frameworks; without a compelling compiler story and third-party model support, adoption stalls. A third risk: the 2029 FMC commercial timeline means the memory co-design advantage is not available for at least two years, during which competitors may close the gap.",
-    "takeaway": "Scoping a hardware bet to a single workload (large-scale inference) rather than 'general AI compute,' and pairing a novel processor with a novel memory (ferroelectric) to create a system-level moat, is a clean wedge. The lesson: announce the breakthrough at the chip level, but hold the commercial narrative until the factory-level proof point exists; the hiring for compilers and runtime signals the team knows software is the real adoption barrier.",
-    "watch_next": "Verifiable next indicators: (1) CWS 32 first-rack inference benchmark (W/token vs. H100/Mi300); (2) FMC-integrated chip tape-out schedule; (3) first named inference customer or sovereign-cloud partner; (4) public API / compiler documentation release; (5) any disclosed revenue or pre-commitment contracts.",
+    "summary": "EUCLYD is building programmable ASIC silicon and a processor-memory co-designed exascale system (CWS 32) to replace energy-intensive GPU clusters for AI inference at radically lower power and cost.",
+    "judgment": "The core bet is that the inference compute bottleneck is fundamentally an architecture problem, not a process-node problem; if craftwerk can move from lab characterization to production-ready ASIC by 2029 and lock into European sovereign-AI procurement before NVIDIA ships a low-power successor, EUCLYD can carve a defensible niche; a single yield or performance miss on Gen-2 silicon could consume the entire Series A before revenue exists.",
+    "replaces": "Replaces NVIDIA/AMD GPU clusters for datacenter inference workloads, replaces generic HBM stacking with processor-memory co-design, and replaces imported-GPU-dependent exascale AI factories with the locally designed CWS 32 system.",
+    "segment": "AI-inference-dedicated silicon and ultra-low-power exascale factories targeting datacenter operators, sovereign-AI programmes, and cloud infrastructure providers.",
+    "product": "The company's website (company-reported) describes two roadmap items: craftwerk, billed as 'the world's first agentic AI silicon,' and CWS 32, described as 'the world's lowest-power exascale AI factory.' The platform spans programmable ASIC compute, processor-memory co-design, and system-level optimization to address the memory wall and efficiency wall simultaneously. On December 1, 2026, EUCLYD announced successful operation and characterization of its first fully programmable chip, positioning it as a replacement for 'expensive, energy-thirsty GPUs.' However, no chip spec sheet, benchmark data, SDK documentation, or programming-model documentation was found on the retrieved pages; it remains unclear whether craftwerk has reached production-grade PPA targets or only lab-level characterization.",
+    "customer": "The likely paying parties are datacenter operators, national/regional sovereign-AI programmes, and cloud-infrastructure providers. The pain point is continuous: every inference call incurs GPU power draw and amortized capex, and current GPU-cluster power density is already pressing thermal and electrical limits. The September 15, 2026 strategic collaboration with FMC (Ferroelectric Memory Company) targets 'secure, sovereign AI infrastructure' with commercial products from 2029, suggesting initial customers may be European government or defence procurement. No named customers, design-wins, or letters of intent appear on the retrieved website.",
+    "workflow": "Input: AI inference models (including agentic multi-step call patterns). Mid-stage: model-to-silicon mapping via logic-level synthesis on the programmable ASIC, latency reduction through processor-memory co-design, and rack-level power/thermal orchestration in the CWS 32 system layer. Delivery: an inference service running on EUCLYD hardware, claimed to deliver materially lower power and cost than an equivalent GPU cluster. The company is in the 'first-silicon characterized' phase; compilers, firmware, and runtime software are still being staffed (open positions listed on the site), and no public documentation describes an end-to-end deployment flow or supported model frameworks.",
+    "business_model": "No pricing, licensing, or system-sale model is disclosed on the website. Based on the product form (inference, not confirmed by the company), revenue sources may include chip IP licensing, ASIC chip sales, CWS 32 full-rack system sales, and custom sovereign-AI deliveries. The FMC collaboration points to a jointly branded commercial product by 2029, potentially sold as a system-level BOM. Unit economics (per-token inference cost vs. GPU baseline) are not publicly available for verification.",
+    "traction": "From retrieved evidence (all company-reported, not independently audited): first fully programmable chip completed operation and characterization in December 2026; strategic collaboration with FMC signed September 2026 targeting 2029 commercial products; Peter Wennink (former ASML President & CEO) joined the board; the engineering team is scaling across silicon architecture, design, verification, physical implementation, systems, firmware, compilers, and runtime. Missing: any customer name, deployment case study, design-win, production timeline, yield data, or revenue confirmation.",
+    "moat": "Against general-purpose GPUs, EUCLYD's differentiation rests on: (1) inference-dedicated ASIC offering theoretical power-efficiency advantage over general-purpose GPUs; (2) processor-memory co-design reducing data-movement overhead; (3) 'programmable' characteristic that retains some flexibility to reduce per-generation sunk cost. The switching cost from existing CUDA-based GPU stacks and operational toolchains remains high. Company moat conditions include Samsung as co-lead investor (potential foundry/advanced-packaging partnership), imec.xpand providing European chip-design ecosystem support, and the sovereign-AI policy window in the EU. Without locked-in foundry capacity and a mature compiler ecosystem, the 'programmable' advantage could be eroded by NVIDIA's next-generation low-power inference GPU.",
+    "funding_read": "A Series A exceeding €200 M (signed September 15, 2026) is within normal magnitude for a silicon company—tape-out, verification, packaging, and line preparation all require heavy capital. The co-lead consortium (Samsung, Somerset Capital Partners, Scaleup Europe Fund managed by EQT, Innovation Industries) plus participants (EIFO, imec.xpand, BOM, Quadri Ventures) suggests funds may cover next-generation process-node design, FMC memory integration, and CWS 32 prototype system build-out. Peter Wennink's appointment as chairman strengthens semiconductor-sector credibility. The company has not explicitly disclosed fund allocation; the next verifiable milestone would be a Gen-2 tape-out date or a first sovereign-AI deployment contract.",
+    "risks": "(1) Time-window risk: commercial products targeted for 2029 imply 2–3 years with no revenue, during which NVIDIA could ship a lower-power successor inference GPU that compresses EUCLYD's efficiency advantage. (2) Yield and reliability risk: the first chip has only completed 'characterization'; the gap between lab characterization and production yield plus 5-year MTBF is large, and a critical yield failure could exhaust the round before meaningful revenue. (3) Sovereign-AI demand risk: European government procurement cycles are long and budgets uncertain; if sufficient procurement volume has not formed by 2029, the exascale positioning of CWS 32 lacks demand underpinning.",
+    "takeaway": "EUCLYD's approach is instructive for hardware founders: before a production product exists, layering a concrete engineering milestone (first-silicon characterization), a downstream binding partnership (FMC memory), and a policy tailwind (EU sovereign-AI procurement) creates a 'pre-revenue' narrative strong enough to anchor a Series A valuation that a pure-software company could not command at the same stage.",
+    "watch_next": "2027: tape-out date and process node for craftwerk revision or Gen-2; whether Samsung is formally confirmed as foundry partner; whether the FMC ferroelectric-memory-to-craftwerk integration prototype reaches system-level validation; first government or enterprise LOI / procurement contract; publication of measured CWS 32 prototype power and tokens-per-second throughput data.",
     "citations": [
       {
-        "label": "EUCLYD official website – product, news, and hiring overview",
+        "label": "EUCLYD website (product, news, hiring)",
         "url": "https://www.euclyd.ai/"
       },
       {
-        "label": "EUCLYD Series A funding record",
+        "label": "Funding record (round, investors)",
         "url": "https://funding.tech.eu/deals/0CE2BAFE-45FB-4B87-B95D-C5AA8A051CB9"
       }
     ]
@@ -59,21 +59,21 @@
       "role": "funding",
       "status": "retrieved",
       "text": "EUCLYD is building AI infrastructure that aims to solve the compute and memory hurdle.",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-31"
     },
     {
       "url": "https://www.euclyd.ai/",
       "kind": "company_claim",
       "role": "overview",
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-31",
       "status": "retrieved",
       "text": "Euclyd — AI Infrastructure for Abundant Intelligence AI Infrastructure for Abundant Intelligence. Building a future in which advanced AI isn’t constrained by infrastructure cost, power availability, or geography. At the center of Euclyd's roadmap are craftwerk , the world's first agentic AI silicon, and CWS 32 , the world's lowest-power exascale AI factory. The platform combines programmable ASIC compute, processor-memory co-design, and system-level optimization to overcome the memory and efficiency walls limiting AI performance and scalability. Latest News EUCLYD’s First Silicon Achieves Major Breakthrough in AI Datacenter Cost and Energy Efficiency December 1, 2026 EUCLYD today announced the successful operation and characterization of its first fully programmable chip, a breakthrough integrated circuit designed to replace expensive, energy-thirsty GPUs. Read the press release → EUCLYD and FMC announce strategic collaboration to develop secure, sovereign AI infrastructure September 15, 2026 EUCLYD and Ferroelectric Memory Company (FMC) today announced a strategic technology and business collaboration to advance European AI sovereignty. Early integration work is underway now, with the companies targeting commercial products from 2029. Read the press release → EUCLYD Raises Over €200 Million to Break the AI Efficiency Wall September 15, 2026 EUCLYD has signed a Series A financing round of more than €200 million, co-led by Samsung, Somerset Capital Partners, Scaleup Europe Fund, which is managed by EQT, and Innovation Industries, with participation from EIFO, imec.xpand, Brabant Development Agency (BOM), and Quadri. Peter Wennink, former President & CEO of ASML, joins Euclyd as Chairman of the Board. Read the press release → As Euclyd enters its next phase of growth, we’re expanding the team across the full compute stack. From silicon architecture, design and verification through physical implementation, systems, firmware, compilers and runtime software. We’re looking for exceptional engineers and first-principles thinkers who want to rethink AI infrastructure from the logic gate up, and help make advanced AI compute radically more efficient, scalable and sustainable. If that sounds like the kind of challenge you want to work on, we’d love to hear from you. View open positions → Bringing inference everywhere. For everyone. For more information, email us at info@euclyd.ai . Euclyd  ©2026 All rights reserved. Privacy Statement"
     }
   ],
   "round_id": "0CE2BAFE-45FB-4B87-B95D-C5AA8A051CB9",
   "fingerprint": "85d81a50bae56c2608c0569ee0b72cdfbe06f216bf0c1f896d239d7aae694d06",
-  "analyzed_at": "2026-12-12T13:54:38Z",
+  "analyzed_at": "2026-12-31T04:58:22Z",
   "research_version": 2,
   "research_fingerprint": "7c79426462e02182b3e4fbb428e882adffc7f50b3673d928c7d1eb2155975569",
-  "checked_on": "2026-12-12"
+  "checked_on": "2026-12-31"
 }
