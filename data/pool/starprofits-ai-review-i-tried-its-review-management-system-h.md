@@ -22,7 +22,7 @@ summary: 'StarProfits AI Review: I Tried Its Review Management System – Here''
   Tribune'
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-0prompt-2026-12-31
+  project_slug: 0prompt
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: LLM 端点安全测试是刚性需求：不测试就上线意味着生产环境暴露注入和越狱漏洞，手工测试成本高且不可重复
+    evidence_ids:
+    - ev-8d00a8534054aff3
+    - ev-73a54d3b83330944
+  - gate: consensus
+    status: insufficient
+    reason: 41 星、9 fork 处于极低基线，无客户案例、无付费或持续采用证据
+    evidence_ids:
+    - ev-73a54d3b83330944
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或商业模式说明，买方路径不明
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无法核验测试覆盖率、误报率或是否支持主流 LLM 端点协议
+    evidence_ids: []
+  next_validation: 官方 README 或文档中公布的测试覆盖类别（注入、越狱、合规）及一份可复现的基准报告样例
+  market: ''
+  job: 安全工程师在 LLM 服务上线后，针对该端点执行提示注入、越狱和合规基准测试，以确认漏洞并出具可复现的安全报告
+  job_en: A security engineer runs prompt-injection, jailbreak, and compliance-baseline tests against
+    a newly deployed LLM endpoint to confirm vulnerabilities and produce a reproducible security report
+  pain: 手工编写测试用例耗时且覆盖面有限；通用安全扫描器不识别 LLM 特有攻击面；缺乏可重复、可对比的基准分数
+  pain_en: Manually writing test cases is time-consuming and incomplete; generic scanners do not cover
+    LLM-specific attack surfaces; there is no repeatable, comparable benchmark score
+  current_alternative: 人工按 OWASP LLM Top 10 清单逐项手工测试、自写 Python 测试脚本、或依赖模型厂商内置安全文档
+  current_alternative_en: Manually working through the OWASP LLM Top 10 list, writing custom Python test
+    scripts, or relying on the model vendor's built-in security documentation
+  usage_reason: 0prompt 将适应性红队测试封装为单条 CLI 命令，自动针对目标端点生成攻击用例并输出基准分数，减少安全工程师手工设计测试集和重复执行脚本的时间（推断）；在需要可复现、可对比安全报告的场景下会优先选用
+  usage_reason_en: 0prompt wraps adaptive red-team testing into a single CLI command that auto-generates
+    attack cases against the target endpoint and outputs a benchmark score, cutting the time security
+    engineers spend hand-crafting test sets and re-running scripts (inference); users needing reproducible,
+    comparable security reports will prefer it

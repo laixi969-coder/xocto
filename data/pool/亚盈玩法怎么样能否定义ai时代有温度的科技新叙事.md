@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HaGVmajZhZmZT
 summary: 亚盈玩法怎么样能否定义AI时代“有温度的科技”新叙事？ 体坛
 first_seen: '2026-09-09T16:54:55Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-imgur-2026-12-31
+  project_slug: imgur
+  level: initial
+  reviewed_at: '2026-12-31T02:42:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多稿 SRT 返修是刚性任务：编号和时间轴一旦错乱，整条字幕不可用，客户退回意味着重做；手工并排比对是现有唯一做法，漏改和偏移风险随稿数增大。材料中邮件提到的 8 句模拟样例即为此场景。买方可能是字幕组或后期团队，未明写。
+    evidence_ids:
+    - ev-d4dd80c36ce3af9e
+  - gate: consensus
+    status: insufficient
+    reason: HN 114 分、87 条评论说明社区对 AI 社工邮件事件有讨论，但讨论焦点是邮件而非灵幕产品采用；未见字幕行业社区（如 SubStudio、Localize 论坛）的持续使用或推荐信号。
+    evidence_ids:
+    - ev-d4dd80c36ce3af9e
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或收费模式；灵幕目前表现为本地免费工具，买方与付费路径不明确。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-d4dd80c36ce3af9e
+  - gate: truth
+    status: insufficient
+    reason: 无客户交付案例、无 SLA、无公开 SRT 修正前后对比文件；本地运行是信任信号但不能证明输出在复杂多稿场景下不偏移时间码。
+    evidence_ids:
+    - ev-d4dd80c36ce3af9e
+  next_validation: 灵幕官方仓库或发布页是否公开了定价/收费方式、支持的字幕方言与时间码格式、以及可下载的 SRT 修正前后对比 demo 文件。
+  market: ''
+  job: 字幕剪辑师或视频后期在收到客户用 Word 修改后的多稿文稿时，需将修订逐条合回对应 SRT 文件，保持字幕编号和时间轴不变，交付可播放的修正字幕。
+  job_en: Subtitle editors merge client Word revisions back into SRT files, preserving numbering and timecodes,
+    to deliver a playable corrected subtitle track.
+  pain: 手工逐句比对三份 Word 修改与 SRT 原文容易漏改或误动时间轴；返工成本随稿数线性增长，错误在最终播放时才暴露，客户退回成本高。
+  pain_en: Manual line-by-line comparison across three Word drafts and an SRT risks missed edits or broken
+    timecodes; rework cost scales with draft count and errors surface only at final playback.
+  current_alternative: 目前主要靠字幕师在 Aegisub 或类似工具中并排打开 Word 和 SRT，人工逐条确认修改是否合入、时间码是否偏移，无自动比对能力。
+  current_alternative_en: Editors currently open Word and SRT side by side in Aegisub or similar, manually
+    verifying each revision is merged and timecodes are intact, with no automated diff.
+  usage_reason: 灵幕把多份 Word 修订与 SRT 自动比对，直接标出漏改句和时间轴偏移位置，省去人工逐句查找步骤；推断字幕组在接到多稿返修委托时会选它以避免播放事故，但尚无客户案例证实持续使用。
+  usage_reason_en: 'LingMu auto-diffs multiple Word revisions against the SRT and highlights missed lines
+    and timecode shifts, removing the manual search step. Inferred: sub teams picking up multi-revision
+    jobs would adopt it to avoid playback failures, but no customer cases confirm sustained use.'

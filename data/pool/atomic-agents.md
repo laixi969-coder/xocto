@@ -22,7 +22,7 @@ summary: Atomic Agents is a Python framework for building composable AI agent pi
   handles a single focused task.
 first_seen: '2026-12-31T02:42:59Z'
 last_seen: '2026-12-31T02:42:59Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

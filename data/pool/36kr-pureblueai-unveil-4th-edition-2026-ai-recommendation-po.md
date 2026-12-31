@@ -22,7 +22,7 @@ summary: 36Kr & PureblueAI Unveil 4th Edition 2026 AI Recommendation Power List 
   36Kr
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

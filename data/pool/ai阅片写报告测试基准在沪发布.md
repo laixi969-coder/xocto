@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMickFVX3lxTE5VX3RmT0VCWlNR
 summary: AI阅片写报告测试基准在沪发布 新浪网
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,20 +1,34 @@
 ---
 slug: ant-groups-personal-ai-assistant-lingguang-surpasses-10-mill
-name: Ant Group’s Personal AI Assistant Lingguang Surpasses 10 Million Delegated Tasks in 60 Days
+name: Lingguang
 builder: ''
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: 通用助手
+summary_zh: 蚂蚁集团推出的个人 AI 助理，用户以自然语言下达指令，AI 自主拆解并执行多步骤操作；60 天内累计完成超 1000 万次任务委托，具体任务类型与交付标准仍待核验。
+inspiration: 趋势：个人助理正从单轮问答转向多步骤自主执行，千万级委托量说明用户已接受把事交给 AI 的交互范式。切入：不与通用入口正面竞争，选一个高频且结果可验证的个人场景（报销、预约、快递追踪）做深，按任务结果收费而非按月订阅。
+summary_en: Ant Group's personal AI assistant Lingguang takes natural-language commands, autonomously
+  decomposes and executes multi-step tasks. 10M+ delegated tasks in 60 days; specific task types and delivery
+  SLA unverified.
+inspiration_en: 'Trend: personal assistants are shifting from single-turn Q&A to autonomous multi-step
+  execution. Entry: skip the general-purpose race; pick one high-frequency, verifiable personal workflow
+  and charge per completed task, not per seat.'
 priority_review: false
-project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+project_type: ai_transformation
+industries:
+- 个人生活
+- 金融科技
+industries_en:
+- Personal Life
+- Fintech
+jobs:
+- 日常事务处理者
+- 移动支付用户
+jobs_en:
+- Daily Task Handlers
+- Mobile Payment Users
+regions:
+- 中国大陆
+regions_en:
+- China
 open_source: false
 url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMGNFRHgtRzRLVzlzS2tXYkNqbVRQdGR6S3pTaWpGeE9XNFZieGZWakhBRnRNUXF0MV9WZE1fQ1o2VW1pUS1Xa1dvVHh2NkJVZTg4Nm5zbXFicW1TMmNXLWNnVFVuOS1EYU1UVGx5NDJZNnl4SWcyX0JIb1F2bWl3cHNJUFllbzFUV05BWjFtNnZBb0NlTUdXVWxENmxxMkFfZlFfVnhGZlJsRG1MRHJpVVo1Q1Y3azJ5SHJuS2NLUFpHSkdQdlZjbDJ5VHdUTUFmZXFMQVhzdm01a25Jblp0Tg?oc=5
 canonical_url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMGNFRHgtRzRLVzlzS2tXYkNqbVRQdGR6S3pTaWpGeE9XNFZieGZWakhBRnRNUXF0MV9WZE1fQ1o2VW1pUS1Xa1dvVHh2NkJVZTg4Nm5zbXFicW1TMmNXLWNnVFVuOS1EYU1UVGx5NDJZNnl4SWcyX0JIb1F2bWl3cHNJUFllbzFUV05BWjFtNnZBb0NlTUdXVWxENmxxMkFfZlFfVnhGZlJsRG1MRHJpVVo1Q1Y3azJ5SHJuS2NLUFpHSkdQdlZjbDJ5VHdUTUFmZXFMQVhzdm01a25Jblp0Tg?oc=5
@@ -22,7 +36,7 @@ summary: Ant Group’s Personal AI Assistant Lingguang Surpasses 10 Million Dele
   Wire
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: queued
 sources:
 - newssearch
 sightings:
@@ -43,7 +57,7 @@ sightings:
   kind: news
 ---
 
-# Ant Group’s Personal AI Assistant Lingguang Surpasses 10 Million Delegated Tasks in 60 Days
+# Lingguang
 
 Ant Group’s Personal AI Assistant Lingguang Surpasses 10 Million Delegated Tasks in 60 Days Business Wire
 

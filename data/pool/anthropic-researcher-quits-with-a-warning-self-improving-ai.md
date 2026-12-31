@@ -21,7 +21,7 @@ canonical_url: https://arstechnica.com/ai/2026/09/anthropic-researcher-quits-wit
 summary: '"We really do earnestly believe AI could kill all humans!"'
 first_seen: '2026-09-09T16:59:40Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

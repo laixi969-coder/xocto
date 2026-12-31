@@ -83,3 +83,40 @@
   usage_reason_en: The materials do not show which step Agency removes compared with a local terminal
     or built-in agent execution, or which verifiable result it improves, so it is not possible to say
     which users would choose it and when.
+- id: req-initial-agency-2026-12-31
+  project_slug: agency
+  level: initial
+  reviewed_at: '2026-12-31T02:44:55Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 可识别 Agent 需要持久计算环境的通用需求，但具体痛点频率、不采用代价与当前替代行为均未在材料中给出，价值结构未建立。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关未通过，无法判断共识是否成立。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关未通过，且无定价或收入模型信息。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关未通过，交付确定性无法核验。
+    evidence_ids: []
+  next_validation: 该官网的定价页或部署文档，确认具体交付物（实例规格、状态持久化方式、计费模型）及目标用户画像
+  market: ''
+  job: AI Agent 开发者或团队在构建需要长期运行的 Agent 时，需要为其配置独立的计算与状态环境
+  job_en: AI agent developers or teams building long-running agents need to provision dedicated compute
+    and state environments
+  pain: 具体痛点未在本材料中明确，推断可能涉及云沙箱不持久、成本不可控或状态丢失
+  pain_en: Specific pain not identified in available materials; inferred to involve ephemeral sandboxes,
+    uncontrollable costs, or state loss
+  current_alternative: 推断为云 VM、Docker 容器或 Serverless 函数，但材料未提供替代行为细节
+  current_alternative_en: Inferred alternatives include cloud VMs, Docker containers, or serverless functions;
+    materials do not specify current workflow details
+  usage_reason: 材料不足以解释用户为何选择此产品而非替代方案；推断价值在于 Agent 持久化与独立性，但无用户反馈或案例支持
+  usage_reason_en: Insufficient materials to explain why users choose this over alternatives; inferred
+    value lies in agent persistence and independence, unsupported by user feedback or case studies

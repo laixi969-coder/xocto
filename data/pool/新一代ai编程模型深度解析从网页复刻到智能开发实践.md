@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aejN6VjZPM3Z0
 summary: 新一代AI编程模型深度解析：从网页复刻到智能开发实践 Baidu AI Cloud
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

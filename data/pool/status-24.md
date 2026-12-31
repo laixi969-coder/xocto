@@ -21,7 +21,7 @@ canonical_url: https://twitter.com/VictorTaelin/status/2138069426578805175
 summary: Anthropic refused $100k refund to AI researcher
 first_seen: '2026-12-31T02:42:54Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

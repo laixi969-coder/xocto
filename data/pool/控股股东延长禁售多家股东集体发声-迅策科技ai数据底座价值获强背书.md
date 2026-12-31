@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWpab2pRN3I5
 summary: 控股股东延长禁售、多家股东集体发声 迅策科技AI数据底座价值获强背书 TradingView
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

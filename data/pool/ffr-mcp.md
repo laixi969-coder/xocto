@@ -23,7 +23,7 @@ summary: Fast file search & Windows host-side MCP server for AI agents - 36 tool
   Code, Codex & any MCP client. Rust, single exe, ~10 ms startup.
 first_seen: '2026-12-31T02:42:59Z'
 last_seen: '2026-12-31T02:42:59Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

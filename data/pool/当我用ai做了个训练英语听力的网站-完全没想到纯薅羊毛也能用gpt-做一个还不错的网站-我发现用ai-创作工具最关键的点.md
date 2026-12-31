@@ -23,7 +23,7 @@ summary: '当我用ai，做了个训练英语听力的网站！ 完全没想到�
   剩下的，无他，唯手熟尔，在干中学 QQ News'
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

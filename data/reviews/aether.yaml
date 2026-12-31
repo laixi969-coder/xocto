@@ -1,0 +1,41 @@
+- id: req-initial-aether-2026-12-31
+  project_slug: aether
+  level: initial
+  reviewed_at: '2026-12-31T02:44:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决在手机上离线执行 AI agent 工具调用的需求；痛点具体（断网、隐私、无电脑场景），交付可确定（本地执行结果可核验）。买方未明，但需求结构成立。
+    evidence_ids:
+    - ev-99ead8ba7f381dc2
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库 51 星、6 fork，无社区讨论热度或采用数据；无法判断目标用户群是否已形成共识。
+    evidence_ids:
+    - ev-99ead8ba7f381dc2
+  - gate: model
+    status: insufficient
+    reason: 纯开源项目，无定价页、无商业模式、无付费路径描述；买方（to C / to B / to VC）不明。这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无交付结果案例、无用户反馈、无留存或复购数据；无法确认执行结果可靠性与人工边界。
+    evidence_ids: []
+  next_validation: 开源仓库 release 页面出现签名 APK 下载链接与具体部署文档（含离线模型加载步骤与工具调用示例）
+  market: ''
+  job: 移动端开发者或现场技术人员，在无网络或隐私敏感环境中，需要在 Android 手机上本地运行大模型并执行 bash 命令、文件读写和 MCP 工具调用
+  job_en: Mobile developers or field technicians who, in offline or privacy-sensitive settings, need to
+    run a local LLM on Android and execute bash commands, file I/O, and MCP tool calls
+  pain: 手机端 AI 应用仅支持云端对话，无法本地运行模型并驱动工具；桌面 agent 依赖电脑和联网，断网或敏感场景不可用
+  pain_en: Phone AI apps only support cloud chat without local model plus tool execution; desktop agents
+    require a laptop and internet, unusable in offline or sensitive settings
+  current_alternative: 在电脑上运行桌面版本地 LLM agent（需联网或自备模型文件），或手机端使用云端 AI 对话应用（无本地工具执行能力）
+  current_alternative_en: Running a desktop local-LLM agent on a laptop (requires internet or self-hosted
+    model files), or using a cloud AI chat app on phone (no local tool execution)
+  usage_reason: 推断：相较在电脑上搭桌面 agent 再手动同步结果，Aether 把本地模型与 bash、文件、MCP 工具打包进安卓 APK，用户无需电脑和联网即可完成一次工具调用；对需要现场断网执行简单自动化的工程师，这是目前唯一的本地化移动端路径
+  usage_reason_en: 'Inferred: vs. setting up a desktop agent on a laptop then manually syncing results,
+    Aether packages local LLM plus bash, file, and MCP tools into an Android APK, so a tool call completes
+    without a computer or internet; for engineers needing offline automation in the field, this is currently
+    the only local mobile path'

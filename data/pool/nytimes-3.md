@@ -21,7 +21,7 @@ canonical_url: https://nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html
 summary: Religious scholars met with Anthropic
 first_seen: '2026-10-04T02:34:22Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

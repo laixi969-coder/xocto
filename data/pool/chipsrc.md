@@ -21,7 +21,7 @@ canonical_url: https://chipsrc.com
 summary: Interactive map of the global chip supply chain, 2005–2026
 first_seen: '2026-12-31T02:42:54Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PWDItNnRaV0xM
 summary: 新一代AI图像模型发布：强化主体一致性，赋能多模态视觉创作 Baidu AI Cloud
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

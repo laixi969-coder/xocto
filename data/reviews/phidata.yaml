@@ -1,0 +1,46 @@
+- id: req-initial-phidata-2026-12-31
+  project_slug: phidata
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 本地多代理编排是真实需求，Windows 适配是具体痛点；结构上成立，但使用证据仅来自仓库星标，无用户口述。
+    evidence_ids:
+    - ev-f30b03123492052d
+  - gate: consensus
+    status: insufficient
+    reason: 585 星标、0 分叉、0 开放 issue，对开发者框架而言采用信号很弱；无社区讨论或第三方评价。
+    evidence_ids:
+    - ev-21e9b3669f56ca17
+    - ev-f30b03123492052d
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页，未说明商业变现路径（插件、企业版、托管），买方不明。
+    evidence_ids:
+    - ev-f30b03123492052d
+  - gate: truth
+    status: insufficient
+    reason: 无法确认与上游同名 phidata 项目的关系，交付质量与长期维护承诺未公开。
+    evidence_ids:
+    - ev-21e9b3669f56ca17
+  next_validation: 仓库 README 或文档中是否说明与上游 phidata 项目的关系、本地 Windows 运行的可复现安装步骤，以及是否有企业版或托管服务的收费说明
+  market: ''
+  job: 独立开发者或原型阶段团队，在本地机器上需要编排多个 AI 代理协作完成代码生成、数据整理等任务，不想将全部流程托管到云端
+  job_en: Solo developers or prototype-stage teams who need to orchestrate multiple AI agents locally
+    for code generation, data processing, and other tasks without fully offloading to the cloud
+  pain: 主流代理框架（如 LangChain、AutoGen）偏重云端或 Linux 环境，在 Windows 本地运行时依赖冲突多、文档散乱，小团队搭建本地多代理流水线的初始成本偏高
+  pain_en: Mainstream agent frameworks (LangChain, AutoGen) skew toward cloud or Linux; running them on
+    Windows locally creates dependency conflicts and scattered docs, raising initial setup cost for small
+    teams
+  current_alternative: 直接拼 LangChain 或 AutoGen 的本地部署，手动处理依赖与环境变量，或放弃本地改全走云端 API
+  current_alternative_en: Hand-assembling LangChain or AutoGen local deployments, manually managing dependencies
+    and environment variables, or abandoning local and going full cloud API
+  usage_reason: （推断）相较手动拼接多个框架的本地部署，phidata 以单一 Python 包提供代理记忆、工具调用与本地多代理调度的统一接口，减少环境配置和框架适配步骤，适合在 Windows
+    上快速出原型的独立开发者。尚无用户评价或持续使用证据。
+  usage_reason_en: (Inference) Compared to hand-assembling multiple frameworks locally, phidata offers
+    a unified Python package for agent memory, tool calling, and local multi-agent scheduling, reducing
+    environment setup and framework-adaptation steps for solo developers prototyping on Windows. No user
+    reviews or sustained-usage evidence yet.

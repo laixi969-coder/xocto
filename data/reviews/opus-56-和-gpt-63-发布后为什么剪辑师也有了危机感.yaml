@@ -1,0 +1,46 @@
+- id: req-initial-opus-56-和-gpt-63-发布后为什么剪辑师也有了危机感-2026-12-31
+  project_slug: opus-56-和-gpt-63-发布后为什么剪辑师也有了危机感
+  level: initial
+  reviewed_at: '2026-12-31T02:43:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的是动效设计师从构思到渲染的具体旧工作流：AE 学习曲线高、手工关键帧耗时、多软件协作（Python/Blender/AE）增加出错率。产品输入为自然语言或参考素材，动作为模型直接生成可执行脚本与三维场景，交付为可导出项目文件。此为工作流结构推理，尚无用户口述验证。
+    evidence_ids:
+    - ev-84857de395ae2cae
+  - gate: consensus
+    status: insufficient
+    reason: 目前仅一篇科技媒体实测报道，未见公开社区讨论量、用户评价、下载量或采用数据；无法判断是否已有内容团队将其纳入日常流程。
+    evidence_ids:
+    - ev-84857de395ae2cae
+  - gate: model
+    status: insufficient
+    reason: 报道未提及定价页、付费模式或目标客户规模。桌面端工作台可能面向 B 端订阅或按项目收费，但属判断而非已验证事实；未见按条交付或结果收费的公开说明。
+    evidence_ids:
+    - ev-84857de395ae2cae
+  - gate: truth
+    status: insufficient
+    reason: 媒体评测称'可替代 AE'但为单一来源主观判断，缺少独立基准测试、客户前后对比数据或交付质量抽检；品牌规范与合规审核的人工边界尚未在材料中说明。
+    evidence_ids:
+    - ev-84857de395ae2cae
+  next_validation: 检索 Flova Koda 官方定价页或首批客户案例，确认付费模式（订阅/按条/按项目）、目标团队规模及首批部署行业。
+  market: ''
+  job: 广告公司或 MCN 的动效设计师接到片头动画、栏目包装或产品广告制作需求时，需要在 AE 和 Blender 中手工搭建关键帧、编写表达式并渲染输出。
+  job_en: Motion designers at ad agencies or MCN studios receive briefs for title animation, show packaging,
+    or product ads and must manually build keyframes, write expressions, and render output in AE and Blender.
+  pain: AE 学习曲线极陡，Adobe 官方估算中级认证门槛高；从零制作 20 秒广告动画可能需数小时且须同时掌握 Python、Blender 和 AE 表达式，赶工期时人力紧张。
+  pain_en: AE's learning curve is steep (Adobe estimates a high bar for intermediate certification); building
+    a 20-second ad animation from scratch can take hours and requires fluency in Python, Blender, and
+    AE expressions simultaneously, creating bottlenecks under tight deadlines.
+  current_alternative: 手动在 AE 中逐帧关键帧动画，配合 Blender 做三维、Python 脚本批量导出；或用素材模板库降低门槛但牺牲定制性与品牌一致性。
+  current_alternative_en: Manual keyframing in AE with Blender for 3D and Python scripts for batch export;
+    or using stock template libraries that lower the barrier but sacrifice customization and brand consistency.
+  usage_reason: （推断）设计师输入自然语言或参考素材后，Koda 调用旗舰模型直接生成可运行的 Python 动画脚本和 Blender 场景，省去从构思到手动搭关键帧再调试表达式的重复劳动，将
+    20 秒广告制作从天级压缩到小时级；因此赶工期的中小广告团队或 MCN 更可能选用，大型工作室仍需人工审核品牌规范。
+  usage_reason_en: (Inferred) After a designer inputs a brief or reference asset, Koda calls flagship
+    models to generate runnable Python animation scripts and Blender scenes, eliminating the repeated
+    loop of ideation → manual keyframe setup → expression debugging and compressing 20-second ad production
+    from days to hours. Small ad teams or MCN studios under deadline pressure are most likely to adopt;
+    large studios still require human review of brand guidelines.

@@ -22,7 +22,7 @@ summary: Jeff Bezos Says His AI Startup Does in 12 Hours What Takes a Team of En
   Yahoo Finance
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

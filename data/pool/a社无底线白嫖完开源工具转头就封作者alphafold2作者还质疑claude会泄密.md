@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/520049.html
 summary: 连夜换上DeepSeek
 first_seen: '2026-12-31T02:43:24Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

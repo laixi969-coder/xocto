@@ -1,6 +1,6 @@
 ---
 slug: d-link为ai网络新增四款交换机和七款光收发器
-name: D-Link为AI网络新增四款交换机和七款光收发器
+name: D-Link
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0xHdUpoSEVa
 summary: D-Link为AI网络新增四款交换机和七款光收发器 Unite.AI
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# D-Link为AI网络新增四款交换机和七款光收发器
+# D-Link
 
 D-Link为AI网络新增四款交换机和七款光收发器 Unite.AI
 

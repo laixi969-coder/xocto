@@ -1,0 +1,41 @@
+- id: req-initial-anvil-2026-12-31
+  project_slug: anvil
+  level: initial
+  reviewed_at: '2026-12-31T02:42:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 微调开源模型是刚性需求，开发者确实卡在脚本编写与调参环节，代理编排减少了中间步骤；买方为中小团队或独立开发者，尚未在公开材料中明确
+    evidence_ids:
+    - ev-0572e75e17feaf29
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区产品发布记录，无公开采用数据、用户评价或下载量，无法判断是否形成持续使用共识
+    evidence_ids:
+    - ev-0572e75e17feaf29
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或付费路径说明，商业模式未披露；这是判断而非已验证事实
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 交付物为可部署模型检查点，结果可验证；但代理自动编排的可靠性与边界（哪些任务可全自动、哪些需人工介入）仍需实测确认
+    evidence_ids:
+    - ev-0572e75e17feaf29
+  next_validation: 官方文档中是否提供端到端微调示例、支持模型列表与输出格式说明
+  market: ''
+  job: ML 工程师或 AI 应用开发者在需要微调开源模型（医疗文本分类、代码补全）时，面对数据准备、训练脚本编写与超参调优的全流程
+  job_en: ML engineers or AI developers fine-tuning open models (medical NLP, code completion) face the
+    full pipeline of data prep, training script writing, and hyperparameter tuning
+  pain: 微调涉及多步手工操作，需同时熟悉 ML 框架与目标领域，耗时且易出错；小团队缺少专职 ML 工程师，常卡在数据管道与调参环节
+  pain_en: Fine-tuning requires multi-step manual work spanning ML frameworks and domain knowledge; small
+    teams lack dedicated ML engineers and often get stuck at data pipelines and hyperparameter tuning
+  current_alternative: 手动编写训练脚本（PyTorch Lightning、Transformers Trainer）、在云 GPU 平台跑批量实验、或由外包 ML 顾问代做
+  current_alternative_en: Manually writing training scripts (PyTorch Lightning, Transformers Trainer),
+    running batch experiments on cloud GPU platforms, or hiring freelance ML consultants
+  usage_reason: 推断：Anvil 让开发者在已有编码代理环境中用自然语言描述微调目标，代理自动编排训练与调参，减少手动写脚本和调参的试错环节；缺少留存与重复使用证据，无法确认用户已将其纳入长期工作流
+  usage_reason_en: 'Inferred: Anvil lets developers describe fine-tuning goals in natural language within
+    existing coding agents, automating script writing and tuning to reduce trial-and-error; no retention
+    or repeat-use evidence confirms long-term workflow integration'

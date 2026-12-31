@@ -1,0 +1,46 @@
+- id: req-initial-dropbox-transforms-product-launch-process-with-aws-quick-2026-12-31
+  project_slug: dropbox-transforms-product-launch-process-with-aws-quick
+  level: initial
+  reviewed_at: '2026-12-31T02:43:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 用户任务明确（发版内容编写），痛点刚性（多日、多部门、随发版频率线性增长），旧替代可描述（手动跨系统拼装）。买方为企业 SaaS 订阅，具体定价未在本材料中披露。
+    evidence_ids:
+    - ev-dd3983e615bbc281
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 AWS 官方博客中的 Dropbox 单一客户案例，无第三方社区讨论、无公开采用数据或环比指标，无法判断是否已有广泛共识。
+    evidence_ids:
+    - ev-dd3983e615bbc281
+  - gate: model
+    status: insufficient
+    reason: AWS Quick 为企业级 AI 平台，本材料未披露 per-launch 计费、按用量计费或独立定价页；付费路径推断为企业 SaaS 订阅，但具体模式未核验。
+    evidence_ids:
+    - ev-dd3983e615bbc281
+  - gate: truth
+    status: supported
+    reason: 工作流具体可验（20+ 命名系统、多日→分钟、编辑审核环节保留），交付物为可核对的文档初稿；风险在于生成质量依赖人工终审，属已知 human-in-the-loop 步骤。
+    evidence_ids:
+    - ev-dd3983e615bbc281
+  next_validation: AWS Quick 官方定价页或企业客户案例库中是否出现第二个 SaaS 发版内容编排部署记录，以及 LRCOP 模式是否开放为可独立采购的 per-launch 产品而非仅限内部平台构建。
+  market: ''
+  job: SaaS 企业产品、市场与支持团队在每次版本发布时，需从 JIRA、Confluence、Figma、Slack、API 文档等 20+ 系统手动汇集信息，撰写发布说明、FAQ、支持指南与培训材料。
+  job_en: Product, marketing, and support teams at SaaS companies gather information from 20+ systems
+    (JIRA, Confluence, Figma, Slack, API docs) to write release notes, FAQs, support guides, and training
+    materials at each launch.
+  pain: 每次发版需数天跨产品、工程、QA、支持、市场多部门协作；发版频率越高，重复劳动越重，且遗漏风险随系统数量上升。
+  pain_en: Each launch takes days of cross-department coordination across product, engineering, QA, support,
+    and marketing; higher release frequency amplifies repetitive labor and omission risk as system count
+    grows.
+  current_alternative: 各团队成员在 20+ 系统间手动切换、复制粘贴，由市场或技术文档工程师统稿，多日完成初稿。
+  current_alternative_en: Team members manually switch and copy-paste across 20+ systems; a marketing
+    or technical writer compiles the final document over several days.
+  usage_reason: （推断）相较手动跨系统拼装，AWS Quick Flows 自动完成检索与初稿生成，把多日统稿压缩到分钟级，编辑只需审核签字；因此高频发版的 SaaS 团队会在每次 release
+    节点直接调用流水线而非重新派人整理。
+  usage_reason_en: (Inferred) Compared to manual cross-system assembly, AWS Quick Flows automates retrieval
+    and first-draft generation, compressing multi-day compilation to minutes with editorial sign-off;
+    SaaS teams with frequent releases would invoke the pipeline at each release gate rather than reassigning
+    staff.

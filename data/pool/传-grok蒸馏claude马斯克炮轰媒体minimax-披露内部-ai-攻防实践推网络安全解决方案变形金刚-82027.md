@@ -1,11 +1,19 @@
 ---
 slug: 传-grok蒸馏claude马斯克炮轰媒体minimax-披露内部-ai-攻防实践推网络安全解决方案变形金刚-82027
-name: 传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍
+name: AI 行业多线动态
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026 年 12 月 30–31 日 AI 行业多线动态密集：SpaceX 被曝以 Claude 蒸馏训练 Grok 约 10 万条编程样例，马斯克否认并恢复访问，特斯拉与 Anthropic
+  签署长期协议；谷歌承认 Gemini 4 Hydrogen 与 Carbon 代码遭入侵窃取，FBI 介入；英伟达确认 Nemotron 旗舰模型约 2 万亿参数（MoE 架构）计划 2027 年推出；阿里发布
+  Qwen-Audio-4 系列语音模型（部分后训练于平头哥真武芯片）；MiniMax 推出 AI 网络安全解决方案；小米发布具身基座模型 Xiaomi-Robotics-2。
 inspiration: ''
-summary_en: ''
+summary_en: 'On Dec 30-31, 2026, multiple AI industry events landed simultaneously: SpaceX was reported
+  to have distilled ~100K Claude-generated coding samples for Grok training; Musk disputed the narrative,
+  restored access, and Tesla signed a long-term Anthropic agreement. Google disclosed that Gemini 4 Hydrogen
+  and Carbon code copies were stolen from a cloud test environment with FBI involvement. NVIDIA confirmed
+  a ~2T-parameter MoE Nemotron flagship for 2027. Alibaba released the Qwen-Audio-4 series (Live, TTS,
+  ASR) with partial post-training on T-Head Zhenwu chips. MiniMax launched an AI-powered enterprise cybersecurity
+  solution. Xiaomi unveiled Xiaomi-Robotics-2, a general-purpose embodied foundation model.'
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -45,7 +53,7 @@ summary: Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》 12
   开放任务
 first_seen: '2026-12-31T02:43:24Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -56,7 +64,7 @@ sightings:
   kind: news
 ---
 
-# 传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍
+# AI 行业多线动态
 
 Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》 12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok。马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧。 《纽约时报》援引知情人士称，SpaceX 团队原计划收集 100 万个由 Claude 分步骤完成编程任务的样例，用来训练 Grok 的编程模型，最终在收集约 10 万个后停止。这种利用一个模型的输出来训练另一个模型的做法，通常被称为「蒸馏」。据该报报道，Anthropic 的服务条款禁止这种做法。 马斯克称，Grok 使用约 130 万亿个词元进行训练，他认为少量由 Claude 生成的编程样例对 Grok 的训练无关紧要。他还表示，企业使用 AI 工具处理工程数据，工具供应商不应因此取得这些数据的所有权。马斯克称，双方很快解决了争议，他在几天内恢复了访问权限，特斯拉上周已与 Anthropic 签署长期使用协议。 据《纽约时报》报道，今年 1 月，Anthropic 曾切断 SpaceX 对其工具的访问权限。到了 11 月，Anthropic 高管向 SpaceX 交涉后，SpaceX 暂停了员工对 Claude 的访问，特斯拉员工也一度失去权限。几天后，特斯拉和部分 SpaceX 工程师恢复访问，但据该报援引的知情人士称，负责训练 Grok 的人员仍未恢复权限。马斯克的帖文没有提及这批人员的访问权限是否恢复。（来源：凰网科技） 谷歌承认旗下两款最强 Gemini 4 AI 模型被盗，曝 FBI 介入调查 12 月 30 日消息，据彭博社报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。 越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统，获取尚未发布的模型。当地时间 29 日，谷歌云首席信息安全官克里斯 · 贝茨发文透露，谷歌近期发现有人试图窃取谷歌及其他开发商的代码。他还提到，有人试图对谷歌的 AI 模型进行蒸馏。 谷歌在《测试环境数据遭未经授权外传》一文中披露，黑客利用员工登录凭证方面的漏洞攻入系统，获取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。圣诞假期期间，谷歌发现系统遭入侵，随即阻断了黑客的访问。 据谷歌介绍，尚未发现黑客篡改 AI 模型或访问客户数据、训练数据的迹象，各项产品和业务运转正常。谷歌正配合执法部门调查入侵事件，追查黑客身份，美国联邦调查局（FBI）也参与了调查。（来源：IT 之家） 英伟达开发新一代旗舰大语言模型，参数量约为 2 万亿、2027 年推出 英伟达从事预训练研究的科学家 George Grigorev 透露，公司正在开发的新一代旗舰大语言模型 Nemotron 总参数量约为 2 万亿，激活参数量为 1000 亿。这款模型计划于 2027 年晚些时候推出，参数规格与英伟达 12 月 1 日公布的 Nemotron 4 Ultra 一致。 新旗舰模型采用稀疏混合专家（MoE）架构，旨在提升知识和推理能力，同时控制计算成本。英伟达希望通过开放模型权重来扩大自身的软件生态，进一步巩固硬件优势。 在 Nemotron 4 系列中，Ultra 的规模最大，运行成本也最高，主要面向高级规划任务。Super 专为 AI 智能体设计，Lightning 则针对需要大批量处理的常规任务做了优化。英伟达已确认，Super 将于 2027 年初率先推出。 随着英伟达拓展基础模型业务，公司可能与几家大客户展开更直接的竞争。这些客户已经在拓宽芯片供应渠道。谷歌自行设计张量处理单元（TPU），Anthropic 也在通过博通获取更多定制 AI 芯片。 双方在芯片领域的竞争可能在 2027 年进一步加剧。知情人士透露，谷歌预计，2027 年其在台积电等晶圆代工厂的芯片产量将与英伟达大致持平。另有消息称，Meta 已同意租用 Crux AI 持有的 2027 年 TPU 算力中的大部分。Crux AI 是一家由谷歌和黑石集团支持的合资企业。（来源：3DMGame） 豆包工作上线「创作」入口：面向电商带货、社媒营销、品牌视觉等专业场景 12 月 30 日，豆包工作正式上线「创作」入口，面向电商带货、社媒营销、品牌视觉等专业场景，提供多种创作模板和效果示例。用户无需编写专业复杂的提示词，通过简单点选即可批量生成图片，还可根据需要自主选择生成模型、图片比例、视频时长等。 据官方介绍，此次上线的「创作」入口将不同应用场景下的创作工具、模板和案例集中展示，用户可通过浏览效果示例选择符合自身需求的创作方式，减少编写和调整提示词的操作。 此外，用户还可通过「我的作品库」集中管理创作画布和设计素材，随时查看以往作品，在原有作品基础上进行修改，或将已有素材用于新的创作。（来源：凤凰网科技） 阿里发布新一代语音模型 Qwen-Audio-4 12 月 30 日，阿里发布全新一代语音模型 Qwen-Audio-4 系列，包括实时交互(Live)、语音合成(TTS)及语音识别(ASR)三款专项模型。据了解，Qwen-Audio-4 部分后训练在阿里自研的平头哥真武 AI 芯片上完成。（来源：证券时报） MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案 12 月 30 日晚间消息， MiniMax 面向企业及相关机构推出网络安全解决方案，并披露了利用大模型对自身基础设施开展安全评估与专项治理的情况。该方案源于 MiniMax 的内部安全治理实践，将 AI 用于持续安全自检、威胁识别和应急处置。 据介绍，在针对自身基础设施开展的第一阶段模拟对抗中，自动化攻击多次突破内网防线，渗透速度远超团队预期。经过半个多月的集中治理，MiniMax 调整了安全架构，建立了 7×24 小时持续自检机制，内网被突破的概率大幅降低。 MiniMax 在技术报告中指出，AI 使攻击者能够同时探测更多目标，缩短了从发现漏洞到利用漏洞的时间，防守方可用于研判和处置的时间也随之减少。与此同时，部分攻击隐藏在看似正常的业务请求中，单靠预设规则难以及时识别。 针对上述变化，MiniMax 提出「以自动化对抗自动化」。该方案涵盖持续安全自检、AI 威胁检测、自动化应急处置、欺骗防御和安全基础设施加固五个方面。（来源：新浪科技） 小米发布通用机器人基座模型 Xiaomi-Robotics-2 12 月 30 日，小米正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2。这是国内首个实现开放场景「开箱即用」的具身模型：一个模型、一套权重，在训练中未见过的环境里，实测完成 200+ 开放任务
 

@@ -22,7 +22,7 @@ summary: Etsy Privacy Update Reveals Regional AI Training Limits, Raises Questio
   Value Added Resource
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

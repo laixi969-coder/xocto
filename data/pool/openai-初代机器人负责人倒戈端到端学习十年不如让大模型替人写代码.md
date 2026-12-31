@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/520043.html
 summary: 今天慢的，明天就会变快；今天贵的，明天就会变便宜。
 first_seen: '2026-12-31T02:43:24Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -1,0 +1,45 @@
+- id: req-initial-github-49-2026-12-31
+  project_slug: github-49
+  level: initial
+  reviewed_at: '2026-12-31T02:42:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 开发者亲历 AI 辅助游戏开发中'写得出代码、跑不通功能'的断裂，痛点具体且可复现（多文件接线、渲染管线调试）。问题结构成立，属刚性需求：不解决则每次加功能都退回手写。
+    evidence_ids:
+    - ev-df28bdc8c025b25d
+  - gate: consensus
+    status: insufficient
+    reason: 公开信号仅为一篇社区帖子及 9 条回复，无外部用户反馈、无采用数据、无第三方评测。需求侧共鸣尚未在公开渠道显现。
+    evidence_ids:
+    - ev-df28bdc8c025b25d
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价、授权或收入路径。无法判断由 to C 开发者付费、to B 团队许可还是 to VC 驱动。买方问题未回答，但需求本身不因此取消。
+    evidence_ids:
+    - ev-df28bdc8c025b25d
+  - gate: truth
+    status: insufficient
+    reason: 项目概念提出已四年，AI 方向为近期转向，尚无公开可运行 demo、用户案例或交付保证。AI 代理能否在引擎中稳定完成端到端功能未被验证。
+    evidence_ids:
+    - ev-df28bdc8c025b25d
+  next_validation: 开源仓库出现首个公开可运行 demo（如 AI 代理在引擎中完成攻击动画的录屏或可复现脚本），或外部开发者提交 issue/PR 参与构建。
+  market: ''
+  job: 独立游戏开发者或小型团队在 Godot、Unity 等引擎中用 AI 编程助手完成具体游戏功能（如为角色添加攻击动画、碰撞检测、状态机切换），需要让 AI 直接操作引擎场景对象而非仅输出代码片段。
+  job_en: Indie devs or small teams use AI coding assistants inside an engine to complete specific game
+    features (adding attack animations, collision detection, state-machine transitions), needing the AI
+    to directly manipulate engine scene objects rather than just emit code.
+  pain: AI 能生成代码片段，但完成一个完整游戏功能仍需手动在多文件间接线、调参、调试渲染管线；通过 MCP 协议操作现有引擎编辑器时步骤多且易出错，开发者被迫回退到手写。
+  pain_en: AI writes snippets well, but completing a full feature still requires manual wiring across
+    files, parameter tuning, and render-pipeline debugging; MCP-driven editor workflows are multi-step
+    and error-prone, forcing developers back to hand-coding.
+  current_alternative: 手动在 Unity/Unreal/Godot 中逐文件编写代码并调试；或将 AI 生成的代码片段人工拼装进项目；或通过 MCP 协议让 AI 操作引擎编辑器，但完成度低、易中断。
+  current_alternative_en: Hand-coding file-by-file in Unity/Unreal/Godot; manually integrating AI-generated
+    snippets into the project; or driving the editor via MCP with low completion and frequent interruptions.
+  usage_reason: （推断）相较上述旧流程，EVEngine 若能让 AI 代理直接调用引擎运行时 API 完成端到端功能（输入：一个角色 + '加攻击动画'；输出：场景中可运行的攻击动作），可省去开发者在多文件间接线与调参的步骤，使单人或小团队在数分钟内获得可测试的游戏功能。当前缺少用户留存或重复使用证据。
+  usage_reason_en: '(Inferred) Versus the above workflows, if EVEngine lets an AI agent call engine-runtime
+    APIs to complete an end-to-end feature (input: a character + ''add attack animation''; output: a runnable
+    attack in the scene), it removes multi-file wiring and tuning, letting a solo dev get a testable feature
+    in minutes. No retention or repeat-use evidence yet.'

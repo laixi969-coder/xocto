@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlJ6VkFGOFpU
 summary: New AI Regulations Raise Compliance Stakes for Distributors in 2027 Distribution Strategy Group
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

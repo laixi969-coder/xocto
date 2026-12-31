@@ -1,6 +1,6 @@
 ---
 slug: 影驰xtr-station系列ai-pc开售搭载锐龙ai-max-395售价13999元起
-name: 影驰XTR Station系列AI PC开售：搭载锐龙AI Max+ 395，售价13999元起
+name: 影驰XTR Station
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WYUwwcXVqXzNF
 summary: 影驰XTR Station系列AI PC开售：搭载锐龙AI Max+ 395，售价13999元起 超能网
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 影驰XTR Station系列AI PC开售：搭载锐龙AI Max+ 395，售价13999元起
+# 影驰XTR Station
 
 影驰XTR Station系列AI PC开售：搭载锐龙AI Max+ 395，售价13999元起 超能网
 

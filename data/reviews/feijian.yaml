@@ -1,0 +1,42 @@
+- id: req-initial-feijian-2026-12-31
+  project_slug: feijian
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 裁剪静音、多机位同步、字幕生成、导出校验是视频后期重复且刚性的具体步骤，输入（原始素材）和交付（可播放成片）明确；MCP 端点将确定性操作交给 AI 代理执行，减少人工逐帧检查。结构成立。
+    evidence_ids:
+    - ev-0092b8116c4d7cfb
+  - gate: consensus
+    status: insufficient
+    reason: 117 星、14 fork 属早期关注度，未见用户评价、客户案例或工作流截图；无法判断是否已有创作者将其纳入日常剪辑流程。
+    evidence_ids:
+    - ev-0092b8116c4d7cfb
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料中未见定价页或收费模式；买方可能是独立创作者或小型工作室，但付费路径未验证，这是判断不是已验证事实。
+    evidence_ids:
+    - ev-0092b8116c4d7cfb
+  - gate: truth
+    status: insufficient
+    reason: 单一开发者维护，无交付 SLA、无客户案例、无留存数据；早期阶段，承诺能否稳定交付仍待核验。
+    evidence_ids:
+    - ev-9fcd654bdd1bafb0
+  next_validation: 检查 feijian 仓库 issue 与 discussion 中是否出现非开发者用户的实际剪辑场景反馈、多机位工作流截图或 MCP 调用日志，确认是否已有创作者将其纳入日常后期流程。
+  market: ''
+  job: 独立视频创作者或小型工作室剪辑师，在拍摄完成后需手动裁剪多余停顿、对齐多机位画面、生成字幕并反复检查导出质量
+  job_en: Solo video creators or small-studio editors who, after filming, must manually trim dead air,
+    align multi-camera feeds, generate subtitles, and repeatedly check export quality
+  pain: 上述步骤重复且耗时，多机位和长素材场景下手动操作成本高；MCP 端口的价值在于让 AI 代理执行确定性操作，减少逐帧人工检查（推断）
+  pain_en: These steps are repetitive and costly, especially with multi-cam and long footage; the MCP
+    endpoint reduces per-frame manual QA by letting AI agents execute deterministic operations (inferred)
+  current_alternative: 在 Premiere、DaVinci Resolve 或剪映中手动完成裁剪、同步、字幕和导出检查；部分创作者用脚本批量处理但需编程能力
+  current_alternative_en: Manual trimming, syncing, subtitling, and export QA in Premiere, DaVinci Resolve,
+    or CapCut; some creators batch-process via scripts but need programming skills
+  usage_reason: 相较在 NLE 中逐条手动操作，feijian 将裁剪静音、多机位同步、字幕生成整合到一个本地桌面流程，AI 代理通过 MCP 端点直接执行，减少多软件切换和逐帧核对（推断）；缺少留存或重复使用证据，无法确认已纳入长期工作流
+  usage_reason_en: Compared to step-by-step manual work in an NLE, feijian consolidates silence trimming,
+    multi-cam sync, and subtitle generation into one local desktop flow; AI agents execute via MCP, cutting
+    app-switching and frame-by-frame QA (inferred). No retention or repeat-use evidence yet.

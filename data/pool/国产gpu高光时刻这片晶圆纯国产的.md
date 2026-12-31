@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/520127.html
 summary: 10余款新品齐发，开发者突破100万
 first_seen: '2026-12-31T02:43:24Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

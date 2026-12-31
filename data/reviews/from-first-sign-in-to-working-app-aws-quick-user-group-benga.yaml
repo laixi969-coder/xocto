@@ -1,0 +1,48 @@
+- id: req-initial-from-first-sign-in-to-working-app-aws-quick-user-group-benga-2026-12-31
+  project_slug: from-first-sign-in-to-working-app-aws-quick-user-group-benga
+  level: initial
+  reviewed_at: '2026-12-31T02:43:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的任务清晰：在 AWS 上构建 agent、跑研究和自动化工作流。痛点刚性：自建管线需串联多服务，非技术角色做不了。99 人到场且多数首次接触智能体 AI，说明该场景在印度尚未被满足。买方推断为已付
+      AWS 基础费的开发者与企业用户，具体付费路径未披露。
+    evidence_ids:
+    - ev-96828885f7171ff6
+  - gate: consensus
+    status: insufficient
+    reason: 首个印度/亚太用户组 99 人到场是区域兴趣信号，但无公开采用量、环比或跨区用户数据；'多数首次接触智能体 AI' 说明该市场处于早期认知阶段，持续采用尚未可核验。
+    evidence_ids:
+    - ev-96828885f7171ff6
+  - gate: model
+    status: insufficient
+    reason: AWS Quick 的定价模式未在材料中披露；推断为 AWS 生态内按用量或订阅计费，to B 为主。无独立定价页、无客户付费案例，无法确认收费结构与毛利模型。
+    evidence_ids:
+    - ev-96828885f7171ff6
+  - gate: truth
+    status: supported
+    reason: AWS 为可核验平台，Quick 为第一方产品；99 人到场和'每人完成一个构建项目'来自官方博文，事实可追溯。具体产品功能边界和交付结果仍需官方文档补充。
+    evidence_ids:
+    - ev-96828885f7171ff6
+  next_validation: AWS Quick 官方文档或定价页中是否列出 agent 构建与运行的独立计价方式（如按调用次数、按任务结果或订阅），以及是否已发布面向印度市场的本地化 agent
+    模板或客户案例。
+  market: ''
+  job: 已在 AWS 上运行业务的开发者和数据分析师，需要构建智能体、跑研究任务、做数据分析或自动化重复工作流，但不想从零搭建 agent 管线。
+  job_en: Developers and data analysts already on AWS who need to build agents, run research tasks, analyze
+    data, or automate repetitive workflows without scaffolding agent pipelines from scratch.
+  pain: 构建 agent 需串联 Bedrock、向量库、工具调用和编排层，非技术角色无法独立完成；手工数据分析仍依赖 SQL 加 Python 脚本，周期长且易出错。
+  pain_en: Building agents requires stitching Bedrock, vector stores, tool-calling, and orchestration
+    together; non-technical roles cannot do this alone. Manual data analysis still relies on SQL plus
+    Python scripts, with long cycles and error-prone handoffs.
+  current_alternative: 用 LangChain 或 AutoGen 自建 agent 管线，或在 Bedrock 上手动编排多步任务；数据分析师手写 SQL 和 Python 脚本出报告，运营人员用
+    Excel 拼接数据。
+  current_alternative_en: Self-build agent pipelines with LangChain or AutoGen, or manually orchestrate
+    multi-step tasks on Bedrock; analysts write SQL and Python scripts for reports, and ops staff stitch
+    data together in Excel.
+  usage_reason: 推断：Quick 把 agent 构建、研究、分析和自动化整合在同一界面，省去拼装多服务的集成步骤，因此已在 AWS 上运行业务、但不想维护 agent 代码栈的团队会选择它。缺少留存、复购或客户案例证据，不能确认用户已将其留在长期工作流中。
+  usage_reason_en: 'Inference: Quick bundles agent building, research, analysis, and automation in one
+    interface, removing the integration step of stitching multiple services. Teams already on AWS that
+    do not want to maintain agent code stacks would adopt it. No retention, repeat-use, or customer-case
+    evidence confirms long-term workflow integration.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9UTWNLUEpUT3li
 summary: ISC.AI 2026创新百强揭晓，AI与数字安全产业创新全景图谱同步发布 新浪网
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

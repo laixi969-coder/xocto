@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi5gJBVV95cUxPQTlNY2JpMlAt
 summary: Nvidia晶片主导地位面临挑战 客户寻求Google或AMD产品替代 星島頭條
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

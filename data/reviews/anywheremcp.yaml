@@ -1,0 +1,45 @@
+- id: req-initial-anywheremcp-2026-12-31
+  project_slug: anywheremcp
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 权限控制与操作审计是 DevOps 刚性需求，AI 助手进入执行层后该痛点被放大；买方为 DevOps 团队或 SRE，公开材料未明确定价
+    evidence_ids:
+    - ev-d67cd1645ad8fdca
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库 115 星、16 fork 为早期信号，无公开企业采用、持续使用或付费数据
+    evidence_ids:
+    - ev-d67cd1645ad8fdca
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页或付费支持说明，商业模式未披露；企业版或托管服务的收费路径尚不明确
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 审计日志与审批流程是确定性交付，Rust 实现降低运维复杂度与供应链风险；具体安全边界与 MCP 协议兼容性仍需部署实测
+    evidence_ids:
+    - ev-d67cd1645ad8fdca
+  next_validation: 仓库 README 中是否出现企业客户案例、部署文档或付费支持说明
+  market: ''
+  job: 运维工程师或 AI 工程师在部署 AI 助手访问内部开发机、CI 服务器或生产环境时，需要控制助手可触达的文件系统、命令与网络范围
+  job_en: Ops or AI engineers deploying AI assistants that access internal dev machines, CI servers, or
+    production environments need to control the file system, command, and network scope each assistant
+    can reach
+  pain: 当前 AI 助手要么全开权限（风险高）要么完全禁用（无法自动化），缺少中间层做细粒度审批与操作审计；企业合规要求操作可追溯
+  pain_en: AI assistants currently operate with either full access (high risk) or no access (no automation),
+    lacking a middle layer for granular approval and operation audit; enterprise compliance demands traceable
+    actions
+  current_alternative: 手动在 CI/CD 中配置 SSH 密钥与脚本白名单、用容器沙箱隔离助手运行环境、或由 SRE 人工审批每次操作
+  current_alternative_en: Manually configuring SSH keys and script whitelists in CI/CD, sandboxing assistants
+    in containers, or having SREs manually approve each operation
+  usage_reason: 推断：AnywhereMCP 在 AI 助手与目标机器之间插入 MCP 网关层，将每次操作分解为可审批的权限请求并记录审计日志，减少 SRE 手动维护密钥与白名单的负担；115
+    星与 6 个 open issues 表明早期采用，无留存或企业客户证据
+  usage_reason_en: 'Inferred: AnywhereMCP inserts an MCP gateway layer between AI assistants and target
+    machines, decomposing each action into approvable permission requests with audit logs, reducing SRE
+    overhead of manual key and whitelist management; 115 stars and 6 open issues indicate early adoption,
+    no retention or enterprise client evidence'

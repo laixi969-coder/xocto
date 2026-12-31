@@ -1,20 +1,39 @@
 ---
 slug: imgur
-name: Imgur
+name: 灵幕
 builder: KevZhi
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 效率
+summary_zh: 字幕剪辑师收到客户用 Word 改过三稿的文案后，需把修订合回对应 SRT 且不能动编号和时间轴；灵幕是本地运行的 AI 字幕校对工具，接收 SRT 与修订稿，逐句比对并标出漏改及时间轴偏移位置，输出保留原始编号和时间码的修正
+  SRT。
+inspiration: 字幕与本地化仍是视频出海、影视后制中手工比对最重的环节，工具停留在 Aegisub 并排目检。切入：面向独立字幕组、MCN 后期或跨境电商视频团队，按交付修正 SRT 文件收费而非按席位；本地运行是隐私壁垒，不碰云端。
+summary_en: Subtitle editors merge client Word revisions back into SRT files without altering numbering
+  or timecodes. LingMu runs locally, diffs the revisions against the SRT, flags missed edits and timecode
+  drift, and outputs a corrected file preserving original IDs.
+inspiration_en: Subtitling and localization remain the most manual step in video post-production. Enter
+  via independent sub groups, MCN teams, or cross-border e-commerce video crews; charge per delivered
+  SRT. Local execution is the privacy moat.
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+industries:
+- 视频后期制作
+- 字幕本地化
+- MCN 内容生产
+industries_en:
+- video post-production
+- subtitle localization
+- MCN content production
+jobs:
+- 字幕剪辑师
+- 本地化专员
+- 视频后期制作
+jobs_en:
+- subtitle editor
+- localization specialist
+- video post-production operator
+regions:
+- 中国
+regions_en:
+- China
 open_source: false
 url: https://imgur.com/Hvn7o7F.png
 canonical_url: https://imgur.com/Hvn7o7F.png
@@ -32,7 +51,7 @@ summary: "前段时间在 V2EX 分享了自己写的本地 AI 字幕软件「灵
   \n\r\n发出来主要是想问问大伙，在 V2EX 分享完作品后有没有收到过类似的邮件？也顺便给各位提个醒，平时收到这种陌生邮件多留个心眼，提高警惕，免得被骗或者中招。"
 first_seen: '2026-12-31T02:42:53Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: watching
 sources:
 - v2ex
 - hackernews
@@ -52,7 +71,7 @@ sightings:
   kind: news
 ---
 
-# Imgur
+# 灵幕
 
 前段时间在 V2EX 分享了自己写的本地 AI 字幕软件「灵幕」[原帖在这里](https://v2ex.com/t/1254752)
 。这几天收到一封邮件，越看越觉得不对劲，发出来让大伙帮着看看。

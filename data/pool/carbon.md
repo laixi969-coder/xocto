@@ -31,7 +31,7 @@ canonical_url: https://carbon.ms/self-hosted
 summary: An open-source manufacturing ERP/MES/QMS
 first_seen: '2026-09-24T00:45:17Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - officialfeeds

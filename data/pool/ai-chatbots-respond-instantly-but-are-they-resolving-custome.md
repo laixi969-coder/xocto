@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSnVmZl8wekFH
 summary: AI chatbots respond instantly, but are they resolving customer complaints? Business Standard
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

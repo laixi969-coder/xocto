@@ -1,0 +1,43 @@
+- id: req-initial-chuanqisun-2026-12-31
+  project_slug: chuanqisun
+  level: initial
+  reviewed_at: '2026-12-31T02:42:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的是「无网络或低带宽环境下本地语音合成」这一刚性需求：旧流程必须依赖云 API 或大型模型，260KB 体积首次让 TTS 能嵌入轻量 Web 与边缘场景，语音输出交付可确定发生。买方尚不清晰，但使用者价值结构成立。
+    evidence_ids:
+    - ev-1f8a1c748c908137
+  - gate: consensus
+    status: insufficient
+    reason: 技术社区讨论量极低（5 分、4 条回复），未见开发者集成案例、社区分支或 issue 活跃信号，无法判断是否已形成共识采用。
+    evidence_ids:
+    - ev-1f8a1c748c908137
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费模式；作为开源组件，商业化路径（SDK 授权、按设备收费、嵌入 SaaS）尚未出现，无法判断钱从哪来。
+    evidence_ids:
+    - ev-1f8a1c748c908137
+  - gate: truth
+    status: insufficient
+    reason: 未见语音质量评测、与现有方案的对比数据、部署文档或客户反馈；260KB 约束下的合成质量与可用性边界未公开验证。
+    evidence_ids:
+    - ev-1f8a1c748c908137
+  next_validation: 检查该开源项目的集成文档、SDK 封装说明，或是否已有硬件/Web 团队在公开项目中引用该 260KB 模型作为本地 TTS 组件。
+  market: ''
+  job: 前端或嵌入式开发者，在构建需要语音合成功能的 Web 应用、智能硬件或低带宽终端时，处理文本到语音的生成步骤，要求在无网络或低延迟条件下本地完成。
+  job_en: Frontend or embedded developers building web apps, smart hardware, or low-bandwidth terminals
+    that need TTS, processing text-to-speech generation locally under no-network or low-latency constraints.
+  pain: 现有云 TTS API 依赖网络、按调用计费、有延迟；更重的本地模型体积大、部署成本高。需要一个足够小、可嵌入任何 Web 或边缘环境的 TTS 组件。
+  pain_en: Existing cloud TTS APIs depend on network, charge per call, add latency; heavier local models
+    are large and costly to deploy. Need a TTS component small enough to embed in any web or edge environment.
+  current_alternative: 调用云端 TTS API（Google、Azure 等）或加载体积更大的本地模型，均需网络依赖或较高部署成本。
+  current_alternative_en: Calling cloud TTS APIs (Google, Azure, etc.) or loading larger local models,
+    both requiring network dependency or higher deployment cost.
+  usage_reason: 推断：相比云 API，该模型把 TTS 从网络调用变为浏览器或设备本地推理，消除了网络依赖、按调用费用和延迟三个负担；因此需要离线或极低延迟语音的嵌入式与 Web 开发者会选择它。尚无公开客户案例或部署数据支撑持续采用。
+  usage_reason_en: 'Inference: vs. cloud APIs, this model moves TTS from a network call to local browser/device
+    inference, eliminating network dependency, per-call cost, and latency; thus embedded and web developers
+    needing offline or ultra-low-latency voice would choose it. No public customer cases or deployment
+    data yet to confirm sustained adoption.'

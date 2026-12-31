@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IVDMxT3VJVjZC
 summary: 全球性银行加速AI集成：企业级智能系统重塑金融业务效率 Baidu AI Cloud
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,45 @@
+- id: req-initial-outpost-2026-12-31
+  project_slug: outpost
+  level: initial
+  reviewed_at: '2026-12-31T02:42:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 代理自主访问代码仓库与生产环境是真实增长风险，传统工具确实无法覆盖代理权限边界；痛点结构清晰，不解决则代理越权可直接造成生产事故。买方为工程安全负责人，材料未明确付费路径。
+    evidence_ids:
+    - ev-1537b9cda2a58ae7
+  - gate: consensus
+    status: insufficient
+    reason: 无公开用户评价、部署案例或社区讨论可佐证已有团队实际采用该方案，仅有一行产品描述。
+    evidence_ids:
+    - ev-1537b9cda2a58ae7
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收费模式说明，无法判断按节点、按事件还是按席位计费，付费方亦未明确。
+    evidence_ids:
+    - ev-1537b9cda2a58ae7
+  - gate: truth
+    status: insufficient
+    reason: 无公开部署文档、安全审计结果或交付承诺，无法确认防护层能否确定性阻断代理越权行为。
+    evidence_ids:
+    - ev-1537b9cda2a58ae7
+  next_validation: 官网是否公开具体安全控制机制文档（代理权限沙箱、行为审计日志、阻断规则）及定价页或客户部署案例
+  market: ''
+  job: 已部署 AI 编程代理流水线的工程团队，在代理自主访问代码仓库、构建环境和生产系统时，需要监控和限制代理行为以防止未授权操作或数据泄露
+  job_en: Engineering teams running AI coding agent pipelines need to monitor and constrain agent actions
+    across code repositories, build environments, and production systems to prevent unauthorized operations
+    or data leaks
+  pain: 传统安全工具面向人类开发者设计，无法识别代理间通信、自主决策链和代理权限边界，代理一旦获得过高权限即可绕过人工审查直接修改生产环境
+  pain_en: Traditional security tools are designed for human developers and cannot identify inter-agent
+    communication, autonomous decision chains, or agent permission boundaries; an over-privileged agent
+    can bypass human review and modify production directly
+  current_alternative: 手动代码审查、传统 CI/CD 权限控制和通用防火墙，无法覆盖代理自主行为
+  current_alternative_en: Manual code review, traditional CI/CD permission controls, and general-purpose
+    firewalls that do not cover autonomous agent behavior
+  usage_reason: （推断）相较手动审查代理日志和依赖通用权限控制，Outpost 通过专门针对代理运行时的安全层减少代理越权环节的暴露面，使工程安全负责人能按代理行为而非按人类操作设置告警与阻断。具体安全机制与交付效果仍待核验。
+  usage_reason_en: (Inference) Compared to manual agent-log review and generic permission controls, Outpost
+    reduces exposure in the agent-over-privilege step via a purpose-built runtime security layer, enabling
+    security leads to set alerts and blocks on agent behavior rather than human actions. Specific mechanisms
+    and delivery outcomes remain unverified.

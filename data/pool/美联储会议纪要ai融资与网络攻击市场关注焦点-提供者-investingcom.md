@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiakFVX3lxTE44VkNONGEyQ3lq
 summary: 美联储会议纪要、AI融资与网络攻击——市场关注焦点 提供者 Investing.com 英为财情 Investing.com
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

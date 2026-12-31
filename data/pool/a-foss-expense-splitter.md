@@ -22,7 +22,7 @@ summary: 'Hey! Showing off a project I&#x27;ve been working on for a while. Pean
   splitter where the room is a link. There are no accounts; people just join via the link. Source: https:&#x2F;&#x2F;github.com&#…'
 first_seen: '2026-09-09T15:21:12Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: ant-group-founded-ai-firm-robbyant-raises-840-million-in-fun
-name: Ant Group-founded AI firm Robbyant raises $840 million in funding round
+name: Robbyant
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05x
 summary: Ant Group-founded AI firm Robbyant raises $840 million in funding round Reuters
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Ant Group-founded AI firm Robbyant raises $840 million in funding round
+# Robbyant
 
 Ant Group-founded AI firm Robbyant raises $840 million in funding round Reuters
 

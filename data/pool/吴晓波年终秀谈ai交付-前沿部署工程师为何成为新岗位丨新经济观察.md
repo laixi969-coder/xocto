@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2pUY0ZQcnVO
 summary: 吴晓波年终秀谈AI交付 前沿部署工程师为何成为新岗位丨新经济观察 搜狐网
 first_seen: '2026-12-30T02:42:56Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

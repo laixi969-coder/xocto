@@ -21,7 +21,7 @@ canonical_url: https://viahorizon.com?lang=en
 summary: A lakeside plot in Poland, rendered in the browser from open Lidar
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

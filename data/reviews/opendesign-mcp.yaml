@@ -1,0 +1,44 @@
+- id: req-initial-opendesign-mcp-2026-12-31
+  project_slug: opendesign-mcp
+  level: initial
+  reviewed_at: '2026-12-31T02:42:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: LLM 生成前端代码时幻觉组件 API 是高频刚性痛点，产品通过结构化索引将修正从多轮压缩到一轮，工作流结构成立。
+    evidence_ids:
+    - ev-d5fdde08601688e2
+  - gate: consensus
+    status: insufficient
+    reason: 仅 12 个 HN 积分与 1 条评论，无客户案例、无公开采用数据、无定价页，持续使用尚未被观察。
+    evidence_ids:
+    - ev-d5fdde08601688e2
+  - gate: model
+    status: insufficient
+    reason: 开源项目无可见变现路径；潜在买方为希望自托管 LLM 代码生成管线并绑定内部组件库的工程团队，付费模式仍待定义。
+    evidence_ids:
+    - ev-d5fdde08601688e2
+  - gate: truth
+    status: supported
+    reason: 技术路径可复现：索引组件库、经 MCP 暴露查询接口，输出是否引用真实组件可自动化验证；'200k 组件'数量声明尚需核验具体来源与更新频率。
+    evidence_ids:
+    - ev-d5fdde08601688e2
+  next_validation: 仓库 README 是否公开支持的组件库列表与索引更新频率；社区 issue 中是否出现组件库版本更新后索引失效的实际使用反馈。
+  market: ''
+  job: 使用 Claude 或其他 LLM 迭代 React/Vue 前端代码的全栈或前端开发者，生成 UI 功能时 LLM 产出的组件名、props 或导入路径常不存在于目标组件库，需逐行对照文档修正。
+  job_en: Frontend or full-stack developers iterating React/Vue UI code with Claude/LLMs, where generated
+    component names, props, or import paths frequently do not exist in the target library and must be
+    manually cross-checked against docs.
+  pain: 每轮生成后需人工比对组件库文档替换不存在的导入和属性；组件库版本更新后旧索引失效需重新校准。
+  pain_en: Each generation round requires manual cross-checking against component docs to replace nonexistent
+    imports and props; library version updates invalidate stale indexes.
+  current_alternative: 手动阅读组件库文档并将正确 API 粘贴进 prompt 上下文；或用通用 RAG 检索组件文档（无结构索引，召回不稳定）。
+  current_alternative_en: Manually reading component docs and pasting correct APIs into prompt context;
+    or using generic RAG over component docs with no structured index and inconsistent recall.
+  usage_reason: 推断：相较手动粘贴文档片段，MCP 结构化索引让 LLM 生成前即可查询该库可用组件及其 props，将多轮修正压缩到一轮；高频生成前端代码且组件库较新或文档分散的开发者会因此选择它。缺少留存或重复使用证据。
+  usage_reason_en: 'Inferred: versus pasting doc snippets manually, the structured MCP index lets the
+    LLM query available components and props before generation, compressing multi-round corrections to
+    one; developers generating frontend code frequently with newer or fragmented libraries would choose
+    it. No retention or repeat-use evidence.'

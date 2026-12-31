@@ -22,7 +22,7 @@ summary: Discover how filmmakers and Google DeepMind used AI to recreate a coupl
   the short film "Love, Rendered."
 first_seen: '2026-09-09T16:00:00Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

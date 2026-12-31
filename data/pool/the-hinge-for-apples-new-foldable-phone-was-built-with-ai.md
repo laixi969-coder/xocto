@@ -1,6 +1,6 @@
 ---
 slug: the-hinge-for-apples-new-foldable-phone-was-built-with-ai
-name: The hinge for Apple’s new foldable phone was built with AI
+name: Apple Foldable iPhone
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Apple says it used AI and 3D printing in the manufacturing process for 
   phone.
 first_seen: '2026-09-09T19:21:48Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# The hinge for Apple’s new foldable phone was built with AI
+# Apple Foldable iPhone
 
 Apple says it used AI and 3D printing in the manufacturing process for its long-awaited foldable phone.
 

@@ -1,6 +1,6 @@
 ---
 slug: d-link推4款交换机7款光模块-最高800g
-name: D-Link推4款交换机7款光模块 最高800G
+name: D-Link
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMieEFVX3lxTE9DWXlYUzZPMUZJ
 summary: D-Link推4款交换机7款光模块 最高800G 讯石光通讯网
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# D-Link推4款交换机7款光模块 最高800G
+# D-Link
 
 D-Link推4款交换机7款光模块 最高800G 讯石光通讯网
 

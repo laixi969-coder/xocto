@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Oc0doSXM0X1U1
 summary: AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压 东方财富
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

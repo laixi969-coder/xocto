@@ -1,0 +1,40 @@
+- id: req-initial-明粤盲明文互译智能体成果发布-2026-12-31
+  project_slug: 明粤盲明文互译智能体成果发布
+  level: initial
+  reviewed_at: '2026-12-31T02:44:55Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 盲文-明文互译需求刚性明确，视障用户确实需要双向转换且手动替代成本高；但产品交付形式、支持格式与实际转换质量均无公开证据，仅有成果发布标题。
+    evidence_ids:
+    - ev-44610288de512092
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关仅有标题级证据，无法判断市场感知与用户覆盖。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无任何定价、付费或采购路径信息。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核验互译准确率与交付确定性。
+    evidence_ids: []
+  next_validation: 检索该智能体的官方产品页或部署文档，确认是否提供双向互译服务、支持哪些盲文编码标准（如布莱叶六点制或中国通用盲文），以及是否有视障用户或机构的使用反馈。
+  market: ''
+  job: 视障人士在日常阅读、学习或工作中，需要把手写盲文或盲文打印件转换为标准文字，或反向将标准文字转为盲文，以完成阅读、填写表单或沟通任务。
+  job_en: Visually impaired users must convert handwritten or printed braille to standard text, or vice
+    versa, to complete reading, form-filling, or communication tasks in daily study or work.
+  pain: 手动盲文-文字互译速度慢、易出错，且依赖盲文教师或志愿者协助；现有工具多为单向或仅支持特定格式，双向转换覆盖不足。
+  pain_en: Manual braille-text conversion is slow and error-prone, requiring specialist assistance; existing
+    tools handle one direction only or limited formats, leaving bidirectional coverage insufficient.
+  current_alternative: 依赖盲文教师或志愿协助者人工翻译，或使用单向盲文打印/扫描设备；跨格式互译需多步拼接。
+  current_alternative_en: Rely on braille teachers or volunteer translators for manual conversion, or
+    use one-way braille printers/scanners; cross-format translation requires multi-step stitching.
+  usage_reason: （推断）相较人工翻译，该智能体一次输入即可完成双向转换，减少视障用户最耗时的等待与纠错环节；若交付可靠，视障用户或机构会在需要即时互译时选择它。持续使用与复购证据尚未出现，具体流程仍待核验。
+  usage_reason_en: (Inference) Compared to manual translation, the agent completes bidirectional conversion
+    in one input, cutting the most time-consuming wait-and-correction step. If delivery is reliable, visually
+    impaired users or institutions would choose it for immediate conversion. Sustained-usage and repeat-use
+    evidence is absent; specific workflow remains unverified.

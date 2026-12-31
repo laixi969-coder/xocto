@@ -1,0 +1,45 @@
+- id: req-initial-法律-ai面壁智法为自己挑选的一场极限考试-2026-12-31
+  project_slug: 法律-ai面壁智法为自己挑选的一场极限考试
+  level: initial
+  reviewed_at: '2026-12-31T02:43:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 法律推理超越检索是刚性需求：$9.9B 累计投资证明市场真实，纯 RAG 不足是行业公认瓶颈，面壁智法明确选择深层推理路线，买方（律所、法务、法院系统）清晰。
+    evidence_ids:
+    - ev-69d5b4cc6a708016
+  - gate: consensus
+    status: insufficient
+    reason: 面壁智法自身用户规模、采用数据与'极限考试'结果未在材料中披露；2026 融资持平说明头部收敛，新进入者需以差异化交付证明共识。
+    evidence_ids:
+    - ev-69d5b4cc6a708016
+  - gate: model
+    status: insufficient
+    reason: 文章关联人民法院出版社，暗示 B2G 或官方背书路径，但具体付费模式（按案件、按席位、按结果）未披露；推断可能 to G + to B 混合，尚待核验。
+    evidence_ids:
+    - ev-69d5b4cc6a708016
+  - gate: truth
+    status: insufficient
+    reason: '''极限考试''的具体测试集、基准与可复现结果未完整披露，无法核验法律推理交付的确定性与安全边界。'
+    evidence_ids:
+    - ev-69d5b4cc6a708016
+  next_validation: 面壁智法官方发布'极限考试'的完整测试说明、基准数据集与可复现结果页面
+  market: ''
+  job: 律师或企业法务在处理复杂商事纠纷、合规审查或合同适用判断时，需对多个判例、法条与行业场景做交叉推理，而非单纯检索。
+  job_en: Lawyers or in-house counsel handling complex commercial disputes, compliance reviews, or contract-applicability
+    judgments must cross-reference multiple case-law decisions, statutes, and industry contexts, not merely
+    retrieve them.
+  pain: 纯 RAG 只能保证局部法条检索正确，面对多判例对比、适用条件判断与风险预判等需推理链的任务无法可靠交付，律师仍须手工完成从检索到结论的全过程。
+  pain_en: Pure RAG only guarantees local retrieval accuracy; multi-precedent comparison, applicability-condition
+    judgment, and risk prediction require reasoning chains that RAG cannot reliably deliver, leaving lawyers
+    to manually bridge retrieval to conclusion.
+  current_alternative: 手工阅读判例与法条、使用北大法宝或 Westlaw 检索后自行推理；中文市场缺乏 Harvey 级别的多步法律推理产品。
+  current_alternative_en: Manually reading precedents and statutes, using PKULaw or Westlaw for retrieval
+    then reasoning independently; the Chinese market lacks a Harvey-grade multi-step legal-reasoning product.
+  usage_reason: （推断）若面壁智法能在多步判例推理与合规适用判断上给出可核对结论，中文法律从业者可替代'检索后手工推理'这一步，减少从法条到法律结论的推理负担；具体交付质量与用户留存仍待核验。
+  usage_reason_en: (Inference) If Mianbi Legal delivers verifiable conclusions on multi-step case-law
+    reasoning and compliance applicability, Chinese legal professionals can replace the post-retrieval
+    manual reasoning step, reducing the cognitive burden from statute to legal conclusion; delivery quality
+    and user retention remain unverified.

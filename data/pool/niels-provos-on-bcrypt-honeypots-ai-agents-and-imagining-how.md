@@ -23,7 +23,7 @@ canonical_url: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots
 summary: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - officialfeeds

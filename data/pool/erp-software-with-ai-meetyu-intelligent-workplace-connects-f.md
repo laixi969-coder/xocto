@@ -23,7 +23,7 @@ summary: 'ERP Software With AI: MeetYu Intelligent Workplace Connects Finance, H
   on One Platform The Detroit News'
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

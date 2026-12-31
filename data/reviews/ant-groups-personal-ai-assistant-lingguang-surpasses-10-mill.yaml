@@ -1,0 +1,46 @@
+- id: req-initial-ant-groups-personal-ai-assistant-lingguang-surpasses-10-mill-2026-12-31
+  project_slug: ant-groups-personal-ai-assistant-lingguang-surpasses-10-mill
+  level: initial
+  reviewed_at: '2026-12-31T02:44:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 多步骤个人事务（日程、查询、跨应用操作）是刚性需求，用户当前已在多个 App 间手动完成；10M 委托量（推断）表明用户实际选择将任务交给 AI 而非手动操作，价值结构成立
+    evidence_ids:
+    - ev-09803c443a6b52fd
+    - ev-56499ec267720aff
+    - ev-193dc76805066bd2
+  - gate: consensus
+    status: supported
+    reason: 60 天 1000 万次委托为公开采用信号，说明用户群体已实际使用而非仅注册；但缺少留存、复委托率或环比数据，尚无法判断是新奇效应还是持续使用
+    evidence_ids:
+    - ev-09803c443a6b52fd
+    - ev-193dc76805066bd2
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费方或商业模式；推测为蚂蚁生态内免费或增值服务，但无定价页或收入数据可核验
+    evidence_ids:
+    - ev-09803c443a6b52fd
+  - gate: truth
+    status: insufficient
+    reason: 10M 委托量为完成次数，未披露单次任务成功率、任务复杂度分布或失败回退机制，无法判断交付是否确定
+    evidence_ids:
+    - ev-09803c443a6b52fd
+    - ev-56499ec267720aff
+  next_validation: 官方产品页或发布文档中披露的具体任务类型分布、单次任务成功率或用户 30 天复委托率
+  market: ''
+  job: 个人用户在日常处理日程、查询、跨应用操作等事务时，用自然语言向助理下达指令，让 AI 代为完成多步骤操作
+  job_en: Individuals handling daily scheduling, lookups, or cross-app tasks delegate multi-step operations
+    to the assistant via natural language
+  pain: 多应用切换与手工操作步骤繁多，简单事务也需逐一手动完成，时间碎片化严重
+  pain_en: Switching between multiple apps and manually executing multi-step operations fragments time
+    even for simple tasks
+  current_alternative: 手动在日历、银行、购物、出行等多个 App 间逐步切换完成同一件事
+  current_alternative_en: Manually switching across calendar, banking, shopping, and transit apps step
+    by step to complete one task
+  usage_reason: （推断）相较多 App 手动切换，灵光将一句话作为输入、AI 自主编排执行，用户省去逐步操作与跨应用切换；10M 委托量说明用户已实际使用，但任务类型分布、留存率与付费模式仍缺公开数据
+  usage_reason_en: (Inference) Compared to multi-app manual switching, Lingguang takes a single natural-language
+    input and autonomously orchestrates execution; 10M delegations confirm active use, but task-type distribution,
+    retention, and pricing remain undisclosed

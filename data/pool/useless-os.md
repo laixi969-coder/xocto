@@ -21,7 +21,7 @@ canonical_url: https://github.com/rpgeeganage/useless_os
 summary: Agnet Native Software Factory
 first_seen: '2026-12-31T02:42:54Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

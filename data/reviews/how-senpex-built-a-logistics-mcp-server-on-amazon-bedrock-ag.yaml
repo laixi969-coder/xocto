@@ -1,0 +1,46 @@
+- id: req-initial-how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-ag-2026-12-31
+  project_slug: how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-ag
+  level: initial
+  reviewed_at: '2026-12-31T02:43:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的需求刚性：SLA 违约直接产生赔付和流失，调度员每日需多次判断在途风险，此前完全依赖开发排期，痛点明确且高频。
+    evidence_ids:
+    - ev-c88cb89be13ffedc
+  - gate: consensus
+    status: insufficient
+    reason: 仅一篇 AWS 案例博文，无其他物流公司采用类似工具或付费的证据，行业共识尚未形成。
+    evidence_ids:
+    - ev-c88cb89be13ffedc
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费模式；作为内部工具由服务伙伴搭建，是否产品化、按什么单位计费均无公开信息。
+    evidence_ids:
+    - ev-c88cb89be13ffedc
+  - gate: truth
+    status: supported
+    reason: 交付确定性高：查询数据库返回答案，60 秒响应有实测描述；但仅限 Senpex 内部使用，跨客户交付一致性未验证。
+    evidence_ids:
+    - ev-c88cb89be13ffedc
+  next_validation: 查看 Amazon Bedrock AgentCore 是否已发布面向第三方物流公司的预置 MCP 模板或 SDK 文档，以及 New Math Data 官网是否将
+    Senpex 案例打包为可售卖的物流数据查询产品。
+  market: ''
+  job: 末端配送公司（日单量数千）的调度员，在运营高峰期需实时判断哪些在途订单可能突破 SLA 及哪些司机绩效异常，以便即时调整派单或预警客户。
+  job_en: Dispatchers at last-mile delivery companies (thousands of daily orders) must identify in-transit
+    orders at risk of SLA breach and drivers with abnormal performance during peak hours to adjust routing
+    or alert customers in real time.
+  pain: 调度员无法自行查询运营数据库，必须等开发人员写 SQL，响应以小时计；司机绩效靠手工汇总，SLA 风险发现滞后导致赔付和客户流失。
+  pain_en: Dispatchers cannot query operational databases themselves and must wait for developers to write
+    SQL, with response times in hours; driver performance is compiled manually, causing delayed SLA-risk
+    detection, penalties, and customer churn.
+  current_alternative: 调度员口头或邮件找开发写 SQL 查询，高峰时段排队等响应；司机绩效靠 Excel 手工汇总周报。
+  current_alternative_en: Dispatchers email or verbally request developers to write SQL queries, queuing
+    for responses during peak hours; driver performance is compiled manually in Excel weekly reports.
+  usage_reason: 相较等开发写 SQL 再回传结果，代理让调度员用自然语言直接问"哪些订单 30 分钟内可能超时"，60 秒拿到答案，把 SLA 风险发现从小时级压到分钟级（推断：基于产品描述的任务结构）。
+  usage_reason_en: Compared to waiting for developers to write and return SQL results, the agent lets
+    dispatchers ask which orders will breach SLA in the next 30 minutes in plain language and get answers
+    in under 60 seconds, compressing risk detection from hours to minutes (inferred from product task
+    structure).

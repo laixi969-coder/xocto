@@ -23,7 +23,7 @@ summary: EcoCollect — Smart waste collection & recycling platform with role-ba
   with Next.js, Express, and MongoDB.
 first_seen: '2026-12-31T02:42:59Z'
 last_seen: '2026-12-31T02:42:59Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YQVdUM1MwSHE5
 summary: 金丰娱乐客户端带来哪些进博“AI好物”？ 体坛
 first_seen: '2026-09-09T19:29:54Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

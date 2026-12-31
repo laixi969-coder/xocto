@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/owencampbell49/horizon-forbidden-we
 summary: Horizon Forbidden West Download for Windows 10/11 (.exe)
 first_seen: '2026-12-31T02:43:23Z'
 last_seen: '2026-12-31T02:43:23Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-l
-name: Google pulls yet another Pixel AI feature that it hyped at launch
+name: Google Pixel
 builder: ''
 category: ''
 summary_zh: ''
@@ -27,7 +27,7 @@ summary: After making its debut on the Pixel 10 last year , Google is now scrapp
   it makes no mention in its email as to why Cam … Read the full story at The Verge.
 first_seen: '2026-12-31T02:43:24Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -38,7 +38,7 @@ sightings:
   kind: news
 ---
 
-# Google pulls yet another Pixel AI feature that it hyped at launch
+# Google Pixel
 
 After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to "enhance its performance," it makes no mention in its email as to why Cam … Read the full story at The Verge.
 

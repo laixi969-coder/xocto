@@ -21,7 +21,7 @@ canonical_url: https://predictionsfor.com/2027/all
 summary: I collected 2027 predictions from 977 public posts
 first_seen: '2026-12-31T02:42:54Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

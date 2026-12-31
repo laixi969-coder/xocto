@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE05RG45RDd1VE1D
 summary: 农银理财副总裁刘湘成：银行理财应用AI 需坚持把客户利益和适当性作为最高优先级 搜狐网
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

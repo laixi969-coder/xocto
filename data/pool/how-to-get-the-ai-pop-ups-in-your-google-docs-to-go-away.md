@@ -21,7 +21,7 @@ canonical_url: https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-goog
 summary: Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.
 first_seen: '2026-12-31T02:43:24Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

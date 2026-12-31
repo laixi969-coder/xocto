@@ -23,7 +23,7 @@ summary: Meta has been selling a sunny story about AI, but in private, its chief
   different picture TechCrunch
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

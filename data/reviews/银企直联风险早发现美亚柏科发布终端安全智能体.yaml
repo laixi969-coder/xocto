@@ -1,0 +1,45 @@
+- id: req-initial-银企直联风险早发现美亚柏科发布终端安全智能体-2026-12-31
+  project_slug: 银企直联风险早发现美亚柏科发布终端安全智能体
+  level: initial
+  reviewed_at: '2026-12-31T02:44:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 银行直联资金通道是受监管的刚性流程，终端安全事件直接导致资金损失与合规处罚，痛点明确且不可跳过；买方为企业IT安全部门与银行风控合规团队。
+    evidence_ids:
+    - ev-2925e5b9f4b90abb
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料未见客户案例、部署规模或用户评价，无法确认已有采购或持续使用。
+    evidence_ids:
+    - ev-2925e5b9f4b90abb
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或计费模式；推断为按终端数或年度订阅的B2B SaaS/私有化部署，但属推断非已验证事实。
+    evidence_ids:
+    - ev-2925e5b9f4b90abb
+  - gate: truth
+    status: insufficient
+    reason: 未见检测准确率、误报率或实际拦截案例数据，无法核验交付确定性。
+    evidence_ids:
+    - ev-2925e5b9f4b90abb
+  next_validation: 美亚柏科官网或产品发布页是否公开终端安全智能体的定价模式、已部署客户数量及检测准确率指标；若提供客户案例或合规认证则可升级共识与模式判断。
+  market: ''
+  job: 企业财务或IT安全团队在银行直联资金系统中，需7×24监控终端操作与资金流水，发现异常资金往来并触发合规处置。
+  job_en: Enterprise finance or IT security teams operating bank-enterprise direct-connection fund systems
+    must monitor terminal operations and fund flows around the clock to detect anomalous transfers and
+    trigger compliance action.
+  pain: 传统终端安全依赖静态规则引擎与人工审计，新型攻击路径（如内部人员操作异常、供应链终端被植入）难以在资金异常发生的同一时间窗口被识别，响应延迟导致资金损失扩大。
+  pain_en: Legacy terminal security relies on static rule engines and manual audits; novel attack vectors
+    (insider anomalies, supply-chain terminal implants) are hard to catch in the same time window as the
+    fund anomaly, and response delays magnify losses.
+  current_alternative: 人工审计终端日志 + 基于规则的EDR/终端管理平台，安全分析师轮班查看告警队列。
+  current_alternative_en: Manual terminal-log auditing plus rule-based EDR / endpoint-management platforms,
+    with security analysts reviewing alert queues on shift rotation.
+  usage_reason: 推断：相较人工审计日志与规则EDR，该智能体通过实时行为模式分析在资金异常发生的同一窗口内发出预警，将响应时间从小时级压缩到分钟级；金融企业IT安全团队在监管合规压力与人力成本约束下选择它。
+  usage_reason_en: 'Inference: versus manual log review and rule-based EDR, the agent''s real-time behavioral-pattern
+    analysis raises alerts within the same window as the fund anomaly, compressing response from hours
+    to minutes; financial enterprise IT security teams choose it under regulatory-compliance pressure
+    and headcount constraints.'

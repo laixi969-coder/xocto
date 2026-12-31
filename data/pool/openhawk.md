@@ -21,7 +21,7 @@ canonical_url: https://github.com/every-app/openhawk
 summary: The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.
 first_seen: '2026-12-30T02:42:29Z'
 last_seen: '2026-12-31T02:42:59Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

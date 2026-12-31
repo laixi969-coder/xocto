@@ -1,21 +1,34 @@
 ---
 slug: github-49
-name: Github
+name: EVEngine
 builder: sunxfancy
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 开发
+summary_zh: 面向独立游戏开发者的 C++20 开源引擎，支持 2D/3D 混合场景与物理模拟。设计目标是让 AI 编程代理直接驱动引擎完成端到端功能（如为角色添加攻击动画），而非仅输出需人工拼装的代码片段。项目处于早期，尚无公开定价或用户规模数据。
+inspiration: 趋势：游戏引擎正从'人写脚本、引擎执行'转向'AI 代理直接操作引擎状态'，底层运行时需为 AI 设计原生接口。切入：从独立开发者'加一个功能要改十个文件'的痛点入手，做 AI
+  原生引擎运行时，按引擎授权或 AI 调用次数收费。
+summary_en: C++20 open-source game engine by an indie developer, supporting 2D/3D hybrid scenes and physics.
+  Designed so AI coding agents can directly drive engine features end-to-end (e.g., adding an attack animation)
+  instead of emitting raw snippets. Early stage; no public pricing or user metrics.
+inspiration_en: 'Trend: engines are shifting from human-scripted to AI-agent-native runtimes. Entry: target
+  indie devs facing ''one feature, ten file edits'' by building an AI-native engine runtime; monetize
+  via engine licensing or per-AI-call billing.'
 priority_review: false
-project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
-open_source: false
+project_type: open_source
+industries:
+- 游戏开发
+industries_en:
+- Game Development
+jobs:
+- 独立游戏开发者
+- 小型游戏团队程序员
+jobs_en:
+- Indie game developer
+- Small team game programmer
+regions:
+- 中国大陆
+regions_en:
+- Mainland China
+open_source: true
 url: https://github.com/EVEngine/EVEngine
 canonical_url: https://github.com/EVEngine/EVEngine
 summary: "我正在开发一个 C++20 构建的 AI 游戏引擎，做游戏引擎这件事，多少有点吃力不讨好。市面上已经有了 Unity、Unreal、Godot，开源的游戏引擎也有一大堆。自己花几年时间写出来的东西，可能还不如人家十年前的版本。\r\
@@ -36,7 +49,7 @@ summary: "我正在开发一个 C++20 构建的 AI 游戏引擎，做游戏引�
   \n\r\n欢迎朋友们测试和贡献代码，给与问题反馈。"
 first_seen: '2026-12-31T02:42:53Z'
 last_seen: '2026-12-31T02:42:53Z'
-status: pending_filter
+status: watching
 sources:
 - v2ex
 sightings:
@@ -48,7 +61,7 @@ sightings:
   kind: product
 ---
 
-# Github
+# EVEngine
 
 我正在开发一个 C++20 构建的 AI 游戏引擎，做游戏引擎这件事，多少有点吃力不讨好。市面上已经有了 Unity、Unreal、Godot，开源的游戏引擎也有一大堆。自己花几年时间写出来的东西，可能还不如人家十年前的版本。
 

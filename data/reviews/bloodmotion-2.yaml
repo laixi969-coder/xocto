@@ -1,0 +1,42 @@
+- id: req-initial-bloodmotion-2-2026-12-31
+  project_slug: bloodmotion-2
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的任务明确：服务器端将 HTML 逐帧渲染为视频而不依赖浏览器进程；痛点是浏览器方案的进程管理与内存开销；现有替代为 Chrome headless / Puppeteer；不采用的代价是部署复杂度与固定成本。
+    evidence_ids:
+    - ev-3c17eb1db2de8c0c
+  - gate: consensus
+    status: insufficient
+    reason: 366 星与 36 fork 表明一定开发者关注度，但无客户采用数据、无下游项目引用、无社区讨论中的实际使用反馈；关注数不等于持续采用。
+    evidence_ids:
+    - ev-3c17eb1db2de8c0c
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无 B2B 客户、无开源许可证对商业使用的限制说明；买方可能是自建渲染管线的技术团队，但付费路径未公开。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未公开渲染帧率、与 Chrome headless 的帧级对比、支持的 HTML/CSS 子集范围及视频编码输出格式；交付确定性（能否稳定渲染复杂 HTML）无法从现有材料核验。
+    evidence_ids: []
+  next_validation: 仓库是否发布渲染性能基准（帧率、内存占用）与 Chrome headless 的对比数据，以及是否有下游开源或商业项目将 bloodmotion 列为渲染依赖。
+  market: ''
+  job: 视频管线工程师在构建服务器端 HTML 转视频流程时，接收 HTML 模板文件，逐帧渲染为图像序列并合成视频，交付可播放的视频文件
+  job_en: Video pipeline engineers building server-side HTML-to-video workflows receive HTML template
+    files, render them frame-by-frame into image sequences, and composite into playable video files
+  pain: 依赖 Chrome headless 或 Puppeteer 引入浏览器进程管理、沙箱配置与额外内存开销，在批量渲染或无浏览器可用的受限容器环境中增加部署复杂度与固定成本
+  pain_en: Chrome headless or Puppeteer dependency introduces browser process management, sandbox configuration,
+    and extra memory overhead, adding deployment complexity and fixed cost in batch rendering or browserless
+    container environments
+  current_alternative: Chrome headless、Puppeteer 或 Playwright 驱动的无头浏览器渲染管线
+  current_alternative_en: Chrome headless, Puppeteer, or Playwright-driven headless browser rendering
+    pipelines
+  usage_reason: （推断）相较无头浏览器方案，bloodmotion 以独立渲染进程输出 HTML 帧，省去浏览器启动、沙箱与常驻内存占用，因此对需要大规模批量渲染或部署环境无法安装浏览器的管线团队有吸引力；尚无客户案例或性能对比数据证实实际节省幅度与帧率
+  usage_reason_en: (Inference) Versus headless browser solutions, bloodmotion outputs HTML frames via
+    a standalone rendering process, eliminating browser startup, sandbox, and persistent memory overhead;
+    attractive to teams needing large-scale batch rendering or deployment environments where browsers
+    cannot be installed; no customer cases or benchmark data yet confirm actual savings and frame rates

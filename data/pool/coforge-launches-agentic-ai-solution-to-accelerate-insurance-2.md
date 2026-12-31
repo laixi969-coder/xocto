@@ -22,7 +22,7 @@ summary: Coforge launches agentic AI solution to accelerate insurance product, m
   AI
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

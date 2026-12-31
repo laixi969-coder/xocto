@@ -1,11 +1,19 @@
 ---
 slug: 企业级-agent-为什么正在批量死亡
-name: 企业级 Agent 为什么正在批量死亡？
+name: Enterprise AI Agent 行业
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Arrakis Security 对数千个企业生产环境中的 AI Agent 进行 12 周追踪后发现 76% 已启用 Agent 连续 60 天未执行任务、44% 沉睡超 180
+  天，揭示企业级 Agent 落地后面临推理与运维成本高企、模型迭代导致架构快速失效两大结构性困境；阿里云百炼同期上线五项 Agent 自动优化服务及七模块 Evolution 体系，试图以持续自进化应对静态
+  Agent 快速淘汰的行业现状。
 inspiration: ''
-summary_en: ''
+summary_en: 'Arrakis Security tracked thousands of production enterprise AI agents over 12 weeks and found
+  76% of deployed agents had executed no tasks for 60+ days and 44% were dormant beyond 180 days, exposing
+  two structural problems: high inference and ops costs, and rapid architectural obsolescence with each
+  model generation. Alibaba Cloud Bailian concurrently launched five agent auto-optimization services
+  (prompt, Skill, memory, knowledge-base, model fine-tuning) built on a seven-module Evolution system,
+  positioning continuous self-evolution as a countermeasure to the fast attrition of static enterprise
+  agents.'
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -43,7 +51,7 @@ summary: 作者｜Cynthia 编辑｜郑玄 2026 年深秋，网络安全公司 Ar
   Agent 的优化全流程。 03 在实战中生长的智能体 借助 Evolution 能力，Agent 究竟能根据人类的反馈，进化出怎样的能力？ 阿里云与
 first_seen: '2026-12-31T02:43:24Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -54,7 +62,7 @@ sightings:
   kind: news
 ---
 
-# 企业级 Agent 为什么正在批量死亡？
+# Enterprise AI Agent 行业
 
 作者｜Cynthia 编辑｜郑玄 2026 年深秋，网络安全公司 Arrakis Security 发布的一份报告，揭开了企业级 AI 落地的冰山一角。 在对数千个企业生产环境中的 AI Agent 进行了为期 12 周的追踪后，他们发现：76% 的已启用 Agent 已经连续 60 天没有执行过任何任务，44% 的 Agent 已经沉睡了 180 天以上，成为企业 AI 转型路上的墓碑，标记着无数次尝试后的无疾而终。 为什么被寄予厚望的企业级 Agent，落地后的保质期却如此短暂？ 是否具备自进化能力，或许是其中关键。 01 企业级 Agent 为什么正在批量死亡？ 多数 Agent 在上线之初能通过业务验收，至少说明它的设计思路与上线时的企业需求是吻合的。 问题几乎都爆发在上线之后。 成本是最先暴露的难题。 前谷歌工程师、《Vibe Coding》作者 Steve Yegge 曾用 50 个 AI Agent 搭建一座软件工厂，为其运营的游戏项目开发功能。高峰期工厂日均产出 50 至 100 项功能，日消耗 Token 约 50 亿。 按公开 API 价格折算，这座工厂满负荷运转的年成本在 150 万至 300 万美元区间。即便依托订阅优惠，Yegge 每月仍需支付约 2 万美元，其中仅定期唤醒 Agent、轮询任务状态就会产生大量固定开销。为此，他不得不设计一套名为「Fuel Park」的休眠机制，将多数 Agent 闲置以控制成本。 而对企业而言，Agent 的成本除了推理费用，还有工具调用、运维监控、人工复核等等隐性支出。当边际收益无法覆盖持续运转的边际成本，Agent 的最终归宿就是被闲置，直至被彻底遗忘。 迭代速度是更深层的矛盾。 LangChain 曾在博客《The Anatomy of an Agent Harness》中提出过一个公式：Agent = Model + Harness。围绕模型的核心能力，提示词、工具、技能、记忆、编排逻辑等整套 Harness 工程，需要协同进化。 而大模型，是一个典型的一代版本一代神的行业。 上一代模型需要复杂 Agent 架构才能实现的能力，下一代就可能成为模型的原生功能 。相应的，同一套提示词与工具配置，更换模型后效果可能大幅衰减。 这也导致了，Agent 永远不可能像传统软件一样开发一次、长期运行，它必须跟随模型迭代持续调整，否则就会逐渐被新的技术栈淘汰。 那么，要如何让 Agent 不断跟上技术的迭代与用户需求的变化？ 阿里云与 Gartner 有一个共同的判断： 让企业 Agent 的演进方向，从静态 Agent 走向动态演进 Agent 。 所谓静态 Agent，就是遵循传统软件开发思路，把业务规则写进提示词与工作流，部署上线。业务发生变化时，人工从日志中定位问题、修改配置、发布新版本。这种场景中，Agent 提升了任务处理的规模，但大量异常场景仍需专家反复介入。 也是因此，在 2026 年 10 月发布的《2027 年十大战略技术趋势》中，Gartner 将自主化定为了 AI 发展的核心主题， 企业关注的重点正在从「AI 是否可行」转向「如何安全地规模化应用自主系统」。也就是所谓的动态演进 Agent。 但问题在于， 绝大多数企业根本无法靠自身完成从静态 Agent 部署到动态 Agent 升级的转型。 每一代模型都有不同的能力边界与行为特性，企业作为应用方，很难像专业厂商一样精准掌握模型细节，并针对性的优化 Agent 架构。 更不用说，Agent 优化背后是一套工程难题。即便可以用自然语言描述修改需求，但哪些规则可以改、哪些不能动？修改后如何量化验证效果？优化失败如何平滑回滚……有时候，即使是专业的开发者也难以应对。 Yegge 的 Agent 工厂实验就曾因为这个问题忙得焦头烂额：一开始，他为 Agent 工厂直接设了定数百条规则，没想到，直接导致系统瘫痪；删减至 14 条后，Agent 又完全失控。规则的粒度、优先级与兼容性，每一项优化背后的试错成本极高。 要解决这个问题，企业需要一套能够沉淀业务经验、支撑持续自进化的生产力系统。 02 阿里云如何把进化 做成一套可复用的体系 见证了无数企业级 Agent 的部署后，阿里云百炼团队发现了一个有趣的现象： Agent 的差距在首发版本中可能无足轻重，上线半年的表现，才是真正看出一个 Agent 能力的关键时刻 。 一个好的，会被持续使用的 Agent，往往可以把每一次纠错转化为可复用的规则；而那些被淘汰的 Agent，遇到异常后，经常会需要人来给 AI 兜底。 相应的，行业的注意力也逐渐从一次任务成功率，转移到每交付一次有效改进，要耗费多少人工复核？这次改进又能服务多少后续任务？ 为此，在不久前的阿里云飞天发布时刻，阿里云百炼平台上线了五项自动优化服务：提 示词优化、Skill 优化、记忆优化、知识库优化，以及模型微调 。 支撑起这五项服务的，则是一套完整的 Agent Evolution 体系。 从能力层面拆解，整个 Evolution 体系包含业务信号与目标、自研核心进化引擎、Agent Harness 优化、进化样本微调数据集、领域模型微调、效果复评共七个模块，可以覆盖 Agent 从目标定义到优化落地的全链路。 其中，自研进化引擎是整套体系的核心。 它会先采集线上 Agent 的全量运行轨迹，包括每一次工具调用、决策分支与用户反馈，作为进化的基础数据。随后进入场景理解阶段，结合预设的业务目标，匹配 Agent 所处的客服、数据分析、运维等业务场景。 然后基于场景目标，引擎会自动从运行日志中定位反复出现的失败模式，并完成问题归因：是提示词边界模糊导致工具调用错误，还是 Skill 覆盖范围不足导致特定场景无法命中。例如客服场景下，若「退款后优惠券退回」类问题反复出现回答偏差，引擎会将其归因至对应 Skill 的触发条件描述不完整。 之后是优化方案的生成与验证。引擎会构建一棵优化候选树，在提示词措辞、Skill 描述、记忆策略等多个维度生成不同的改动组合，再通过回归测试与多维验证逐一筛选：目标问题是否得到解决，是否引入新的异常，原有能力是否出现退化，来保证优化的正向收益。 最终引擎会输出完整的优化报告，明确优化点、优化逻辑与预期效果。业务人员确认后，改动即可生效。 借助这样一套完整的能力闭环，用户在百炼平台，只需要选择已有应用，无需改代码、无需改架构、无需专职提示词工程师，写下期望的改进方向，引擎即可接管完成 Agent 的优化全流程。 03 在实战中生长的智能体 借助 Evolution 能力，Agent 究竟能根据人类的反馈，进化出怎样的能力？ 阿里云与
 

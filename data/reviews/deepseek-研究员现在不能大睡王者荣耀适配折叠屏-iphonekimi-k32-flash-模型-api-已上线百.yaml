@@ -1,0 +1,45 @@
+- id: req-initial-deepseek-研究员现在不能大睡王者荣耀适配折叠屏-iphonekimi-k32-flash-模型-api-已上线百-2026-12-31
+  project_slug: deepseek-研究员现在不能大睡王者荣耀适配折叠屏-iphonekimi-k32-flash-模型-api-已上线百
+  level: initial
+  reviewed_at: '2026-12-31T02:43:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决的是推理调用成本，痛点是高频轻量任务下 API 费用占比过高；但具体哪些用户因价格从旧方案切到 K3.2 Flash、切换后交付结果是否可核对，当前材料均未给出。
+    evidence_ids:
+    - ev-863353d328e4e9d4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 API 上线公告与定价数字，无用户采用数据、社区讨论或第三方评测表明已有群体因该版本改变调用选择。
+    evidence_ids:
+    - ev-863353d328e4e9d4
+  - gate: model
+    status: insufficient
+    reason: 未披露计费模式（按量/包月/免费额度）、SLA、速率限制等商业细节，付费路径不明，无法判断钱从哪来。
+    evidence_ids:
+    - ev-863353d328e4e9d4
+  - gate: truth
+    status: insufficient
+    reason: 未公布 K3.2 Flash 相对前代的具体能力提升、基准测试或交付质量数据，无法判断承诺能否确定性兑现。
+    evidence_ids:
+    - ev-863353d328e4e9d4
+  next_validation: 核验 Kimi K3.2 Flash 官方文档中的具体能力参数（上下文长度、支持模态、速率限制）及首批调用方公开案例，判断 2 元/百万输入是否构成对高频轻量推理场景的实质性成本优势。
+  market: ''
+  job: 下游 AI 应用开发者或独立 SaaS 站长，需要为客服消息分类、工单摘要、数据打标等高频任务调用推理 API，核心诉求是控制单次调用成本。
+  job_en: Downstream AI app developers or indie SaaS site owners who need to call inference APIs for high-frequency
+    tasks such as customer-service message classification, ticket summarization, or data labeling, with
+    the core need of controlling per-call cost.
+  pain: 此前模型 API 每百万输入价格更高，高频调用场景（如每日数万条客服消息分类）的推理费用占营收比例偏高，压缩利润。
+  pain_en: Previous model APIs carried higher per-million-token prices, so high-volume call scenarios
+    (e.g., tens of thousands of daily service messages to classify) ate a large share of revenue as inference
+    cost, squeezing margins.
+  current_alternative: 调用此前版本的 Kimi API、OpenAI / DeepSeek API，或自建开源模型推理集群。
+  current_alternative_en: Calling earlier Kimi API versions, OpenAI/DeepSeek APIs, or self-hosting open-source
+    model inference clusters.
+  usage_reason: （推断）2 元/百万输入使高频轻量推理任务的边际成本显著低于此前方案，适合调用量大但单次价值低的场景；具体是否带来可核对的成本节省仍需实际调用对比验证，当前材料未提供用户采用或留存数据。
+  usage_reason_en: (Inferred) 2 CNY/M input tokens materially lowers the marginal cost of high-volume,
+    low-value-per-call tasks versus prior options, suiting scenarios with large call volumes but small
+    per-call value; whether this translates into verifiable cost savings still requires real-call comparison,
+    and the current material provides no user adoption or retention data.

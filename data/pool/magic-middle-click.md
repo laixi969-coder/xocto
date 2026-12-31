@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/magic-middle-click
 summary: Middle click for the Apple Magic Mouse
 first_seen: '2026-12-31T02:42:54Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

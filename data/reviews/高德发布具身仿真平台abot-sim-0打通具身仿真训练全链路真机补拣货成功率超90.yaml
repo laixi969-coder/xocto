@@ -1,0 +1,45 @@
+- id: req-initial-高德发布具身仿真平台abot-sim-0打通具身仿真训练全链路真机补拣货成功率超90-2026-12-31
+  project_slug: 高德发布具身仿真平台abot-sim-0打通具身仿真训练全链路真机补拣货成功率超90
+  level: initial
+  reviewed_at: '2026-12-31T02:43:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决仓储拣货机器人在换 SKU 或改布局后需逐一试错、耗时且易损硬件的痛点；全链路仿真将验证前移至离线环境。买方（仓储运营方或机器人集成商）未公开，此为结构推理。
+    evidence_ids:
+    - ev-6503f8fd31a5dec2
+  - gate: consensus
+    status: insufficient
+    reason: 仅一条发布报道，无客户案例、社区讨论或第三方采用数据，无法判断市场感知与共识是否已形成。
+    evidence_ids:
+    - ev-6503f8fd31a5dec2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方；推断为 to B（仓储运营或机器人集成商按平台许可或验证次数付费），此为判断非已验证事实。
+    evidence_ids:
+    - ev-6503f8fd31a5dec2
+  - gate: truth
+    status: insufficient
+    reason: 90% 真机成功率为官方自报，缺少第三方复现或交付 SLA；仿真到真机泛化边界（SKU 种类数、布局复杂度上限）仍待核验。
+    evidence_ids:
+    - ev-6503f8fd31a5dec2
+  next_validation: ABot-Sim 0 官方文档或部署指南中是否公开了 SKU 数量上限、仿真到真机迁移误差范围，以及首个付费客户或实际部署案例。
+  market: ''
+  job: 仓储运营经理或机器人集成工程师，在更换 SKU 批次或调整货架布局后，需要重新验证拣货机器人的抓取与放置策略能否在真机上可靠执行。
+  job_en: A warehouse operations manager or robotics integration engineer who must re-validate a picking
+    robot's grasp-and-place strategies after swapping SKU batches or rearranging rack layouts.
+  pain: 真机逐一试错耗时长（策略验证周期以天计）、硬件损坏风险高、且每次改动需人工监督，阻碍新 SKU 上线节奏。
+  pain_en: Physical trial-and-error takes days per iteration, carries hardware-damage risk, and requires
+    manual supervision, slowing new-SKU onboarding.
+  current_alternative: 在真机仓储环境中安排专人逐一试跑新策略，或用通用机器人仿真工具（Isaac Sim、Gazebo）自行搭建场景，但缺乏拣货领域的全链路标定与验证闭环。
+  current_alternative_en: Run new strategies on the physical floor with dedicated staff, or use generic
+    robot simulators (Isaac Sim, Gazebo) to build scenes manually, but without a picking-specific full-pipeline
+    calibration loop.
+  usage_reason: 推断：ABot-Sim 0 将拣货场景的感知-规划-执行-验证全链路封装为离线仿真，运营方输入 SKU 与布局参数即可批量验证策略，将数天真机调试压缩至小时级，因此 SKU
+    或布局频繁变更的 3PL 与自有仓运营方会优先选择它替代人工真机试错。
+  usage_reason_en: 'Inference: ABot-Sim 0 packages the full perception-planning-execution-validation pipeline
+    into offline simulation; operators input SKU and layout parameters to batch-validate strategies, compressing
+    days of physical debugging to hours, so 3PLs and private-warehouse operators with frequent SKU or
+    layout changes would adopt it over manual real-machine trial-and-error.'

@@ -1,0 +1,52 @@
+- id: req-initial-mitmora-2026-12-31
+  project_slug: mitmora
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 网络调试是后端开发高频刚需，三协议统一覆盖加 MCP 接口解决了现有工具协议割裂和 AI 代理缺乏结构化网络输入两个具体痛点。
+    evidence_ids:
+    - ev-8c619c2b43ed1d17
+    - ev-9bd1f1dec4265a6c
+  - gate: consensus
+    status: supported
+    reason: 开源仓库两周内星标从 118 增至 121 且零开放 issue，显示早期社区关注与代码质量稳定，但尚无明确持续采用或付费信号。
+    evidence_ids:
+    - ev-8c619c2b43ed1d17
+    - ev-9bd1f1dec4265a6c
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露商业定价或付费插件机制，买方路径（个人开发者免费使用 vs 团队付费授权）尚不明确。
+    evidence_ids:
+    - ev-8c619c2b43ed1d17
+    - ev-9bd1f1dec4265a6c
+  - gate: truth
+    status: supported
+    reason: Rust 实现、跨平台、覆盖三种协议并内置 MCP server，功能闭环可验证；桌面 UI 与 CLI 双入口降低使用门槛。
+    evidence_ids:
+    - ev-8c619c2b43ed1d17
+    - ev-9bd1f1dec4265a6c
+  next_validation: 开源仓库 issue 或 discussion 中是否出现 AI 代理实际调用其 MCP 接口完成网络排障的案例。
+  market: ''
+  job: 后端或 API 开发者在排查微服务间间歇性通信故障时，需实时捕获并分析 HTTP、WebSocket 或 TCP 层面的请求/响应体、延迟与错误码，以定位问题根因。
+  job_en: Backend or API developers diagnosing intermittent inter-service failures need to capture and
+    analyze HTTP, WebSocket, or TCP-level request/response bodies, latency, and error codes in real time
+    to pinpoint root causes.
+  pain: 现有工具要么只覆盖 HTTP 不覆盖 TCP/WS（如 Charles），要么 UI 陈旧且跨平台支持差（如 Wireshark）；AI 编码代理在排障时缺少结构化的抓包数据，只能靠终端日志文本推断网络状态，循环试错耗时。
+  pain_en: Existing tools either cover only HTTP (e.g., Charles) or have dated UIs with poor cross-platform
+    support (e.g., Wireshark); AI coding agents lack structured packet-capture data and must infer network
+    state from raw terminal logs, leading to slow trial-and-error loops.
+  current_alternative: 用 mitmproxy 命令行抓包后手动分析，或用 Wireshark 打开 pcap 文件；AI 代理目前只能让开发者先跑命令再读输出文本，无法直接获取结构化网络数据。
+  current_alternative_en: Using mitmproxy CLI and manually analyzing captures, or opening pcap files in
+    Wireshark; AI agents currently require developers to run commands first and then read text output,
+    with no direct access to structured network data.
+  usage_reason: 推断：Mitmora 同时覆盖三种协议并提供原生桌面界面，其 MCP server 让 AI 编码代理能直接查询结构化抓包数据而非解析裸日志，减少了「让代理读日志→猜测→再跑命令」的循环；对于已在用
+    AI 代理调试服务的后端团队，它把网络排障从多工具切换压缩为单一入口，因此这类团队在遇到间歇性故障或需要代理辅助排障时会选择它。
+  usage_reason_en: 'Inference: Mitmora covers all three protocols with a native desktop UI, and its MCP
+    server lets AI coding agents query structured capture data directly instead of parsing raw logs, reducing
+    the read-guess-rerun loop. For backend teams already using AI agents for service debugging, it collapses
+    multi-tool switching into a single entry point, so such teams will adopt it when hitting intermittent
+    failures or needing agent-assisted network troubleshooting.'

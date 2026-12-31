@@ -1,0 +1,44 @@
+- id: req-initial-phototopattern-2026-12-31
+  project_slug: phototopattern
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 照片转十字绣图是刚需手作步骤，手动耗时明确，现有替代（桌面软件或手动方格纸）存在可量化的时间成本；痛点真实。买方为个人爱好者，付费路径未披露。
+    evidence_ids:
+    - ev-d0a07c8239df29c9
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 6 点、0 评论，无用户反馈、复购或分享数据，无法确认是否有人实际使用并重复下单。
+    evidence_ids:
+    - ev-d0a07c8239df29c9
+  - gate: model
+    status: insufficient
+    reason: 无定价页或收费说明，不清楚按次、按月还是按图案复杂度计费。
+    evidence_ids:
+    - ev-d0a07c8239df29c9
+  - gate: truth
+    status: insufficient
+    reason: 未公开配色映射算法、支持的最大格数与色盘数量，无法确认输出图样是否可直接用于实际绣制而无需大幅修正。
+    evidence_ids:
+    - ev-d0a07c8239df29c9
+  next_validation: 官网是否公开支持的绣布格数范围、色盘品牌兼容列表、输出格式（PDF/PNG 针法图）及按次或按月定价
+  market: ''
+  job: 有照片想做成十字绣成品的爱好者，需要在固定格数绣布上将照片逐格对应为针法，再打印图样供绣制
+  job_en: Hobbyists who want to turn a photo into a cross-stitch piece need to map the image onto a fixed-grid
+    canvas stitch by stitch, then print the pattern for stitching
+  pain: 手动在方格纸上逐格填色耗时数小时且容易出错，现有在线工具多为付费桌面软件或免费但配色与格数选项有限，AI 自动映射可降低试错成本
+  pain_en: Manual coloring on graph paper takes hours and is error-prone; existing online tools are often
+    paid desktop software or free but with limited color and grid options, and AI auto-mapping can reduce
+    trial-and-error cost
+  current_alternative: 手动在方格纸上填色、使用付费桌面软件（如 Stitch Fizz）逐格调整，或在线免费转换器但格数与色盘选项有限
+  current_alternative_en: Manual coloring on graph paper, paid desktop software (e.g., Stitch Fizz) for
+    per-cell adjustment, or free online converters with limited grid and palette options
+  usage_reason: （推断）相较手动逐格填色或桌面软件手动调整，PhotoToPattern 通过 AI 自动将照片映射到指定格数与色盘，省去数小时逐格试色步骤，绣制前即可打印出可直接使用的针法图。尚无用户评价或复购证据。
+  usage_reason_en: (Inference) Compared to manual per-cell coloring or desktop software adjustment, PhotoToPattern
+    uses AI to auto-map a photo to a chosen grid and palette, eliminating hours of per-cell color trial,
+    and produces a print-ready stitch pattern before work begins. No user reviews or repeat-usage evidence
+    yet.

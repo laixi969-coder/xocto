@@ -1,6 +1,6 @@
 ---
 slug: sharon-ai宣布33亿美元融资获超额认购-公司新闻-财经
-name: Sharon AI宣布3.3亿美元融资获超额认购_公司新闻_财经
+name: Sharon AI
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iTmNjTTlBeVVD
 summary: Sharon AI宣布3.3亿美元融资获超额认购_公司新闻_财经 证券之星
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Sharon AI宣布3.3亿美元融资获超额认购_公司新闻_财经
+# Sharon AI
 
 Sharon AI宣布3.3亿美元融资获超额认购_公司新闻_财经 证券之星
 

@@ -1,0 +1,45 @@
+- id: req-initial-cpm-dive-2026-12-31
+  project_slug: cpm-dive
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决的是「敏感屏幕内容不想出设备」的本地多模态实时交互需求，结构上成立（隐私加延迟是刚性约束）。但 59 星、2 fork、无用户反馈或客户案例，无法确认实际有人将其留在工作流中。
+    evidence_ids:
+    - ev-19c59a4a8b96266f
+  - gate: consensus
+    status: insufficient
+    reason: 社区关注极低（59 星、无 issue、无外部讨论），未形成可观察的采用共识；无法判断是认知盲区还是需求本身刚性不足。
+    evidence_ids:
+    - ev-19c59a4a8b96266f
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页、无 to B 或 to C 付费路径披露；买方不明。这是判断而非已验证事实：若后续加企业版或按设备收费则模式可成立，当前无材料支持。
+    evidence_ids:
+    - ev-19c59a4a8b96266f
+  - gate: truth
+    status: insufficient
+    reason: 无公开延迟基准、无用户实测交付结果、无安全边界说明（本地推理是否存在隐私旁路）；承诺的「实时语音加视觉」能否稳定交付未获核验。
+    evidence_ids:
+    - ev-19c59a4a8b96266f
+  next_validation: 检查该仓库 README 或后续 commit 是否出现用户实测截图、延迟数据或企业部署文档；若 30 天内 star 增长超过 200% 且出现非作者 issue
+    讨论具体使用场景，升级为 queued。
+  market: ''
+  job: macOS 知识工作者在日常办公中需要对着屏幕与 AI 实时对话（语音加视觉），同时处理敏感文档，不能将屏幕内容上传至云端。
+  job_en: A macOS knowledge worker who needs real-time voice-and-vision interaction with an AI assistant
+    on screen while handling sensitive documents that cannot be uploaded to the cloud.
+  pain: 云端多模态助手存在数据外泄风险和往返延迟；用户处理法律、医疗或财务屏幕内容时，无法信任将像素级画面传至第三方服务器，同时希望交互是连续实时对话而非逐条输入。
+  pain_en: Cloud multimodal assistants introduce data-leak risk and round-trip latency; when handling
+    legal, medical, or financial screen content, users cannot trust pixel-level frames leaving to third-party
+    servers and want continuous real-time dialogue rather than sequential text prompts.
+  current_alternative: Siri（视觉能力有限、不支持自定义模型）、云端 AI 聊天机器人（需联网、逐条交互、数据外传）、或完全不用 AI 助手。
+  current_alternative_en: Siri (limited vision, no custom model), cloud AI chatbots (require internet,
+    sequential interaction, data leaves device), or no AI assistant at all.
+  usage_reason: 推断：相较云端助手，CPM-DIVE 通过 Swift 原生进程加本地 MiniCPM-o 推理，将「屏幕截图上传」和「语音回传」两步网络往返压缩为零，使敏感屏幕内容始终留在本机；因此处理法律、医疗或金融文档且对数据外泄有硬约束的用户会选择它，而非云助手。尚无用户留存或复购证据。
+  usage_reason_en: 'Inference: versus cloud assistants, CPM-DIVE compresses the two network round-trips
+    (screen upload, audio return) to zero via a native Swift process and local MiniCPM-o inference, keeping
+    sensitive screen content on-device; users with hard constraints on data exfiltration (legal, medical,
+    finance) would choose it over cloud bots. No retention or repeat-usage evidence yet.'

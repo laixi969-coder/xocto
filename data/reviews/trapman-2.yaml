@@ -1,0 +1,45 @@
+- id: req-initial-trapman-2-2026-12-31
+  project_slug: trapman-2
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 代理级攻击是真实且刚性的威胁：恶意代理混入后可在分钟级遍历内部 API，而传统网络层防御无法按代理行为识别；旧流程（人工审计日志、手动封禁）在代理数量增长后不可持续。
+    evidence_ids:
+    - ev-c6bbbf97ddcad2f2
+  - gate: consensus
+    status: insufficient
+    reason: 技术社区 851 星标和 93 分叉表明开发者对代理安全方向有关注，但未发现企业部署案例、客户反馈或付费讨论；关注度不能等同于持续采用。
+    evidence_ids:
+    - ev-c6bbbf97ddcad2f2
+  - gate: model
+    status: insufficient
+    reason: 项目以开源形式发布，未见定价页或托管服务描述；买方可能是部署代理的企业（to B）或安全平台集成商，但这是判断而非已验证事实，公开材料中无付费路径。
+    evidence_ids:
+    - ev-c6bbbf97ddcad2f2
+  - gate: truth
+    status: supported
+    reason: 迷宫机制本身是确定性的：代理进入循环路径后即消耗自身算力，无法退出到真实系统；无需人工逐条确认即可隔离威胁。但迷宫在集群拓扑中的部署位置仍需安全工程师人工设计。
+    evidence_ids:
+    - ev-c6bbbf97ddcad2f2
+  next_validation: 查看该项目是否发布托管版本、定价页或企业部署文档，以及搜索安全社区是否公开报告将 Trapman 嵌入代理集群的拦截数据与误报率。
+  market: ''
+  job: 部署多个自主 AI 代理的中型企业安全工程师，在代理集群暴露于外部网络后，需要识别并隔离试图通过代理接口渗透的恶意代理，防止其触达内部数据或执行越权操作。
+  job_en: Security engineers at mid-size firms running multiple autonomous AI agents who, after the cluster
+    is exposed to external networks, must identify and quarantine malicious agents attempting to exploit
+    agent interfaces before they reach internal data or perform unauthorized actions.
+  pain: 恶意代理一旦混入集群，可在数分钟内遍历内部 API 并外传数据；现有防火墙和入侵检测按网络层规则匹配，无法识别行为异常但协议合法的代理级攻击。
+  pain_en: A malicious agent inside the cluster can traverse internal APIs and exfiltrate data within
+    minutes; existing firewalls and IDS match at the network layer and cannot flag agent-level attacks
+    that are behaviorally anomalous but protocol-legitimate.
+  current_alternative: 安全团队目前靠人工审计代理日志、手动封禁 IP 或 API key，以及给每个代理维护访问控制列表；代理数量多时审计跟不上，封禁误伤合法代理。
+  current_alternative_en: Teams currently audit agent logs by hand, block IPs or API keys manually, and
+    maintain access-control lists per agent; at scale, audit lags and blocks false-positive on legitimate
+    agents.
+  usage_reason: 推断：相比人工审计日志和手动封禁，Trapman 让恶意代理在蜜罐迷宫中自行耗尽算力，安全工程师无需逐条识别代理行为即可实现隔离，因此代理数量多、审计压力大的团队会优先采用。
+  usage_reason_en: 'Inferred: compared with manual log auditing and per-agent blocking, Trapman lets malicious
+    agents exhaust their own compute inside the maze, so engineers do not need to identify each agent''s
+    behavior individually; teams with many agents and high audit pressure would adopt it first.'

@@ -21,7 +21,7 @@ canonical_url: https://github.com/Kaiyao-Ge/vg-api
 summary: A heterogeneous parallel language for CPUs and GPUs
 first_seen: '2026-12-30T02:42:25Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

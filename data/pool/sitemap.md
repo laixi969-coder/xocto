@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMidEFVX3lxTE85VmN5ZGh3M2hO
 summary: Sitemap saastr.com
 first_seen: '2026-09-09T18:49:30Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

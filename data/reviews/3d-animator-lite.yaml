@@ -1,0 +1,47 @@
+- id: req-initial-3d-animator-lite-2026-12-31
+  project_slug: 3d-animator-lite
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 3D 视频生产有明确旧工作流（Blender / 手写代码 / AI 视频积分），代码生成方案在确定性和成本上有结构性优势
+    evidence_ids:
+    - ev-77d191c5c564ffca
+  - gate: consensus
+    status: supported
+    reason: 两天内星数 121→179→214、39 fork，属异常增长，表明开发者社区有实际采用兴趣
+    evidence_ids:
+    - ev-14acb729738db3d8
+    - ev-b5f6f6c54073764e
+    - ev-77d191c5c564ffca
+  - gate: model
+    status: insufficient
+    reason: 有 store 页面但未见明确定价方案或付费用户数据，商业模式仍为判断而非已验证事实
+    evidence_ids:
+    - ev-77d191c5c564ffca
+  - gate: truth
+    status: supported
+    reason: 输出为可执行 three.js 代码加 MP4 文件，交付物可确定、可复核，不依赖外部视频模型
+    evidence_ids:
+    - ev-77d191c5c564ffca
+  next_validation: store 页面上公布的定价方案及首批付费用户的输出质量反馈
+  market: ''
+  job: 需要 3D 场景视频（海洋、云层、天气特效等）的创作者、游戏开发者或营销人员，在项目中快速生成可循环 4K MP4 动画用于产品预览、社交媒体或游戏资产
+  job_en: Creators, game developers, or marketing staff who need 3D scene videos (ocean, clouds, weather
+    effects) quickly generate loopable 4K MP4 animations for product previews, social media, or game assets
+  pain: Blender 学习曲线陡峭且渲染慢；AI 视频模型按积分收费且对 3D 场景参数控制力弱；手写 three.js 场景代码需要数小时到数天
+  pain_en: Blender has a steep learning curve and slow rendering; AI video models charge per credit and
+    offer weak 3D scene parameter control; hand-writing three.js scene code takes hours to days
+  current_alternative: 使用 Blender 手动建模和动画、调用 AI 视频 API（按秒或积分计费）、或手写 three.js 场景代码
+  current_alternative_en: Using Blender for manual modeling and animation, calling AI video APIs (charged
+    per second or credit), or hand-writing three.js scene code
+  usage_reason: 相比 Blender 的建模-绑定-渲染流水线，3d-animator-lite 将一句文字直接转为 three.js + shader 代码并渲染为 MP4，省去建模和关键帧设置步骤（推断）；相比
+    AI 视频模型，输出是确定性代码生成的，不消耗积分且可精确调整 3D 参数；需要批量 3D 素材且预算有限的创作者和独立开发者会优先选用
+  usage_reason_en: Compared to Blender's model-rig-render pipeline, 3d-animator-lite turns a one-sentence
+    prompt into three.js + shader code rendered to MP4, skipping modeling and keyframe setup (inference);
+    compared to AI video models, output is deterministically code-generated, no credits consumed, and
+    3D parameters are precisely tunable; creators and indie developers needing batch 3D assets on a tight
+    budget will prefer it

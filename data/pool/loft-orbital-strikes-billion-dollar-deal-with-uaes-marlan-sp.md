@@ -1,6 +1,6 @@
 ---
 slug: loft-orbital-strikes-billion-dollar-deal-with-uaes-marlan-sp
-name: Loft Orbital strikes billion-dollar deal with UAE's Marlan Space to build AI-powered satellite constellation
+name: Loft Orbital
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/loft-orbital-billion-dollar-deal-marla
 summary: ''
 first_seen: '2026-09-09T15:14:04Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Loft Orbital strikes billion-dollar deal with UAE's Marlan Space to build AI-powered satellite constellation
+# Loft Orbital
 
 _（源没给简介）_
 

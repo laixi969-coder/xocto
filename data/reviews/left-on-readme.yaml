@@ -1,0 +1,46 @@
+- id: req-initial-left-on-readme-2026-12-31
+  project_slug: left-on-readme
+  level: initial
+  reviewed_at: '2026-12-31T02:42:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多编码代理管理的成本不透明是真实且随代理数量增长而加剧的痛点；产品将分散日志聚合为统一报告，解决了旧流程中手动收集与跨平台比较的负担。
+    evidence_ids:
+    - ev-a5bad7865153eb67
+  - gate: consensus
+    status: insufficient
+    reason: 早期产品，尚无公开访问量、用户评价或持续采用数据，无法判断市场共识是否形成。
+    evidence_ids:
+    - ev-a5bad7865153eb67
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或目标付费方（开发者个人 vs 团队），商业模式待确认。
+    evidence_ids:
+    - ev-a5bad7865153eb67
+  - gate: truth
+    status: insufficient
+    reason: 交付形态（在线报告、本地 dashboard 或 API 接口）及实际能否跨供应商聚合仍待核验。
+    evidence_ids:
+    - ev-a5bad7865153eb67
+  next_validation: 官方定价页或首批客户案例是否上线，确认付费主体与交付形态。
+  market: ''
+  job: 开发者或技术负责人在管理 2 个以上 AI 编码代理时，需逐条查看各代理的 API 调用日志与 token 账单，判断哪些操作冗余、哪些代理在空转，以便优化月度预算分配。
+  job_en: Developers or tech leads managing 2+ AI coding agents need to review each agent's API call logs
+    and token bills line by line, identify redundant operations or idle agents, and optimize monthly budget
+    allocation.
+  pain: 各代理供应商计费口径不同，日志分散在不同终端和网页中，手动汇总耗时且易遗漏；不追踪则月底发现账单远超预期，无法向管理层交代费用去向。
+  pain_en: Different agent vendors use different billing models; logs are scattered across terminals and
+    web dashboards. Manual aggregation is time-consuming and error-prone; without tracking, monthly bills
+    exceed expectations with no clear cost breakdown.
+  current_alternative: 手动翻看各代理的 usage dashboard、导出 CSV 用电子表格汇总，或在终端里 grep 日志文件；部分团队自建脚本但维护成本高且不易跨代理比较。
+  current_alternative_en: Manually checking each agent's usage dashboard, exporting CSVs into spreadsheets,
+    or grepping terminal logs; some teams build custom scripts that are costly to maintain and hard to
+    compare across agents.
+  usage_reason: 推断：Left on README 将分散的代理行为日志和费用数据聚合成一份统一报告，减少手动收集和多平台切换的步骤；对于同时使用 2 个以上编码代理且代理月费合计较高的开发者，它把月底对账从小时级压缩到分钟级，因此这类用户会在需要向团队或财务汇报代理支出时选择它。
+  usage_reason_en: 'Inference: Left on README consolidates scattered agent behavior logs and billing data
+    into a single report, reducing manual collection and multi-platform switching. For developers running
+    2+ agents with high combined monthly spend, it compresses month-end reconciliation from hours to minutes,
+    so such users adopt it when they need to report agent spend to their team or finance.'

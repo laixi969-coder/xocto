@@ -31,7 +31,7 @@ summary: 'When you give several coding agents work in the same repository, you m
   agent in GitHub Actions to help with recurring jobs like sorting incoming issues or keeping'
 first_seen: '2026-12-31T02:43:23Z'
 last_seen: '2026-12-31T02:43:23Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

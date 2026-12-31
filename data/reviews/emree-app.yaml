@@ -1,0 +1,42 @@
+- id: req-initial-emree-app-2026-12-31
+  project_slug: emree-app
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数据不能出机的合规约束下仍需 AI 辅助处理文档的需求；痛点刚性，不采用则退回纯人工。买方为受合规限制的分析师，公开材料未定价，属推断。
+    evidence_ids:
+    - ev-bb45cfb0317878ac
+  - gate: consensus
+    status: insufficient
+    reason: 43 星、22 fork 属早期规模，无公开用户评价或采用案例，社区讨论热度不足以证明持续采用。
+    evidence_ids:
+    - ev-bb45cfb0317878ac
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见定价页或商业版本披露；付费路径未明，属推断：可能按企业部署许可或托管服务收费。
+    evidence_ids:
+    - ev-bb45cfb0317878ac
+  - gate: truth
+    status: supported
+    reason: 本地推理输出可直接验证，家谱文件、翻译文本均可人工复核；交付确定性较高，不依赖第三方 API 可用性。
+    evidence_ids:
+    - ev-bb45cfb0317878ac
+  next_validation: emree.app 官方仓库是否发布企业版定价页或客户部署案例，以及是否有公开的合规审计文档。
+  market: ''
+  job: 处理敏感文档的数据分析师或合规专员，在不能将文件上传至外部云服务的约束下，需要本地完成翻译、纪要和报告初稿。
+  job_en: A data analyst or compliance officer who handles sensitive documents under a no-external-upload
+    constraint needs to translate, draft meeting minutes and produce report drafts locally.
+  pain: 云 AI 服务要求数据出机，违反内部合规或客户合同；不用 AI 则人工处理速度慢、质量不稳定。
+  pain_en: Cloud AI services require data to leave the machine, violating internal compliance or client
+    contracts; without AI, manual processing is slow and inconsistent.
+  current_alternative: 人工处理文档或将脱敏数据上传至云 API，但脱敏本身耗时且存在残留风险；部分团队直接放弃使用 AI。
+  current_alternative_en: Manually process documents or upload de-identified data to a cloud API, but
+    de-identification itself is time-consuming and leaves residual risk; some teams forgo AI entirely.
+  usage_reason: 推断：emree 在本地设备端完成全部推理，消除了数据出机这一步；因此合规受限的分析师可以在不修改现有审批流程的前提下直接使用 AI 处理敏感材料，而云 API 方案需要额外的脱敏与审计环节。
+  usage_reason_en: 'Inferred: emree completes all inference on-device, removing the data-egress step;
+    therefore compliance-restricted analysts can use AI on sensitive material without altering existing
+    approval workflows, whereas a cloud API requires extra de-identification and audit steps.'

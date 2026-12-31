@@ -23,7 +23,7 @@ summary: The CMO behind Sharpie and Yankee Candle is rewriting his marketing pla
   shelf’ Fortune
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

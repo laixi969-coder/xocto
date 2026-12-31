@@ -1,0 +1,48 @@
+- id: req-initial-give-your-ai-agent-on-screen-guides-that-show-users-where-to-2026-12-31
+  project_slug: give-your-ai-agent-on-screen-guides-that-show-users-where-to
+  level: initial
+  reviewed_at: '2026-09-11T00:10:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决'嵌入 SaaS 的 AI Agent 无法理解宿主界面'的结构性问题：任何 UI 改版都会使硬编码选择器失效，痛点刚性，产品结构上以自动生成加自动更新补上了维护缺口。
+    evidence_ids:
+    - ev-8bf8f08f86ae1ef1
+    - ev-9cc3023629282ce9
+  - gate: consensus
+    status: insufficient
+    reason: YC W23 提供一定可信度，技术社区讨论有 19 点 8 条评论，但公开客户案例与部署规模未披露，持续采用信号尚未形成。
+    evidence_ids:
+    - ev-8bf8f08f86ae1ef1
+    - ev-9cc3023629282ce9
+  - gate: model
+    status: insufficient
+    reason: 公开材料未展示定价页；YC 背景暗示 to-B SaaS 订阅模式，但具体计费方式（按 Agent 调用次数或按席位）尚未验证。
+    evidence_ids:
+    - ev-8bf8f08f86ae1ef1
+  - gate: truth
+    status: insufficient
+    reason: 交付依赖 UI 自动解析的准确率；公开材料未提供 Agent 定位成功率、改版后自动更新延迟等可核验指标，人工回退机制未说明。
+    evidence_ids:
+    - ev-8bf8f08f86ae1ef1
+    - ev-9cc3023629282ce9
+  next_validation: Frigade 官网定价页与客户案例，核验是否有 SaaS 客户实际部署后 Agent 定位准确率数据及 UI 改版后自动更新的时效记录。
+  market: ''
+  job: SaaS 产品团队将 AI Agent 嵌入自家界面后，Agent 无法识别按钮位置与操作流程，开发者需手动维护 CSS 选择器和提示词来描述 UI 结构，每次改版后 Agent 即失效。
+  job_en: SaaS product teams embedding AI agents in their own interfaces face agents that cannot identify
+    button positions or operation flows; developers must manually maintain CSS selectors and prompts to
+    describe UI structure, and agents break after every redesign.
+  pain: UI 改版后 Agent 即失效，手动维护选择器和上下文成本高且易遗漏，小团队没有专职前端支撑，Agent 功能上线周期被 UI 适配拖慢。
+  pain_en: After every UI redesign the agent breaks; manually maintaining selectors and context is costly
+    and error-prone, and small teams lack dedicated frontend support, slowing agent feature launch cycles.
+  current_alternative: 硬编码 CSS 选择器加手写 Prompt 描述页面结构；或为 Agent 单独维护知识库文档；每次 UI 改版后人工重新映射。
+  current_alternative_en: Hard-coded CSS selectors plus hand-written prompts describing page structure;
+    or maintaining separate knowledge-base docs for the agent; manually re-mapping after each UI redesign.
+  usage_reason: （推断）相比手动维护选择器和知识库，Frigade 自动扫描产品界面生成带标注导航图，Agent 直接读取即可定位操作位置，UI 改版后自动更新，省去每次重新映射的负担，适合没有前端团队、急于上线
+    Agent 功能的中小型 SaaS。
+  usage_reason_en: (Inferred) Compared to manually maintaining selectors and knowledge bases, Frigade
+    auto-scans the product UI to generate annotated navigation maps; agents read them to locate actions,
+    and maps refresh after redesigns, eliminating re-mapping work for small-to-mid SaaS teams launching
+    agent features without frontend staff.

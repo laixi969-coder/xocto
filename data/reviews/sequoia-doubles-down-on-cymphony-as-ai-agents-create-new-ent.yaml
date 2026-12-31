@@ -1,0 +1,43 @@
+- id: req-initial-sequoia-doubles-down-on-cymphony-as-ai-agents-create-new-ent-2026-12-31
+  project_slug: sequoia-doubles-down-on-cymphony-as-ai-agents-create-new-ent
+  level: initial
+  reviewed_at: '2026-09-10T05:13:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: AI 代理规模化部署使非人类身份追踪从可选变为刚性需求，安全团队现有手工流程在代理数量增长后已不可持续，痛点明确且交付（统一视图 + 权限操作）可确定。
+    evidence_ids:
+    - ev-c39dba0ce9e71578
+  - gate: consensus
+    status: insufficient
+    reason: Sequoia 追加投资表明 VC 认可赛道，但尚无公开用户规模、环比增长或客户留存数据可验证持续采用。
+    evidence_ids:
+    - ev-c39dba0ce9e71578
+  - gate: model
+    status: insufficient
+    reason: 买方推断为企业 IT 安全或合规预算，但公开材料未提供定价模式（按代理数、按资产数或按席位），商业模式尚待核验。
+    evidence_ids:
+    - ev-c39dba0ce9e71578
+  - gate: truth
+    status: supported
+    reason: 产品承诺（统一身份视图 + 权限映射）技术上可确定性交付，属于已有 IAM 能力的聚合与自动化，无重大安全或人工边界风险。
+    evidence_ids:
+    - ev-c39dba0ce9e71578
+  next_validation: 查看 Cymphony 官方定价页或首批企业客户案例，确认计费单位（按代理数 / 按管理资产数 / 按席位）及首批客户是否集中在金融或医疗合规场景。
+  market: ''
+  job: 企业安全运营人员在部署多个 AI 代理后，需逐一确认每个代理能访问哪些数据库、API 和文件，并在权限变更或代理退役时回收访问。
+  job_en: Enterprise security operators, after deploying multiple AI agents, must verify which databases,
+    APIs, and files each agent can access, and revoke permissions when access changes or agents are retired.
+  pain: AI 代理数量增长快且生命周期短，手工登记和审计每个代理的权限极易遗漏，一次未回收的过度权限即可能导致敏感数据泄露。
+  pain_en: AI agents multiply quickly with short lifecycles; manually auditing each agent's permissions
+    is error-prone, and one unreclaimed over-permission can expose sensitive data.
+  current_alternative: 安全团队用电子表格、工单系统和各云厂商 IAM 控制台逐平台手工追踪代理身份，跨平台时效率极低且易遗漏。
+  current_alternative_en: Security teams track agent identities via spreadsheets, ticketing systems, and
+    per-cloud IAM consoles, which is slow and gap-prone across multiple platforms.
+  usage_reason: 相较手工台账和分散 IAM 控制台，Cymphony 将员工、代理和非人类身份聚合到单一视图并映射可访问的系统与数据，使安全人员一次审批覆盖多平台权限。推断：企业安全负责人在代理数量超过手工管理阈值时会选择它来减少审计盲点。
+  usage_reason_en: 'Compared to manual ledgers and fragmented IAM consoles, Cymphony aggregates all identities
+    into one view mapped to accessible systems, enabling multi-platform permission control in a single
+    approval. Inferred: enterprise security leads will adopt it when agent volume exceeds manual-management
+    thresholds to close audit blind spots.'

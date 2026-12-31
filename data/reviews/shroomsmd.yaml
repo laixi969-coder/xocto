@@ -1,0 +1,38 @@
+- id: req-initial-shroomsmd-2026-12-31
+  project_slug: shroomsmd
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仓库仅提供标语「LOG IN, TURN ON, FREAK OUT」与 525 star，无法还原具体用户任务、痛点或旧流程，价值结构未建立。
+    evidence_ids:
+    - ev-cfc9079e2b7b09c6
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关未通过。525 star 属短期关注度信号，不能替代工作流采用证据。
+    evidence_ids:
+    - ev-cfc9079e2b7b09c6
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关未通过，付费路径与买方无法判断。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关未通过，交付确定性无法验证。
+    evidence_ids: []
+  next_validation: 检查 shrooms.md 仓库 README、issue 讨论与 release notes 中是否出现具体使用场景描述、部署文档或用户反馈，以确认其实际功能与目标工作流。
+  market: ''
+  job: 无法从现有公开材料确定具体使用场景：谁、在什么情况下、处理什么材料、完成什么任务。
+  job_en: 'Cannot determine the specific use case from available public materials: who, in what situation,
+    processing what material, completing what task.'
+  pain: 未知。仓库标语与 star 数不构成对痛点的具体描述。
+  pain_en: Unknown. The repo tagline and star count do not constitute a specific pain point description.
+  current_alternative: 未知，因产品功能未从公开材料中明确。
+  current_alternative_en: Unknown, as the product's functionality is not clarified in available public
+    materials.
+  usage_reason: 无法判断：产品具体动作与交付结果未从公开材料中确认，不能解释用户相较旧做法的选择逻辑。
+  usage_reason_en: 'Cannot determine: the product''s specific actions and deliverables are not confirmed
+    from public materials, so user choice logic relative to prior methods cannot be explained.'

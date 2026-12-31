@@ -1,0 +1,46 @@
+- id: req-initial-ethical-genealogy-agent-kit-2026-12-31
+  project_slug: ethical-genealogy-agent-kit
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 族谱研究的旧流程（多馆检索、手写辨认、隐私核验）是明确且刚性的；产品逐条对应，不采用则退回人工。结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-6c4f13273e4011d5
+    - ev-c0bebb40df5a4bb0
+  - gate: consensus
+    status: supported
+    reason: 星数从 53 升至 95，插件已扩展到五个 AI 平台，说明多个社区主动适配；开源活跃度构成早期共识信号，但尚无付费或客户案例。
+    evidence_ids:
+    - ev-973955992cd512e6
+    - ev-c0bebb40df5a4bb0
+    - ev-6c4f13273e4011d5
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见定价页或商业版；推断收费路径为档案馆订阅或按份家谱交付，属判断而非已验证事实。
+    evidence_ids:
+    - ev-6c4f13273e4011d5
+  - gate: truth
+    status: supported
+    reason: 输出为可编辑家谱文件与地图，隐私核验报告可人工复核；交付结果确定，不依赖第三方 API 可用性。
+    evidence_ids:
+    - ev-6c4f13273e4011d5
+  next_validation: starl3xx.fun/genealogy 仓库是否发布商业版定价、客户案例或谱系研究会的正式采用公告。
+  market: ''
+  job: 业余族谱研究者或档案馆研究员，需要跨多个档案馆检索旧记录、辨认手写体、核验在世亲属隐私并生成可引用的家族图谱。
+  job_en: An amateur genealogist or archive researcher who must search across multiple archives, decipher
+    handwritten records, verify living-person privacy, and produce a citable family chart.
+  pain: 手动逐馆检索耗时数小时；手写体旧档难以辨认；在世亲属隐私需逐条人工核验；多源信息交叉比对易出错。
+  pain_en: Manual per-archive searching takes hours; old handwritten records are hard to read; living-person
+    privacy requires item-by-item manual checks; cross-referencing multiple sources is error-prone.
+  current_alternative: 逐一访问 Ancestry、FamilySearch 或各档案馆网站手动检索；请专业谱系顾问代查；手写体靠肉眼辨认或拍照送专业机构。
+  current_alternative_en: Manually browse Ancestry, FamilySearch or individual archive websites; commission
+    a professional genealogist; decipher handwriting by eye or send photos to a specialist.
+  usage_reason: 推断：插件预置 63 个档案馆的检索模板并自动执行隐私核验与手写体识别，将原本数小时的多馆手动检索压缩为一次协调运行；因此时间有限的业余研究者会在启动新分支谱系时选择它，而非逐站手动浏览。
+  usage_reason_en: 'Inferred: the plugin ships pre-configured search templates for 63 archives and automates
+    privacy checks plus handwriting OCR, compressing hours of multi-site manual searching into a single
+    coordinated run; therefore time-constrained amateur researchers adopt it when opening a new family
+    branch rather than browsing sites one by one.'

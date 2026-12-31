@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE95NlNGM3RYX25t
 summary: 微软AI负责人苏莱曼发布2027年预测：智能爆发、自我维持型AI智能体与劳动税改革- Microsoft 微软 cnBeta.COM
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

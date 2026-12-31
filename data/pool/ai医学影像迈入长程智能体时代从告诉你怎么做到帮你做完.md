@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BRHlqSkx2TTdw
 summary: AI医学影像迈入“长程智能体”时代：从“告诉你怎么做”，到“帮你做完” 搜狐网
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

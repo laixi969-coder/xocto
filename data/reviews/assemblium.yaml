@@ -1,0 +1,48 @@
+- id: req-initial-assemblium-2026-12-31
+  project_slug: assemblium
+  level: initial
+  reviewed_at: '2026-12-31T02:42:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是受限环境中嵌入浏览器感知层的需求，但现有 headless Chromium 已覆盖大多数场景；纯汇编与 <1 MB 约束更像技术目标而非用户刚性痛点，买方与具体使用情境未明确。
+    evidence_ids:
+    - ev-6045f229f9b939fd
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关未通过。456 stars 与 83 issues 仅表明技术圈关注，无部署案例、无用户留存、无环比异常。
+    evidence_ids:
+    - ev-6045f229f9b939fd
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关未通过。纯开源仓库，无定价页、无商业模型、无 to B/C 付费路径。
+    evidence_ids:
+    - ev-6045f229f9b939fd
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关未通过。PQ TLS 1.3、HTTP/3、WebGPU JIT 等声明尚无独立复现，83 open issues 暗示功能不完整。
+    evidence_ids:
+    - ev-6045f229f9b939fd
+  next_validation: 仓库 release 或 README 中是否出现独立第三方渲染完整性对比（如与 headless Chromium 的 WebPageTest 分数或特定页面截图），以及
+    MCP 工具链的实际端到端调用日志与失败率。
+  market: ''
+  job: AI Agent 工程师在构建需要页面感知与交互的自动化任务时，处理的是目标网站 DOM 与动态内容，要完成的任务是在无系统浏览器或外部依赖的受限环境中驱动页面并提取结构化结果。
+  job_en: AI agent engineers building tasks requiring page perception and interaction handle target-site
+    DOM and dynamic content; the task is driving pages and extracting structured results in constrained
+    environments without system browsers or external dependencies.
+  pain: 现有无头浏览器（Puppeteer、Playwright）仍需完整 Chromium 二进制（数百 MB）及系统库，在容器、边缘设备或沙箱中部署笨重；纯汇编浏览器的渲染完整性和跨平台兼容尚无公开实测数据支撑。
+  pain_en: Existing headless browsers (Puppeteer, Playwright) still require full Chromium binaries (hundreds
+    of MB) plus system libraries, making deployment heavy in containers, edge devices, or sandboxes; pure-assembly
+    browser rendering completeness and cross-platform compatibility lack public test data.
+  current_alternative: 使用 Puppeteer/Playwright 驱动的 headless Chromium，或自行编写 HTTP 客户端解析 HTML；前者功能完整但体积大、依赖多，后者无法处理
+    JS 动态渲染与复杂 DOM。
+  current_alternative_en: Puppeteer/Playwright-driven headless Chromium, or writing custom HTTP clients
+    to parse HTML; the former is feature-complete but large and dependency-heavy, the latter cannot handle
+    JS dynamic rendering or complex DOM.
+  usage_reason: 推断：若 <1 MB 二进制确实能渲染目标页面并通过 MCP 完成交互，则对需在内存受限或无 libc 环境中运行 Agent 的团队，它替代了部署完整 Chromium
+    的步骤；但目前无客户案例或留存数据证明用户已将其纳入工作流。
+  usage_reason_en: 'Inferred: if the <1 MB binary can render target pages and complete interactions via
+    MCP, it replaces deploying full Chromium for teams running agents in memory-constrained or libc-free
+    environments; no customer cases or retention data confirm workflow integration.'

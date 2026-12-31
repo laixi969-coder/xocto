@@ -1,0 +1,44 @@
+- id: req-initial-hacker-news-2026-12-31
+  project_slug: hacker-news
+  level: initial
+  reviewed_at: '2026-12-31T02:42:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决技术读者在 AI 信息洪流中找回非 AI 内容的痛点；痛点刚性由社区讨论热度支撑（推断：400+ 点关注反映真实疲劳），交付为确定性过滤
+    evidence_ids:
+    - ev-caeaf723421990ca
+    - ev-0b07ff7b0b668280
+  - gate: consensus
+    status: insufficient
+    reason: 多轮社区讨论累计 400 余点，但未见留存、复访或付费数据；热度可能是一次性好奇而非持续采用
+    evidence_ids:
+    - ev-f5325e45563ef1e2
+    - ev-6d93e9a0d7e34921
+    - ev-228a1ff540b300a0
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或订阅模式；免费过滤工具商业路径不明；推断：可能走广告或付费高级筛选，未验证
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 过滤逻辑为确定性规则（按标签或 URL 参数排除 AI 内容），交付可预期，不存在 AI 决定是否显示的不确定性
+    evidence_ids:
+    - ev-6d93e9a0d7e34921
+  next_validation: 核验 unslop.news 是否上线付费订阅或高级筛选功能；若两周内无商业化动作或公开用户留存数据，则降级为一次性降噪工具
+  market: ''
+  job: 每天刷开发者社区信息流的工程师或技术管理者，需要从中获取硬件、开源项目、系统架构等非 AI 相关的技术动态
+  job_en: Engineers or tech leads reading developer community feeds daily, needing hardware, open-source,
+    and system-level updates unrelated to AI
+  pain: AI 帖子占据信息流大部分版面，想看的非 AI 内容被淹没，需逐条判断并跳过，阅读效率低且产生注意力疲劳
+  pain_en: AI posts dominate the feed, burying non-AI content the reader actually wants; manually skipping
+    each item creates attention fatigue
+  current_alternative: 手动刷信息流逐条跳过 AI 帖子，或在浏览器中用关键词排除，或干脆放弃看综合技术站
+  current_alternative_en: Manually scrolling past AI posts, browser keyword exclusion, or abandoning aggregate
+    tech sites altogether
+  usage_reason: 相较手动逐条判断，unslop 在聚合层直接剔除 AI 标签内容，读者打开 feed 即见非 AI 技术帖，省去「这条是不是 AI」的筛选步骤；推断：对 AI 信息疲劳的硬件或系统层读者会选择此过滤
+  usage_reason_en: 'Versus manual filtering, unslop removes AI-tagged content at the aggregation layer;
+    readers open the feed to non-AI tech posts without judging each item. Inferred: hardware or system-level
+    readers fatigued by AI noise would choose this filter'

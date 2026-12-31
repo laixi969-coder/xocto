@@ -22,7 +22,7 @@ summary: Edits multi-camera video with AI motion tracking, color grading and aud
   desktop app Corel VideoStudio Pro 2024.
 first_seen: '2026-12-31T02:42:59Z'
 last_seen: '2026-12-31T02:42:59Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

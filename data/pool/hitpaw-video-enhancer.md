@@ -22,7 +22,7 @@ summary: Upscales and denoises low-resolution video to 4K and 8K with AI models 
   Video Enhancer.
 first_seen: '2026-12-31T02:42:59Z'
 last_seen: '2026-12-31T02:42:59Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

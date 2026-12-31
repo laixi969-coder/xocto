@@ -1,0 +1,40 @@
+- id: req-initial-bulgarias-fastest-growing-startup-lace-ai-raises-19mn-in-see-2026-12-31
+  project_slug: bulgarias-fastest-growing-startup-lace-ai-raises-19mn-in-see
+  level: initial
+  reviewed_at: '2026-12-31T02:44:55Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅知公司名、所在地与融资金额，无法写出它解决什么用户需求、什么痛点；买方与旧流程均不明。
+    evidence_ids:
+    - ev-23a54ad575eede6c
+  - gate: consensus
+    status: insufficient
+    reason: 融资本身是关注度信号，但无用户采用、下载或留存数据，无法判断是否形成持续使用共识。
+    evidence_ids:
+    - ev-23a54ad575eede6c
+  - gate: model
+    status: insufficient
+    reason: 无定价页、客户合同或收入数据，买方（to B / to C / to G）不明；$19M 种子轮仅说明资本可进入，不构成付费路径验证。
+    evidence_ids:
+    - ev-23a54ad575eede6c
+  - gate: truth
+    status: insufficient
+    reason: 无交付结果、SLA 或安全边界信息，无法判断承诺能否确定性兑现。
+    evidence_ids:
+    - ev-23a54ad575eede6c
+  next_validation: 检索 Lace AI 官网产品页、技术博客或 LinkedIn 团队页，确认其具体 AI 功能、目标行业、客户名称与定价模式；若仍无法识别交付物，降级为纯融资记录。
+  market: ''
+  job: 现有材料仅披露融资事件，未说明 Lace AI 面向哪类用户、处理什么材料、完成什么任务；无法还原具体使用场景。
+  job_en: Available material discloses only the funding event; the specific user group, input material,
+    and task Lace AI addresses are not identified.
+  pain: 无法从现有信息判断用户当前流程中哪一步构成刚性痛点。缺口：缺少产品页、客户案例或技术文档。
+  pain_en: 'The rigid pain point in the user''s current workflow cannot be determined from available information.
+    Gap: no product page, customer case, or technical documentation found.'
+  current_alternative: 未知。材料未提及用户此前用什么工具或人工流程替代。
+  current_alternative_en: Unknown. No information on prior tools or manual processes the product replaces.
+  usage_reason: 无法判断。因产品功能与目标用户均未披露，无法说明相较旧做法减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: Cannot be determined. Product features and target users are undisclosed; no causal
+    link to reduced workload or improved measurable outcomes can be established.

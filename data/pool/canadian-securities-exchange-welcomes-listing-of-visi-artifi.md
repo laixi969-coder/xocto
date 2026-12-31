@@ -1,6 +1,6 @@
 ---
 slug: canadian-securities-exchange-welcomes-listing-of-visi-artifi
-name: Canadian Securities Exchange Welcomes Listing of Visi Artificial Intelligence Inc.
+name: Visi Artificial Intelligence Inc.
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ1Y5REJtYVFw
 summary: Canadian Securities Exchange Welcomes Listing of Visi Artificial Intelligence Inc. TradingView
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Canadian Securities Exchange Welcomes Listing of Visi Artificial Intelligence Inc.
+# Visi Artificial Intelligence Inc.
 
 Canadian Securities Exchange Welcomes Listing of Visi Artificial Intelligence Inc. TradingView
 

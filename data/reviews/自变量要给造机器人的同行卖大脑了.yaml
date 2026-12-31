@@ -1,0 +1,47 @@
+- id: req-initial-自变量要给造机器人的同行卖大脑了-2026-12-31
+  project_slug: 自变量要给造机器人的同行卖大脑了
+  level: initial
+  reviewed_at: '2026-12-31T02:43:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决中小机器人厂商「需要具身模型能力但无资源自研」的痛点；文章明确描述了自研所需团队、数据与调试成本，MaaS API 作为替代交付路径结构成立（工作流推理，非用户口述）。
+    evidence_ids:
+    - ev-8c2ad904e4ca64a9
+  - gate: consensus
+    status: insufficient
+    reason: 未披露已签约客户、调用量或行业渗透率；文章仅描述平台更新事实与行业趋势，缺乏第三方采用信号。
+    evidence_ids:
+    - ev-8c2ad904e4ca64a9
+  - gate: model
+    status: insufficient
+    reason: 买方为机器人厂商与集成商（to B 清晰），MaaS 按模型调用收费，但具体定价、计费粒度与合同形式未在材料中披露。
+    evidence_ids:
+    - ev-8c2ad904e4ca64a9
+  - gate: truth
+    status: insufficient
+    reason: 模型为预训练后以 API 交付，但实际部署中的任务成功率、延迟、硬件适配边界与安全人工接管机制未说明；承诺能否确定性交付仍待核验。
+    evidence_ids:
+    - ev-8c2ad904e4ca64a9
+  next_validation: 衍进平台官方定价页或首批客户部署案例
+  market: ''
+  job: 中小型机器人公司或系统集成商的算法与工程团队，在为客户项目搭建具身智能方案时，需要完成操作规划与任务执行模型的选型、部署与调试，但不具备从零采集大规模操作数据并训练具身大模型的资源。
+  job_en: Algorithm and engineering teams at small-to-mid robot companies or system integrators need to
+    select, deploy, and tune an operation-planning and task-execution model for client projects, but lack
+    the resources to collect large-scale manipulation data and train an embodied large model from scratch.
+  pain: 自研具身模型需要组建算法团队、采集大量操作数据、反复上机调试，周期长且资本密集；多数中小机器人厂商在这一环节上缺乏差异化能力，导致项目交付周期被模型研发拖长。
+  pain_en: Self-training an embodied model requires building an algorithm team, collecting large-scale
+    manipulation data, and repeated on-machine debugging—long cycles and heavy capital. Most small robot
+    makers lack differentiation at this step, dragging out project delivery.
+  current_alternative: 自行组建算法团队完成从数据采集到模型训练到上机调试的全链路自研，或与高校、科研院所合作获取模型能力；头部厂商直接与模型团队定制合作（如波士顿动力与 DeepMind）。
+  current_alternative_en: Build the full in-house pipeline from data collection through model training
+    to on-machine debugging, partner with universities or research institutes, or for large players, directly
+    collaborate with model teams (e.g., Boston Dynamics with DeepMind).
+  usage_reason: （推断）相较自建全链路，衍进 MaaS 让中小厂商跳过操作数据采集与模型预训练两个最耗资源的环节，直接调用已训练好的具身大模型 API 完成规划与执行；因此缺乏模型团队或数据积累的项目型机器人公司，在需要快速交付具身方案时会选择调用外部模型而非自研。目前尚无客户案例或留存数据证实持续采用。
+  usage_reason_en: (Inference) Compared to building the full in-house pipeline, Yanjin MaaS lets smaller
+    firms skip the two most resource-intensive steps—manipulation data collection and model pre-training—and
+    directly call a trained embodied model API for planning and execution. Project-based robot companies
+    lacking model teams or data accumulation would therefore prefer calling an external model over self-research.
+    No customer cases or retention data yet confirm sustained adoption.

@@ -1,0 +1,43 @@
+- id: req-initial-github-copilot-automations-for-jetbrains-2026-12-31
+  project_slug: github-copilot-automations-for-jetbrains
+  level: initial
+  reviewed_at: '2026-12-31T02:42:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决'周期性 AI 编码任务无人值守执行'的刚性需求：开发者已有 cron 脚本和手动 AI 触发两种旧做法，痛点是二者都无法兼顾定时与语义理解，产品结构上补上了这一环。
+    evidence_ids:
+    - ev-8f340f3b3d5ae7d0
+  - gate: consensus
+    status: insufficient
+    reason: 早期发布，公开采用规模与用户反馈数据未见；社区关注度有限，尚未形成可核验的持续使用信号。
+    evidence_ids:
+    - ev-8f340f3b3d5ae7d0
+  - gate: model
+    status: insufficient
+    reason: 公开材料未展示定价页或收入模式；推断可能随 Copilot 订阅捆绑或按任务次数计费，尚未验证。
+    evidence_ids:
+    - ev-8f340f3b3d5ae7d0
+  - gate: truth
+    status: insufficient
+    reason: 交付依赖 Copilot 模型对代码变更的准确率，人工审查仍为必经环节；公开材料未提供任务成功率或回滚机制说明。
+    evidence_ids:
+    - ev-8f340f3b3d5ae7d0
+  next_validation: JetBrains 插件市场该扩展的下载量、更新日志与用户评价，以及官方定价页是否公布按任务计费或订阅模式。
+  market: ''
+  job: 全栈或后端开发者维护中大型多仓库项目时，需周期性执行依赖升级、批量重构、补写测试，目前手动在 IDE 中触发 AI 助手或编写 cron 脚本。
+  job_en: Full-stack or backend developers maintaining mid-to-large multi-repo projects need to periodically
+    run dependency upgrades, batch refactoring, and test generation; they currently trigger AI assistants
+    manually in the IDE or write cron scripts.
+  pain: 手动触发 AI 编码任务打断开发节奏；纯脚本缺乏代码理解能力，无法处理语义级变更；开发者需要定时加智能的组合但缺少现成工具。
+  pain_en: Manually triggering AI coding tasks interrupts flow; plain scripts lack code understanding
+    for semantic changes; developers need a scheduled-plus-intelligent combination but lack a ready tool.
+  current_alternative: IDE 插件手动调用 AI；Bash 脚本加 cron 执行固定操作；CI/CD 流水线跑测试但无 AI 语义判断。
+  current_alternative_en: Manual AI triggers via IDE plugins; Bash scripts plus cron for fixed operations;
+    CI/CD pipelines running tests without AI semantic judgment.
+  usage_reason: （推断）相比手动触发或纯脚本，该产品将 AI 编码任务排入时间轴，开发者设好规则后无需值守，次日直接审查 diff，省去每次手动启动与监控的负担，适合维护多仓库、任务重复性高的团队。
+  usage_reason_en: (Inferred) Compared to manual triggers or plain scripts, the product places AI coding
+    tasks on a schedule; developers set rules once and review diffs the next day without babysitting,
+    reducing repeated manual starts for teams maintaining many repos with repetitive tasks.

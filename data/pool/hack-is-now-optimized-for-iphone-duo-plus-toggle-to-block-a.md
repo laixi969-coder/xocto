@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51121498
 summary: plus toggle to block AI posts
 first_seen: '2026-12-31T02:42:54Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

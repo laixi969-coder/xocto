@@ -21,7 +21,7 @@ canonical_url: https://exponentialview.co/p/ai-economy-2027
 summary: Read more
 first_seen: '2026-12-31T02:43:24Z'
 last_seen: '2026-12-31T02:43:24Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

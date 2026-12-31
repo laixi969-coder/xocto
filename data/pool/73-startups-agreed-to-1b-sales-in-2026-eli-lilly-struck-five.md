@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiO0FVX3lxTFBLMGlEaVByeWlj
 summary: 73 Startups Agreed To $1B+ Sales In 2026 | Eli Lilly Struck Five Howl.Link
 first_seen: '2026-12-31T02:44:55Z'
 last_seen: '2026-12-31T02:44:55Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

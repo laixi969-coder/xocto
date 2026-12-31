@@ -1,0 +1,46 @@
+- id: req-initial-法律ai初创公司harvey完成55亿美元融资估值升至156亿美元-2026-12-31
+  project_slug: 法律ai初创公司harvey完成55亿美元融资估值升至156亿美元
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决律师在尽调、合同审阅和判例检索中重复性人工整理与起草的刚性时间成本；旧流程依赖初级律师小时计费，不解决则交易周期拉长、成本上升。买方为律所合伙人或公司法务总监。
+    evidence_ids:
+    - ev-0a591ef9e261cee4
+  - gate: consensus
+    status: supported
+    reason: 55 亿美元融资、156 亿美元估值表明已有规模化律所客户付费采用，法律行业头部机构已将其纳入日常工作流。
+    evidence_ids:
+    - ev-0a591ef9e261cee4
+  - gate: model
+    status: supported
+    reason: to B 律所和公司法务付费，按订阅或用量计费；融资规模表明已有可重复交付的法律文书与分析产品，具体计费模式待官方定价页核验。
+    evidence_ids:
+    - ev-0a591ef9e261cee4
+  - gate: truth
+    status: supported
+    reason: 交付物为可修改的文书初稿和引用来源，最终仍需律师人工确认；法律领域对准确性要求极高，产品须明确标注 AI 生成边界与责任归属。
+    evidence_ids:
+    - ev-0a591ef9e261cee4
+  next_validation: Harvey 官网定价页或客户案例中披露的按结果计费模式、具名律所及月活律师数，可核验其商业交付是否从纯订阅转向按份交付。
+  market: ''
+  job: 律所合伙人或高级律师在为客户准备交易尽调、审阅大量合同条款或检索判例时，打开 Harvey 输入案件材料、合同文本或检索指令，需要产出法律分析备忘录、条款比对表或文书初稿供合伙人审阅。
+  job_en: At law firms or corporate legal departments, senior lawyers open Harvey during transaction due
+    diligence, bulk contract review, or case-law research; they input case files, contract text, or queries
+    and need to produce legal memos, clause comparison sheets, or draft documents for partner review.
+  pain: 人工检索判例和逐条比对合同耗时数小时至数天，初级律师的重复劳动挤占高价值判断时间；新法规或判例更新后旧模板失效，团队需重新人工核对全部条款。
+  pain_en: Manual case-law retrieval and clause-by-clause comparison takes hours to days; junior lawyers'
+    repetitive work crowds out high-value judgment; after new regulations or case-law updates, old templates
+    become stale and teams must manually re-verify all clauses.
+  current_alternative: 律所依赖 Westlaw、LexisNexis 等付费数据库检索，再安排初级律师人工整理发现并起草文书，按小时计费；内部用 Concur 或自建模板库管理先例。
+  current_alternative_en: Law firms rely on paid databases such as Westlaw and LexisNexis for retrieval,
+    then assign junior lawyers to manually organize findings and draft documents on hourly billing; internally
+    they use Concur or in-house template libraries for precedent management.
+  usage_reason: 相较旧流程「检索→人工整理→起草→合伙人审」四步，Harvey 将前两步合并为 AI 自动检索加初稿生成，律师只需审核修改，推断可显著缩短尽调和合同审阅周期；律所在案件量大、时限紧的交易或诉讼场景中选择使用。
+  usage_reason_en: Compared to the old four-step workflow (retrieve, manually organize, draft, partner
+    review), Harvey merges the first two into AI-driven retrieval plus first-draft generation; lawyers
+    only review and edit, inferred to significantly shorten due-diligence and contract-review cycles.
+    Law firms choose it in high-volume, time-constrained transaction or litigation scenarios.

@@ -3,14 +3,12 @@ slug: claude-is-refusing-to-do-a-ton-of-math-now
 name: Claude Opus 5.6
 builder: ki4jgt
 category: ''
-summary_zh: Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 的同时，限制模型协助预训练新模型，并在生物、数学等风险领域加设防护，报道称部分数学任务因此被拒绝。这是模型厂商的能力与安全策略变化，不是独立产品；对应用的影响是：依赖模型做数学或密码学相关计算的团队可能遇到拒答，需要评估替代模型或人工复核环节，此为推断。
+summary_zh: Anthropic 于 2026 年 12 月 23 日发布 Opus 5.6 与 Sonnet 5.6，同时在数学（密码学基础）与生物领域加入保守安全限制，并禁止模型协助预训练其他
+  AI。依赖 Claude 做加密计算或生物序列分析的应用需重新评估交付边界；安全限制正成为模型差异化竞争的新维度。
 inspiration: ''
-summary_en: Alongside releasing Claude Opus 5.6 and Sonnet 5.6, Anthropic blocked the models from helping
-  pretrain new AI models and added safeguards in risky fields such as biology and mathematics; the report
-  says some math tasks are now refused. This is a model vendor capability and safety policy change, not
-  a standalone product; the implication for applications is that teams relying on the model for math or
-  cryptography-related computation may hit refusals and need to evaluate alternative models or human review
-  steps, which is an inference.
+summary_en: Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec 23, 2026, with conservative safeguards
+  in cryptography/math and biology, and a ban on pretraining assistance. Applications relying on Claude
+  for encryption or bio-sequence tasks must reassess delivery boundaries.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -32,7 +30,7 @@ summary: On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, tw
   secure. "This renders Opus 5.6 useless for m … Read the full story at The Verge.
 first_seen: '2026-12-24T02:40:04Z'
 last_seen: '2026-12-31T02:42:54Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 - hackernews

@@ -1,0 +1,43 @@
+- id: req-initial-周鸿祎智能体将成未来网络攻防主体360推出ai全自动防御体系-2026-12-31
+  project_slug: 周鸿祎智能体将成未来网络攻防主体360推出ai全自动防御体系
+  level: initial
+  reviewed_at: '2026-12-31T02:43:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: AI攻击对金融银企系统的威胁是刚性的，现有SOC人力无法匹配AI生成速度，360体系以AI自主响应替代人工研判在结构上成立；买方为持牌金融机构安全部门，痛点明确。
+    evidence_ids:
+    - ev-67be4f9148d0b790
+  - gate: consensus
+    status: insufficient
+    reason: 仅一次媒体说明会，无公开客户名称、部署数量或使用数据，无法判断是否已有金融机构实际接入。
+    evidence_ids:
+    - ev-67be4f9148d0b790
+  - gate: model
+    status: insufficient
+    reason: 现有材料未披露定价模式、交付形式（SaaS/私有化/按事件计费）或合同周期，无法判断付费路径。
+    evidence_ids:
+    - ev-67be4f9148d0b790
+  - gate: truth
+    status: insufficient
+    reason: 无客户案例、性能基准或部署文档可核验AI自主响应闭环是否实际可达，安全边界与人工兜底机制未披露。
+    evidence_ids:
+    - ev-67be4f9148d0b790
+  next_validation: 360官方产品页或技术白皮书中关于AI全自动防御体系的部署文档、已签约客户案例与定价信息
+  market: ''
+  job: 银行及金融机构安全运营中心分析师，在AI攻击持续涌入银企直联系统时，需逐条研判告警、确认威胁并协调处置，任务是在有限人力内完成全链路响应。
+  job_en: SOC analysts at banks and financial institutions who must triage a growing stream of AI-generated
+    alerts on bank-enterprise systems, confirm threats, and coordinate response within limited headcount.
+  pain: AI攻击的生成速度远超人工研判带宽，告警数量与响应时延在金融合规场景下矛盾不可调和，漏报代价极高。
+  pain_en: AI-generated attack volume outpaces human triage capacity; alert fatigue and response latency
+    are irreconcilable in regulated financial environments where missed threats carry severe consequences.
+  current_alternative: 人工SOC团队配合规则引擎和SIEM工具，依赖值班分析师逐条处理告警，高峰期需增派人手或外包。
+  current_alternative_en: Human SOC teams using rule-based engines and SIEM tools, with on-duty analysts
+    manually processing alerts; peak periods require extra headcount or outsourcing.
+  usage_reason: 推断：相较人工逐条研判，若360体系实现AI自主确认与响应闭环，可将分析师从低价值告警筛选中释放，仅在AI无法判定时升级人工，从而在告警洪峰下维持响应时效。金融安全采购方在AI攻击常态化后将优先选择能闭环自动处置的供应商。
+  usage_reason_en: 'Inferred: versus manual alert-by-alert triage, an AI autonomous confirm-and-respond
+    loop would free analysts from low-value filtering, escalating to humans only when AI confidence is
+    low, maintaining response SLAs during alert surges. Financial security buyers facing normalized AI
+    attacks would prioritize vendors offering closed-loop automated response.'

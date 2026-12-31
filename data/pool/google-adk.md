@@ -22,7 +22,7 @@ summary: Google Adk is Google's open agent development kit for building AI agent
   runtimes, with tool calling and multi-agent orchestration built in.
 first_seen: '2026-12-31T02:42:59Z'
 last_seen: '2026-12-31T02:42:59Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

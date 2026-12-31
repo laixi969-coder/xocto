@@ -1,0 +1,43 @@
+- id: req-initial-channel-talk-unveils-momo-personal-ai-assistant-for-reservat-2026-12-31
+  project_slug: channel-talk-unveils-momo-personal-ai-assistant-for-reservat
+  level: initial
+  reviewed_at: '2026-12-31T02:44:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 零售退换货是刚性高频任务，旧流程为人工逐单判断加后台操作，痛点明确；此为工作流结构推理，尚无用户口述佐证。
+    evidence_ids:
+    - ev-b66a752818c753ca
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料无用户评价、采用门店数或社区讨论，无法判断市场感知与持续使用。
+    evidence_ids:
+    - ev-b66a752818c753ca
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无买方说明（门店自付还是平台补贴）、无收入数据，付费路径未明。
+    evidence_ids:
+    - ev-b66a752818c753ca
+  - gate: truth
+    status: insufficient
+    reason: 无 SLA、错误处理或人工兜底说明，交付确定性未建立。
+    evidence_ids:
+    - ev-b66a752818c753ca
+  next_validation: Channel Talk 官方产品页或韩国电商客服行业公开采用案例，确认 Momo 的工单处理范围、定价模式与首批门店数量。
+  market: ''
+  job: 韩国电商与零售门店的客服团队，在处理顾客预约下单、商品退换货、退款申请时，需逐单回复并手动操作后台系统完成闭环。
+  job_en: Korean e-commerce and retail CS teams handling customer reservations, product exchanges, and
+    refund requests, manually responding ticket-by-ticket and operating backend systems to close each
+    case.
+  pain: 退换货与退款是零售高频刚性需求，人工逐单处理耗时且易出错，高峰期客服人力不足导致响应延迟。
+  pain_en: Exchanges and refunds are high-frequency rigid needs in retail; manual per-ticket processing
+    is time-consuming and error-prone; peak-season understaffing causes response delays.
+  current_alternative: 人工客服团队配合传统工单系统（如本地化 NICE 或 Zendesk），逐单人工判断与后台操作。
+  current_alternative_en: Human CS teams with traditional ticketing systems (localized NICE/Zendesk),
+    manual per-ticket judgment and backend operation.
+  usage_reason: （推断）Momo 将预约、换货、退款三步合并为一次 AI 对话，减少客服从判断到操作后台的中间步骤；若按单量收费，门店在促销高峰期可避免临时加人。
+  usage_reason_en: (Inference) Momo merges reservation, exchange, and refund into one AI dialogue, cutting
+    the middle steps of judge-then-operate; per-order pricing lets stores avoid hiring temporary staff
+    during peaks.
