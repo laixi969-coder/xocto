@@ -29,18 +29,18 @@ url: https://github.com/isthisben/clot
 canonical_url: https://github.com/isthisben/clot
 summary: 350 KB native macOS screen recorder + MCP server in Blood & Objective-C
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/isthisben/clot
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 162
-    forks: 11
-    open_issues: 14
+    stars: 167
+    forks: 15
+    open_issues: 13
   kind: product
 ---
 

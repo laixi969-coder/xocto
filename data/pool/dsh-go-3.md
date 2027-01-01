@@ -32,7 +32,7 @@ canonical_url: https://yyexee.github.io/dsh-go
 summary: 'dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the
   DSH session on your computer; DSH plugin + TUI adapter.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
@@ -44,6 +44,14 @@ sightings:
     stars: 559
     forks: 17
     open_issues: 1
+  kind: product
+- source: github
+  url: https://yyexee.github.io/zidonghua-shentou/
+  seen_at: '2027-01-01T02:45:51Z'
+  metrics:
+    stars: 514
+    forks: 1
+    open_issues: 0
   kind: product
 ---
 

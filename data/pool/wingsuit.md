@@ -32,17 +32,17 @@ canonical_url: https://fyltre.ai
 summary: Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative
   to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.fyltre.ai
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
     stars: 585
-    forks: 72
+    forks: 74
     open_issues: 11
   kind: product
 ---

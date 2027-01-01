@@ -1,0 +1,42 @@
+---
+slug: government-steps-up-support-for-deep-tech-startups-with-ai-s
+name: Government Steps Up Support for Deep Tech Startups with AI, Semiconductor and Funding Schemes
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUdtNW5iOEVNeTAwdkMzZkJjYnNpMmhQRTBEZ1ZIdFVCOFdtWnNHV010Yi1fSEJ1SVUwS29icnA5ekVlSldDdXM2YXppUVQ2MGQxX1RUeU9VRTl6UTMtcGhzQ0UzRXJTUjZDdjR0WHlYRW80TlQzblJrUXBwVlhwZzNTbHpLQnNMbFdxLWZkemdxUHVlQXBzZEZOeUs4alpzenNpTF9wSGtNVHVxaWh5TkVoNTlGMVJ5QUZJQzNWMGJnLWM1NDJBQkFR0gHSAUFVX3lxTFBmRUt2Mmx2Qy04TkZoYUo4YXB0UnhHemMzclZucTFLQXcydnktOTBaTEFYSXRuYlVwOW5vLWRRaFkySzJFdUthRDF0a29wY0FnMlBsdEZHZi0wbFNaMmQ1dERvQTU5U0RXS3R4Q2x5MHkwTGJEdFc3SHNQS3lqc09xdFYwOGpuRVpha19pY1ZNWTdIclNZdUxBa3dfU3ItNUZVQ3k0TVFqcm1sLWNDdU1XTDVhSUdlSTRkZTdSQUdqS0hzazMzUXdJSmY5YWstZWNJUQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUdtNW5iOEVNeTAwdkMzZkJjYnNpMmhQRTBEZ1ZIdFVCOFdtWnNHV010Yi1fSEJ1SVUwS29icnA5ekVlSldDdXM2YXppUVQ2MGQxX1RUeU9VRTl6UTMtcGhzQ0UzRXJTUjZDdjR0WHlYRW80TlQzblJrUXBwVlhwZzNTbHpLQnNMbFdxLWZkemdxUHVlQXBzZEZOeUs4alpzenNpTF9wSGtNVHVxaWh5TkVoNTlGMVJ5QUZJQzNWMGJnLWM1NDJBQkFR0gHSAUFVX3lxTFBmRUt2Mmx2Qy04TkZoYUo4YXB0UnhHemMzclZucTFLQXcydnktOTBaTEFYSXRuYlVwOW5vLWRRaFkySzJFdUthRDF0a29wY0FnMlBsdEZHZi0wbFNaMmQ1dERvQTU5U0RXS3R4Q2x5MHkwTGJEdFc3SHNQS3lqc09xdFYwOGpuRVpha19pY1ZNWTdIclNZdUxBa3dfU3ItNUZVQ3k0TVFqcm1sLWNDdU1XTDVhSUdlSTRkZTdSQUdqS0hzazMzUXdJSmY5YWstZWNJUQ?oc=5
+summary: Government Steps Up Support for Deep Tech Startups with AI, Semiconductor and Funding Schemes
+  Autocar Professional
+first_seen: '2027-01-01T02:46:19Z'
+last_seen: '2027-01-01T02:46:19Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUdtNW5iOEVNeTAwdkMzZkJjYnNpMmhQRTBEZ1ZIdFVCOFdtWnNHV010Yi1fSEJ1SVUwS29icnA5ekVlSldDdXM2YXppUVQ2MGQxX1RUeU9VRTl6UTMtcGhzQ0UzRXJTUjZDdjR0WHlYRW80TlQzblJrUXBwVlhwZzNTbHpLQnNMbFdxLWZkemdxUHVlQXBzZEZOeUs4alpzenNpTF9wSGtNVHVxaWh5TkVoNTlGMVJ5QUZJQzNWMGJnLWM1NDJBQkFR0gHSAUFVX3lxTFBmRUt2Mmx2Qy04TkZoYUo4YXB0UnhHemMzclZucTFLQXcydnktOTBaTEFYSXRuYlVwOW5vLWRRaFkySzJFdUthRDF0a29wY0FnMlBsdEZHZi0wbFNaMmQ1dERvQTU5U0RXS3R4Q2x5MHkwTGJEdFc3SHNQS3lqc09xdFYwOGpuRVpha19pY1ZNWTdIclNZdUxBa3dfU3ItNUZVQ3k0TVFqcm1sLWNDdU1XTDVhSUdlSTRkZTdSQUdqS0hzazMzUXdJSmY5YWstZWNJUQ?oc=5
+  seen_at: '2027-01-01T02:46:19Z'
+  metrics: {}
+  kind: news
+---
+
+# Government Steps Up Support for Deep Tech Startups with AI, Semiconductor and Funding Schemes
+
+Government Steps Up Support for Deep Tech Startups with AI, Semiconductor and Funding Schemes Autocar Professional
+
+## 笔记
+
+

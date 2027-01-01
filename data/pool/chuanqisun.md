@@ -24,17 +24,24 @@ url: https://chuanqisun.github.io/warp-tts/
 canonical_url: https://chuanqisun.github.io/warp-tts
 summary: 260kb neural speech in web assembly
 first_seen: '2026-12-31T02:42:54Z'
-last_seen: '2026-12-31T02:42:54Z'
+last_seen: '2027-01-01T02:44:59Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://chuanqisun.github.io/warp-tts/
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 5
-    comments: 4
+    points: 6
+    comments: 5
+  kind: product
+- source: hackernews
+  url: https://chuanqisun.github.io/warp-stt/
+  seen_at: '2027-01-01T02:44:59Z'
+  metrics:
+    points: 17
+    comments: 5
   kind: product
 ---
 

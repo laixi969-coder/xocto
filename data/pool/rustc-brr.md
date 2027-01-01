@@ -20,16 +20,16 @@ url: https://github.com/eisbaw/rustc-brr
 canonical_url: https://github.com/eisbaw/rustc-brr
 summary: Much Faster Rust Compiles
 first_seen: '2026-12-31T02:42:54Z'
-last_seen: '2026-12-31T02:42:54Z'
+last_seen: '2027-01-01T02:44:59Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/eisbaw/rustc-brr
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 23
+    points: 25
     comments: 13
   kind: product
 ---

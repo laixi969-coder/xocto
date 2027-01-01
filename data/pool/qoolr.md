@@ -20,17 +20,17 @@ url: https://github.com/minimaxir/qoolr
 canonical_url: https://github.com/minimaxir/qoolr
 summary: A colorful QR-like code w/ 10x text capacity and high distortion resist
 first_seen: '2026-12-31T02:42:54Z'
-last_seen: '2026-12-31T02:42:54Z'
+last_seen: '2027-01-01T02:44:59Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/minimaxir/qoolr
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 5
-    comments: 1
+    points: 15
+    comments: 9
   kind: product
 ---
 

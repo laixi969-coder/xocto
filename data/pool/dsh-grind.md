@@ -20,18 +20,18 @@ url: https://github.com/SenmuuuuW/dsh-Grind
 canonical_url: https://github.com/SenmuuuuW/dsh-Grind
 summary: DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/SenmuuuuW/dsh-Grind
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 639
-    forks: 33
-    open_issues: 19
+    stars: 839
+    forks: 54
+    open_issues: 17
   kind: product
 ---
 

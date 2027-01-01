@@ -21,16 +21,16 @@ canonical_url: https://malhotrawesley.github.io/smolagents
 summary: Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed
   code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://malhotrawesley.github.io/smolagents/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 579
+    stars: 602
     forks: 0
     open_issues: 0
   kind: product

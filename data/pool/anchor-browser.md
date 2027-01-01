@@ -37,16 +37,16 @@ canonical_url: https://nabilfoster1.github.io/anchor-browser
 summary: Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for automated
   browsing and data tasks.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://nabilfoster1.github.io/anchor-browser/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 581
+    stars: 601
     forks: 0
     open_issues: 0
   kind: product

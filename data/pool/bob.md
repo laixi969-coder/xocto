@@ -35,18 +35,18 @@ url: https://github.com/bndrwe/bob/releases/latest
 canonical_url: https://github.com/bndrwe/bob/releases/latest
 summary: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/bndrwe/bob/releases/latest
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 5253
-    forks: 502
-    open_issues: 103
+    stars: 5434
+    forks: 520
+    open_issues: 106
   kind: product
 ---
 

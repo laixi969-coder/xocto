@@ -31,16 +31,16 @@ summary: 'Open-source alternative to OpenAI Skydive: a real-time AI voice agent 
   Mac by voice with computer use over the Gemini Live API. It sees the screen, clicks, types, scrolls
   and opens apps. Native Swift, bring your own API key.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/abuzar0013/spacedive
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 45
+    stars: 47
     forks: 6
     open_issues: 0
   kind: product

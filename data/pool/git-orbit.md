@@ -20,17 +20,17 @@ url: https://mowhry.github.io/git-orbit/
 canonical_url: https://mowhry.github.io/git-orbit
 summary: Your GitHub activity as a pixel-art planet
 first_seen: '2026-12-31T02:42:54Z'
-last_seen: '2026-12-31T02:42:54Z'
+last_seen: '2027-01-01T02:44:59Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://mowhry.github.io/git-orbit/
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 7
-    comments: 3
+    points: 10
+    comments: 7
   kind: product
 ---
 

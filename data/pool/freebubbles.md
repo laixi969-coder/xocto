@@ -21,16 +21,16 @@ canonical_url: https://github.com/whyyagswhy/freebubbles
 summary: Give your AI agent iMessage on Linux. Read, search and send messages after a one-time setup on
   a Mac.
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2026-12-29T04:14:06Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/whyyagswhy/freebubbles
-  seen_at: '2026-12-29T04:14:06Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 244
+    stars: 245
     forks: 2
     open_issues: 32
   kind: product

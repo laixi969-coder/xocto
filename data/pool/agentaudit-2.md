@@ -21,16 +21,16 @@ canonical_url: https://abdelrahmangad.com/blog/check-a-repo-before-you-open-it
 summary: 'Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP
   servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.'
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://abdelrahmangad.com/blog/check-a-repo-before-you-open-it/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 265
+    stars: 267
     forks: 23
     open_issues: 0
   kind: product

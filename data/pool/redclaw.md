@@ -32,16 +32,16 @@ url: https://github.com/1clawAI/redclaw
 canonical_url: https://github.com/1clawAI/redclaw
 summary: RedClaw — AI-driven red-team engine (AGPL-3.0)
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/1clawAI/redclaw
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 47
+    stars: 48
     forks: 7
     open_issues: 0
   kind: product

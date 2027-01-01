@@ -20,8 +20,8 @@ url: https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html
 canonical_url: https://nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html
 summary: Religious scholars met with Anthropic
 first_seen: '2026-10-04T02:34:22Z'
-last_seen: '2026-12-31T02:42:54Z'
-status: rejected
+last_seen: '2027-01-01T02:44:59Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -83,10 +83,10 @@ sightings:
   kind: news
 - source: hackernews
   url: https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 458
-    comments: 391
+    points: 560
+    comments: 445
   kind: news
 ---
 

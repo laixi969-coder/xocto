@@ -21,16 +21,16 @@ canonical_url: https://aligned-institute.com/tools/owasp-llm-top-10-vendor-asses
 summary: Open-source OWASP LLM Top 10 v2.0, NIST AI 600-1 & Cyber Insurance AI vendor security procurement
   kit + Python CLI scorer.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://aligned-institute.com/tools/owasp-llm-top-10-vendor-assessment
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 42
+    stars: 43
     forks: 5
     open_issues: 0
   kind: product

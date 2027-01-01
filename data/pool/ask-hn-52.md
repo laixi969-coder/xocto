@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=51119725
 canonical_url: https://news.ycombinator.com/item?id=51119725
 summary: How has your attention span changed in 2026?
 first_seen: '2026-12-31T02:42:54Z'
-last_seen: '2026-12-31T02:42:54Z'
-status: rejected
+last_seen: '2027-01-01T02:44:59Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=51119725
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 38
-    comments: 43
+    points: 55
+    comments: 60
   kind: news
 ---
 

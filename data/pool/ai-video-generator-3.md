@@ -29,17 +29,17 @@ url: https://github.com/ashu001-001/ai-video-generator
 canonical_url: https://github.com/ashu001-001/ai-video-generator
 summary: Ai Video Generator turns prompts and stills into short clips for review.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ashu001-001/ai-video-generator
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 140
-    forks: 0
+    stars: 141
+    forks: 1
     open_issues: 0
   kind: product
 ---

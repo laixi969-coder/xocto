@@ -33,17 +33,17 @@ url: https://github.com/mishafyi/OpenDesign-MCP
 canonical_url: https://github.com/mishafyi/OpenDesign-MCP
 summary: I indexed 200k UI components so Claude stops building its own
 first_seen: '2026-12-31T02:42:54Z'
-last_seen: '2026-12-31T02:42:54Z'
+last_seen: '2027-01-01T02:44:59Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/mishafyi/OpenDesign-MCP
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 12
-    comments: 1
+    points: 22
+    comments: 2
   kind: product
 ---
 

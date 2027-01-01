@@ -31,16 +31,16 @@ canonical_url: https://nunesrodrigo572.github.io/instructor-ai
 summary: Instructor AI is a course-authoring tool for trainers and educators who build structured lessons,
   with AI-generated outlines and quiz banks managed from a single dashboard for Windows users.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://nunesrodrigo572.github.io/instructor-ai/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 564
+    stars: 578
     forks: 0
     open_issues: 0
   kind: product

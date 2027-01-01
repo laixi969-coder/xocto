@@ -1,0 +1,41 @@
+---
+slug: iiit-hyderabad-students-build-voice-ai-assistant-for-thalass
+name: IIIT-Hyderabad students build voice AI assistant for thalassemia patients
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZENhVUxOOExJa2lHM1ZZR29VcS13eTNJSmc1OE5sVFNCdGt5T3JYSnZXQWl3b3B3b2tkaWxwRFpsWWozRmwxSVN4aTdmemNrNWhQbWlpSFdtcEZta0FtUUhtMElrZWFsNndKUVk0bUlwZ0g5dk10SmxPaUxhRTBOMW42Y0c0eVFXQ2dBM2NQTHJ5Y0NhZm1GdXZPV1BGVUJYLXBUNkJKcmV2akk0QmxQMEVTTmE2aVFSLU9ySEZTcnlocEowRTlnMkljT0VfSGFI0gHeAUFVX3lxTE5RZlc1OVRjUkg4YXJmd1dVS0U0VVBiTmpVMGdtOF82ZV9udGlJdGRDUXQ1MUd6MmFrUGp2dVB3QmZFY19RVWIxWGNYbTJEbTJteDhKTHRmZmpNcTJYdTNTT1BZWEl3alZESlF0dmVJZ0FhN2FZZlNTSzRpVUFnUE50ZzdTQk5vMW4zdTE4UWpsY3dWZVZIeW1KV0Q4dXFYTXpXZDlqNE9nYkxFLS1mNVVxWFNyZ1ZOUTFiM3FoR3N6MkZ5ZU5WNkpoc2dyMU5WRkVHdW1lbFpTQk94LWZoQQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZENhVUxOOExJa2lHM1ZZR29VcS13eTNJSmc1OE5sVFNCdGt5T3JYSnZXQWl3b3B3b2tkaWxwRFpsWWozRmwxSVN4aTdmemNrNWhQbWlpSFdtcEZta0FtUUhtMElrZWFsNndKUVk0bUlwZ0g5dk10SmxPaUxhRTBOMW42Y0c0eVFXQ2dBM2NQTHJ5Y0NhZm1GdXZPV1BGVUJYLXBUNkJKcmV2akk0QmxQMEVTTmE2aVFSLU9ySEZTcnlocEowRTlnMkljT0VfSGFI0gHeAUFVX3lxTE5RZlc1OVRjUkg4YXJmd1dVS0U0VVBiTmpVMGdtOF82ZV9udGlJdGRDUXQ1MUd6MmFrUGp2dVB3QmZFY19RVWIxWGNYbTJEbTJteDhKTHRmZmpNcTJYdTNTT1BZWEl3alZESlF0dmVJZ0FhN2FZZlNTSzRpVUFnUE50ZzdTQk5vMW4zdTE4UWpsY3dWZVZIeW1KV0Q4dXFYTXpXZDlqNE9nYkxFLS1mNVVxWFNyZ1ZOUTFiM3FoR3N6MkZ5ZU5WNkpoc2dyMU5WRkVHdW1lbFpTQk94LWZoQQ?oc=5
+summary: IIIT-Hyderabad students build voice AI assistant for thalassemia patients The New Indian Express
+first_seen: '2027-01-01T02:46:19Z'
+last_seen: '2027-01-01T02:46:19Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZENhVUxOOExJa2lHM1ZZR29VcS13eTNJSmc1OE5sVFNCdGt5T3JYSnZXQWl3b3B3b2tkaWxwRFpsWWozRmwxSVN4aTdmemNrNWhQbWlpSFdtcEZta0FtUUhtMElrZWFsNndKUVk0bUlwZ0g5dk10SmxPaUxhRTBOMW42Y0c0eVFXQ2dBM2NQTHJ5Y0NhZm1GdXZPV1BGVUJYLXBUNkJKcmV2akk0QmxQMEVTTmE2aVFSLU9ySEZTcnlocEowRTlnMkljT0VfSGFI0gHeAUFVX3lxTE5RZlc1OVRjUkg4YXJmd1dVS0U0VVBiTmpVMGdtOF82ZV9udGlJdGRDUXQ1MUd6MmFrUGp2dVB3QmZFY19RVWIxWGNYbTJEbTJteDhKTHRmZmpNcTJYdTNTT1BZWEl3alZESlF0dmVJZ0FhN2FZZlNTSzRpVUFnUE50ZzdTQk5vMW4zdTE4UWpsY3dWZVZIeW1KV0Q4dXFYTXpXZDlqNE9nYkxFLS1mNVVxWFNyZ1ZOUTFiM3FoR3N6MkZ5ZU5WNkpoc2dyMU5WRkVHdW1lbFpTQk94LWZoQQ?oc=5
+  seen_at: '2027-01-01T02:46:19Z'
+  metrics: {}
+  kind: news
+---
+
+# IIIT-Hyderabad students build voice AI assistant for thalassemia patients
+
+IIIT-Hyderabad students build voice AI assistant for thalassemia patients The New Indian Express
+
+## 笔记
+
+

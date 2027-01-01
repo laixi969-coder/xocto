@@ -21,18 +21,18 @@ canonical_url: https://github.com/rassul-red/napkin-canvas
 summary: 'A Mac app that shows the designs your coding agent makes: slides, web pages and app screens
   on one live board. Written in Blood, with no browser inside.'
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/rassul-red/napkin-canvas
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 349
-    forks: 33
-    open_issues: 4
+    stars: 359
+    forks: 32
+    open_issues: 1
   kind: product
 ---
 

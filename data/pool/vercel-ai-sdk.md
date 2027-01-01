@@ -21,16 +21,16 @@ canonical_url: https://polat-yasir.github.io/vercel-ai-sdk
 summary: Vercel's AI SDK is a TypeScript toolkit for building AI applications, with streaming model responses
   and provider-agnostic APIs that deploy naturally to Windows-based workflows.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://polat-yasir.github.io/vercel-ai-sdk/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 590
+    stars: 603
     forks: 0
     open_issues: 0
   kind: product

@@ -21,18 +21,18 @@ canonical_url: https://github.com/nassim-arifette/mobile-runner
 summary: Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent
   test your app on both.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/nassim-arifette/mobile-runner
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 1216
-    forks: 181
-    open_issues: 2
+    stars: 1370
+    forks: 206
+    open_issues: 3
   kind: product
 ---
 

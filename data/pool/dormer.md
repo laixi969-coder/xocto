@@ -34,18 +34,18 @@ url: https://dormer.dev
 canonical_url: https://dormer.dev
 summary: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://dormer.dev
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 493
-    forks: 24
-    open_issues: 1
+    stars: 494
+    forks: 25
+    open_issues: 2
   kind: product
 ---
 

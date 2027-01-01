@@ -38,18 +38,18 @@ canonical_url: https://emree.app
 summary: 'Local AI for everyone: chat, translation, meeting minutes, reports and workflows that run on
   your own computer. Free and open source.'
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://emree.app
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 43
+    stars: 44
     forks: 22
-    open_issues: 0
+    open_issues: 1
   kind: product
 ---
 

@@ -32,16 +32,16 @@ canonical_url: https://mitmora.com
 summary: Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop
   UI, CLI, plugin sandbox, and MCP server.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://mitmora.com/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 121
+    stars: 124
     forks: 11
     open_issues: 0
   kind: product

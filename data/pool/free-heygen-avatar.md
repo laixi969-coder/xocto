@@ -21,17 +21,17 @@ canonical_url: https://github.com/sanskarprajapati/free-heygen-avatar
 summary: Train a talking-head avatar on your own video and render voiceovers locally. Hand SKILL.md to
   your AI agent. Not affiliated with HeyGen.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sanskarprajapati/free-heygen-avatar
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 231
-    forks: 32
+    stars: 239
+    forks: 35
     open_issues: 0
   kind: product
 ---

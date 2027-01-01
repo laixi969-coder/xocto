@@ -22,18 +22,18 @@ summary: 'Every free AI in one place: free LLM APIs, chat apps, coding agents, i
   generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily.
   JSON API.'
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://awesome.freeaiapi.cloud/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 85
-    forks: 33
-    open_issues: 5
+    stars: 84
+    forks: 36
+    open_issues: 35
   kind: product
 ---
 

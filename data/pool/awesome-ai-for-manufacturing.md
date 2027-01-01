@@ -20,17 +20,17 @@ url: https://github.com/boltbird-ai/awesome-ai-for-manufacturing
 canonical_url: https://github.com/boltbird-ai/awesome-ai-for-manufacturing
 summary: ''
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/boltbird-ai/awesome-ai-for-manufacturing
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 47
-    forks: 10
+    stars: 49
+    forks: 11
     open_issues: 1
   kind: product
 ---

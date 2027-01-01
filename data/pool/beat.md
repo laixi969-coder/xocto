@@ -30,8 +30,8 @@ url: https://gobeat.ai/auth/login
 canonical_url: https://gobeat.ai/auth/login
 summary: a to-do list that completes its own tasks
 first_seen: '2026-11-19T03:28:02Z'
-last_seen: '2026-12-16T09:52:14Z'
-status: watching
+last_seen: '2027-01-01T02:46:19Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -67,6 +67,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkw1aXlUcmQyT0FVN0l1YmFSSUNYSlM2ckNncEFGTU9FNE1PY19GaWEwTlpabUF0MnVEWjBFeVlwSTZaU0M0NEZkUi14NUJnMVRraFlJTHdLZWtxS1dCeTlaMTZGTjRKakEzME9vcmIzaE15dllvNkV0WEFrZHlHVldtLS1XVXptMWhMbGs4QW10Ykx1aXBCTmFPWmd4aV9Tbk9MMXZVemFSUUhKNm5fZg?oc=5
   seen_at: '2026-12-16T09:52:14Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2Q2QmVHb256T2l3RWR6T3kzbl9hQmxZN0lWOHF0endmOFV3NXVMTWV6U0lMQzNSenlzazhlUjJER2RBblVDY2wteVJSbzlsblRQQ0VTZmF4VmFiaVZKbFFRb3AwSXJwWllER2FrcXM1VlVEaXRqeFloeDhyaDZnY2dVallFRzVLUm9DSmRjb1Y0UGVCVS01bWx6NUFiblhmeG94U3luUUdhZ1VXMWF0UzVSVklCMVduLVlFUE5nVQ?oc=5
+  seen_at: '2027-01-01T02:46:19Z'
   metrics: {}
   kind: news
 ---

@@ -21,16 +21,16 @@ canonical_url: https://derek4871.github.io/wondershare-filmora-mac-14
 summary: Edits multitrack video with AI motion tracking, keyframing and color tools in the macOS app Wondershare
   Filmora Mac 14.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://derek4871.github.io/wondershare-filmora-mac-14/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 148
+    stars: 167
     forks: 0
     open_issues: 0
   kind: product

@@ -20,17 +20,17 @@ url: https://github.com/rileycx/better-microcopy
 canonical_url: https://github.com/rileycx/better-microcopy
 summary: A skill for coding agents to write clearer button labels, dialogs, and error messages.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/rileycx/better-microcopy
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 355
-    forks: 7
+    stars: 368
+    forks: 9
     open_issues: 0
   kind: product
 ---

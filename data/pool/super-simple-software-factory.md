@@ -31,7 +31,7 @@ canonical_url: https://youtu.be/haUfb1ievTE
 summary: Repeatable agents-plus-code workflows, packaged as one skill, stamped into any repo. Deterministic
   Python owns the graph; coding agents are bounded nodes inside it.
 first_seen: '2026-08-02T17:41:00Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
@@ -78,18 +78,18 @@ sightings:
   kind: product
 - source: github
   url: https://youtu.be/Pnupl3UImAg
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 455
-    forks: 211
+    stars: 470
+    forks: 220
     open_issues: 1
   kind: product
 - source: github
   url: https://youtu.be/o7AsRiQhuhg
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 358
-    forks: 47
+    stars: 360
+    forks: 48
     open_issues: 1
   kind: product
 - source: github
@@ -102,18 +102,18 @@ sightings:
   kind: product
 - source: github
   url: https://youtu.be/Xw0nJ5JlBZQ?si=Dvy6fYZ6nDUGJxbz
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 126
-    forks: 18
+    stars: 132
+    forks: 22
     open_issues: 0
   kind: product
 - source: github
   url: https://youtu.be/_eY6uIqYdIQ?si=bTMRqtXEO6S1qTSV
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 151
-    forks: 17
+    stars: 230
+    forks: 24
     open_issues: 0
   kind: product
 ---

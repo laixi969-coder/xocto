@@ -33,18 +33,18 @@ canonical_url: https://leobernazzoli.github.io/co-op
 summary: Catch the merge conflict before your coding agent writes it. Plugin for teams on Claude Code,
   Codex and other coding agents, with a small relay your team runs.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://leobernazzoli.github.io/co-op/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 866
-    forks: 6
-    open_issues: 21
+    stars: 1014
+    forks: 28
+    open_issues: 45
   kind: product
 ---
 

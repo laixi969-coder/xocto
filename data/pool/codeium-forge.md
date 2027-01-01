@@ -34,16 +34,16 @@ canonical_url: https://j0yce116.github.io/codeium-forge
 summary: Generates, tests and deploys AI coding agents from prompt specs with the Windows build of Codeium
   Forge.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://j0yce116.github.io/codeium-forge/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 572
+    stars: 592
     forks: 0
     open_issues: 0
   kind: product

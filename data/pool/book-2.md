@@ -20,8 +20,8 @@ url: https://book.humanexperiences.io/
 canonical_url: https://book.humanexperiences.io
 summary: Building an LLM from Scratch in TypeScript
 first_seen: '2026-10-15T00:32:05Z'
-last_seen: '2026-12-28T02:11:13Z'
-status: rejected
+last_seen: '2027-01-01T02:46:19Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -87,6 +87,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWEyZFMxbk5PbjRoMm5paVZzeXQ1N0hBdlFNUUZaZTc3Zl8yMFVVNk1RVW96TjE3eGE3UEJIZXVQZ05IaXV5ZTZseHVOWHNfSFo3ODlQQ3R4QmNaa0l1SlNoeDFRd1d4N2FpeDhMOXlOTjlBUnhWVEtVRDBlN25lTGl0OVI0RDNoOC1RVTlJV2diMTFDRmk5dUo3NzExa1d0Qkl5NnpRX0JWVEN2UWtGSHNQU1V3TUFxMFRvbk1rcFBKWGRXQXc?oc=5
   seen_at: '2026-12-28T02:11:13Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE4weFVySGprUzVZNmFVaGU2a29wV19TNWRhc180UnBmcmVJQTZLV2JLbTl1QUpBWFRER0M2UTlCM1RzTnJQLV9sQmNnVnBnczBNcnc?oc=5
+  seen_at: '2027-01-01T02:46:19Z'
   metrics: {}
   kind: news
 ---

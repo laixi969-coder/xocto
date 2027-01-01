@@ -36,17 +36,17 @@ canonical_url: https://github.com/fastestdevalive/qotion
 summary: Self-hosted, open-source Notion alternative with databases, live co-editing and a built-in MCP
   server for AI agents
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/fastestdevalive/qotion
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 265
-    forks: 54
+    stars: 276
+    forks: 55
     open_issues: 10
   kind: product
 ---

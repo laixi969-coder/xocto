@@ -20,16 +20,16 @@ url: https://hackaday.io/project/208016-nianzu-keyboard
 canonical_url: https://hackaday.io/project/208016-nianzu-keyboard
 summary: I built my ideal keyboard
 first_seen: '2026-12-31T02:42:54Z'
-last_seen: '2026-12-31T02:42:54Z'
+last_seen: '2027-01-01T02:44:59Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://hackaday.io/project/208016-nianzu-keyboard
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 6
+    points: 8
     comments: 0
   kind: product
 ---

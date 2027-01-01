@@ -33,17 +33,17 @@ canonical_url: https://github.com/georgwinter89-cloud/wave-factory
 summary: Claude Code plugin that builds Rust projects with waves of parallel agents that check each other.
   With a live view in the browser. You decide what is merged.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/georgwinter89-cloud/wave-factory
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
     stars: 139
-    forks: 27
+    forks: 28
     open_issues: 3
   kind: product
 ---

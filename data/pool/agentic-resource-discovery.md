@@ -34,10 +34,11 @@ summary: Neuronto Agentic Resource Discovery (ARD) Index. Federated search acros
   plus a verified tool index read from each MCP server's own tools/list, hybrid lexical and semantic retrieval,
   and ARD-Bench.
 first_seen: '2026-08-31T13:53:20Z'
-last_seen: '2026-09-20T00:09:25Z'
-status: watching
+last_seen: '2027-01-01T02:46:11Z'
+status: pending_filter
 sources:
 - github
+- officialfeeds
 sightings:
 - source: github
   url: https://neuronto.com
@@ -47,6 +48,11 @@ sightings:
     forks: 1
     open_issues: 2
   kind: product
+- source: officialfeeds
+  url: https://huggingface.co/blog/agentic-resource-discovery
+  seen_at: '2027-01-01T02:46:11Z'
+  metrics: {}
+  kind: news
 ---
 
 # Agentic Resource Discovery

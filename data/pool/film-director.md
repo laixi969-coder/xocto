@@ -34,16 +34,16 @@ canonical_url: https://guide.nocodehack.io/guides/3d-films-with-claude
 summary: 'Free Claude Code skill: direct a cinematic 3D animated film drawn only by code. No Blender,
   no AI video. Seven checked steps from one idea to a finished film with voice and sound.'
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://guide.nocodehack.io/guides/3d-films-with-claude
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 60
+    stars: 62
     forks: 8
     open_issues: 0
   kind: product

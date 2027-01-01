@@ -33,18 +33,18 @@ url: https://github.com/colombo-77/Trapman
 canonical_url: https://github.com/colombo-77/Trapman
 summary: Endless honeypot maze for AI attack agents
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/colombo-77/Trapman
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 851
-    forks: 93
-    open_issues: 9
+    stars: 1394
+    forks: 184
+    open_issues: 14
   kind: product
 ---
 

@@ -21,16 +21,16 @@ canonical_url: https://putraev6283.github.io/plugin-alliance-brainworx-bx-consol
 summary: Processes and sums audio through virtual console channel strips and analog-modeled EQ and dynamics
   in the Windows plugin Brainworx bx Console Neve VXS.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://putraev6283.github.io/plugin-alliance-brainworx-bx-console-neve-vxs/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 586
+    stars: 600
     forks: 0
     open_issues: 0
   kind: product

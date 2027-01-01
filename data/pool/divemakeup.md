@@ -34,17 +34,17 @@ summary: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Wind
   voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama)
   & MCP.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://dive.makeup
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 1608
-    forks: 124
+    stars: 1618
+    forks: 125
     open_issues: 3
   kind: product
 ---

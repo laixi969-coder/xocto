@@ -32,16 +32,16 @@ summary: Pieces For Developers; AI productivity companion for the Windows deskto
   copilot chat and long-term memory, workflow context from your IDE and browser. Developers and engineering
   teams.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://nowakandres.github.io/pieces-for-developers/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 585
+    stars: 597
     forks: 0
     open_issues: 0
   kind: product

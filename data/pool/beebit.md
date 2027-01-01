@@ -32,17 +32,17 @@ canonical_url: https://github.com/layer8labs8/beebit
 summary: ~2.7MB single-file pure-Rust GGUF LLM engine (0 external crates) — Desktop App, TUI, OpenAI/Ollama
   API, MCP server, C DLL & BitNet 1.58-bit
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/layer8labs8/beebit
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 42
-    forks: 4
+    stars: 49
+    forks: 5
     open_issues: 2
   kind: product
 ---

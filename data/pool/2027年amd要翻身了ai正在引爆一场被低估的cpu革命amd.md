@@ -1,0 +1,41 @@
+---
+slug: 2027年amd要翻身了ai正在引爆一场被低估的cpu革命amd
+name: 2027年，AMD要翻身了？AI正在引爆一场被低估的CPU革命！#amd
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi3wJBVV95cUxOcjBiRll4aDNqaTV5ZzZtUi13ZmpkNy0yRTE0ME41MUVDTUFXbWd1WldodVFtd243cVAyZGRQczZOVDlSa1Iwdjg1ZC0zdmsyUzROXzNxZWlOT1lHdE5EVEpHU25MczdZb0t5cUQwTWZIazRwcXktSmxJdWotRlozMmY0MGEzVm9PYnJVYThydkdsNjJJaEw3MVpwTU1Hc0p3d3Z2dmdWX2hjZTdMZDEzckc0LVExdURlUThEbzdvQjRPSVVkc0ZmU0lkcXgzR0NNRG5oblRqYkFFMlRIVFVuSHFKb1Y1WWtMa0RKOUh5LUpsRHVLN0E4dF9scTQ1bG4tT0hUb3JHbmJBdm5zcEpNSHJtb3VtajRCVlY1SGxhbktKU0xDNTJTbXJFY0NrcFpXd252VG9ZTVBuR25IeXkxZG43c3lUOWExRUo3UGlPaHNjN3V4ZHRad3JPV3F5QlE?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi3wJBVV95cUxOcjBiRll4aDNqaTV5ZzZtUi13ZmpkNy0yRTE0ME41MUVDTUFXbWd1WldodVFtd243cVAyZGRQczZOVDlSa1Iwdjg1ZC0zdmsyUzROXzNxZWlOT1lHdE5EVEpHU25MczdZb0t5cUQwTWZIazRwcXktSmxJdWotRlozMmY0MGEzVm9PYnJVYThydkdsNjJJaEw3MVpwTU1Hc0p3d3Z2dmdWX2hjZTdMZDEzckc0LVExdURlUThEbzdvQjRPSVVkc0ZmU0lkcXgzR0NNRG5oblRqYkFFMlRIVFVuSHFKb1Y1WWtMa0RKOUh5LUpsRHVLN0E4dF9scTQ1bG4tT0hUb3JHbmJBdm5zcEpNSHJtb3VtajRCVlY1SGxhbktKU0xDNTJTbXJFY0NrcFpXd252VG9ZTVBuR25IeXkxZG43c3lUOWExRUo3UGlPaHNjN3V4ZHRad3JPV3F5QlE?oc=5
+summary: 2027年，AMD要翻身了？AI正在引爆一场被低估的CPU革命！#amd 美股投资网
+first_seen: '2027-01-01T02:46:19Z'
+last_seen: '2027-01-01T02:46:19Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi3wJBVV95cUxOcjBiRll4aDNqaTV5ZzZtUi13ZmpkNy0yRTE0ME41MUVDTUFXbWd1WldodVFtd243cVAyZGRQczZOVDlSa1Iwdjg1ZC0zdmsyUzROXzNxZWlOT1lHdE5EVEpHU25MczdZb0t5cUQwTWZIazRwcXktSmxJdWotRlozMmY0MGEzVm9PYnJVYThydkdsNjJJaEw3MVpwTU1Hc0p3d3Z2dmdWX2hjZTdMZDEzckc0LVExdURlUThEbzdvQjRPSVVkc0ZmU0lkcXgzR0NNRG5oblRqYkFFMlRIVFVuSHFKb1Y1WWtMa0RKOUh5LUpsRHVLN0E4dF9scTQ1bG4tT0hUb3JHbmJBdm5zcEpNSHJtb3VtajRCVlY1SGxhbktKU0xDNTJTbXJFY0NrcFpXd252VG9ZTVBuR25IeXkxZG43c3lUOWExRUo3UGlPaHNjN3V4ZHRad3JPV3F5QlE?oc=5
+  seen_at: '2027-01-01T02:46:19Z'
+  metrics: {}
+  kind: news
+---
+
+# 2027年，AMD要翻身了？AI正在引爆一场被低估的CPU革命！#amd
+
+2027年，AMD要翻身了？AI正在引爆一场被低估的CPU革命！#amd 美股投资网
+
+## 笔记
+
+

@@ -21,16 +21,16 @@ canonical_url: https://jeremy3309.github.io/corel-videostudio-pro-2024
 summary: Edits multi-camera video with AI motion tracking, color grading and audio tools in the Windows
   desktop app Corel VideoStudio Pro 2024.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://jeremy3309.github.io/corel-videostudio-pro-2024/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 141
+    stars: 157
     forks: 0
     open_issues: 0
   kind: product

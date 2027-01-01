@@ -34,16 +34,16 @@ canonical_url: https://divyajones.github.io/zapier-mcp
 summary: Zapier MCP is an MCP server that lets AI assistants discover and run Zapier actions across thousands
   of connected apps from a single endpoint.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://divyajones.github.io/zapier-mcp/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 580
+    stars: 596
     forks: 0
     open_issues: 0
   kind: product

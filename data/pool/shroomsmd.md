@@ -24,18 +24,18 @@ url: https://github.com/xraymemory/shrooms.md
 canonical_url: https://github.com/xraymemory/shrooms.md
 summary: LOG IN, TURN ON, FREAK OUT
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/xraymemory/shrooms.md
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 525
-    forks: 16
-    open_issues: 1
+    stars: 1082
+    forks: 41
+    open_issues: 2
   kind: product
 ---
 

@@ -35,18 +35,18 @@ canonical_url: https://skyfallmac.github.io
 summary: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your
   screen and proposes actions without sending data to the cloud.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://skyfallmac.github.io/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 3416
-    forks: 275
-    open_issues: 54
+    stars: 3443
+    forks: 283
+    open_issues: 60
   kind: product
 ---
 

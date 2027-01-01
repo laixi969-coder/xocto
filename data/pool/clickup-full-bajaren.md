@@ -28,16 +28,16 @@ url: https://github.com/moysesinsan23/clickup-full-bajaren
 canonical_url: https://github.com/moysesinsan23/clickup-full-bajaren
 summary: Connect AI assistants to ClickUp and call API operations through a local MCP server.
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/moysesinsan23/clickup-full-bajaren
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 133
+    stars: 134
     forks: 0
     open_issues: 0
   kind: product

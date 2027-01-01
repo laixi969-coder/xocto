@@ -22,16 +22,16 @@ summary: Fast file search & Windows host-side MCP server for AI agents - 36 tool
   + run, registry, services, ports, event log, screenshots, jobs, restart) for Claude Desktop, Claude
   Code, Codex & any MCP client. Rust, single exe, ~10 ms startup.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/taichiia/ffr-mcp
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 44
+    stars: 47
     forks: 3
     open_issues: 0
   kind: product

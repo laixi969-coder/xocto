@@ -30,8 +30,8 @@ url: https://apps.microsoft.com/detail/9mt89hd9s6sm?hl=en-US&gl=US
 canonical_url: https://apps.microsoft.com/detail/9mt89hd9s6sm?gl=US&hl=en-US
 summary: Find images by what they show, AI-rename them, and sort them easily
 first_seen: '2026-08-17T11:05:51Z'
-last_seen: '2026-12-31T02:44:55Z'
-status: rejected
+last_seen: '2027-01-01T02:46:19Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -324,6 +324,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMingFBVV95cUxPcWtyUVA2NUlWaTUyWTNNc1VsTy1Qc091bzQwMUtfNm9JdjZhNFUyWG1jb1oyWlljUDFxa2NBRWdCT0FlNjlJVTRKb1lzY2Z2UFBUaWFwUDdwdmxLa2ZtLVlyVU11Rnh6aWI1SE5FdUpnOUM5S09YeklPM3c2dHBUTFZSN2NLdlZrMDIwNDdZYXYyem9NbnlXOXBQTFJiQQ?oc=5
   seen_at: '2026-12-31T02:44:55Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXNqV0lQTFJlNFF0UXRST043SnJxeS1weFd2MjJFV0puYXFBdk1lNkJrQnBtZUd3cms3SjQxb0tkTk96M0xkbnNNc2hWN0FoLVRRSkZjZ1lkUmlxYnpKcTNka01aWmdsdmFyRm84N2o2a0NXOVc4cDJUXzFJTmw4UXZ0VlE3cld5UEdmU2RjWF9sMnZZYm5oYzhBZ3dfbUR0bFNvbVVJZ0RVblFUVzMyQURreGFXRlgzNDladjBuSnNacEh30gHKAUFVX3lxTE9sOHhHdDU5X3AyaU56Q0hVRHFENEJhQnVZTXhkX0NxdVVMajIzckUtZEFoOEptUGdva3gxcjlLNTE4OWdrRVdPMHJNZjBaQ0ltRGZReTlLUnMwRTRFS3ZuTVpWZEVyWU85Sm52SjZLUHBkS3RtelVQQUlid3A1U1ZuWUZaRklPTWFuYm9raFJDMC1VSmx1VVhKaVRWckUxZWpPaEZoYUJTVVlOR00ySno5QkZxS29oeERCWm9tMDAxNHFTWWoydVV0bHc?oc=5
+  seen_at: '2027-01-01T02:46:19Z'
   metrics: {}
   kind: news
 ---

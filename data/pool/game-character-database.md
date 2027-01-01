@@ -21,17 +21,17 @@ canonical_url: https://opengame.io/gcd
 summary: 'Free game character database: 2,375 original 3D characters, rigged and animated, as GLB and
   FBX for Unity, Unreal, Godot, Blender and three.js. MCP server, CLI and API.'
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://opengame.io/gcd
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 196
-    forks: 23
+    stars: 221
+    forks: 28
     open_issues: 0
   kind: product
 ---

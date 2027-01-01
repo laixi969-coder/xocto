@@ -29,18 +29,18 @@ canonical_url: https://github.com/yangzhanyu1994/CPM-DIVE
 summary: CPM DIVE — Native Swift 6 macOS desktop AI assistant with MiniCPM-o 5.5 realtime voice/vision
   control
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/yangzhanyu1994/CPM-DIVE
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 59
+    stars: 91
     forks: 2
-    open_issues: 0
+    open_issues: 1
   kind: product
 ---
 

@@ -41,16 +41,16 @@ summary: Videos, music, podcasts, radio and audiobooks in one free Android app, 
   of checked creators, synced lyrics, home-screen widgets, 4K downloads and SponsorBlock. No ads, no account.
   Open source (GPL-3.0).
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-01T02:45:51Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://genretube.github.io
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-01T02:45:51Z'
   metrics:
-    stars: 82
+    stars: 100
     forks: 3
     open_issues: 2
   kind: product

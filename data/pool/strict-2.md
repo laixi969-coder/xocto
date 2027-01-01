@@ -20,17 +20,17 @@ url: https://strict.ai/blog/peer-to-peer-mac-screen-sharing
 canonical_url: https://strict.ai/blog/peer-to-peer-mac-screen-sharing
 summary: Peer-to-peer Mac screen sharing powered by Tailscale
 first_seen: '2026-12-31T02:42:54Z'
-last_seen: '2026-12-31T02:42:54Z'
+last_seen: '2027-01-01T02:44:59Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://strict.ai/blog/peer-to-peer-mac-screen-sharing
-  seen_at: '2026-12-31T02:42:54Z'
+  seen_at: '2027-01-01T02:44:59Z'
   metrics:
-    points: 56
-    comments: 27
+    points: 76
+    comments: 33
   kind: news
 ---
 
