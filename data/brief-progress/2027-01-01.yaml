@@ -1,0 +1,158 @@
+interpretation:
+  government-steps-up-support-for-deep-tech-startups-with-ai-s:
+    slug: government-steps-up-support-for-deep-tech-startups-with-ai-s
+    name: Deep Tech Startups Support Scheme
+    decision: rejected
+  grok-5-and-river-1-base:
+    slug: grok-5-and-river-1-base
+    name: Grok 5
+    decision: market_context
+    summary_zh: SpaceX Super Intelligence 在 2026 年底发布 1.8 万亿参数的前沿大模型 Grok 5，展示了使用 22 万张英伟达 GPU（GB300 NVL72）在
+      11 天内完成 100 万亿 token 训练的大规模工程能力。该发布表明前沿基础模型的算力集群规模与工程利用率进一步升级，加剧了超大规模闭源工程大模型的竞争压力。
+    summary_en: SpaceX Super Intelligence released the 1.8-trillion-parameter frontier model Grok 5 at
+      the end of 2026, demonstrating training on 100 trillion tokens in 11 days across 220,000 NVIDIA
+      GPUs (GB300 NVL72). This development highlights advancing compute cluster scale and hardware utilization,
+      intensifying competition among top-tier proprietary frontier models.
+    event_summary_zh: SpaceX Super Intelligence 于 2026 年 12 月 31 日发布 Grok 5 模型，该模型为 1.8 万亿参数的 looped transformer，在
+      100 万亿 token 上通过 22 万张英伟达 GPU 训练 11 天完成。
+    event_summary_en: SpaceX Super Intelligence announced Grok 5 on December 31, 2026, a 1.8-trillion-parameter
+      looped transformer trained on 100 trillion tokens over 11 days using 220,000 NVIDIA GPUs.
+full:
+  instinct:
+    slug: instinct
+    name: Instinct
+    decision: queued
+    category: AI + 生活
+    project_type: new_application
+    industries:
+    - 消费互联网
+    - 生活服务
+    industries_en:
+    - Consumer Internet
+    - Local Services
+    jobs:
+    - 个人助理
+    - 日常生活统筹者
+    jobs_en:
+    - Personal Assistant
+    - Daily Life Coordinator
+    regions:
+    - 美国
+    regions_en:
+    - United States
+    open_source: false
+    summary_zh: 个人用户在日常安排冲突或待办堆积时，通过短信、电话或即时通讯发送指令；AI 接收自然语言意图并执行餐厅预订、机票搜索、账单支付及日程改期，交付完成确认并由用户核验结果。
+    inspiration: 趋势是个人助理从独立对话应用退回底层通讯工具，融入短信与电话；切入可聚焦高频改期与账单托管等强代办节点，用闭环履约而非开放闲聊切入消费端工作流。
+    summary_en: An AI assistant accessed via SMS, phone calls, or messaging apps that receives natural
+      language requests to book reservations, find flights, organize bills, and reschedule calendar commitments
+      with user confirmation.
+    inspiration_en: Personal assistants are moving into existing communication channels like SMS and phone
+      calls; founders can target high-friction errand handling like bookings and bill payments instead
+      of open-ended conversational bots.
+    req_initial:
+      verdict: true_demand
+      signal_level: 初步成立
+      demand_read:
+        job_zh: 日程繁忙的个人用户在日常差旅、就餐或缴费安排变动时，通过短信或通话处理杂务，完成预订、缴费与日程协调。
+        job_en: Busy individuals coordinate daily logistics via text or voice calls when schedules shift,
+          aiming to complete bookings, bill payments, and calendar adjustments.
+        pain_zh: 用户需要在多个垂直预订平台、银行客户端和日历应用间频繁切换与手动沟通，面对日程变更时需逐一联络改期，操作繁琐且易遗漏。
+        pain_en: Users must juggle multiple booking apps, banking portals, and calendars manually, re-contacting
+          each party one by one when schedules conflict.
+        current_alternative_zh: 手动打开对应预订软件、拨打商家电话修改预约，或使用人工私人助理服务。
+        current_alternative_en: Manually opening individual booking apps, calling vendors directly to
+          reschedule, or employing human concierge assistants.
+        usage_reason_zh: 推断用户选择它是为了省去在不同服务软件中反复跳转与逐个沟通的步骤，通过单一对话通道由系统代理执行改期与代办，降低琐碎事务的心智负担。
+        usage_reason_en: Users are inferred to adopt it to eliminate app switching and manual back-and-forth
+          communication, delegating errand execution through a single conversational channel.
+      gates:
+      - gate: value
+        status: supported
+        reason: 产品解决日程改期、账单整理与外联预订等琐碎代办痛点，服务于明确的个人事务管理任务。
+        evidence_ids:
+        - ev-5640548b1921eb3d
+      - gate: consensus
+        status: insufficient
+        reason: 材料仅有官方功能宣传，尚缺乏真实用户的采纳规模、留存或持续使用反馈证据。
+        evidence_ids:
+        - ev-5640548b1921eb3d
+      - gate: model
+        status: insufficient
+        reason: 未披露具体收费标准与代办履约成本结构，由 C 端订阅还是代办抽佣付费尚未验证。
+        evidence_ids:
+        - ev-5640548b1921eb3d
+      - gate: truth
+        status: insufficient
+        reason: 涉及资金支付与第三方外联改期，真实交付成功率及人工接管边界在材料中未完全说明。
+        evidence_ids:
+        - ev-5640548b1921eb3d
+      next_validation: 核验官方定价页面与公开服务条款中的支付集成方式及代办履约成功率数据。
+  aircue:
+    slug: aircue
+    name: AirCue
+    decision: watching
+    category: 通用助手
+    project_type: open_source
+    industries:
+    - 软件与信息技术
+    industries_en:
+    - Software & IT
+    jobs:
+    - 跨端多模态操作辅助
+    jobs_en:
+    - Cross-Platform Multimodal Assistant
+    regions:
+    - 全球
+    regions_en:
+    - Global
+    open_source: true
+    summary_zh: 面向在桌面或移动端处理日常事务的用户，在遇到屏幕内容理解或语音指令交互节点时唤起。应用通过系统底层捕获屏幕画面与音频流，由多模态模型实时解析并返回操作建议或语音交互结果，具体系统控制闭环与交付深度仍待核验。
+    inspiration: 实时语音与视觉交互正从云端服务下沉为本地常驻系统伴侣。切入机会在于放弃空泛的全能助理叙事，聚焦特定操作系统下的专业工作流，如技术排障或复杂界面无障碍指引，靠低延迟端侧集成构建体验壁垒。
+    summary_en: Designed for users handling multi-device tasks who need immediate assistance with screen
+      content or spoken requests. AirCue captures system display feeds and audio streams in real time,
+      delivering multimodal interpretations and verbal feedback locally.
+    inspiration_en: Real-time multimodal assistants are moving from cloud web interfaces toward native
+      operating system layers. Instead of building generic desktop agents, the wedge lies in specialized
+      workflows like technical troubleshooting with low-latency execution.
+    req_initial:
+      verdict: true_demand
+      signal_level: 初步成立
+      demand_read:
+        job_zh: 跨平台用户在日常使用 macOS 或 Android 设备时，需要通过语音或屏幕视觉输入快速完成信息查询、屏幕理解或交互指令任务。
+        job_en: Cross-platform users on macOS or Android devices need to execute contextual queries, understand
+          on-screen content, and trigger voice commands seamlessly.
+        pain_zh: 传统系统助手对屏幕动态上下文感知弱，用户需要手动截图、复制文本并切换至独立的聊天界面，打断原有操作节奏且延迟较高。
+        pain_en: Traditional OS assistants lack real-time visual grounding, requiring users to manually
+          capture screenshots or copy text into external chat apps, disrupting workflow continuity.
+        current_alternative_zh: 手动截屏后粘贴至通用大模型 Web 端或使用原生基础语音助手（如 Siri / Google Assistant）。
+        current_alternative_en: Manually taking screenshots and pasting them into web chatbots, or relying
+          on native basic assistants like Siri or Google Assistant.
+        usage_reason_zh: 通过原生技术栈（Swift/Rust 及 Kotlin）常驻系统后台，实时抓取音视频输入并返回结构化或语音响应，省去手动截图上传与应用切换成本（推断）。
+        usage_reason_en: By running natively in the background via Swift/Rust and Kotlin, it captures
+          audio/video feeds directly to return real-time feedback without app-switching friction (inferred).
+      gates:
+      - gate: value
+        status: supported
+        reason: 解决桌面与移动端屏幕与语音上下文实时理解痛点，减少截图切换动作，结构逻辑成立。
+        evidence_ids:
+        - ev-a39bee79c1b0c450
+      - gate: consensus
+        status: insufficient
+        reason: 开源代码库星数处于早期积累阶段（67 星），尚未形成规模化采用或社区讨论共识。
+        evidence_ids:
+        - ev-a39bee79c1b0c450
+      - gate: model
+        status: insufficient
+        reason: 当前属于开源客户端实现，尚未披露商业化变现模式、自托管成本或付费闭环。
+        evidence_ids:
+        - ev-a39bee79c1b0c450
+      - gate: truth
+        status: insufficient
+        reason: 多模态实时语音与视觉对端侧性能及模型延迟要求高，具体执行准确率与系统边界仍需实测。
+        evidence_ids:
+        - ev-a39bee79c1b0c450
+      next_validation: 下一轮核验 AirCue 仓库的 Release 发布日志与 Issue 反馈，重点观察端侧多模态调用的延迟表现与真实用户使用场景。
+  aiskilltree:
+    slug: aiskilltree
+    name: aiskilltree
+    decision: rejected
