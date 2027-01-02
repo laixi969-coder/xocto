@@ -36,16 +36,16 @@ url: https://zzyzuoyi-lab.github.io/zuvo-studio-public/
 canonical_url: https://zzyzuoyi-lab.github.io/zuvo-studio-public
 summary: 开源 AI PPT 编辑器。和 AI 在同一份文稿里逐页排版、框选改稿、编排动画。支持原生图表、交互放映和 PowerPoint（PPTX）导入导出。
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://zzyzuoyi-lab.github.io/zuvo-studio-public/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 77
+    stars: 78
     forks: 11
     open_issues: 1
   kind: product

@@ -34,17 +34,17 @@ canonical_url: https://github.com/gouzikit/loop
 summary: 'Loop (回环): Multi-account AI coding orchestrator, quota rotation & cross-device control console
   for Claude Code, Codex & Antigravity.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/gouzikit/loop
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 113
-    forks: 8
+    stars: 117
+    forks: 9
     open_issues: 1
   kind: product
 ---

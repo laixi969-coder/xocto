@@ -20,8 +20,8 @@ url: https://www.theverge.com/ai-artificial-intelligence/1009802/character-ai-fi
 canonical_url: https://theverge.com/ai-artificial-intelligence/1009802/character-ai-files-for-bankruptcy-disney
 summary: Character.ai Files for Bankruptcy
 first_seen: '2026-10-14T01:13:55Z'
-last_seen: '2026-12-30T02:42:25Z'
-status: rejected
+last_seen: '2027-01-02T02:42:32Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -59,6 +59,13 @@ sightings:
   metrics:
     points: 629
     comments: 253
+  kind: news
+- source: hackernews
+  url: https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+  seen_at: '2027-01-02T02:42:32Z'
+  metrics:
+    points: 63
+    comments: 13
   kind: news
 ---
 

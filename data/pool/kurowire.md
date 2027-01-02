@@ -20,18 +20,18 @@ url: https://www.kurowire.com
 canonical_url: https://kurowire.com
 summary: 'Break out of threads. An infinite grid for AI agents: a plugin for Pi Roam.'
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.kurowire.com
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 101
-    forks: 5
-    open_issues: 6
+    stars: 106
+    forks: 8
+    open_issues: 9
   kind: product
 ---
 

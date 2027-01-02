@@ -32,16 +32,16 @@ canonical_url: https://malhotradarya.github.io/chatdev
 summary: Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain
   workflows and task decomposition for building apps. Developers and AI researchers.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://malhotradarya.github.io/chatdev/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 603
+    stars: 694
     forks: 0
     open_issues: 0
   kind: product

@@ -31,16 +31,16 @@ canonical_url: https://forgta.github.io/guidance-ai
 summary: For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts
   into step-by-step guides and keeps them current as processes change.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://forgta.github.io/guidance-ai/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 590
+    stars: 683
     forks: 0
     open_issues: 0
   kind: product

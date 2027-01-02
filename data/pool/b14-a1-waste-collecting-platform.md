@@ -22,16 +22,16 @@ summary: EcoCollect — Smart waste collection & recycling platform with role-ba
   Operator, Admin), tracked pickup workflows, verified payments, and an AI recycling assistant. Built
   with Next.js, Express, and MongoDB.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://waste-collecting-platform-client.vercel.app
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 48
+    stars: 78
     forks: 0
     open_issues: 0
   kind: product

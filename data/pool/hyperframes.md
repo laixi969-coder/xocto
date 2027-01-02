@@ -34,7 +34,7 @@ canonical_url: https://binkljinokef.github.io/hyperframes
 summary: 'hyperframes is an open-source AI video editor: edit footage, create and remake any video with
   Claude Code on a frame-accurate timeline.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
@@ -49,10 +49,10 @@ sightings:
   kind: product
 - source: github
   url: https://binkljinokef.github.io/dsh-purge/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 1137
-    forks: 259
+    stars: 1144
+    forks: 261
     open_issues: 0
   kind: product
 - source: github

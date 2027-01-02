@@ -38,18 +38,18 @@ summary: 'A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM ass
   libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright
   CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.'
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/abedelez/assemblium
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 535
-    forks: 34
-    open_issues: 83
+    stars: 597
+    forks: 44
+    open_issues: 86
   kind: product
 ---
 

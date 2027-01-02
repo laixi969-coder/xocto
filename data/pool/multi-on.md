@@ -21,16 +21,16 @@ canonical_url: https://allenkhaled659.github.io/multi-on
 summary: Multi On is a browser automation tool that lets AI agents perform web tasks like form filling
   and data extraction across sites.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://allenkhaled659.github.io/multi-on/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 613
+    stars: 703
     forks: 1
     open_issues: 0
   kind: product

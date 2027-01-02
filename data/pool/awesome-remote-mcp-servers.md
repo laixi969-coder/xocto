@@ -20,7 +20,7 @@ url: https://glama.ai/mcp/connectors
 canonical_url: https://glama.ai/mcp/connectors
 summary: A collection of remote MCP servers.
 first_seen: '2026-09-08T00:43:30Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: rejected
 sources:
 - github
@@ -35,10 +35,10 @@ sightings:
   kind: product
 - source: github
   url: https://glama.ai/mcp/servers/HFZL4444/agy-bili
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 124
-    forks: 8
+    stars: 156
+    forks: 9
     open_issues: 2
   kind: product
 ---

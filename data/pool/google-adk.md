@@ -21,16 +21,16 @@ canonical_url: https://dongsheikh27.github.io/google-adk
 summary: Google Adk is Google's open agent development kit for building AI agents across Windows and cloud
   runtimes, with tool calling and multi-agent orchestration built in.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://dongsheikh27.github.io/google-adk/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 598
+    stars: 684
     forks: 0
     open_issues: 0
   kind: product

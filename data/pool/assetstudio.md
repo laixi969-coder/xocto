@@ -21,16 +21,16 @@ canonical_url: https://assetstudio.vip
 summary: 🎮 Open-source AI Agent studio for game assets — generate engine-ready 3D models, skeletal motion,
   real-time VFX, SFX & UI via MCP for Unity, Godot, Unreal & Blender.
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://assetstudio.vip
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 41
+    stars: 43
     forks: 3
     open_issues: 1
   kind: product

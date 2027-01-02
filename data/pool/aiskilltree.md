@@ -21,18 +21,18 @@ canonical_url: https://aiskilltree.xyz
 summary: AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine
   learning and generative AI.
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://aiskilltree.xyz
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 91
-    forks: 27
-    open_issues: 1
+    stars: 178
+    forks: 41
+    open_issues: 7
   kind: product
 ---
 

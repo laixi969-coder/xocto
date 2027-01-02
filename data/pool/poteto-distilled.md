@@ -21,16 +21,16 @@ canonical_url: https://github.com/DeaglePC/poteto-distilled
 summary: Distilled AI prompting, X voice & anti-slop writing skill + daily self-evolving Orca Bot blueprint
   inspired by Lauren Tan (@poteto / 土豆姐).
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/DeaglePC/poteto-distilled
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 82
+    stars: 87
     forks: 9
     open_issues: 0
   kind: product

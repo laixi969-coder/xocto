@@ -21,18 +21,18 @@ canonical_url: https://spoolsf.com
 summary: Open-source software factory. Unify Claude Code, Codex, Gemini, Grok, Devin, Copilot, subscriptions
   and local/cloud compute to ship verified engineering outcomes faster.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://spoolsf.com
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 119
-    forks: 12
-    open_issues: 70
+    stars: 153
+    forks: 15
+    open_issues: 50
   kind: product
 ---
 

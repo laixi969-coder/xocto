@@ -1,0 +1,18 @@
+- id: ev-0432838a1e7151d3
+  project_slug: github-50
+  url: https://www.v2ex.com/t/1269360
+  title: 开源项目：写本地多 AI Agent 编排的桌面应用时，顺手造了个轮子解决缓存查询
+  published_at: '2027-01-02T00:26:25Z'
+  collected_at: '2027-01-02T02:42:30Z'
+  source_kind: product
+  tier: independent
+  fact: "最近在用 Go 写一个 AI Agent 桌面应用，期间也看了不少 Orca、Paseo、T3 Code 的源码。\r\n\r\nPaseo 用了 TanStack Query 获取 Provider\
+    \ 信息、Git 分支列表，Orca 的移动端也用了 TanStack Query 管理 Git 工作区状态，T3 Code 之前也用过，后来换成了 Effect Atom。\r\n\r\n在 Orca\
+    \ 里面还翻到一段[获取模型列表的代码](https://github.com/stablyai/orca/blob/main/src/main/text-generation/models/model-discovery-host-cache.ts)，跟我遇到的问题一样，获取\
+    \ Codex 的模型列表需要启动一个 app-server，他们给这部分数据设置了 10 分钟的缓存。\r\n\r\n用户每次打开模型选择器，都需要启动对应的 Codex、OpenCode 进程，等初始化完成后才能获取模型列表，整个过程大概需要\
+    \ 3～4 秒。\r\n\r\n另外还需要从 models.dev 获取各个自定义 Provider 的模型信息，以及扫描用户本地安装的 IDE，方便直接使用指定的 IDE 打开项目。\r\n\r\
+    \n用户可能一分钟内打开十次模型选择器，但模型列表几个星期都不会变化。每天打开几十次项目，可能几个月才会安装或者卸载一次 IDE。\r\n\r\n这些数据缓存几个小时甚至几天都没什么问题。\r\n\
+    \r\nGit 相关的数据就需要频繁更新了。\r\n\r\n比如用户同时开了几个 Codex 会话，让它们在不同的 worktree 里面写代码，左边的项目列表需要显示每个 worktree 当前所在的分支、增加和删除了多少行代码，点进某个会话还需要看到具体修改了哪些文件。\r\
+    \n\r\n期间 Codex 随时都有可能修改文件、提交代码、切换分支，用户自己也可能在 IDE 里面做这些操作。\r\n\r\n如果每个组件都单独去获取这些数据，光是 git status 就得重复执行好多次。尤其是同时打开多个窗口的时候，每个窗口都有自己独立的\
+    \ WebView。\r\n\r\n之前写前端的时候很喜欢用 TanStack Query，原本也打算直接用的，不过考虑到几个窗口共用一个 Go 进程，还是觉得把这部分逻辑放到 Go 里面比较合适。\r\
+    \n\r\n我希望在 Go 里面也能像用 T"

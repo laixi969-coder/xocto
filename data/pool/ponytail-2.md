@@ -33,7 +33,7 @@ canonical_url: https://casoukmilert.github.io/ponytail
 summary: ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like
   the laziest senior dev in the room. Works with Claude Code and Codex.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-30T02:42:29Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
@@ -48,9 +48,9 @@ sightings:
   kind: product
 - source: github
   url: https://casoukmilert.github.io/chatgpt-prompts/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 333
+    stars: 332
     forks: 6
     open_issues: 2
   kind: product

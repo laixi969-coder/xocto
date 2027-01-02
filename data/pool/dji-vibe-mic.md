@@ -21,18 +21,18 @@ canonical_url: https://github.com/Misakago/dji-vibe-mic
 summary: Turn a DJI Mic into a one-button remote for voice coding and everyday dictation. Dictate, send
   and undo across apps. Native macOS app today, Windows on the community roadmap.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Misakago/dji-vibe-mic
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 204
-    forks: 27
-    open_issues: 5
+    stars: 210
+    forks: 28
+    open_issues: 7
   kind: product
 ---
 

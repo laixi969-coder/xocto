@@ -21,16 +21,16 @@ canonical_url: https://github.com/rafenoor/WindSurf-AI-Pro-PC
 summary: AI-powered coding workflows, prompt collections, and productivity resources for Windsurf developers.
   ⚡
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/rafenoor/WindSurf-AI-Pro-PC
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 75
+    stars: 74
     forks: 0
     open_issues: 0
   kind: product

@@ -21,18 +21,18 @@ canonical_url: https://onlyterp.github.io/TerpPilot
 summary: Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with
   you.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://onlyterp.github.io/TerpPilot/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 694
-    forks: 92
-    open_issues: 70
+    stars: 695
+    forks: 93
+    open_issues: 800
   kind: product
 ---
 

@@ -34,17 +34,17 @@ canonical_url: https://youtube.com/watch?v=ezoixH2YtUQ
 summary: Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows
   (Direct3D 11) with two scenes and the WHITEOUT prompts.
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.youtube.com/watch?v=ezoixH2YtUQ
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 551
-    forks: 72
+    stars: 563
+    forks: 77
     open_issues: 4
   kind: product
 ---

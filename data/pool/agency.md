@@ -27,8 +27,8 @@ url: https://agency.makors.xyz/
 canonical_url: https://agency.makors.xyz
 summary: give your agents the computer you own
 first_seen: '2026-11-17T04:29:14Z'
-last_seen: '2026-12-31T02:44:55Z'
-status: watching
+last_seen: '2027-01-02T02:43:07Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -59,6 +59,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWdxN0ppMVFSWHktUUsyM29TRW50YUNBX1pOQTBGQmJHaFhxZzViY3dkMGFuU0hFT1hRQlhMbld6S1AzOTJNVTlBRVFzclQ1SDFlbUk2eW5DWnUwUmw4VzNOVDVuOEdTeXViYzgyeUFvc2lBQjZhZDhDUU93dVNoOUlKbUVRcFFZOENSWlRLRUVJYmJjdzExTEtoanZCSUxKZVF2Qm95S3htRHIzbnp6VTBpcXVydXJEMkNWWjNkTDFvYWVDbGFpOTZ6MV9obk00VF9EZm1aSy1sb2pVNXgxRXMzdkJNLWRBMElWcTBxSQ?oc=5
   seen_at: '2026-12-31T02:44:55Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ucnJpaVdmcEFnRzVWdmR2QXpsQ0tZN3hyVzlhcEhwN3N0RldhR1NCWi1WZHR2SXJSdXJUYVdpZHFoZmc?oc=5
+  seen_at: '2027-01-02T02:43:07Z'
   metrics: {}
   kind: news
 ---

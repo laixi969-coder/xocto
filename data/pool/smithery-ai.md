@@ -20,16 +20,16 @@ url: https://logic4ppred.github.io/smithery-ai/
 canonical_url: https://logic4ppred.github.io/smithery-ai
 summary: Connects LLM clients to MCP servers with hosted deployment and config search in Smithery AI.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://logic4ppred.github.io/smithery-ai/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 596
+    stars: 694
     forks: 0
     open_issues: 0
   kind: product

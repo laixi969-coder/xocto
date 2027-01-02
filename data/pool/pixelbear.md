@@ -20,16 +20,16 @@ url: https://pixelbear-97350c.pages.nakarmamana.ch/
 canonical_url: https://pixelbear-97350c.pages.nakarmamana.ch
 summary: mini apps on a Divoom MiniToo
 first_seen: '2027-01-01T02:44:59Z'
-last_seen: '2027-01-01T02:44:59Z'
+last_seen: '2027-01-02T02:42:32Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://pixelbear-97350c.pages.nakarmamana.ch/
-  seen_at: '2027-01-01T02:44:59Z'
+  seen_at: '2027-01-02T02:42:32Z'
   metrics:
-    points: 5
+    points: 6
     comments: 0
   kind: product
 ---

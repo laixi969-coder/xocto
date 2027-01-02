@@ -21,17 +21,17 @@ canonical_url: https://getlacuna.dev
 summary: Secret scanning, built for AI agents. One tiny trained model checks every turn in about 11 ms.
   Native Agent support for Codex, Claude, OpenCode
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://getlacuna.dev/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
     stars: 40
-    forks: 1
+    forks: 2
     open_issues: 0
   kind: product
 ---

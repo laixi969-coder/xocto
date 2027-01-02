@@ -20,17 +20,17 @@ url: https://boraiks.github.io/illustrate/
 canonical_url: https://boraiks.github.io/illustrate
 summary: Name a thing, get an interactive cutaway of how it works. An agent skill.
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://boraiks.github.io/illustrate/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 387
-    forks: 47
+    stars: 417
+    forks: 50
     open_issues: 1
   kind: product
 ---

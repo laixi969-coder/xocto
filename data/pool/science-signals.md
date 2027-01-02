@@ -20,17 +20,17 @@ url: https://sciencesignals.com/
 canonical_url: https://sciencesignals.com
 summary: AI finds the 5 most important science papers daily
 first_seen: '2027-01-01T02:44:59Z'
-last_seen: '2027-01-01T02:44:59Z'
+last_seen: '2027-01-02T02:42:32Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://sciencesignals.com/
-  seen_at: '2027-01-01T02:44:59Z'
+  seen_at: '2027-01-02T02:42:32Z'
   metrics:
     points: 5
-    comments: 5
+    comments: 6
   kind: product
 ---
 

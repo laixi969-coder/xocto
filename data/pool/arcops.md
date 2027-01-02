@@ -21,16 +21,16 @@ canonical_url: https://arcops.cc
 summary: Open-source product ops control plane for AI agents (analytics, search, Stripe revenue, and Email/Telegram
   support via MCP & CLI).
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://arcops.cc
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 42
+    stars: 48
     forks: 0
     open_issues: 0
   kind: product

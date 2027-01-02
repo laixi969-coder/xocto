@@ -39,24 +39,24 @@ canonical_url: https://farrashaykar.github.io/AnywhereMCP
 summary: Self-hosted MCP gateway in Rust. Give AI assistants scoped access to your dev machine or server,
   with human approvals and audit logs.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://farrashaykar.github.io/AnywhereMCP/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 115
-    forks: 16
+    stars: 118
+    forks: 17
     open_issues: 6
   kind: product
 - source: github
   url: https://farrashaykar.github.io/not-just-x/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 1173
+    stars: 1206
     forks: 199
     open_issues: 2
   kind: product

@@ -22,16 +22,16 @@ summary: 'Procedural planet-generation pipeline (PCG) for Unreal Engine 5.8: cub
   erosion, FFT oceans, UE C++ modules and editor Python builders. Deterministic, inspectable outputs usable
   as tools/data for LLM and multimodal agent workflows.'
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/fakersno/perihelion
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 83
+    stars: 84
     forks: 1
     open_issues: 0
   kind: product

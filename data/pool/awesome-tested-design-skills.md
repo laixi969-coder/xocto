@@ -22,16 +22,16 @@ summary: Awesome Tested Design Skills for Claude Code, Cursor & Codex — 807+ o
   motion, 3D & video AI design Skills tested side-by-side (with vs. without on the same brief), updated
   daily with live video previews & publicly excluded duds.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://stringers.io/en/skills/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 68
+    stars: 71
     forks: 9
     open_issues: 0
   kind: product

@@ -1,0 +1,42 @@
+---
+slug: insurance-industry-braces-for-regulatory-reset-foreign-capit
+name: Insurance industry braces for regulatory reset foreign capital AI-led transformation in 2027
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxORC1KUFNodzAtbjNLekJTMjIxRlk0UEFPVjFmUGh0dlZTZFRPdGhZc3d2M0FJRHg4di00WHRneFQ0VjdUbXFHblRrN0QxX2Vfa05SN0prRzZFcndEdlFVSmtiSVRaMzVHZVJuSG5lZnMzLWxaTFpESXd1UWZ2dGNWV0JFWXlGVG51MVN4ZXM1XzZVdjg5SFZIdDRUeEtzWE1pR21xYWY5TmtyX2tMUF9CdVRxZnFaY2p5VzEzMnhSWDFaejJjRmF1WlBneVJLTkdyU2t5Mm54dXdJX0dneHFncUNvcnNLXy050gHuAUFVX3lxTE1NUlViSWxJc0JBVHpWV1Jjdzh1RXRPZDVqbE1oMTZsWENfbkFfVi1JWGJLUDhBaV9KWkx2d2ZKZkI3YmRRdHE5bnZBTjZnM2t1WE9UUS04LWZXYWpWRWxVVk14clowVjZKN2pudWUzNkZjd29uNkNxQV81X2hUMHg3UzR2YjcxSXRseTcwWl9zYm5mYWp4UnhHMk9NZFZQVXFHY25NYUdBUklVdlp3VTZVSXhqTW9TUnpiSXZVdG9RMTZER1VPQ2UyMm42U2pKNkJRaE5HVFl2Wi1iR0ZadjcxNTExcGZRRkNSMVBGSFE?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxORC1KUFNodzAtbjNLekJTMjIxRlk0UEFPVjFmUGh0dlZTZFRPdGhZc3d2M0FJRHg4di00WHRneFQ0VjdUbXFHblRrN0QxX2Vfa05SN0prRzZFcndEdlFVSmtiSVRaMzVHZVJuSG5lZnMzLWxaTFpESXd1UWZ2dGNWV0JFWXlGVG51MVN4ZXM1XzZVdjg5SFZIdDRUeEtzWE1pR21xYWY5TmtyX2tMUF9CdVRxZnFaY2p5VzEzMnhSWDFaejJjRmF1WlBneVJLTkdyU2t5Mm54dXdJX0dneHFncUNvcnNLXy050gHuAUFVX3lxTE1NUlViSWxJc0JBVHpWV1Jjdzh1RXRPZDVqbE1oMTZsWENfbkFfVi1JWGJLUDhBaV9KWkx2d2ZKZkI3YmRRdHE5bnZBTjZnM2t1WE9UUS04LWZXYWpWRWxVVk14clowVjZKN2pudWUzNkZjd29uNkNxQV81X2hUMHg3UzR2YjcxSXRseTcwWl9zYm5mYWp4UnhHMk9NZFZQVXFHY25NYUdBUklVdlp3VTZVSXhqTW9TUnpiSXZVdG9RMTZER1VPQ2UyMm42U2pKNkJRaE5HVFl2Wi1iR0ZadjcxNTExcGZRRkNSMVBGSFE?oc=5
+summary: Insurance industry braces for regulatory reset foreign capital AI-led transformation in 2027
+  The Week
+first_seen: '2027-01-02T02:43:07Z'
+last_seen: '2027-01-02T02:43:07Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxORC1KUFNodzAtbjNLekJTMjIxRlk0UEFPVjFmUGh0dlZTZFRPdGhZc3d2M0FJRHg4di00WHRneFQ0VjdUbXFHblRrN0QxX2Vfa05SN0prRzZFcndEdlFVSmtiSVRaMzVHZVJuSG5lZnMzLWxaTFpESXd1UWZ2dGNWV0JFWXlGVG51MVN4ZXM1XzZVdjg5SFZIdDRUeEtzWE1pR21xYWY5TmtyX2tMUF9CdVRxZnFaY2p5VzEzMnhSWDFaejJjRmF1WlBneVJLTkdyU2t5Mm54dXdJX0dneHFncUNvcnNLXy050gHuAUFVX3lxTE1NUlViSWxJc0JBVHpWV1Jjdzh1RXRPZDVqbE1oMTZsWENfbkFfVi1JWGJLUDhBaV9KWkx2d2ZKZkI3YmRRdHE5bnZBTjZnM2t1WE9UUS04LWZXYWpWRWxVVk14clowVjZKN2pudWUzNkZjd29uNkNxQV81X2hUMHg3UzR2YjcxSXRseTcwWl9zYm5mYWp4UnhHMk9NZFZQVXFHY25NYUdBUklVdlp3VTZVSXhqTW9TUnpiSXZVdG9RMTZER1VPQ2UyMm42U2pKNkJRaE5HVFl2Wi1iR0ZadjcxNTExcGZRRkNSMVBGSFE?oc=5
+  seen_at: '2027-01-02T02:43:07Z'
+  metrics: {}
+  kind: news
+---
+
+# Insurance industry braces for regulatory reset foreign capital AI-led transformation in 2027
+
+Insurance industry braces for regulatory reset foreign capital AI-led transformation in 2027 The Week
+
+## 笔记
+
+

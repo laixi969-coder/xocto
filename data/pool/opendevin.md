@@ -31,16 +31,16 @@ canonical_url: https://preciousd37.github.io/opendevin
 summary: Opendevin; open source software engineering agent for the terminal; sandboxed code execution,
   multi-step task solving and model-agnostic LLM support. Developers and research teams.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://preciousd37.github.io/opendevin/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 607
+    stars: 699
     forks: 0
     open_issues: 0
   kind: product

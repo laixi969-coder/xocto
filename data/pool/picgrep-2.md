@@ -20,18 +20,18 @@ url: https://sunmodza.github.io/picgrep/
 canonical_url: https://sunmodza.github.io/picgrep
 summary: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://sunmodza.github.io/picgrep/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 320
-    forks: 9
-    open_issues: 1
+    stars: 434
+    forks: 14
+    open_issues: 2
   kind: product
 ---
 

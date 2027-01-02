@@ -522,16 +522,16 @@ summary: "## Overview\r\n\r\nllama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral
   \ banks across looped MoE layers (#33130)\r\ne51bee5e5 vulkan: dispatch the fused snake over an element\
   \ grid (#34678)"
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    reactions: 11
+    reactions: 17
   kind: news
 ---
 

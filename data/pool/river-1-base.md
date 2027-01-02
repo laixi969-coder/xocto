@@ -20,17 +20,17 @@ url: https://river.ai/river-1-base
 canonical_url: https://river.ai/river-1-base
 summary: 2.66T-parameter open-weight model
 first_seen: '2027-01-01T02:44:59Z'
-last_seen: '2027-01-01T02:44:59Z'
+last_seen: '2027-01-02T02:42:32Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://river.ai/river-1-base
-  seen_at: '2027-01-01T02:44:59Z'
+  seen_at: '2027-01-02T02:42:32Z'
   metrics:
-    points: 613
-    comments: 150
+    points: 1086
+    comments: 264
   kind: news
 ---
 

@@ -32,16 +32,16 @@ canonical_url: https://yyexee.github.io/dsh-go
 summary: 'dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the
   DSH session on your computer; DSH plugin + TUI adapter.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://yyexee.github.io/dsh-go/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 559
+    stars: 560
     forks: 17
     open_issues: 1
   kind: product

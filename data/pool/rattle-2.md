@@ -22,18 +22,18 @@ summary: 'Open Rattle: the most actively maintained fork of Rattle, a Rust-like 
   whose programs carry machine-checked proofs. Open to contributions from humans and AI agents. Not affiliated
   with Anthropic.'
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://openrattle.org/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 162
-    forks: 93
-    open_issues: 6543
+    stars: 164
+    forks: 94
+    open_issues: 6378
   kind: product
 ---
 

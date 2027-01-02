@@ -20,7 +20,7 @@ url: https://www.science.org/content/article/how-ai-math-breakthrough-ignited-co
 canonical_url: https://science.org/content/article/how-ai-math-breakthrough-ignited-controversy
 summary: How An AI math breakthrough ignited a controversy
 first_seen: '2026-09-09T10:25:41Z'
-last_seen: '2027-01-01T02:44:59Z'
+last_seen: '2027-01-02T02:42:32Z'
 status: pending_filter
 sources:
 - hackernews
@@ -97,10 +97,10 @@ sightings:
   kind: news
 - source: hackernews
   url: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
-  seen_at: '2027-01-01T02:44:59Z'
+  seen_at: '2027-01-02T02:42:32Z'
   metrics:
-    points: 139
-    comments: 100
+    points: 212
+    comments: 178
   kind: news
 ---
 

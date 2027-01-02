@@ -36,18 +36,18 @@ canonical_url: https://github.com/divergentlabsxyz/alderson
 summary: Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, Host, and AI-agent
   telemetry
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/divergentlabsxyz/alderson
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 272
-    forks: 30
-    open_issues: 0
+    stars: 274
+    forks: 33
+    open_issues: 1
   kind: product
 ---
 

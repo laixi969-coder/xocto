@@ -21,17 +21,17 @@ canonical_url: https://github.com/DeadInternetStudios/wet-pixels
 summary: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine,
   with real-time 3D lighting and weather in Godot.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/DeadInternetStudios/wet-pixels
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 3990
-    forks: 232
+    stars: 5344
+    forks: 272
     open_issues: 2
   kind: product
 ---

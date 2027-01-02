@@ -29,18 +29,18 @@ url: https://t3os.dev
 canonical_url: https://t3os.dev
 summary: An OS for your agents. Pretty sloppy. Early alpha. Be careful.
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://t3os.dev
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 2181
-    forks: 174
-    open_issues: 80
+    stars: 2386
+    forks: 191
+    open_issues: 103
   kind: product
 ---
 

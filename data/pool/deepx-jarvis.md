@@ -21,17 +21,17 @@ canonical_url: https://github.com/Dipeshkrydv/deepx-jarvis
 summary: DeepX Jarvis v4.6.3 - Android AI Voice & Screen Companion with 6 Blender 3D companions, Gemini
   Live Audio, universal voice tap, and MCP bridge
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Dipeshkrydv/deepx-jarvis
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 50
-    forks: 32
+    stars: 54
+    forks: 36
     open_issues: 2
   kind: product
 ---

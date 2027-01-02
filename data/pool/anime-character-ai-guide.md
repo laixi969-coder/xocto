@@ -20,17 +20,17 @@ url: https://github.com/toyxyz/Anime-Character-AI-Guide
 canonical_url: https://github.com/toyxyz/Anime-Character-AI-Guide
 summary: A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/toyxyz/Anime-Character-AI-Guide
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 593
-    forks: 50
+    stars: 833
+    forks: 74
     open_issues: 0
   kind: product
 ---

@@ -1,0 +1,41 @@
+---
+slug: funding-wrap-activity-slows-as-the-year-comes-to-a-close
+name: 'Funding Wrap: Activity slows as the year comes to a close'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSHd4aERtdm5HbXJxZ1JveHhGRjBsVkVfVkM4dy1saEZHaks3UUVsY1Nfcm9NQ1FYekNtc2hZdC11Ui11My1RdzEtUlhTV2lkLVlXTkN5X3Q2dURkdWtCSlZldjZCeXMyUVd4NEU2dWtyX2g5aVY1SUJ1aUgtdk1vLUNKTnFobnRFMGRibXBxMm8yOUJRTFBDZ09CTFNvUVhwRURKcEswT1ZZNjJya21sQk9Bc0VzekxmeTdMTDZGRi1pTVVwcnVscdIBzgFBVV95cUxOQlh2RFhwakxHQmxJT0c1N0Z5UkxadUNPZzAzV3RRbHRfUU1CVEs4UnFEMlBVc1Q2RkxDX1ZKRXd3dmxicUJNUFliczJJcjBYMnlaVHh0dnNPaHhnemZTZFRPTjdpb1pIeHRnRnl0a21hcy1oSnVyZmZjeWp5WFB0anlBbGwxdTVuaWNfblFkdmpoM3pZRUxwZTh6LXRYSXhBZnRFcFFiSjlUcTBadGJmSFNlb1V5R0JySDdkZk56YUh3QkpXTU55bmdaNUpOUQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSHd4aERtdm5HbXJxZ1JveHhGRjBsVkVfVkM4dy1saEZHaks3UUVsY1Nfcm9NQ1FYekNtc2hZdC11Ui11My1RdzEtUlhTV2lkLVlXTkN5X3Q2dURkdWtCSlZldjZCeXMyUVd4NEU2dWtyX2g5aVY1SUJ1aUgtdk1vLUNKTnFobnRFMGRibXBxMm8yOUJRTFBDZ09CTFNvUVhwRURKcEswT1ZZNjJya21sQk9Bc0VzekxmeTdMTDZGRi1pTVVwcnVscdIBzgFBVV95cUxOQlh2RFhwakxHQmxJT0c1N0Z5UkxadUNPZzAzV3RRbHRfUU1CVEs4UnFEMlBVc1Q2RkxDX1ZKRXd3dmxicUJNUFliczJJcjBYMnlaVHh0dnNPaHhnemZTZFRPTjdpb1pIeHRnRnl0a21hcy1oSnVyZmZjeWp5WFB0anlBbGwxdTVuaWNfblFkdmpoM3pZRUxwZTh6LXRYSXhBZnRFcFFiSjlUcTBadGJmSFNlb1V5R0JySDdkZk56YUh3QkpXTU55bmdaNUpOUQ?oc=5
+summary: 'Funding Wrap: Activity slows as the year comes to a close ET Entrepreneur'
+first_seen: '2027-01-02T02:43:07Z'
+last_seen: '2027-01-02T02:43:07Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSHd4aERtdm5HbXJxZ1JveHhGRjBsVkVfVkM4dy1saEZHaks3UUVsY1Nfcm9NQ1FYekNtc2hZdC11Ui11My1RdzEtUlhTV2lkLVlXTkN5X3Q2dURkdWtCSlZldjZCeXMyUVd4NEU2dWtyX2g5aVY1SUJ1aUgtdk1vLUNKTnFobnRFMGRibXBxMm8yOUJRTFBDZ09CTFNvUVhwRURKcEswT1ZZNjJya21sQk9Bc0VzekxmeTdMTDZGRi1pTVVwcnVscdIBzgFBVV95cUxOQlh2RFhwakxHQmxJT0c1N0Z5UkxadUNPZzAzV3RRbHRfUU1CVEs4UnFEMlBVc1Q2RkxDX1ZKRXd3dmxicUJNUFliczJJcjBYMnlaVHh0dnNPaHhnemZTZFRPTjdpb1pIeHRnRnl0a21hcy1oSnVyZmZjeWp5WFB0anlBbGwxdTVuaWNfblFkdmpoM3pZRUxwZTh6LXRYSXhBZnRFcFFiSjlUcTBadGJmSFNlb1V5R0JySDdkZk56YUh3QkpXTU55bmdaNUpOUQ?oc=5
+  seen_at: '2027-01-02T02:43:07Z'
+  metrics: {}
+  kind: news
+---
+
+# Funding Wrap: Activity slows as the year comes to a close
+
+Funding Wrap: Activity slows as the year comes to a close ET Entrepreneur
+
+## 笔记
+
+

@@ -32,16 +32,16 @@ canonical_url: https://claudus.hakobi-tech.com
 summary: 'A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each
   step, check every change, run several agents at once'
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://claudus.hakobi-tech.com
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 342
+    stars: 350
     forks: 11
     open_issues: 0
   kind: product

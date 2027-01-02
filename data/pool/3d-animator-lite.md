@@ -43,17 +43,17 @@ summary: '3D animation skill for Claude Code: type one sentence, get a cinematic
   clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo
   inside.'
 first_seen: '2026-12-29T04:14:06Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=about
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 232
-    forks: 39
+    stars: 259
+    forks: 44
     open_issues: 0
   kind: product
 ---

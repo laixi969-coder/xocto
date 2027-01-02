@@ -21,17 +21,17 @@ canonical_url: https://github.com/rinke-zk/muse-doctor
 summary: 'Health-check your Muse / AI-agent workspace: leaked secrets, dangerous instructions, broken
   skills, oversized context, dead links.'
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/rinke-zk/muse-doctor
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 44
-    forks: 6
+    stars: 45
+    forks: 5
     open_issues: 0
   kind: product
 ---

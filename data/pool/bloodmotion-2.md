@@ -33,17 +33,17 @@ url: https://bikinmotion.id/motion-engine
 canonical_url: https://bikinmotion.id/motion-engine
 summary: Hyperframes alternative, written in blood language, HTML to video engine, without a browser
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://bikinmotion.id/motion-engine
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 473
-    forks: 48
+    stars: 568
+    forks: 62
     open_issues: 8
   kind: product
 ---

@@ -20,7 +20,7 @@ url: https://tools.techtransit.org/nginx-generator
 canonical_url: https://tools.techtransit.org/nginx-generator
 summary: Browser-based Nginx config generator with live preview
 first_seen: '2026-09-09T00:22:27Z'
-last_seen: '2027-01-01T02:46:19Z'
+last_seen: '2027-01-02T02:43:01Z'
 status: pending_filter
 sources:
 - hackernews
@@ -635,6 +635,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3JKS0oxZW5YMmJPQ1dTb0JtSkpZMnlmTnBlQWFxem9ORWoteFBJZTJpUkI4Yjh3YXoxdnd1VTVjcUlzM3dYSEdtdk1nNkNqLUlLcDhvaUg4Tk9pMVIyRWJaRTZOTXc5dFcxandFbWozbnRyZnFKdXU2RkxXcDFqeERfcFRrb00?oc=5
   seen_at: '2027-01-01T02:46:19Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+  seen_at: '2027-01-02T02:43:01Z'
   metrics: {}
   kind: news
 ---

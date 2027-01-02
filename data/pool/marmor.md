@@ -21,18 +21,18 @@ canonical_url: https://andreadev3d.github.io/Marmor
 summary: 'Solid modelling for AI agents: a pure-Rust headless 3D engine with CLI, WASM and MCP server.
   A modified version of Forma (now Sculta).'
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://andreadev3d.github.io/Marmor/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 117
-    forks: 14
-    open_issues: 0
+    stars: 122
+    forks: 16
+    open_issues: 1
   kind: product
 ---
 

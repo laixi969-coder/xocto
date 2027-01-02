@@ -32,16 +32,16 @@ canonical_url: https://superdesk.one
 summary: AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for
   AI agents + Telegram alerts
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://superdesk.one
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 2046
+    stars: 2044
     forks: 2
     open_issues: 1
   kind: product

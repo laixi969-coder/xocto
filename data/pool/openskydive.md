@@ -35,16 +35,16 @@ canonical_url: https://github.com/aninstein/openskydive
 summary: Open-source real-time voice assistant for macOS. Guide and automate desktop tasks with local
   vision models, and connect Codex, Claude Code and other AI agents via CLI/MCP.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/aninstein/openskydive
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 182
+    stars: 195
     forks: 0
     open_issues: 0
   kind: product

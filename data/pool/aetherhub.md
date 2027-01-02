@@ -21,16 +21,16 @@ canonical_url: https://github.com/mingzi206-gh/AetherHub/releases
 summary: Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata,
   vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.
 first_seen: '2026-12-27T01:31:09Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/mingzi206-gh/AetherHub/releases
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 193
+    stars: 195
     forks: 35
     open_issues: 1
   kind: product

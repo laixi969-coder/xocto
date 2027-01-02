@@ -32,16 +32,16 @@ canonical_url: https://feige177.com/feijian
 summary: Local video tools for macOS and Windows. Trim pauses, sync cameras, generate subtitles and check
   exports from the desktop app or through the built-in MCP server for Codex and other AI assistants.
 first_seen: '2026-12-30T02:42:29Z'
-last_seen: '2026-12-31T02:42:59Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://feige177.com/feijian/
-  seen_at: '2026-12-31T02:42:59Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 117
+    stars: 123
     forks: 14
     open_issues: 1
   kind: product

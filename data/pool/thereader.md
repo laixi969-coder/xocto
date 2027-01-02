@@ -20,8 +20,8 @@ url: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/
 canonical_url: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same
 summary: AI is making everything sound the same
 first_seen: '2026-12-30T02:42:25Z'
-last_seen: '2026-12-30T02:42:25Z'
-status: rejected
+last_seen: '2027-01-02T02:42:32Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -31,6 +31,13 @@ sightings:
   metrics:
     points: 154
     comments: 81
+  kind: news
+- source: hackernews
+  url: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
+  seen_at: '2027-01-02T02:42:32Z'
+  metrics:
+    points: 436
+    comments: 387
   kind: news
 ---
 

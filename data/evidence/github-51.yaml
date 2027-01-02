@@ -1,0 +1,19 @@
+- id: ev-937d78443e51e896
+  project_slug: github-51
+  url: https://www.v2ex.com/t/1269218
+  title: 继上周的 skill-trigger 之后，又写了个默认只读的本地面板 agent-xray，用来看清 Claude Code / Codex / Cursor 到底是谁在吃开局上下文
+  published_at: '2027-01-01T03:13:22Z'
+  collected_at: '2027-01-02T02:42:30Z'
+  source_kind: product
+  tier: independent
+  fact: "上周在站里发了 `skill-trigger`（用来查单个目录下 `SKILL.md` 语法、常驻 Token 和触发词打架），没想到收到不少挺实在的反馈，还合了第一个社区 PR，顺便进了\
+    \ `awesome-claude-code-mods` 和 `Awesome-AI-Agents`。\r\n\r\n但我自己天天用 Claude Code、Codex 和 Cursor 切来切去时，很快发现光检查某一个\
+    \ `skills/` 目录还远远不够。很多时候你刚开一个新会话，还没敲第一个字，上下文里就已经塞了一堆看不见的东西：\r\n\r\n比如个人 `~/.claude/CLAUDE.md` 和当前项目\
+    \ `./CLAUDE.md` 写重了同一段规范；或者全局和项目底下放了两个同名的 `code-review` Skill，结果个人版本悄悄盖掉了项目里的版本；再或者 Cursor 的 `.mdc`\
+    \ 规则、共享 `~/.agents/skills/` 和一堆静态 MCP 配置散落在七八个隐藏目录里，根本搞不清到底哪几份真的生效了、各占多少上下文。\r\n\r\n每次想删一两个不常用的 Skill\
+    \ 或规则，又怕改完影响别的项目，干脆就接着做了个本地可视化小工具 **`agent-xray`**，刚发了 `v0.1.0`，一行命令就能跑：\r\n```sh\r\nnpx @fonecc/agent-xray\r\
+    \n```\r\n\r\n如果要扫指定项目目录，或者不想开浏览器只在终端看，也可以这样跑：\r\n```sh\r\nnpx @fonecc/agent-xray /path/to/project\r\
+    \nnpx @fonecc/agent-xray --summary\r\n```\r\n\r\n几个我自己在设计时比较较真的点：\r\n- **默认完全只读，改文件前先在树图上模拟**：点开面板能按工具（Claude\
+    \ Code / Codex / Cursor / Shared）切标签看开局估算（Turn-0）的上下文构成。最顺手的是可以直接在 Context spectrum 树图里点选方块，实时模拟排除某份规则文件或某个\
+    \ Skill 元数据之后能省下多少 Token（比如示例项目里点掉两个移动端发布 Skill，估值直接从 1,246 降到 815，−34.6%），全程不碰你的真实文件。\r\n- **尽量贴合各客户端真实加载优先级**：比如\
+    \ Cla"

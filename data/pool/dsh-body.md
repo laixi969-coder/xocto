@@ -21,18 +21,18 @@ canonical_url: https://github.com/Haozisa/dsh-body/releases
 summary: 为 DeepSeek Harness（DSH）打造的R18向 SLG 养成插件。支持身体模拟、自主生活、性格成长、轻量记忆、多主题立绘及 dsh-world、QQ-bridge 联动。
   安装：dsh plugin --profile web add @haozisa/dsh-body --ignore-scripts
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Haozisa/dsh-body/releases
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 43
-    forks: 1
-    open_issues: 1
+    stars: 49
+    forks: 2
+    open_issues: 0
   kind: product
 ---
 

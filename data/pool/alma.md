@@ -33,18 +33,18 @@ url: https://alma.now
 canonical_url: https://alma.now
 summary: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://alma.now
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 8484
-    forks: 1375
-    open_issues: 1329
+    stars: 8608
+    forks: 1403
+    open_issues: 1378
   kind: product
 ---
 

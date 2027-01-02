@@ -31,17 +31,17 @@ url: https://github.com/lishanglong90/koubou-video-edit
 canonical_url: https://github.com/lishanglong90/koubou-video-edit
 summary: 李尚龙一人公司剪辑秘密首次公开｜竖屏口播视频 AI 剪辑 skill
 first_seen: '2026-12-28T02:10:31Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/lishanglong90/koubou-video-edit
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 257
-    forks: 48
+    stars: 334
+    forks: 61
     open_issues: 0
   kind: product
 ---

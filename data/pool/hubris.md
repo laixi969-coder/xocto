@@ -24,10 +24,11 @@ url: https://hubris.live/
 canonical_url: https://hubris.live
 summary: Local first, unlimited realtime collaboration, paid once
 first_seen: '2026-12-13T09:40:51Z'
-last_seen: '2026-12-13T09:40:51Z'
-status: watching
+last_seen: '2027-01-02T02:43:07Z'
+status: pending_filter
 sources:
 - hackernews
+- newssearch
 sightings:
 - source: hackernews
   url: https://hubris.live/
@@ -36,6 +37,11 @@ sightings:
     points: 5
     comments: 2
   kind: product
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxQcG5ZTjFqQXVvOTYzZG5zQXRlR3NSRHZoNkRQY3A2ZGpsYW1XcmdCVk4ta3UwaDZRMTFNOFFROEZCOW9HY3R1VDNwa1phWmdqSXdkYTBmVHNSOG1JSzRaQTZkbEM1NV9XeE1xbmNmd0J6RzhINDNHRVVyc2VqRW5DaVl6UHZBMXludVl1ckphNnlkblRxend5YlctaHBnRDdWa0VRM1ZVdw?oc=5
+  seen_at: '2027-01-02T02:43:07Z'
+  metrics: {}
+  kind: news
 ---
 
 # Hubris

@@ -21,16 +21,16 @@ canonical_url: https://lukmandelgado.github.io/promptfoo
 summary: Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model
   comparison, vulnerability scans. Developers and AI safety teams.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://lukmandelgado.github.io/promptfoo/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 597
+    stars: 687
     forks: 0
     open_issues: 0
   kind: product

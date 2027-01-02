@@ -33,26 +33,26 @@ canonical_url: https://khang99kl.github.io/orca
 summary: 'orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE
   parallel sessions and terminals, mobile fleet view.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://khang99kl.github.io/orca/
-  seen_at: '2026-12-30T02:42:29Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
     stars: 583
-    forks: 9
+    forks: 10
     open_issues: 1
   kind: product
 - source: github
   url: https://khang99kl.github.io/antigravity-pojia/
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 314
-    forks: 33
-    open_issues: 1
+    stars: 323
+    forks: 38
+    open_issues: 2
   kind: product
 ---
 

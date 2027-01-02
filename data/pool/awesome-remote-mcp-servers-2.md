@@ -21,18 +21,18 @@ canonical_url: https://github.com/NHTanvir/awesome-remote-mcp-servers
 summary: 'awesome-remote-mcp-servers is a curated list of hosted remote MCP servers: endpoint, transport
   and auth per entry, each probed weekly against the MCP spec'
 first_seen: '2027-01-01T02:45:51Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/NHTanvir/awesome-remote-mcp-servers
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 216
-    forks: 99
-    open_issues: 57
+    stars: 218
+    forks: 154
+    open_issues: 135
   kind: product
 ---
 

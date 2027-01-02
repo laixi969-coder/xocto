@@ -21,18 +21,18 @@ canonical_url: https://bleed.build
 summary: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for
   people and agents. Free, no account.
 first_seen: '2026-12-31T02:42:59Z'
-last_seen: '2027-01-01T02:45:51Z'
+last_seen: '2027-01-02T02:42:37Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://bleed.build
-  seen_at: '2027-01-01T02:45:51Z'
+  seen_at: '2027-01-02T02:42:37Z'
   metrics:
-    stars: 1096
-    forks: 65
-    open_issues: 9
+    stars: 2137
+    forks: 121
+    open_issues: 22
   kind: product
 ---
 
